@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<xliff version="2.0" xmlns="urn:oasis:names:tc:xliff:document:2.0" srcLang="en">
+    <file id="webcon_newsletter.sources">
+        <unit id="pages">
+            <segment>
+                <source>Pages</source>
+            </segment>
+        </unit>
+        <unit id="news">
+            <segment>
+                <source>News</source>
+            </segment>
+        </unit>
+        <unit id="preset.unknownSource">
+            <segment>
+                <source>Not available: its content source is not installed.</source>
+            </segment>
+        </unit>
+        <unit id="preset.empty">
+            <segment>
+                <source>Not available: it names no pages or records.</source>
+            </segment>
+        </unit>
+        <unit id="preset.pagesGone">
+            <segment>
+                <source>Not available: the pages it names are deleted.</source>
+            </segment>
+        </unit>
+        <unit id="preset.recordsGone">
+            <segment>
+                <source>Not available: the records it names are deleted or hidden.</source>
+            </segment>
+        </unit>
+    </file>
+</xliff>

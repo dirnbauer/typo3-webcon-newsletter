@@ -2,16 +2,16 @@
 
 declare(strict_types=1);
 
-namespace Webconsulting\WebconNewsletter\Tests\Functional\Fixtures\Extensions\newsletter_fixtures\Configuration;
-
 use Symfony\Component\DependencyInjection\Compiler\CompilerPassInterface;
 use Symfony\Component\DependencyInjection\ContainerBuilder;
 use Symfony\Component\DependencyInjection\Loader\Configurator\ContainerConfigurator;
 use TYPO3\CMS\Core\Http\RequestFactory;
+use Webconsulting\WebconNewsletter\Tests\Support\FixtureSource;
 use Webconsulting\WebconNewsletter\Tests\Support\ScriptedRequestFactory;
 
 /** Tests fetch services that nothing else asks for. Without this the container drops them. */
 return static function (ContainerConfigurator $configurator, ContainerBuilder $builder): void {
+    $configurator->services()->defaults()->autoconfigure()->set(FixtureSource::class);
     $builder->addCompilerPass(new class implements CompilerPassInterface {
         public function process(ContainerBuilder $container): void
         {

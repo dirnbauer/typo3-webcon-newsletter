@@ -20,7 +20,8 @@ readonly class UrlBuilder
      */
     public function page(Site $site, SiteLanguage $language, int $pageUid, array $arguments = []): ?string
     {
-        if ($pageUid <= 0) {
+        // Nobody without a backend login sees a disabled language.
+        if ($pageUid <= 0 || !$language->isEnabled()) {
             return null;
         }
         try {
