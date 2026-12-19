@@ -1,0 +1,425 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<xliff version="2.0" xmlns="urn:oasis:names:tc:xliff:document:2.0" srcLang="en">
+    <file id="webcon_newsletter.preflight">
+        <unit id="dryRun">
+            <segment>
+                <source>Not checked in the dry run.</source>
+            </segment>
+        </unit>
+        <unit id="broken">
+            <segment>
+                <source>The check “{check}” could not run. The log says why.</source>
+            </segment>
+        </unit>
+        <unit id="subject.passed">
+            <segment>
+                <source>The subject is set.</source>
+            </segment>
+        </unit>
+        <unit id="subject.missing">
+            <segment>
+                <source>The subject is missing.</source>
+            </segment>
+        </unit>
+        <unit id="subjectLength.passed">
+            <segment>
+                <source>The subject is short enough.</source>
+            </segment>
+        </unit>
+        <unit id="subjectLength.warning">
+            <segment>
+                <source>The subject has {length} characters. Mail programs often show no more than {limit}.</source>
+            </segment>
+        </unit>
+        <unit id="preheader.passed">
+            <segment>
+                <source>There is a preview text.</source>
+            </segment>
+        </unit>
+        <unit id="preheader.warning">
+            <segment>
+                <source>There is no preview text. Mail programs then show the first words of the mail.</source>
+            </segment>
+        </unit>
+        <unit id="items.passed">
+            <segment>
+                <source>{count, plural, one {# item} other {# items}}, each with a text.</source>
+            </segment>
+        </unit>
+        <unit id="items.none">
+            <segment>
+                <source>The issue has no items.</source>
+            </segment>
+        </unit>
+        <unit id="items.openDraft">
+            <segment>
+                <source>{count, plural, one {# AI draft} other {# AI drafts}} waiting for a decision: accept or discard.</source>
+            </segment>
+        </unit>
+        <unit id="items.noText">
+            <segment>
+                <source>{count, plural, one {# item} other {# items}} without a title or a text.</source>
+            </segment>
+        </unit>
+        <unit id="itemCount.passed">
+            <segment>
+                <source>The number of items is fine.</source>
+            </segment>
+        </unit>
+        <unit id="itemCount.warning">
+            <segment>
+                <source>{count} items are many. Up to {limit} are read more often.</source>
+            </segment>
+        </unit>
+        <unit id="itemCount.blocking">
+            <segment>
+                <source>{count} items are more than the {limit} this site allows.</source>
+            </segment>
+        </unit>
+        <unit id="itemsPublished.passed">
+            <segment>
+                <source>Every item is public at the send date.</source>
+            </segment>
+        </unit>
+        <unit id="itemsPublished.blocking">
+            <segment>
+                <source>{count, plural, one {# item} other {# items}} that readers could not open at the send date.</source>
+            </segment>
+        </unit>
+        <unit id="itemsPublished.gone">
+            <segment>
+                <source>deleted</source>
+            </segment>
+        </unit>
+        <unit id="earlierIssue.passed">
+            <segment>
+                <source>No item was part of an earlier issue.</source>
+            </segment>
+        </unit>
+        <unit id="earlierIssue.warning">
+            <segment>
+                <source>{count, plural, one {# item} other {# items}} that earlier issues already had.</source>
+            </segment>
+        </unit>
+        <unit id="recipients.passed">
+            <segment>
+                <source>The chosen lists and segments have contacts.</source>
+            </segment>
+        </unit>
+        <unit id="recipients.none">
+            <segment>
+                <source>No list and no segment is chosen.</source>
+            </segment>
+        </unit>
+        <unit id="recipients.consent">
+            <segment>
+                <source>The consent statement is not confirmed.</source>
+            </segment>
+        </unit>
+        <unit id="recipients.unread">
+            <segment>
+                <source>The recipients cannot be read from Brevo at the moment.</source>
+            </segment>
+        </unit>
+        <unit id="recipients.gone">
+            <segment>
+                <source>A chosen list no longer exists in Brevo.</source>
+            </segment>
+        </unit>
+        <unit id="recipients.counting">
+            <segment>
+                <source>Brevo is still counting the contacts of the segment.</source>
+            </segment>
+        </unit>
+        <unit id="recipients.empty">
+            <segment>
+                <source>The chosen lists and segments have no contacts.</source>
+            </segment>
+        </unit>
+        <unit id="sender.passed">
+            <segment>
+                <source>The sender is active, and its domain is authenticated.</source>
+            </segment>
+        </unit>
+        <unit id="sender.none">
+            <segment>
+                <source>No sender is chosen.</source>
+            </segment>
+        </unit>
+        <unit id="sender.noReplyTo">
+            <segment>
+                <source>The reply-to address is missing.</source>
+            </segment>
+        </unit>
+        <unit id="sender.unread">
+            <segment>
+                <source>The senders cannot be read from Brevo at the moment.</source>
+            </segment>
+        </unit>
+        <unit id="sender.inactive">
+            <segment>
+                <source>The chosen sender is not active in Brevo.</source>
+            </segment>
+        </unit>
+        <unit id="sender.domain">
+            <segment>
+                <source>The domain {domain} is not authenticated in Brevo.</source>
+            </segment>
+        </unit>
+        <unit id="size.passed">
+            <segment>
+                <source>The mail has {size} KB.</source>
+            </segment>
+        </unit>
+        <unit id="size.warning">
+            <segment>
+                <source>The mail has {size} KB. From {limit} KB it cannot be sent, because Gmail would cut off the footer.</source>
+            </segment>
+        </unit>
+        <unit id="size.blocking">
+            <segment>
+                <source>The mail has {size} KB. The limit is {limit} KB, because Gmail would cut off the footer with the unsubscribe link.</source>
+            </segment>
+        </unit>
+        <unit id="unsubscribeLink.passed">
+            <segment>
+                <source>The mail has a visible unsubscribe link.</source>
+            </segment>
+        </unit>
+        <unit id="unsubscribeLink.blocking">
+            <segment>
+                <source>The mail has no visible unsubscribe link.</source>
+            </segment>
+        </unit>
+        <unit id="unsubscribeText.passed">
+            <segment>
+                <source>The text version has the unsubscribe address.</source>
+            </segment>
+        </unit>
+        <unit id="unsubscribeText.blocking">
+            <segment>
+                <source>The text version has no unsubscribe address.</source>
+            </segment>
+        </unit>
+        <unit id="templateTags.passed">
+            <segment>
+                <source>No text would be read as a command by Brevo.</source>
+            </segment>
+        </unit>
+        <unit id="templateTags.blocking">
+            <segment>
+                <source>{count, plural, one {# place} other {# places}} with double braces that Brevo would read as a command.</source>
+            </segment>
+        </unit>
+        <unit id="links.passed">
+            <segment>
+                <source>{count, plural, one {# link answers} other {All # links answer}}.</source>
+            </segment>
+        </unit>
+        <unit id="links.blocking">
+            <segment>
+                <source>{count, plural, one {# link} other {# links}} that cannot be opened.</source>
+            </segment>
+        </unit>
+        <unit id="links.warning">
+            <segment>
+                <source>{count, plural, one {# link} other {# links}} that did not answer in time. Open them yourself.</source>
+            </segment>
+        </unit>
+        <unit id="images.passed">
+            <segment>
+                <source>{count, plural, =0 {The mail has no images} one {# image is fine} other {All # images are fine}}.</source>
+            </segment>
+        </unit>
+        <unit id="images.blocking">
+            <segment>
+                <source>{count, plural, one {# image} other {# images}} that mail programs cannot show or that has no alternative text.</source>
+            </segment>
+        </unit>
+        <unit id="images.warning">
+            <segment>
+                <source>{count, plural, one {# image} other {# images}} that did not answer in time.</source>
+            </segment>
+        </unit>
+        <unit id="images.noAlt">
+            <segment>
+                <source>no alternative text</source>
+            </segment>
+        </unit>
+        <unit id="imageWeight.passed">
+            <segment>
+                <source>The images are small enough.</source>
+            </segment>
+        </unit>
+        <unit id="imageWeight.warning">
+            <segment>
+                <source>The images have {size} KB together. Above 1,024 KB the mail opens slowly on phones.</source>
+            </segment>
+        </unit>
+        <unit id="companyData.passed">
+            <segment>
+                <source>The company data are complete for the chosen law profiles.</source>
+            </segment>
+        </unit>
+        <unit id="companyData.blocking">
+            <segment>
+                <source>{count, plural, one {# field} other {# fields}} missing in the company data.</source>
+            </segment>
+        </unit>
+        <unit id="companyData.register">
+            <segment>
+                <source>Register court and number are empty. That is right only for a business that is not in the commercial register.</source>
+            </segment>
+        </unit>
+        <unit id="legalPages.passed">
+            <segment>
+                <source>Imprint and privacy page can be opened.</source>
+            </segment>
+        </unit>
+        <unit id="legalPages.notSet">
+            <segment>
+                <source>The imprint page or the privacy page is not set.</source>
+            </segment>
+        </unit>
+        <unit id="legalPages.noUrl">
+            <segment>
+                <source>The imprint page or the privacy page has no public address in this language.</source>
+            </segment>
+        </unit>
+        <unit id="legalPages.blocking">
+            <segment>
+                <source>A legal page cannot be opened.</source>
+            </segment>
+        </unit>
+        <unit id="legalPages.warning">
+            <segment>
+                <source>A legal page did not answer in time.</source>
+            </segment>
+        </unit>
+        <unit id="tracking.off">
+            <segment>
+                <source>Tracking is off and was verified.</source>
+            </segment>
+        </unit>
+        <unit id="tracking.consent">
+            <segment>
+                <source>Tracking runs with consent.</source>
+            </segment>
+        </unit>
+        <unit id="tracking.undecided">
+            <segment>
+                <source>Nobody has decided yet whether Brevo may track opens and clicks.</source>
+            </segment>
+        </unit>
+        <unit id="tracking.notVerified">
+            <segment>
+                <source>Tracking is set to off, but the day on which somebody verified it is missing.</source>
+            </segment>
+        </unit>
+        <unit id="processingAgreement.passed">
+            <segment>
+                <source>The processing agreement with Brevo is concluded.</source>
+            </segment>
+        </unit>
+        <unit id="processingAgreement.blocking">
+            <segment>
+                <source>The date of the processing agreement with Brevo is missing.</source>
+            </segment>
+        </unit>
+        <unit id="listUnsubscribe.passed">
+            <segment>
+                <source>The List-Unsubscribe headers were seen in a received mail.</source>
+            </segment>
+        </unit>
+        <unit id="listUnsubscribe.blocking">
+            <segment>
+                <source>Nobody has confirmed yet that a received mail has the List-Unsubscribe headers.</source>
+            </segment>
+        </unit>
+        <unit id="publicBase.passed">
+            <segment>
+                <source>The site has a public address.</source>
+            </segment>
+        </unit>
+        <unit id="publicBase.blocking">
+            <segment>
+                <source>The site’s address {host} cannot be reached by recipients.</source>
+            </segment>
+        </unit>
+        <unit id="testMail.passed">
+            <segment>
+                <source>A test mail was sent after the last change.</source>
+            </segment>
+        </unit>
+        <unit id="testMail.warning">
+            <segment>
+                <source>No test mail was sent since the last change.</source>
+            </segment>
+        </unit>
+        <unit id="approvedContent.later">
+            <segment>
+                <source>The content is fixed with the approval.</source>
+            </segment>
+        </unit>
+        <unit id="approvedContent.passed">
+            <segment>
+                <source>The mail is the one that was approved.</source>
+            </segment>
+        </unit>
+        <unit id="approvedContent.blocking">
+            <segment>
+                <source>The mail has changed since the approval. Approve it again.</source>
+            </segment>
+        </unit>
+        <unit id="field.name">
+            <segment>
+                <source>Company name</source>
+            </segment>
+        </unit>
+        <unit id="field.street">
+            <segment>
+                <source>Street</source>
+            </segment>
+        </unit>
+        <unit id="field.postcode">
+            <segment>
+                <source>Postcode</source>
+            </segment>
+        </unit>
+        <unit id="field.city">
+            <segment>
+                <source>City</source>
+            </segment>
+        </unit>
+        <unit id="field.email">
+            <segment>
+                <source>E-mail</source>
+            </segment>
+        </unit>
+        <unit id="field.representatives">
+            <segment>
+                <source>Managing directors or owner</source>
+            </segment>
+        </unit>
+        <unit id="field.mediaOwner">
+            <segment>
+                <source>Media owner</source>
+            </segment>
+        </unit>
+        <unit id="field.publisher">
+            <segment>
+                <source>Publisher</source>
+            </segment>
+        </unit>
+        <unit id="field.registerCourt">
+            <segment>
+                <source>Register court</source>
+            </segment>
+        </unit>
+        <unit id="field.registerNumber">
+            <segment>
+                <source>Register number</source>
+            </segment>
+        </unit>
+    </file>
+</xliff>
