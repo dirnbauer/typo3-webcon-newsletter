@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<xliff version="2.0" xmlns="urn:oasis:names:tc:xliff:document:2.0" srcLang="en">
+    <file id="ai">
+        <unit id="error.noProvider">
+            <segment>
+                <source>No AI provider is available. Ask an administrator to set one up in the AI settings.</source>
+            </segment>
+        </unit>
+        <unit id="error.notPublic">
+            <segment>
+                <source>This record is not public at the moment, so its text is not sent to the AI.</source>
+            </segment>
+        </unit>
+        <unit id="error.noSourceText">
+            <segment>
+                <source>This record has no text the AI could summarise. Write the text yourself.</source>
+            </segment>
+        </unit>
+        <unit id="error.budget">
+            <segment>
+                <source>The AI budget is used up. The text has not changed. Try again later or ask an administrator.</source>
+            </segment>
+        </unit>
+        <unit id="error.provider">
+            <segment>
+                <source>The AI provider did not answer. The text has not changed. Try again in a moment.</source>
+            </segment>
+        </unit>
+        <unit id="error.unusable">
+            <segment>
+                <source>The AI gave no usable answer. The text has not changed. Try again or write the text yourself.</source>
+            </segment>
+        </unit>
+        <unit id="error.tooLong">
+            <segment>
+                <source>The AI wrote {length, number} characters, {limit, number} are allowed. The text has not changed. Try again or write the text yourself.</source>
+            </segment>
+        </unit>
+        <unit id="error.failed">
+            <segment>
+                <source>The summary could not be made. The text has not changed. The log has the details.</source>
+            </segment>
+        </unit>
+        <unit id="error.noDraft">
+            <segment>
+                <source>This draft is not open any more. Reload the page to see the current text.</source>
+            </segment>
+        </unit>
+        <unit id="error.emptyText">
+            <segment>
+                <source>The text is empty. Write a text, or discard the draft.</source>
+            </segment>
+        </unit>
+        <unit id="error.gone">
+            <segment>
+                <source>This entry is not part of the issue any more. Reload the page.</source>
+            </segment>
+        </unit>
+    </file>
+</xliff>
