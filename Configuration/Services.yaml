@@ -10,6 +10,7 @@ services:
   Webconsulting\WebconNewsletter\:
     resource: '../Classes/*'
     exclude:
+      - '../Classes/Backend/Wizard/{StepResult,WizardContext}.php'
       - '../Classes/Configuration/*Data.php'
       - '../Classes/Configuration/{LanguageTexts,ResolvedSecret,Secret,TextPlaceholders}.php'
       - '../Classes/Domain/{Dto,Enum,Exception,Model}/*'
