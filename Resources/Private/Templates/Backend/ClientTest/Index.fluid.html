@@ -1,0 +1,218 @@
+<html
+    xmlns:f="http://typo3.org/ns/TYPO3/CMS/Fluid/ViewHelpers"
+    xmlns:core="http://typo3.org/ns/TYPO3/CMS/Core/ViewHelpers"
+    data-namespace-typo3-fluid="true"
+>
+<f:layout name="Module" />
+
+<f:section name="Content">
+    <f:variable name="l" value="webcon_newsletter.clienttests:" />
+    <f:variable name="warning" value="{f:constant(name: 'TYPO3\CMS\Core\Type\ContextualFeedbackSeverity::WARNING')}" />
+    <f:variable name="info" value="{f:constant(name: 'TYPO3\CMS\Core\Type\ContextualFeedbackSeverity::INFO')}" />
+    <f:variable name="error" value="{f:constant(name: 'TYPO3\CMS\Core\Type\ContextualFeedbackSeverity::ERROR')}" />
+
+    <h1><f:translate key="{l}heading" arguments="{site: siteTitle}" /></h1>
+    <p><f:translate key="{l}intro" /></p>
+
+    <section class="card" aria-labelledby="newsletter-issues">
+        <div class="card-header">
+            <h2 class="card-title" id="newsletter-issues"><f:translate key="{l}issues.title" /></h2>
+        </div>
+        <div class="card-body">
+            <f:if condition="{issues}">
+                <f:then>
+                    <div class="table-fit mb-0" tabindex="0" role="region" aria-labelledby="newsletter-issues">
+                        <table class="table table-striped mb-0">
+                            <thead>
+                                <tr>
+                                    <th scope="col"><f:translate key="{l}issues.column.title" /></th>
+                                    <th scope="col"><f:translate key="{l}issues.column.date" /></th>
+                                    <th scope="col"><f:translate key="{l}issues.column.state" /></th>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                <f:for each="{issues}" as="item">
+                                    <tr>
+                                        <th scope="row">
+                                            <span class="d-block mb-1">{item.title}</span>
+                                            <f:if condition="{item.active}">
+                                                <f:then><span class="badge badge-info"><f:translate key="{l}issues.chosen" /></span></f:then>
+                                                <f:else><a class="btn btn-default btn-sm" href="{item.uri}" aria-label="{f:translate(key: '{l}issues.choose.for', arguments: {title: item.title})}"><f:translate key="{l}issues.choose" /></a></f:else>
+                                            </f:if>
+                                        </th>
+                                        <td>{item.date}</td>
+                                        <td>{item.state}</td>
+                                    </tr>
+                                </f:for>
+                            </tbody>
+                        </table>
+                    </div>
+                    <f:if condition="{moreIssues}"><p class="text-body-secondary mt-3 mb-0"><f:translate key="{l}issues.more" arguments="{count: moreIssues}" /></p></f:if>
+                </f:then>
+                <f:else>
+                    <p><strong><f:translate key="{l}issues.none.title" /></strong></p>
+                    <p class="mb-0"><f:translate key="{l}issues.none.text" /></p>
+                </f:else>
+            </f:if>
+        </div>
+    </section>
+
+    <f:if condition="{issue}">
+        <section class="card" id="checks" aria-labelledby="newsletter-checks">
+            <div class="card-header">
+                <h2 class="card-title" id="newsletter-checks"><f:translate key="{l}checks.title" arguments="{title: issue.title}" /></h2>
+                <p class="card-subtitle mb-0"><f:translate key="{l}checks.intro" /></p>
+            </div>
+            <div class="card-body">
+                <f:if condition="{checksFailure}">
+                    <f:then>
+                        <f:be.infobox title="{f:translate(key: '{l}checks.failed.title')}" state="{error}">
+                            <p>{checksFailure}</p>
+                            <p><f:translate key="{l}checks.failed.todo" /></p>
+                        </f:be.infobox>
+                    </f:then>
+                    <f:else>
+                        <p>
+                            <f:if condition="{summary.clean}"><core:icon identifier="actions-check" size="small" /></f:if>
+                            <strong>{summary.text}</strong>
+                        </p>
+                        <ul class="list-group">
+                            <f:for each="{checks}" as="check">
+                                <li class="list-group-item">
+                                    <div class="d-flex flex-wrap gap-2 align-items-baseline">
+                                        <h3 class="h6 mb-0">{check.title}</h3>
+                                        <span class="badge badge-{check.badge}">{check.stateLabel}</span>
+                                    </div>
+                                    <p class="mb-0 mt-1">{check.message}</p>
+                                    <f:if condition="{check.details}">
+                                        <ul class="mb-0 mt-1 text-break">
+                                            <f:for each="{check.details}" as="detail"><li>{detail}</li></f:for>
+                                        </ul>
+                                    </f:if>
+                                </li>
+                            </f:for>
+                        </ul>
+                        <p class="text-body-secondary mt-3 mb-0"><f:translate key="{l}checks.limit" /></p>
+                    </f:else>
+                </f:if>
+            </div>
+        </section>
+    </f:if>
+
+    <section class="card" id="programs" aria-labelledby="newsletter-programs">
+        <div class="card-header">
+            <h2 class="card-title" id="newsletter-programs"><f:translate key="{l}programs.title" /></h2>
+            <p class="card-subtitle mb-0"><f:translate key="{l}programs.intro" /></p>
+        </div>
+        <div class="card-body">
+            <f:if condition="{isDryRun}">
+                <f:be.infobox title="{f:translate(key: '{l}dryrun.title')}" state="{info}">
+                    <p><f:translate key="{l}dryrun.text" /></p>
+                </f:be.infobox>
+            </f:if>
+            <f:if condition="{isReady}">
+                <p><f:translate key="{l}ready.text" arguments="{address: service.address}" /></p>
+            </f:if>
+            <f:if condition="{isIncomplete}">
+                <f:be.infobox title="{f:translate(key: '{l}incomplete.title')}" state="{warning}">
+                    <p><f:translate key="{l}incomplete.text" /></p>
+                    <f:render section="MasterData" arguments="{_all}" />
+                </f:be.infobox>
+            </f:if>
+            <f:if condition="{isNone}">
+                <p><strong><f:translate key="{l}none.title" /></strong></p>
+                <p><f:translate key="{l}none.text" /></p>
+                <ol>
+                    <li><f:translate key="{l}none.step.1" /></li>
+                    <li><f:translate key="{l}none.step.2" /></li>
+                    <li><f:translate key="{l}none.step.3" /></li>
+                    <li><f:translate key="{l}none.step.4" /></li>
+                </ol>
+                <f:render section="MasterData" arguments="{_all}" />
+            </f:if>
+
+            <f:if condition="{isDryRun} || {isReady}">
+                <f:if condition="{issue}">
+                    <f:then>
+                        <form method="post" action="{action}" class="d-flex flex-wrap gap-3 align-items-center">
+                            <input type="hidden" name="token" value="{token}" />
+                            <input type="hidden" name="issue" value="{issue.uid}" />
+                            <button type="submit" class="btn btn-primary">
+                                <core:icon identifier="actions-envelope" size="small" />
+                                <f:translate key="{l}{f:if(condition: isDryRun, then: 'send.dryrun', else: 'send')}" />
+                            </button>
+                            <f:if condition="{service.reportUrl}">
+                                <a class="btn btn-default" href="{service.reportUrl}" target="_blank" rel="noopener noreferrer">
+                                    <core:icon identifier="actions-window-open" size="small" />
+                                    <f:translate key="{l}report.open" />
+                                </a>
+                            </f:if>
+                        </form>
+                        <p class="text-body-secondary mt-2 mb-0"><f:translate key="{l}send.issue" arguments="{title: issue.title}" /></p>
+                    </f:then>
+                    <f:else><p class="mb-0"><f:translate key="{l}send.noIssue" /></p></f:else>
+                </f:if>
+            </f:if>
+
+            <f:if condition="{report}">
+                <h3 class="mt-4" id="newsletter-report"><f:translate key="{l}{f:if(condition: report.example, then: 'report.example.title', else: 'report.title')}" /></h3>
+                <f:if condition="{report.example}"><p><f:translate key="{l}report.example.text" /></p></f:if>
+                <ul class="list-unstyled row g-3 mb-0">
+                    <f:for each="{report.screenshots}" as="shot">
+                        <li class="col-12 col-md-6 col-xl-4">
+                            <figure class="mb-0">
+                                <f:if condition="{shot.remote}">
+                                    <f:then><img class="img-fluid border" src="{shot.image}" alt="{f:translate(key: '{l}report.alt', arguments: {client: shot.client})}" loading="lazy" /></f:then>
+                                    <f:else><img class="img-fluid border" src="{f:uri.resource(path: shot.image)}" alt="{f:translate(key: '{l}report.alt', arguments: {client: shot.client})}" loading="lazy" /></f:else>
+                                </f:if>
+                                <figcaption class="mt-2">
+                                    <strong>{shot.client}</strong>
+                                    <f:if condition="{report.example}"><span class="badge badge-info"><f:translate key="{l}report.example.badge" /></span></f:if>
+                                    <br /><f:translate key="{l}{f:if(condition: shot.passed, then: 'report.passed', else: 'report.look')}" />
+                                </figcaption>
+                            </figure>
+                        </li>
+                    </f:for>
+                </ul>
+            </f:if>
+        </div>
+    </section>
+
+    <section class="card" id="providers" aria-labelledby="newsletter-providers">
+        <div class="card-header">
+            <h2 class="card-title" id="newsletter-providers"><f:translate key="{l}providers.title" /></h2>
+            <p class="card-subtitle mb-0"><f:translate key="{l}providers.intro" /></p>
+        </div>
+        <div class="card-body">
+            <ul class="list-unstyled row g-4 mb-0">
+                <f:for each="{providers}" as="provider">
+                    <li class="col-12 col-lg-6">
+                        <div class="d-flex flex-wrap gap-2 align-items-baseline mb-2">
+                            <h3 class="mb-0">{provider.name}</h3>
+                            <f:if condition="{provider.recommended}"><span class="badge badge-success"><f:translate key="{l}provider.recommended" /></span></f:if>
+                        </div>
+                        <f:if condition="{provider.since}"><p class="mb-1">{provider.since}</p></f:if>
+                        <p class="mb-1"><strong>{provider.price}</strong></p>
+                        <f:if condition="{provider.facts}"><p class="mb-1">{provider.facts}</p></f:if>
+                        <f:if condition="{provider.payment}"><p>{provider.payment}</p></f:if>
+                        <a class="btn btn-default text-wrap text-start" href="{provider.url}" target="_blank" rel="noopener noreferrer">
+                            <core:icon identifier="actions-window-open" size="small" />
+                            {provider.link}
+                        </a>
+                    </li>
+                </f:for>
+            </ul>
+            <p class="text-body-secondary mt-4 mb-0"><f:translate key="{l}providers.note" /></p>
+        </div>
+    </section>
+</f:section>
+
+<f:section name="MasterData">
+    <f:if condition="{mayMasterData}">
+        <f:then>
+            <p class="mb-0"><a class="btn btn-default" href="{masterDataUri}"><f:translate key="{l}masterdata.link" /></a></p>
+        </f:then>
+        <f:else><p class="mb-0"><f:translate key="{l}masterdata.ask" /></p></f:else>
+    </f:if>
+</f:section>
+</html>

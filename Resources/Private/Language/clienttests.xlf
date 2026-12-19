@@ -1,0 +1,555 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<xliff version="2.0" xmlns="urn:oasis:names:tc:xliff:document:2.0" srcLang="en">
+    <file id="webcon_newsletter.clienttests">
+        <unit id="heading">
+            <segment>
+                <source>Client tests of {site}</source>
+            </segment>
+        </unit>
+        <unit id="intro">
+            <segment>
+                <source>People read a newsletter in many mail programs, and each draws it a little differently. Here you check an issue before it goes out: first with checks that run on this server, then in real mail programs through a testing service.</source>
+            </segment>
+        </unit>
+        <unit id="site">
+            <segment>
+                <source>Site</source>
+            </segment>
+        </unit>
+        <unit id="denied.title">
+            <segment>
+                <source>You may not use the client tests</source>
+            </segment>
+        </unit>
+        <unit id="denied.text">
+            <segment>
+                <source>Ask an administrator for the permission “Use the client tests” in your backend group.</source>
+            </segment>
+        </unit>
+        <unit id="noSite.title">
+            <segment>
+                <source>No site uses the newsletter yet</source>
+            </segment>
+        </unit>
+        <unit id="noSite.text">
+            <segment>
+                <source>Add the set “Newsletter” to a site (Site Management → Sites → Sets). The site then appears here.</source>
+            </segment>
+        </unit>
+        <unit id="issues.title">
+            <segment>
+                <source>1. Choose an issue</source>
+            </segment>
+        </unit>
+        <unit id="issues.column.title">
+            <segment>
+                <source>Issue</source>
+            </segment>
+        </unit>
+        <unit id="issues.column.date">
+            <segment>
+                <source>Date</source>
+            </segment>
+        </unit>
+        <unit id="issues.column.state">
+            <segment>
+                <source>State</source>
+            </segment>
+        </unit>
+        <unit id="issues.chosen">
+            <segment>
+                <source>Chosen</source>
+            </segment>
+        </unit>
+        <unit id="issues.choose">
+            <segment>
+                <source>Check this issue</source>
+            </segment>
+        </unit>
+        <unit id="issues.choose.for">
+            <segment>
+                <source>Check the issue “{title}”</source>
+            </segment>
+        </unit>
+        <unit id="issues.more">
+            <segment>
+                <source>{count, plural, one {# older issue is not listed.} other {# older issues are not listed.}}</source>
+            </segment>
+        </unit>
+        <unit id="issues.none.title">
+            <segment>
+                <source>There is no issue yet</source>
+            </segment>
+        </unit>
+        <unit id="issues.none.text">
+            <segment>
+                <source>Create an issue in the module “Issues”. It then appears here and can be checked.</source>
+            </segment>
+        </unit>
+        <unit id="checks.title">
+            <segment>
+                <source>2. Built-in checks for “{title}”</source>
+            </segment>
+        </unit>
+        <unit id="checks.intro">
+            <segment>
+                <source>They run on this server, cost nothing and send nothing anywhere.</source>
+            </segment>
+        </unit>
+        <unit id="checks.limit">
+            <segment>
+                <source>These checks read the mail's code. They cannot see how a mail program draws it; the testing service below shows that.</source>
+            </segment>
+        </unit>
+        <unit id="checks.failed.title">
+            <segment>
+                <source>The issue could not be built</source>
+            </segment>
+        </unit>
+        <unit id="checks.failed.todo">
+            <segment>
+                <source>Open the issue in the module “Issues” and look at its preview. The message there says what is missing.</source>
+            </segment>
+        </unit>
+        <unit id="checks.failed.unknown">
+            <segment>
+                <source>Building the mail stopped with an error.</source>
+            </segment>
+        </unit>
+        <unit id="summary.passed">
+            <segment>
+                <source>{count, plural, one {The check found nothing.} other {All # checks found nothing.}}</source>
+            </segment>
+        </unit>
+        <unit id="summary.warnings">
+            <segment>
+                <source>{count, plural, one {# check asks you to take a look.} other {# checks ask you to take a look.}}</source>
+            </segment>
+        </unit>
+        <unit id="summary.blocking">
+            <segment>
+                <source>{count, plural, one {# check found something that must be fixed before sending.} other {# checks found something that must be fixed before sending.}}</source>
+            </segment>
+        </unit>
+        <unit id="state.passed">
+            <segment>
+                <source>Fine</source>
+            </segment>
+        </unit>
+        <unit id="state.warning">
+            <segment>
+                <source>Take a look</source>
+            </segment>
+        </unit>
+        <unit id="state.blocking">
+            <segment>
+                <source>Must be fixed</source>
+            </segment>
+        </unit>
+        <unit id="check.size.title">
+            <segment>
+                <source>Size</source>
+            </segment>
+        </unit>
+        <unit id="check.size.passed">
+            <segment>
+                <source>{kilobytes} KB. Gmail cuts messages above about 102 KB; this one is well below.</source>
+            </segment>
+        </unit>
+        <unit id="check.size.warning">
+            <segment>
+                <source>{kilobytes} KB. Gmail cuts messages above about 102 KB, and the part that is cut holds the unsubscribe link. Take out an article or shorten texts.</source>
+            </segment>
+        </unit>
+        <unit id="check.size.blocking">
+            <segment>
+                <source>{kilobytes} KB. Gmail cuts messages above about 102 KB, and the part that is cut holds the unsubscribe link. Take out articles until the issue is below 100 KB.</source>
+            </segment>
+        </unit>
+        <unit id="check.links.title">
+            <segment>
+                <source>Links</source>
+            </segment>
+        </unit>
+        <unit id="check.links.passed">
+            <segment>
+                <source>{count, plural, =0 {The mail has no links.} one {# link, with a full secure address and words to click on.} other {All # links have a full secure address and words to click on.}}</source>
+            </segment>
+        </unit>
+        <unit id="check.links.blocking">
+            <segment>
+                <source>{count, plural, one {# link will not work in a mail program.} other {# links will not work in a mail program.}} A link in a mail needs a full address that starts with https:// and words to click on. Correct them in the content they come from:</source>
+            </segment>
+        </unit>
+        <unit id="check.images.title">
+            <segment>
+                <source>Pictures</source>
+            </segment>
+        </unit>
+        <unit id="check.images.passed">
+            <segment>
+                <source>{count, plural, =0 {The mail has no pictures.} one {# picture, with a secure address, a width and an alternative text.} other {All # pictures have a secure address, a width and an alternative text.}}</source>
+            </segment>
+        </unit>
+        <unit id="check.images.blocking">
+            <segment>
+                <source>{count, plural, one {# picture is incomplete.} other {# pictures are incomplete.}} A picture needs a full address that starts with https://, a width, and an alternative text for people who do not see it. Many programs hide pictures at first. Affected:</source>
+            </segment>
+        </unit>
+        <unit id="check.contrastLight.title">
+            <segment>
+                <source>Contrast, light colours</source>
+            </segment>
+        </unit>
+        <unit id="check.contrastLight.passed">
+            <segment>
+                <source>The weakest pair of text and background reaches {ratio}:1. At least 4.5:1 is needed to read text easily.</source>
+            </segment>
+        </unit>
+        <unit id="check.contrastLight.blocking">
+            <segment>
+                <source>Text is too pale on its background; the weakest pair reaches {ratio}:1 and 4.5:1 is needed. Choose another design preset in the master data. Pairs below the limit:</source>
+            </segment>
+        </unit>
+        <unit id="check.contrastDark.title">
+            <segment>
+                <source>Contrast, dark colours</source>
+            </segment>
+        </unit>
+        <unit id="check.contrastDark.passed">
+            <segment>
+                <source>The weakest pair of text and background reaches {ratio}:1. At least 4.5:1 is needed to read text easily.</source>
+            </segment>
+        </unit>
+        <unit id="check.contrastDark.blocking">
+            <segment>
+                <source>Text is too pale on its background in dark mode; the weakest pair reaches {ratio}:1 and 4.5:1 is needed. Choose another design preset in the master data, or send in light colours only. Pairs below the limit:</source>
+            </segment>
+        </unit>
+        <unit id="check.headings.title">
+            <segment>
+                <source>Headings</source>
+            </segment>
+        </unit>
+        <unit id="check.headings.passed">
+            <segment>
+                <source>{count, plural, one {# heading.} other {# headings, in order.}} Screen readers use them to move through the mail.</source>
+            </segment>
+        </unit>
+        <unit id="check.headings.warning">
+            <segment>
+                <source>The headings are out of order. A mail needs exactly one main heading and no skipped level, because screen readers use headings to move through the mail. Found:</source>
+            </segment>
+        </unit>
+        <unit id="check.language.title">
+            <segment>
+                <source>Language</source>
+            </segment>
+        </unit>
+        <unit id="check.language.passed">
+            <segment>
+                <source>The mail names its language ({language}), so a screen reader reads it in the right voice.</source>
+            </segment>
+        </unit>
+        <unit id="check.language.blocking">
+            <segment>
+                <source>The mail does not name its language. A screen reader would guess the voice. Check the language of the issue and of the site.</source>
+            </segment>
+        </unit>
+        <unit id="check.text.title">
+            <segment>
+                <source>Text part</source>
+            </segment>
+        </unit>
+        <unit id="check.text.passed">
+            <segment>
+                <source>A text version with {lines} lines and the unsubscribe link goes along. Programs that show no HTML use it, and spam filters expect it.</source>
+            </segment>
+        </unit>
+        <unit id="check.text.blocking">
+            <segment>
+                <source>The text version has no unsubscribe link. Every version of the mail must offer a way to unsubscribe.</source>
+            </segment>
+        </unit>
+        <unit id="check.textMissing.blocking">
+            <segment>
+                <source>The mail has no text version. Programs that show no HTML would show nothing, and spam filters rate such mails lower.</source>
+            </segment>
+        </unit>
+        <unit id="programs.title">
+            <segment>
+                <source>3. Real mail programs</source>
+            </segment>
+        </unit>
+        <unit id="programs.intro">
+            <segment>
+                <source>A testing service opens the mail in Outlook, Gmail, Apple Mail and many more, and shows a picture of each.</source>
+            </segment>
+        </unit>
+        <unit id="dryrun.title">
+            <segment>
+                <source>Dry run</source>
+            </segment>
+        </unit>
+        <unit id="dryrun.text">
+            <segment>
+                <source>This site is in dry run, so nothing leaves this server. The button shows an example report instead. Its pictures are drawings and do not show your issue.</source>
+            </segment>
+        </unit>
+        <unit id="ready.text">
+            <segment>
+                <source>The issue goes as a test mail through Brevo to the testing inbox {address}. The service receives the mail exactly as Brevo builds it. The pictures appear at the provider a few minutes later.</source>
+            </segment>
+        </unit>
+        <unit id="incomplete.title">
+            <segment>
+                <source>The testing inbox is missing</source>
+            </segment>
+        </unit>
+        <unit id="incomplete.text">
+            <segment>
+                <source>A testing service is chosen in the master data, but the address of its testing inbox is empty or not an e-mail address. Without it, nothing can be sent to the service.</source>
+            </segment>
+        </unit>
+        <unit id="none.title">
+            <segment>
+                <source>No testing service is set up for this site</source>
+            </segment>
+        </unit>
+        <unit id="none.text">
+            <segment>
+                <source>It takes four steps, and works with every provider that gives you an address to send tests to:</source>
+            </segment>
+        </unit>
+        <unit id="none.step.1">
+            <segment>
+                <source>Open an account at a provider (see below). You pay there; TYPO3 never sees a card number.</source>
+            </segment>
+        </unit>
+        <unit id="none.step.2">
+            <segment>
+                <source>The provider gives your account a personal address for tests. Add it once as a contact in Brevo, because Brevo sends tests only to contacts it knows.</source>
+            </segment>
+        </unit>
+        <unit id="none.step.3">
+            <segment>
+                <source>Enter that address in the master data under “Testing service”, and the page where the provider shows its reports.</source>
+            </segment>
+        </unit>
+        <unit id="none.step.4">
+            <segment>
+                <source>Come back here and send an issue to the testing inbox. Then open the report at the provider.</source>
+            </segment>
+        </unit>
+        <unit id="masterdata.link">
+            <segment>
+                <source>Set up the testing service in the master data</source>
+            </segment>
+        </unit>
+        <unit id="masterdata.ask">
+            <segment>
+                <source>The master data are edited by somebody with the permission “Edit the master data”. Ask that person to enter the testing inbox.</source>
+            </segment>
+        </unit>
+        <unit id="send">
+            <segment>
+                <source>Send to the testing inbox</source>
+            </segment>
+        </unit>
+        <unit id="send.dryrun">
+            <segment>
+                <source>Show an example report</source>
+            </segment>
+        </unit>
+        <unit id="send.issue">
+            <segment>
+                <source>Issue: “{title}”.</source>
+            </segment>
+        </unit>
+        <unit id="send.noIssue">
+            <segment>
+                <source>Choose an issue above first.</source>
+            </segment>
+        </unit>
+        <unit id="report.open">
+            <segment>
+                <source>Open report (new tab)</source>
+            </segment>
+        </unit>
+        <unit id="report.title">
+            <segment>
+                <source>Report</source>
+            </segment>
+        </unit>
+        <unit id="report.example.title">
+            <segment>
+                <source>Example report</source>
+            </segment>
+        </unit>
+        <unit id="report.example.text">
+            <segment>
+                <source>This is what a report of a testing service looks like. The pictures are drawings and do not show your issue.</source>
+            </segment>
+        </unit>
+        <unit id="report.example.badge">
+            <segment>
+                <source>Example</source>
+            </segment>
+        </unit>
+        <unit id="report.alt">
+            <segment>
+                <source>Picture of the mail in {client}</source>
+            </segment>
+        </unit>
+        <unit id="report.passed">
+            <segment>
+                <source>Looks as designed.</source>
+            </segment>
+        </unit>
+        <unit id="report.look">
+            <segment>
+                <source>Differs from the design: take a look.</source>
+            </segment>
+        </unit>
+        <unit id="providers.title">
+            <segment>
+                <source>Get an account at a provider</source>
+            </segment>
+        </unit>
+        <unit id="providers.intro">
+            <segment>
+                <source>Two services that have tested mail programs for many years. You book and pay on the provider's own site.</source>
+            </segment>
+        </unit>
+        <unit id="providers.note">
+            <segment>
+                <source>Prices are list prices in US dollars from the providers' own pages, read on the day given. They can change; the provider's page counts.</source>
+            </segment>
+        </unit>
+        <unit id="provider.recommended">
+            <segment>
+                <source>Recommended</source>
+            </segment>
+        </unit>
+        <unit id="provider.since">
+            <segment>
+                <source>On the market since {year}.</source>
+            </segment>
+        </unit>
+        <unit id="provider.price">
+            <segment>
+                <source>{price} a month in the plan “{plan}”. Read on {date}.</source>
+            </segment>
+        </unit>
+        <unit id="provider.price.none">
+            <segment>
+                <source>No public price. Checked on {date}.</source>
+            </segment>
+        </unit>
+        <unit id="provider.price.undated">
+            <segment>
+                <source>For the price, see the provider's page.</source>
+            </segment>
+        </unit>
+        <unit id="provider.link">
+            <segment>
+                <source>Prices and account at {name} (new tab)</source>
+            </segment>
+        </unit>
+        <unit id="provider.inspect.facts">
+            <segment>
+                <source>The plan covers 1,000 previews a month in more than 100 mail programs and devices.</source>
+            </segment>
+        </unit>
+        <unit id="provider.inspect.payment">
+            <segment>
+                <source>Easy to pay: booked on the provider's site month by month, without a sales call. A free trial is offered.</source>
+            </segment>
+        </unit>
+        <unit id="provider.litmus.facts">
+            <segment>
+                <source>Part of Validity since April 2025.</source>
+            </segment>
+        </unit>
+        <unit id="provider.litmus.payment">
+            <segment>
+                <source>Harder to book: the pricing page leads to a contact form, so you need a quote from the provider's sales team first.</source>
+            </segment>
+        </unit>
+        <unit id="service.inbox">
+            <segment>
+                <source>Testing inbox of a provider (works with any service)</source>
+            </segment>
+        </unit>
+        <unit id="service.fixture">
+            <segment>
+                <source>Example report (dry run)</source>
+            </segment>
+        </unit>
+        <unit id="flash.token">
+            <segment>
+                <source>The form had expired. Nothing was sent. Please try again.</source>
+            </segment>
+        </unit>
+        <unit id="flash.noIssue">
+            <segment>
+                <source>This issue does not belong to the site. Choose an issue from the list.</source>
+            </segment>
+        </unit>
+        <unit id="flash.noService">
+            <segment>
+                <source>No testing service is set up, so nothing was sent.</source>
+            </segment>
+        </unit>
+        <unit id="flash.failed">
+            <segment>
+                <source>The test was not sent</source>
+            </segment>
+        </unit>
+        <unit id="flash.dryrun.title">
+            <segment>
+                <source>Dry run: nothing was sent</source>
+            </segment>
+        </unit>
+        <unit id="flash.dryrun">
+            <segment>
+                <source>Below is an example report. Its pictures are drawings.</source>
+            </segment>
+        </unit>
+        <unit id="flash.sent.title">
+            <segment>
+                <source>Brevo accepted the test</source>
+            </segment>
+        </unit>
+        <unit id="flash.refused.title">
+            <segment>
+                <source>Brevo did not send the test</source>
+            </segment>
+        </unit>
+        <unit id="flash.sent">
+            <segment>
+                <source>Sent to {addresses}. The pictures appear at the provider a few minutes later.</source>
+            </segment>
+        </unit>
+        <unit id="flash.blocked">
+            <segment>
+                <source>Not sent to {addresses}: the address is on Brevo's blocklist. Remove it from the blocklist in Brevo, or ask the provider for a new testing address.</source>
+            </segment>
+        </unit>
+        <unit id="flash.unknown">
+            <segment>
+                <source>Not sent to {addresses}: Brevo does not know this address. Add it as a contact in Brevo first.</source>
+            </segment>
+        </unit>
+        <unit id="flash.withoutList">
+            <segment>
+                <source>Not sent to {addresses}: the contact is in none of the issue's lists. Add the testing address to one of them in Brevo.</source>
+            </segment>
+        </unit>
+        <unit id="flash.nothing">
+            <segment>
+                <source>Brevo named no address in its answer. Check in Brevo whether the test arrived.</source>
+            </segment>
+        </unit>
+    </file>
+</xliff>

@@ -1,0 +1,441 @@
+<html
+    xmlns:f="http://typo3.org/ns/TYPO3/CMS/Fluid/ViewHelpers"
+    xmlns:core="http://typo3.org/ns/TYPO3/CMS/Core/ViewHelpers"
+    data-namespace-typo3-fluid="true"
+>
+<f:layout name="Module" />
+
+<f:section name="Content">
+    <f:variable name="l" value="webcon_newsletter.masterdata:" />
+    <f:variable name="warning" value="{f:constant(name: 'TYPO3\CMS\Core\Type\ContextualFeedbackSeverity::WARNING')}" />
+    <f:variable name="info" value="{f:constant(name: 'TYPO3\CMS\Core\Type\ContextualFeedbackSeverity::INFO')}" />
+    <f:variable name="ok" value="{f:constant(name: 'TYPO3\CMS\Core\Type\ContextualFeedbackSeverity::OK')}" />
+    <f:variable name="error" value="{f:constant(name: 'TYPO3\CMS\Core\Type\ContextualFeedbackSeverity::ERROR')}" />
+
+    <h1><f:translate key="{l}heading" arguments="{site: siteTitle}" /></h1>
+    <p><f:translate key="{l}intro" /></p>
+
+    <f:if condition="{errors}">
+        <div class="callout callout-danger" id="newsletter-errors" role="alert" tabindex="-1">
+            <div class="callout-content">
+                <h2 class="callout-title"><f:translate key="{l}errors.title" arguments="{count: '{errors -> f:count()}'}" /></h2>
+                <div class="callout-body">
+                    <p><f:translate key="{l}errors.text" /></p>
+                    <ul>
+                        <f:for each="{errors}" as="item">
+                            <li><a href="#{item.anchor}">{item.label}</a>: {item.message}</li>
+                        </f:for>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </f:if>
+
+    <f:if condition="{showCopy}">
+        <f:be.infobox title="{f:translate(key: '{l}readonly.copy.title')}" state="{warning}">
+            <f:if condition="{toCopy}">
+                <f:then>
+                    <p><f:translate key="{l}readonly.copy.text" arguments="{file: settingsPath}" /></p>
+                    <pre id="newsletter-copy" tabindex="0"><code>{toCopy}</code></pre>
+                </f:then>
+                <f:else><p><f:translate key="{l}flash.unchanged" /></p></f:else>
+            </f:if>
+        </f:be.infobox>
+    </f:if>
+
+    <f:be.infobox title="{transport.title}" state="{f:if(condition: transport.live, then: ok, else: info)}">
+        <p>{transport.text}</p>
+        <f:if condition="!{transport.live}"><p><f:translate key="{l}transport.dryrun.text" /></p></f:if>
+    </f:be.infobox>
+
+    <f:for each="{health}" as="problem">
+        <f:be.infobox title="{f:translate(key: '{l}health.title')}" state="{error}"><p>{problem}</p></f:be.infobox>
+    </f:for>
+
+    <f:if condition="!{writable}">
+        <f:be.infobox title="{f:translate(key: '{l}readonly.title')}" state="{warning}">
+            <p><f:translate key="{l}readonly.text" arguments="{file: settingsPath}" /></p>
+        </f:be.infobox>
+    </f:if>
+
+    <section class="card" aria-labelledby="newsletter-complete">
+        <div class="card-header">
+            <h2 class="card-title" id="newsletter-complete"><f:translate key="{l}complete.title" /></h2>
+        </div>
+        <div class="card-body">
+            <f:if condition="{required}">
+                <f:then>
+                    <p><strong><f:translate key="{l}complete.missing" arguments="{count: requiredCount}" /></strong></p>
+                    <f:render section="Gaps" arguments="{gaps: required}" />
+                </f:then>
+                <f:else>
+                    <p><core:icon identifier="actions-check" size="small" /> <strong><f:translate key="{l}complete.done" /></strong></p>
+                </f:else>
+            </f:if>
+            <f:if condition="{later}">
+                <h3 class="mt-4"><f:translate key="{l}complete.later.title" arguments="{count: laterCount}" /></h3>
+                <p><f:translate key="{l}complete.later.text" /></p>
+                <f:render section="Gaps" arguments="{gaps: later}" />
+            </f:if>
+            <p class="text-body-secondary mb-0"><f:translate key="{l}complete.disclaimer" /></p>
+        </div>
+    </section>
+
+    <nav aria-label="{f:translate(key: '{l}nav.label')}" class="mb-4">
+        <ul class="list-unstyled d-flex flex-wrap gap-2 mb-0">
+            <f:for each="{groups}" as="group">
+                <li>
+                    <a class="btn btn-default" href="#group-{group.name}">
+                        {group.title}
+                        <f:render section="GroupState" arguments="{group: group}" />
+                    </a>
+                </li>
+            </f:for>
+        </ul>
+    </nav>
+
+    <form method="post" action="{action}" id="{formId}" autocomplete="off" novalidate="novalidate" data-dirty="{f:if(condition: errors, then: 1, else: 0)}">
+        <input type="hidden" name="token" value="{token}" />
+        <f:for each="{groups}" as="group">
+            <section class="card" id="group-{group.name}" aria-labelledby="group-{group.name}-title">
+                <div class="card-header">
+                    <h2 class="card-title" id="group-{group.name}-title">{group.title} <f:render section="GroupState" arguments="{group: group}" /></h2>
+                    <p class="card-subtitle mb-0">{group.intro}</p>
+                </div>
+                <div class="card-body">
+                    <f:if condition="{group.name} == 'signup'">
+                        <p><strong>{doubleOptIn}</strong></p>
+                    </f:if>
+                    <div class="row">
+                        <f:for each="{group.fields}" as="field">
+                            <f:if condition="{field.subheading}">
+                                <div class="col-12">
+                                    <h3 class="mt-3">{field.subheading}</h3>
+                                    <f:if condition="{field.subintro}"><p>{field.subintro}</p></f:if>
+                                </div>
+                            </f:if>
+                            <f:render section="Field" arguments="{field: field, l: l}" />
+                            <f:if condition="{field.key} == 'transport'">
+                                <f:render section="Key" arguments="{_all}" />
+                            </f:if>
+                            <f:if condition="{field.key} == 'brevo.exclusionListIds'">
+                                <f:render section="ListState" arguments="{_all}" />
+                            </f:if>
+                            <f:if condition="{field.key} == 'signup.listIds'">
+                                <f:render section="CreateList" arguments="{_all}" />
+                            </f:if>
+                        </f:for>
+                    </div>
+                    <f:if condition="{group.name} == 'sender'"><f:render section="Sender" arguments="{_all}" /></f:if>
+                    <f:if condition="{group.name} == 'signup'"><f:render section="Signup" arguments="{_all}" /></f:if>
+                </div>
+            </section>
+        </f:for>
+
+        <div class="d-flex flex-wrap gap-3 align-items-center mb-4">
+            <button type="submit" class="btn btn-primary" name="action" value="save">
+                <core:icon identifier="actions-document-save" size="small" />
+                <f:translate key="{l}{f:if(condition: writable, then: 'save', else: 'save.readonly')}" />
+            </button>
+            <span id="newsletter-unsaved" role="status" hidden="hidden"><f:translate key="{l}unsaved" /></span>
+        </div>
+    </form>
+
+    <form method="post" action="{action}" id="newsletter-aux">
+        <input type="hidden" name="token" value="{token}" />
+    </form>
+    <form method="post" action="{action}" id="newsletter-list">
+        <input type="hidden" name="token" value="{token}" />
+        <input type="hidden" name="action" value="createList" />
+    </form>
+    <form method="post" action="{action}" id="newsletter-again">
+        <input type="hidden" name="token" value="{token}" />
+        <input type="hidden" name="action" value="sendAgain" />
+    </form>
+</f:section>
+
+<f:section name="GroupState">
+    <f:if condition="{group.missing}">
+        <f:then><span class="badge badge-warning"><f:translate key="webcon_newsletter.masterdata:state.missing" arguments="{count: group.missing}" /></span></f:then>
+        <f:else>
+            <f:if condition="{group.later}">
+                <f:then><span class="badge badge-info"><f:translate key="webcon_newsletter.masterdata:state.later" arguments="{count: group.later}" /></span></f:then>
+                <f:else><span class="badge badge-success"><f:translate key="webcon_newsletter.masterdata:state.complete" /></span></f:else>
+            </f:if>
+        </f:else>
+    </f:if>
+</f:section>
+
+<f:section name="Gaps">
+    <ul>
+        <f:for each="{gaps}" as="gap">
+            <li class="mb-2">
+                <span class="text-body-secondary">{gap.group}:</span>
+                <f:for each="{gap.fields}" as="field" iteration="i"><a href="#{field.anchor}"><strong>{field.label}</strong></a>{f:if(condition: i.isLast, else: ', ')}</f:for>
+                <br />{gap.why}
+            </li>
+        </f:for>
+    </ul>
+</f:section>
+
+<f:section name="Label">
+    {field.label}
+    <f:if condition="{field.gap} == 'required'"><span class="badge badge-warning"><f:translate key="{l}badge.missing" /></span></f:if>
+    <f:if condition="{field.gap} == 'live'"><span class="badge badge-info"><f:translate key="{l}badge.live" /></span></f:if>
+</f:section>
+
+<f:section name="Notes">
+    <f:if condition="{field.problem}"><p class="form-text" id="{field.id}-error"><core:icon identifier="actions-exclamation-circle" size="small" /> <strong>{field.problem}</strong></p></f:if>
+    <f:if condition="{field.help}"><p class="form-text" id="{field.id}-help">{field.help}</p></f:if>
+</f:section>
+
+<f:section name="Field">
+    <f:variable name="invalid" value="{f:if(condition: field.problem, then: 'true', else: 'false')}" />
+    <div class="form-group {f:if(condition: field.wide, then: 'col-12', else: 'col-md-6')} {f:if(condition: field.problem, then: 'has-error')}">
+        <f:switch expression="{field.type}">
+            <f:case value="bool">
+                <input type="hidden" name="{field.name}" value="0" />
+                <div class="form-check">
+                    <input class="form-check-input" type="checkbox" id="{field.id}" name="{field.name}" value="1" {f:if(condition: field.value, then: 'checked')} aria-describedby="{field.describedBy}" />
+                    <label class="form-check-label" for="{field.id}"><f:render section="Label" arguments="{_all}" /></label>
+                </div>
+                <f:render section="Notes" arguments="{_all}" />
+            </f:case>
+            <f:case value="checks">
+                <fieldset id="{field.id}" tabindex="-1" aria-describedby="{field.describedBy}">
+                    <legend class="form-label"><f:render section="Label" arguments="{_all}" /></legend>
+                    <input type="hidden" name="{field.name}" value="" />
+                    <f:for each="{field.options}" as="option">
+                        <div class="form-check">
+                            <input class="form-check-input" type="checkbox" id="{option.id}" name="{field.name}[]" value="{option.value}" {f:if(condition: option.selected, then: 'checked')} />
+                            <label class="form-check-label" for="{option.id}">{option.label}</label>
+                        </div>
+                    </f:for>
+                    <f:if condition="!{field.options}"><p><em><f:translate key="{l}choice.empty" /></em></p></f:if>
+                    <f:render section="Notes" arguments="{_all}" />
+                </fieldset>
+            </f:case>
+            <f:case value="radio">
+                <fieldset id="{field.id}" tabindex="-1" aria-describedby="{field.describedBy}">
+                    <legend class="form-label"><f:render section="Label" arguments="{_all}" /></legend>
+                    <f:for each="{field.options}" as="option">
+                        <div class="form-check">
+                            <input class="form-check-input" type="radio" id="{option.id}" name="{field.name}" value="{option.value}" {f:if(condition: option.selected, then: 'checked')} aria-describedby="{option.describedBy}" />
+                            <div>
+                                <label class="form-check-label" for="{option.id}">{option.label}</label>
+                                <f:if condition="{option.help}"><span class="d-block text-body-secondary" id="{option.id}-help">{option.help}</span></f:if>
+                            </div>
+                        </div>
+                    </f:for>
+                    <f:render section="Notes" arguments="{_all}" />
+                </fieldset>
+            </f:case>
+            <f:case value="textarea">
+                <label class="form-label" for="{field.id}"><f:render section="Label" arguments="{_all}" /></label>
+                <textarea class="form-control" id="{field.id}" name="{field.name}" rows="3" aria-describedby="{field.describedBy}" aria-invalid="{invalid}" maxlength="{field.max}">{field.value}</textarea>
+                <f:render section="Notes" arguments="{_all}" />
+            </f:case>
+            <f:case value="lines">
+                <label class="form-label" for="{field.id}"><f:render section="Label" arguments="{_all}" /></label>
+                <textarea class="form-control" id="{field.id}" name="{field.name}" rows="3" aria-describedby="{field.describedBy}" aria-invalid="{invalid}">{field.value}</textarea>
+                <f:render section="Notes" arguments="{_all}" />
+            </f:case>
+            <f:defaultCase>
+                <label class="form-label" for="{field.id}"><f:render section="Label" arguments="{_all}" /></label>
+                <f:if condition="{field.options}">
+                    <f:then>
+                        <select class="form-select" id="{field.id}" name="{field.name}" aria-describedby="{field.describedBy}" aria-invalid="{invalid}">
+                            <f:for each="{field.options}" as="option">
+                                <option value="{option.value}" {f:if(condition: option.selected, then: 'selected')}>{option.label}</option>
+                            </f:for>
+                        </select>
+                    </f:then>
+                    <f:else>
+                        <f:if condition="{field.inputType} == 'number'">
+                            <f:then><input class="form-control" type="number" min="0" inputmode="numeric" id="{field.id}" name="{field.name}" value="{field.value}" aria-describedby="{field.describedBy}" aria-invalid="{invalid}" /></f:then>
+                            <f:else><input class="form-control" type="{field.inputType}" id="{field.id}" name="{field.name}" value="{field.value}" aria-describedby="{field.describedBy}" aria-invalid="{invalid}" maxlength="{field.max}" /></f:else>
+                        </f:if>
+                    </f:else>
+                </f:if>
+                <f:if condition="{field.preview}">
+                    <p class="mt-2 mb-0"><img src="{field.preview}" alt="{f:translate(key: '{l}logo.preview', arguments: {label: field.label})}" style="max-width:100%" height="48" class="border p-1 {f:if(condition: '{field.key} == \'design.logoDark\'', then: 'bg-dark', else: 'bg-white')}" /></p>
+                </f:if>
+                <f:render section="Notes" arguments="{_all}" />
+            </f:defaultCase>
+        </f:switch>
+    </div>
+</f:section>
+
+<f:section name="Key">
+    <div class="form-group col-12" id="f-apiKey" tabindex="-1">
+        <f:if condition="{key.vault}">
+            <f:then>
+                <label class="form-label" for="newsletter-api-key"><f:translate key="{l}key.label" /></label>
+                <p class="mb-2">
+                    <f:if condition="{key.found}">
+                        <f:then>
+                            <span class="badge badge-success">{key.source}</span>
+                            <f:if condition="{key.storedAt}"><f:translate key="{l}key.storedAt" arguments="{date: key.storedAt}" /></f:if>
+                        </f:then>
+                        <f:else>
+                            <span class="badge badge-warning">{key.source}</span>
+                            <f:if condition="{key.problem}"><f:translate key="{l}key.problem" arguments="{reason: key.problem}" /></f:if>
+                        </f:else>
+                    </f:if>
+                </p>
+                <f:if condition="{writable}">
+                    <f:then>
+                        <details {f:if(condition: key.found, else: 'open')}>
+                            <summary><f:translate key="{l}key.{f:if(condition: key.found, then: 'replace', else: 'enter')}" /></summary>
+                            <input class="form-control mt-2" type="password" id="newsletter-api-key" name="apiKey" value="" autocomplete="new-password" spellcheck="false" aria-describedby="newsletter-api-key-help" />
+                        </details>
+                    </f:then>
+                </f:if>
+                <p class="form-text" id="newsletter-api-key-help"><f:translate key="{l}key.help" /></p>
+            </f:then>
+            <f:else>
+                <p class="form-label"><f:translate key="{l}key.label" /></p>
+                <p class="mb-2"><span class="badge {f:if(condition: key.found, then: 'badge-success', else: 'badge-warning')}">{key.source}</span></p>
+                <p class="form-text"><f:translate key="{l}key.environment" arguments="{name: key.environment}" /></p>
+            </f:else>
+        </f:if>
+        <p class="mb-0">
+            <button type="submit" class="btn btn-default" form="newsletter-aux" name="action" value="test">
+                <core:icon identifier="actions-plug" size="small" /> <f:translate key="{l}key.test" />
+            </button>
+        </p>
+    </div>
+</f:section>
+
+<f:section name="ListState">
+    <div class="col-12 mb-3">
+        <f:if condition="{lists.error}">
+            <f:be.infobox title="{f:translate(key: '{l}lists.error')}" state="{warning}"><p>{lists.error}</p></f:be.infobox>
+        </f:if>
+        <p class="mb-0">
+            <f:if condition="{lists.readAt}"><f:translate key="{l}lists.readAt" arguments="{time: lists.readAt}" /></f:if>
+            <button type="submit" class="btn btn-default btn-sm" form="newsletter-aux" name="action" value="reload">
+                <core:icon identifier="actions-refresh" size="small" /> <f:translate key="{l}lists.reload" />
+            </button>
+        </p>
+    </div>
+</f:section>
+
+<f:section name="CreateList">
+    <div class="col-md-6 form-group">
+        <details id="create-list">
+            <summary><f:translate key="{l}list.create" /></summary>
+            <div class="mt-2">
+                <p class="form-text"><f:translate key="{l}list.create.help" /></p>
+                <label class="form-label" for="newsletter-list-name"><f:translate key="{l}list.name" /></label>
+                <input class="form-control mb-2" type="text" id="newsletter-list-name" name="listName" maxlength="100" form="newsletter-list" />
+                <label class="form-label" for="newsletter-list-folder"><f:translate key="{l}list.folder" /></label>
+                <select class="form-select mb-2" id="newsletter-list-folder" name="listFolder" form="newsletter-list">
+                    <f:for each="{folders}" as="folder"><option value="{folder.id}">{folder.name}</option></f:for>
+                </select>
+                <f:if condition="!{folders}"><p><em><f:translate key="{l}list.noFolders" /></em></p></f:if>
+                <button type="submit" class="btn btn-default" form="newsletter-list"><f:translate key="{l}list.create.submit" /></button>
+            </div>
+        </details>
+    </div>
+</f:section>
+
+<f:section name="Sender">
+    <h3 class="mt-3"><f:translate key="{l}sender.domain.title" /></h3>
+    <f:if condition="{sender.chosen}">
+        <f:then>
+            <ul>
+                <li>{sender.name}: <strong><f:translate key="{l}sender.{f:if(condition: sender.active, then: 'active', else: 'inactive')}" /></strong></li>
+                <f:if condition="{sender.known}">
+                    <f:then>
+                        <li><f:translate key="{l}sender.domain" arguments="{domain: sender.domain}" />:
+                            <strong><f:translate key="{l}sender.{f:if(condition: sender.authenticated, then: 'authenticated', else: 'notAuthenticated')}" /></strong>,
+                            <strong><f:translate key="{l}sender.{f:if(condition: sender.verified, then: 'verified', else: 'notVerified')}" /></strong></li>
+                    </f:then>
+                    <f:else><li><f:translate key="{l}sender.domain.unknown" arguments="{domain: sender.domain}" /></li></f:else>
+                </f:if>
+            </ul>
+        </f:then>
+        <f:else><p><f:translate key="{l}sender.none" /></p></f:else>
+    </f:if>
+    <p class="mb-0"><f:translate key="{l}sender.domain.help" /> <a href="{brevoDomains}" target="_blank" rel="noopener noreferrer"><f:translate key="{l}sender.domain.link" /></a></p>
+</f:section>
+
+<f:section name="Signup">
+    <h3 class="mt-4"><f:translate key="{l}versions.title" /></h3>
+    <p><f:translate key="{l}versions.text" /></p>
+    <div class="table-fit" tabindex="0" role="region" aria-label="{f:translate(key: '{l}versions.title')}">
+        <table class="table table-striped">
+            <thead><tr>
+                <th scope="col"><f:translate key="{l}versions.language" /></th>
+                <th scope="col"><f:translate key="{l}versions.hash" /></th>
+                <th scope="col"><f:translate key="{l}versions.since" /></th>
+            </tr></thead>
+            <tbody>
+                <f:for each="{consentVersions}" as="version">
+                    <tr><td>{version.language}</td><td><code>{version.hash}</code></td><td><f:if condition="{version.since}"><f:then>{version.since}</f:then><f:else><f:translate key="{l}versions.unused" /></f:else></f:if></td></tr>
+                </f:for>
+            </tbody>
+        </table>
+    </div>
+
+    <h3 class="mt-4" id="forms"><f:translate key="{l}forms.title" /></h3>
+    <f:if condition="{forms}">
+        <f:then>
+            <div class="table-fit" tabindex="0" role="region" aria-label="{f:translate(key: '{l}forms.title')}">
+                <table class="table table-striped">
+                    <thead><tr>
+                        <th scope="col"><f:translate key="{l}forms.form" /></th>
+                        <th scope="col"><f:translate key="{l}forms.where" /></th>
+                        <th scope="col"><f:translate key="{l}forms.list" /></th>
+                        <th scope="col"><f:translate key="{l}forms.state" /></th>
+                    </tr></thead>
+                    <tbody>
+                        <f:for each="{forms}" as="item">
+                            <tr>
+                                <td>{item.kind}<f:if condition="{item.title}">: {item.title}</f:if></td>
+                                <td>{item.where}</td>
+                                <td>{item.lists}</td>
+                                <td><span class="badge {f:if(condition: item.ready, then: 'badge-success', else: 'badge-danger')}">{item.state}</span></td>
+                            </tr>
+                        </f:for>
+                    </tbody>
+                </table>
+            </div>
+        </f:then>
+        <f:else><p><f:translate key="{l}forms.none" /></p></f:else>
+    </f:if>
+
+    <h3 class="mt-4" id="requests" tabindex="-1"><f:translate key="{l}requests.title" /></h3>
+    <f:if condition="{requests}">
+        <f:then>
+            <p><f:translate key="{l}requests.text" /></p>
+            <div class="table-fit" tabindex="0" role="region" aria-label="{f:translate(key: '{l}requests.title')}">
+                <table class="table table-striped">
+                    <thead><tr>
+                        <th scope="col"><f:translate key="{l}requests.address" /></th>
+                        <th scope="col"><f:translate key="{l}requests.requested" /></th>
+                        <th scope="col"><f:translate key="{l}requests.state" /></th>
+                        <th scope="col"><f:translate key="{l}requests.action" /></th>
+                    </tr></thead>
+                    <tbody>
+                        <f:for each="{requests}" as="item">
+                            <tr>
+                                <td>{item.email}</td>
+                                <td>{item.requested}</td>
+                                <td><f:if condition="{item.code}"><span class="badge badge-default">{item.code}</span> </f:if>{item.state}</td>
+                                <td>
+                                    <f:if condition="{item.again}">
+                                        <button type="submit" class="btn btn-default btn-sm" form="newsletter-again" name="consent" value="{item.uid}" aria-label="{f:translate(key: '{l}requests.again.for', arguments: {address: item.email})}"><f:translate key="{l}requests.again" /></button>
+                                    </f:if>
+                                </td>
+                            </tr>
+                        </f:for>
+                    </tbody>
+                </table>
+            </div>
+        </f:then>
+        <f:else><p class="mb-0"><f:translate key="{l}requests.none" /></p></f:else>
+    </f:if>
+</f:section>
+</html>

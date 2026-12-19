@@ -1,0 +1,19 @@
+{
+    "name": "webconsulting/newsletter-masterdata-fixtures",
+    "type": "typo3-cms-extension",
+    "description": "Fixture: an in-memory vault and a sign-up form for the master data tests",
+    "license": "GPL-2.0-or-later",
+    "require": {
+        "typo3/cms-core": "^14.3",
+        "webconsulting/webcon-newsletter": "*"
+    },
+    "extra": {
+        "typo3/cms": {
+            "extension-key": "newsletter_masterdata",
+            "version": "1.0.0",
+            "Package": {
+                "providesPackages": {}
+            }
+        }
+    }
+}

@@ -1,0 +1,1455 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<xliff version="2.0" xmlns="urn:oasis:names:tc:xliff:document:2.0" srcLang="en">
+    <file id="webcon_newsletter.masterdata">
+        <unit id="heading">
+            <segment>
+                <source>Master data of {site}</source>
+            </segment>
+        </unit>
+        <unit id="intro">
+            <segment>
+                <source>Everything an issue of this site needs before it can go out: the connection to Brevo, the sender, the company data for the footer, the sign-up, the design and the standard texts. All groups are saved together.</source>
+            </segment>
+        </unit>
+        <unit id="site">
+            <segment>
+                <source>Site</source>
+            </segment>
+        </unit>
+        <unit id="denied.title">
+            <segment>
+                <source>You may not edit the master data</source>
+            </segment>
+        </unit>
+        <unit id="denied.text">
+            <segment>
+                <source>This screen holds the sender, the company data and the API key. Ask an administrator for the permission “Edit the master data” in your backend group.</source>
+            </segment>
+        </unit>
+        <unit id="noSite.title">
+            <segment>
+                <source>No site uses the newsletter yet</source>
+            </segment>
+        </unit>
+        <unit id="noSite.text">
+            <segment>
+                <source>Add the set “Newsletter” to a site (Site Management → Sites → Sets). The site then appears here.</source>
+            </segment>
+        </unit>
+        <unit id="errors.title">
+            <segment>
+                <source>{count, plural, one {# field needs your attention} other {# fields need your attention}}</source>
+            </segment>
+        </unit>
+        <unit id="errors.text">
+            <segment>
+                <source>Nothing was saved. Correct the fields below and save again.</source>
+            </segment>
+        </unit>
+        <unit id="readonly.title">
+            <segment>
+                <source>The settings file cannot be written here</source>
+            </segment>
+        </unit>
+        <unit id="readonly.text">
+            <segment>
+                <source>On this installation the configuration is part of the deployment. You can fill in the form; instead of saving, it shows the lines to put into {file}.</source>
+            </segment>
+        </unit>
+        <unit id="readonly.copy.title">
+            <segment>
+                <source>Lines to copy</source>
+            </segment>
+        </unit>
+        <unit id="readonly.copy.text">
+            <segment>
+                <source>Nothing was saved. Put these lines into {file} and deploy the file. The API key is not part of them: set it in the environment.</source>
+            </segment>
+        </unit>
+        <unit id="transport.live.title">
+            <segment>
+                <source>Brevo is connected</source>
+            </segment>
+        </unit>
+        <unit id="transport.dryrun.title">
+            <segment>
+                <source>Dry run</source>
+            </segment>
+        </unit>
+        <unit id="transport.dryrun.text">
+            <segment>
+                <source>Lists, senders and counts on this screen are fictional examples. You can fill in everything and try every button.</source>
+            </segment>
+        </unit>
+        <unit id="health.title">
+            <segment>
+                <source>The sign-up does not work at the moment</source>
+            </segment>
+        </unit>
+        <unit id="complete.title">
+            <segment>
+                <source>What is still missing</source>
+            </segment>
+        </unit>
+        <unit id="complete.missing">
+            <segment>
+                <source>{count, plural, one {# entry is missing. Until it is filled in, no issue can be handed over.} other {# entries are missing. Until they are filled in, no issue can be handed over.}}</source>
+            </segment>
+        </unit>
+        <unit id="complete.done">
+            <segment>
+                <source>Nothing is missing. Issues of this site can be handed over.</source>
+            </segment>
+        </unit>
+        <unit id="complete.later.title">
+            <segment>
+                <source>{count, plural, one {Needed before Brevo really sends: # entry} other {Needed before Brevo really sends: # entries}}</source>
+            </segment>
+        </unit>
+        <unit id="complete.later.text">
+            <segment>
+                <source>The dry run works without these. They block the hand-over as soon as the transport is Brevo.</source>
+            </segment>
+        </unit>
+        <unit id="complete.disclaimer">
+            <segment>
+                <source>The list follows the law profiles chosen under “Legal”. It is a working aid and no legal advice.</source>
+            </segment>
+        </unit>
+        <unit id="nav.label">
+            <segment>
+                <source>Groups of the master data</source>
+            </segment>
+        </unit>
+        <unit id="state.missing">
+            <segment>
+                <source>{count, plural, one {# missing} other {# missing}}</source>
+            </segment>
+        </unit>
+        <unit id="state.later">
+            <segment>
+                <source>{count, plural, one {# for Brevo} other {# for Brevo}}</source>
+            </segment>
+        </unit>
+        <unit id="state.complete">
+            <segment>
+                <source>Complete</source>
+            </segment>
+        </unit>
+        <unit id="badge.missing">
+            <segment>
+                <source>Missing</source>
+            </segment>
+        </unit>
+        <unit id="badge.live">
+            <segment>
+                <source>Needed for Brevo</source>
+            </segment>
+        </unit>
+        <unit id="save">
+            <segment>
+                <source>Save master data</source>
+            </segment>
+        </unit>
+        <unit id="save.readonly">
+            <segment>
+                <source>Show the lines to copy</source>
+            </segment>
+        </unit>
+        <unit id="unsaved">
+            <segment>
+                <source>You have unsaved changes.</source>
+            </segment>
+        </unit>
+        <unit id="logo.preview">
+            <segment>
+                <source>Preview: {label}</source>
+            </segment>
+        </unit>
+        <unit id="group.brevo">
+            <segment>
+                <source>Brevo</source>
+            </segment>
+        </unit>
+        <unit id="group.brevo.intro">
+            <segment>
+                <source>Where issues go, and which lists they go to unless an issue says otherwise.</source>
+            </segment>
+        </unit>
+        <unit id="group.sender">
+            <segment>
+                <source>Sender</source>
+            </segment>
+        </unit>
+        <unit id="group.sender.intro">
+            <segment>
+                <source>Who the mail comes from and where answers arrive.</source>
+            </segment>
+        </unit>
+        <unit id="group.company">
+            <segment>
+                <source>Company</source>
+            </segment>
+        </unit>
+        <unit id="group.company.intro">
+            <segment>
+                <source>Printed in the footer of every mail. The law asks for these data; which ones depends on the law profiles under “Legal”.</source>
+            </segment>
+        </unit>
+        <unit id="group.signup">
+            <segment>
+                <source>Sign-up</source>
+            </segment>
+        </unit>
+        <unit id="group.signup.intro">
+            <segment>
+                <source>How a visitor becomes a subscriber: the list, the confirmation mail, the consent text and the pages a sign-up ends on.</source>
+            </segment>
+        </unit>
+        <unit id="group.legal">
+            <segment>
+                <source>Legal</source>
+            </segment>
+        </unit>
+        <unit id="group.legal.intro">
+            <segment>
+                <source>Which countries’ rules the footer follows, the legal pages it links to, and what has been checked with Brevo.</source>
+            </segment>
+        </unit>
+        <unit id="group.design">
+            <segment>
+                <source>Design</source>
+            </segment>
+        </unit>
+        <unit id="group.design.intro">
+            <segment>
+                <source>Logo, theme and colour scheme of the mail.</source>
+            </segment>
+        </unit>
+        <unit id="group.texts">
+            <segment>
+                <source>Standard texts</source>
+            </segment>
+        </unit>
+        <unit id="group.texts.intro">
+            <segment>
+                <source>Used in every issue that has no text of its own. You may use {siteName}, {companyName}, {occasion} and {issueDate}.</source>
+            </segment>
+        </unit>
+        <unit id="sub.testing">
+            <segment>
+                <source>Testing service</source>
+            </segment>
+        </unit>
+        <unit id="sub.testing.intro">
+            <segment>
+                <source>A service that shows an issue in real mail programs. The module “Client tests” sends to it and explains how to get an account.</source>
+            </segment>
+        </unit>
+        <unit id="sub.register">
+            <segment>
+                <source>Register and tax</source>
+            </segment>
+        </unit>
+        <unit id="sub.media">
+            <segment>
+                <source>Austria: media law</source>
+            </segment>
+        </unit>
+        <unit id="sub.contact">
+            <segment>
+                <source>Contact</source>
+            </segment>
+        </unit>
+        <unit id="sub.templates">
+            <segment>
+                <source>Confirmation mail</source>
+            </segment>
+        </unit>
+        <unit id="sub.templates.intro">
+            <segment>
+                <source>Brevo sends the mail that asks a new subscriber to confirm. It is a template in Brevo, one per language. Enter the number Brevo shows for it.</source>
+            </segment>
+        </unit>
+        <unit id="sub.consent">
+            <segment>
+                <source>Consent</source>
+            </segment>
+        </unit>
+        <unit id="sub.consent.intro">
+            <segment>
+                <source>What a visitor agrees to. The text is stored with every sign-up as proof, so change it with care.</source>
+            </segment>
+        </unit>
+        <unit id="sub.pages">
+            <segment>
+                <source>Status pages</source>
+            </segment>
+        </unit>
+        <unit id="sub.pages.intro">
+            <segment>
+                <source>The pages a visitor lands on. An empty field uses the page with the usual address below /newsletter, or a built-in plain answer.</source>
+            </segment>
+        </unit>
+        <unit id="sub.privacy">
+            <segment>
+                <source>Privacy</source>
+            </segment>
+        </unit>
+        <unit id="sub.legalPages">
+            <segment>
+                <source>Legal pages</source>
+            </segment>
+        </unit>
+        <unit id="sub.proof">
+            <segment>
+                <source>Checked with Brevo</source>
+            </segment>
+        </unit>
+        <unit id="field.transport.label">
+            <segment>
+                <source>Transport</source>
+            </segment>
+        </unit>
+        <unit id="field.transport.help">
+            <segment>
+                <source>Start with the dry run. Switch to Brevo when nothing is missing any more.</source>
+            </segment>
+        </unit>
+        <unit id="option.transport.dryrun">
+            <segment>
+                <source>Dry run</source>
+            </segment>
+        </unit>
+        <unit id="option.transport.dryrun.help">
+            <segment>
+                <source>Nothing leaves this installation. Everything else works as it will later.</source>
+            </segment>
+        </unit>
+        <unit id="option.transport.brevo">
+            <segment>
+                <source>Brevo</source>
+            </segment>
+        </unit>
+        <unit id="option.transport.brevo.help">
+            <segment>
+                <source>Issues are created as campaigns in your Brevo account. Needs an API key.</source>
+            </segment>
+        </unit>
+        <unit id="field.brevo.defaultListIds.label">
+            <segment>
+                <source>Default lists</source>
+            </segment>
+        </unit>
+        <unit id="field.brevo.defaultListIds.help">
+            <segment>
+                <source>Preselected as recipients in a new issue. The editor can change them per issue.</source>
+            </segment>
+        </unit>
+        <unit id="field.brevo.exclusionListIds.label">
+            <segment>
+                <source>Lists that never receive an issue</source>
+            </segment>
+        </unit>
+        <unit id="field.brevo.exclusionListIds.help">
+            <segment>
+                <source>For example a list of people who must not be written to. Preselected in every issue.</source>
+            </segment>
+        </unit>
+        <unit id="field.brevo.testAddresses.label">
+            <segment>
+                <source>Test addresses</source>
+            </segment>
+        </unit>
+        <unit id="field.brevo.testAddresses.help">
+            <segment>
+                <source>One address per line, at most five. Test mails go here. Brevo sends test mails only to addresses that exist as contacts.</source>
+            </segment>
+        </unit>
+        <unit id="field.clientTest.service.label">
+            <segment>
+                <source>Service</source>
+            </segment>
+        </unit>
+        <unit id="field.clientTest.service.help">
+            <segment>
+                <source>“Testing inbox” works with every provider that gives you an address to send to.</source>
+            </segment>
+        </unit>
+        <unit id="field.clientTest.inboxAddress.label">
+            <segment>
+                <source>Address of the testing inbox</source>
+            </segment>
+        </unit>
+        <unit id="field.clientTest.inboxAddress.help">
+            <segment>
+                <source>The personal address the service gave your account. Add it once as a contact in Brevo, otherwise Brevo will not send to it.</source>
+            </segment>
+        </unit>
+        <unit id="field.clientTest.reportUrl.label">
+            <segment>
+                <source>Where the reports are</source>
+            </segment>
+        </unit>
+        <unit id="field.clientTest.reportUrl.help">
+            <segment>
+                <source>The page of the service that shows your tests, starting with https://. “Open report” leads there.</source>
+            </segment>
+        </unit>
+        <unit id="field.brevo.senderId.label">
+            <segment>
+                <source>Sender</source>
+            </segment>
+        </unit>
+        <unit id="field.brevo.senderId.help">
+            <segment>
+                <source>Senders are created and confirmed in Brevo. Only an active sender can be used.</source>
+            </segment>
+        </unit>
+        <unit id="field.brevo.replyTo.label">
+            <segment>
+                <source>Reply-to address</source>
+            </segment>
+        </unit>
+        <unit id="field.brevo.replyTo.help">
+            <segment>
+                <source>A mailbox that somebody reads. Requests to stop arrive here too.</source>
+            </segment>
+        </unit>
+        <unit id="field.company.name.label">
+            <segment>
+                <source>Company name with legal form</source>
+            </segment>
+        </unit>
+        <unit id="field.company.name.help">
+            <segment>
+                <source>As registered, for example “Example GmbH”.</source>
+            </segment>
+        </unit>
+        <unit id="field.company.street.label">
+            <segment>
+                <source>Street and number</source>
+            </segment>
+        </unit>
+        <unit id="field.company.postcode.label">
+            <segment>
+                <source>Postcode</source>
+            </segment>
+        </unit>
+        <unit id="field.company.city.label">
+            <segment>
+                <source>City</source>
+            </segment>
+        </unit>
+        <unit id="field.company.country.label">
+            <segment>
+                <source>Country</source>
+            </segment>
+        </unit>
+        <unit id="field.company.registerCourt.label">
+            <segment>
+                <source>Register court</source>
+            </segment>
+        </unit>
+        <unit id="field.company.registerCourt.help">
+            <segment>
+                <source>Only for a registered company, for example “Handelsgericht Wien”.</source>
+            </segment>
+        </unit>
+        <unit id="field.company.registerNumber.label">
+            <segment>
+                <source>Register number</source>
+            </segment>
+        </unit>
+        <unit id="field.company.registerNumber.help">
+            <segment>
+                <source>For example “FN 123456a” or “HRB 12345”.</source>
+            </segment>
+        </unit>
+        <unit id="field.company.vatId.label">
+            <segment>
+                <source>VAT id</source>
+            </segment>
+        </unit>
+        <unit id="field.company.representatives.label">
+            <segment>
+                <source>Managing directors or owner</source>
+            </segment>
+        </unit>
+        <unit id="field.company.representatives.help">
+            <segment>
+                <source>All of them, each with surname and first name. Germany asks for this in the footer.</source>
+            </segment>
+        </unit>
+        <unit id="field.company.authority.label">
+            <segment>
+                <source>Supervisory authority</source>
+            </segment>
+        </unit>
+        <unit id="field.company.authority.help">
+            <segment>
+                <source>Only if your trade needs a licence.</source>
+            </segment>
+        </unit>
+        <unit id="field.company.chamber.label">
+            <segment>
+                <source>Chamber</source>
+            </segment>
+        </unit>
+        <unit id="field.company.mediaOwner.label">
+            <segment>
+                <source>Media owner</source>
+            </segment>
+        </unit>
+        <unit id="field.company.mediaOwner.help">
+            <segment>
+                <source>Usually the company itself. Austria asks for it in every issue.</source>
+            </segment>
+        </unit>
+        <unit id="field.company.publisher.label">
+            <segment>
+                <source>Publisher</source>
+            </segment>
+        </unit>
+        <unit id="field.company.publisher.help">
+            <segment>
+                <source>Usually the same as the media owner.</source>
+            </segment>
+        </unit>
+        <unit id="field.company.phone.label">
+            <segment>
+                <source>Phone</source>
+            </segment>
+        </unit>
+        <unit id="field.company.email.label">
+            <segment>
+                <source>E-mail</source>
+            </segment>
+        </unit>
+        <unit id="field.company.email.help">
+            <segment>
+                <source>A contact address for readers. It is printed in the footer.</source>
+            </segment>
+        </unit>
+        <unit id="field.signup.listIds.label">
+            <segment>
+                <source>List for new subscribers</source>
+            </segment>
+        </unit>
+        <unit id="field.signup.listIds.help">
+            <segment>
+                <source>After the confirming click Brevo puts the contact into this list. A form can name another one.</source>
+            </segment>
+        </unit>
+        <unit id="field.signup.femanagerListIds.label">
+            <segment>
+                <source>List for the checkbox in the member registration</source>
+            </segment>
+        </unit>
+        <unit id="field.signup.femanagerListIds.help">
+            <segment>
+                <source>Leave empty to use the list for new subscribers.</source>
+            </segment>
+        </unit>
+        <unit id="field.signup.topicListIds.label">
+            <segment>
+                <source>Topics subscribers may choose between</source>
+            </segment>
+        </unit>
+        <unit id="field.signup.topicListIds.help">
+            <segment>
+                <source>Each ticked list becomes a checkbox in the member profile. Leave empty if there is one newsletter only.</source>
+            </segment>
+        </unit>
+        <unit id="field.signup.doiTemplateId.label">
+            <segment>
+                <source>Template number ({language})</source>
+            </segment>
+        </unit>
+        <unit id="field.signup.doiTemplateId.help">
+            <segment>
+                <source>0 means: none. Without a template no sign-up in this language can reach Brevo.</source>
+            </segment>
+        </unit>
+        <unit id="field.texts.consent.label">
+            <segment>
+                <source>Consent text ({language})</source>
+            </segment>
+        </unit>
+        <unit id="field.texts.consent.help">
+            <segment>
+                <source>Shown at the checkbox. It must say that unsubscribing is possible at any time.</source>
+            </segment>
+        </unit>
+        <unit id="field.texts.purpose.label">
+            <segment>
+                <source>Purpose line ({language})</source>
+            </segment>
+        </unit>
+        <unit id="field.texts.purpose.help">
+            <segment>
+                <source>One sentence: what is sent, how often, by whom.</source>
+            </segment>
+        </unit>
+        <unit id="field.texts.topics.label">
+            <segment>
+                <source>Names of the topics ({language})</source>
+            </segment>
+        </unit>
+        <unit id="field.texts.topics.help">
+            <segment>
+                <source>One per line: the number of the list, a colon, the name. Example: “12: Product news”.</source>
+            </segment>
+        </unit>
+        <unit id="field.signup.pages.pending.label">
+            <segment>
+                <source>Check your inbox</source>
+            </segment>
+        </unit>
+        <unit id="field.signup.pages.pending.help">
+            <segment>
+                <source>Shown after every form, whoever signs up.</source>
+            </segment>
+        </unit>
+        <unit id="field.signup.pages.confirmed.label">
+            <segment>
+                <source>Subscription confirmed</source>
+            </segment>
+        </unit>
+        <unit id="field.signup.pages.already.label">
+            <segment>
+                <source>Already subscribed</source>
+            </segment>
+        </unit>
+        <unit id="field.signup.pages.expired.label">
+            <segment>
+                <source>Link expired</source>
+            </segment>
+        </unit>
+        <unit id="field.signup.pages.unsubscribed.label">
+            <segment>
+                <source>Unsubscribed</source>
+            </segment>
+        </unit>
+        <unit id="field.signup.pages.preferences.label">
+            <segment>
+                <source>Preferences</source>
+            </segment>
+        </unit>
+        <unit id="field.signup.pages.error.label">
+            <segment>
+                <source>Something went wrong</source>
+            </segment>
+        </unit>
+        <unit id="field.signup.askTrackingConsent.label">
+            <segment>
+                <source>Ask for consent to measuring opens and clicks</source>
+            </segment>
+        </unit>
+        <unit id="field.signup.askTrackingConsent.help">
+            <segment>
+                <source>A second checkbox in the forms. Only useful when tracking under “Legal” is set to “With consent”.</source>
+            </segment>
+        </unit>
+        <unit id="field.signup.storeIp.label">
+            <segment>
+                <source>Store the IP address with every sign-up</source>
+            </segment>
+        </unit>
+        <unit id="field.signup.storeIp.help">
+            <segment>
+                <source>Off unless your lawyer asks for it.</source>
+            </segment>
+        </unit>
+        <unit id="field.signup.requestLifetimeDays.label">
+            <segment>
+                <source>Days until an unconfirmed sign-up is forgotten</source>
+            </segment>
+        </unit>
+        <unit id="field.signup.requestLifetimeDays.help">
+            <segment>
+                <source>After that the address is removed from the record.</source>
+            </segment>
+        </unit>
+        <unit id="field.legal.profiles.label">
+            <segment>
+                <source>Law profiles</source>
+            </segment>
+        </unit>
+        <unit id="field.legal.profiles.help">
+            <segment>
+                <source>The countries whose rules the footer follows. Tick every country you are established in or write to.</source>
+            </segment>
+        </unit>
+        <unit id="field.legal.imprintPid.label">
+            <segment>
+                <source>Imprint page</source>
+            </segment>
+        </unit>
+        <unit id="field.legal.imprintPid.help">
+            <segment>
+                <source>Linked in the footer of every mail.</source>
+            </segment>
+        </unit>
+        <unit id="field.legal.privacyPid.label">
+            <segment>
+                <source>Privacy page</source>
+            </segment>
+        </unit>
+        <unit id="field.legal.privacyPid.help">
+            <segment>
+                <source>Linked in the footer and at every sign-up form.</source>
+            </segment>
+        </unit>
+        <unit id="field.legal.disclosurePid.label">
+            <segment>
+                <source>Disclosure page (Austria)</source>
+            </segment>
+        </unit>
+        <unit id="field.legal.disclosurePid.help">
+            <segment>
+                <source>Leave empty when the disclosure is part of the imprint.</source>
+            </segment>
+        </unit>
+        <unit id="field.legal.processingAgreementDate.label">
+            <segment>
+                <source>Processing agreement with Brevo concluded on</source>
+            </segment>
+        </unit>
+        <unit id="field.legal.processingAgreementDate.help">
+            <segment>
+                <source>You conclude it in your Brevo account. Enter the date it was accepted.</source>
+            </segment>
+        </unit>
+        <unit id="field.legal.listUnsubscribeSeenDate.label">
+            <segment>
+                <source>Unsubscribe headers seen in a received test mail on</source>
+            </segment>
+        </unit>
+        <unit id="field.legal.listUnsubscribeSeenDate.help">
+            <segment>
+                <source>Send a test mail, open its source and look for “List-Unsubscribe” and “List-Unsubscribe-Post”. Enter the date you saw both.</source>
+            </segment>
+        </unit>
+        <unit id="field.legal.tracking.label">
+            <segment>
+                <source>Measuring opens and clicks</source>
+            </segment>
+        </unit>
+        <unit id="field.legal.tracking.help">
+            <segment>
+                <source>Brevo measures both unless it is switched off for your account.</source>
+            </segment>
+        </unit>
+        <unit id="option.tracking.undecided">
+            <segment>
+                <source>Not decided yet</source>
+            </segment>
+        </unit>
+        <unit id="option.tracking.undecided.help">
+            <segment>
+                <source>No issue can be handed over until this is decided.</source>
+            </segment>
+        </unit>
+        <unit id="option.tracking.off">
+            <segment>
+                <source>Off</source>
+            </segment>
+        </unit>
+        <unit id="option.tracking.off.help">
+            <segment>
+                <source>Brevo’s support has switched tracking off for the account. Statistics show no opens and clicks.</source>
+            </segment>
+        </unit>
+        <unit id="option.tracking.consent">
+            <segment>
+                <source>With consent</source>
+            </segment>
+        </unit>
+        <unit id="option.tracking.consent.help">
+            <segment>
+                <source>Only for subscribers who agreed at sign-up. The privacy page must describe it.</source>
+            </segment>
+        </unit>
+        <unit id="field.legal.trackingVerifiedDate.label">
+            <segment>
+                <source>Tracking seen to be off on</source>
+            </segment>
+        </unit>
+        <unit id="field.legal.trackingVerifiedDate.help">
+            <segment>
+                <source>Only for “Off”: the date somebody checked a received mail for tracking links and the pixel.</source>
+            </segment>
+        </unit>
+        <unit id="field.design.logo.label">
+            <segment>
+                <source>Logo for light background</source>
+            </segment>
+        </unit>
+        <unit id="field.design.logo.help">
+            <segment>
+                <source>A PNG or JPEG from the file list, written as “1:/folder/logo.png”. Without a logo the header shows the company name.</source>
+            </segment>
+        </unit>
+        <unit id="field.design.logoDark.label">
+            <segment>
+                <source>Logo for dark background</source>
+            </segment>
+        </unit>
+        <unit id="field.design.logoDark.help">
+            <segment>
+                <source>Shown where a mail program uses the dark colours. Leave empty to use the first logo.</source>
+            </segment>
+        </unit>
+        <unit id="field.design.preset.label">
+            <segment>
+                <source>Theme</source>
+            </segment>
+        </unit>
+        <unit id="field.design.preset.help">
+            <segment>
+                <source>The colours and fonts of the mail.</source>
+            </segment>
+        </unit>
+        <unit id="field.design.colorScheme.label">
+            <segment>
+                <source>Colour scheme</source>
+            </segment>
+        </unit>
+        <unit id="option.colorScheme.light-dark">
+            <segment>
+                <source>Light and dark</source>
+            </segment>
+        </unit>
+        <unit id="option.colorScheme.light-dark.help">
+            <segment>
+                <source>The mail follows the reader’s setting.</source>
+            </segment>
+        </unit>
+        <unit id="option.colorScheme.light-only">
+            <segment>
+                <source>Light only</source>
+            </segment>
+        </unit>
+        <unit id="option.colorScheme.light-only.help">
+            <segment>
+                <source>The mail asks every mail program to keep the light colours.</source>
+            </segment>
+        </unit>
+        <unit id="field.design.footerNote.label">
+            <segment>
+                <source>Footer note</source>
+            </segment>
+        </unit>
+        <unit id="field.design.footerNote.help">
+            <segment>
+                <source>An optional last line in the footer.</source>
+            </segment>
+        </unit>
+        <unit id="field.texts.intro.label">
+            <segment>
+                <source>Introduction ({language})</source>
+            </segment>
+        </unit>
+        <unit id="field.texts.intro.help">
+            <segment>
+                <source>Used when an issue has no introduction of its own.</source>
+            </segment>
+        </unit>
+        <unit id="field.texts.reason.label">
+            <segment>
+                <source>Why the reader gets this mail ({language})</source>
+            </segment>
+        </unit>
+        <unit id="field.texts.reason.help">
+            <segment>
+                <source>First line of the footer. It tells the reader that they subscribed.</source>
+            </segment>
+        </unit>
+        <unit id="field.texts.closing.label">
+            <segment>
+                <source>Closing line ({language})</source>
+            </segment>
+        </unit>
+        <unit id="field.texts.closing.help">
+            <segment>
+                <source>Optional, shown below the last item.</source>
+            </segment>
+        </unit>
+        <unit id="choice.list">
+            <segment>
+                <source>{name} · {count, plural, one {# contact} other {# contacts}}</source>
+            </segment>
+        </unit>
+        <unit id="choice.list.unknown">
+            <segment>
+                <source>List {id} (Brevo does not name it any more)</source>
+            </segment>
+        </unit>
+        <unit id="choice.none">
+            <segment>
+                <source>Please choose</source>
+            </segment>
+        </unit>
+        <unit id="choice.sender">
+            <segment>
+                <source>{name} &lt;{email}&gt;</source>
+            </segment>
+        </unit>
+        <unit id="choice.sender.inactive">
+            <segment>
+                <source>{name} &lt;{email}&gt; (not active)</source>
+            </segment>
+        </unit>
+        <unit id="choice.sender.unknown">
+            <segment>
+                <source>Sender {id} (Brevo does not name it any more)</source>
+            </segment>
+        </unit>
+        <unit id="choice.preset.site">
+            <segment>
+                <source>The site’s theme ({preset})</source>
+            </segment>
+        </unit>
+        <unit id="choice.service.none">
+            <segment>
+                <source>None</source>
+            </segment>
+        </unit>
+        <unit id="choice.page.none">
+            <segment>
+                <source>No page chosen</source>
+            </segment>
+        </unit>
+        <unit id="choice.page.unknown">
+            <segment>
+                <source>Page {id} (not found)</source>
+            </segment>
+        </unit>
+        <unit id="choice.empty">
+            <segment>
+                <source>Brevo names no lists. Create one below under “Sign-up”, or in Brevo.</source>
+            </segment>
+        </unit>
+        <unit id="error.tooLong">
+            <segment>
+                <source>This is longer than {max} characters. Shorten it.</source>
+            </segment>
+        </unit>
+        <unit id="error.tooMany">
+            <segment>
+                <source>At most {max} lines are allowed here. Remove some.</source>
+            </segment>
+        </unit>
+        <unit id="error.choice">
+            <segment>
+                <source>This choice is not available any more. Choose again.</source>
+            </segment>
+        </unit>
+        <unit id="error.email">
+            <segment>
+                <source>This is not an e-mail address. Write it like name@example.org.</source>
+            </segment>
+        </unit>
+        <unit id="error.topic">
+            <segment>
+                <source>Write every line as number, colon, name, for example “12: Product news”.</source>
+            </segment>
+        </unit>
+        <unit id="error.url">
+            <segment>
+                <source>Enter a complete address that starts with https://.</source>
+            </segment>
+        </unit>
+        <unit id="error.date">
+            <segment>
+                <source>Enter the date as year-month-day, for example 2027-01-31.</source>
+            </segment>
+        </unit>
+        <unit id="error.page">
+            <segment>
+                <source>This page does not belong to this site. Choose one from the list.</source>
+            </segment>
+        </unit>
+        <unit id="error.file">
+            <segment>
+                <source>This file was not found. Copy its path from the file list, for example “1:/folder/logo.png”.</source>
+            </segment>
+        </unit>
+        <unit id="error.fileType">
+            <segment>
+                <source>The logo must be a PNG or JPEG file. Mail programs do not show other formats reliably.</source>
+            </segment>
+        </unit>
+        <unit id="why.apiKey">
+            <segment>
+                <source>Brevo is chosen as transport, but without a key TYPO3 cannot reach your account. Everything stays in the dry run.</source>
+            </segment>
+        </unit>
+        <unit id="why.defaultList">
+            <segment>
+                <source>A new issue needs recipients. Without a default list every editor has to pick them anew, and may pick the wrong one.</source>
+            </segment>
+        </unit>
+        <unit id="why.sender">
+            <segment>
+                <source>Every mail needs a sender that Brevo has confirmed. Without one Brevo refuses the campaign.</source>
+            </segment>
+        </unit>
+        <unit id="why.replyTo">
+            <segment>
+                <source>Readers answer newsletters, also to ask you to stop. The law wants such a request to reach somebody.</source>
+            </segment>
+        </unit>
+        <unit id="why.identity">
+            <segment>
+                <source>Every commercial mail must say who sends it and how to reach them. The footer prints this.</source>
+            </segment>
+        </unit>
+        <unit id="why.representatives">
+            <segment>
+                <source>German law (§ 35a GmbHG) asks for all managing directors by name in business mail.</source>
+            </segment>
+        </unit>
+        <unit id="why.media">
+            <segment>
+                <source>Austrian media law (§ 24 MedienG) asks every issue to name media owner and publisher.</source>
+            </segment>
+        </unit>
+        <unit id="why.register">
+            <segment>
+                <source>A registered company names its register court and number (§ 35a GmbHG, § 14 UGB).</source>
+            </segment>
+        </unit>
+        <unit id="why.signupList">
+            <segment>
+                <source>Without a list Brevo does not know where to put a new subscriber, and no sign-up is sent to it.</source>
+            </segment>
+        </unit>
+        <unit id="why.template">
+            <segment>
+                <source>Brevo needs a template for the mail that asks a new subscriber to confirm. Without it nobody can sign up in this language.</source>
+            </segment>
+        </unit>
+        <unit id="why.consent">
+            <segment>
+                <source>The consent text is the proof of what a subscriber agreed to. A sign-up without it is refused.</source>
+            </segment>
+        </unit>
+        <unit id="why.profiles">
+            <segment>
+                <source>Without a law profile the footer is not checked against any country’s rules.</source>
+            </segment>
+        </unit>
+        <unit id="why.legalPages">
+            <segment>
+                <source>The footer links to the imprint and the privacy page. Both are required reading for a recipient, and no issue is handed over without them.</source>
+            </segment>
+        </unit>
+        <unit id="why.tracking">
+            <segment>
+                <source>Brevo measures opens and clicks unless told otherwise, and that needs the reader’s consent. Decide, so the sign-up and the privacy page say what really happens.</source>
+            </segment>
+        </unit>
+        <unit id="why.trackingVerified">
+            <segment>
+                <source>“Off” is a setting in Brevo that TYPO3 cannot see. The date records that somebody checked a real mail.</source>
+            </segment>
+        </unit>
+        <unit id="why.agreement">
+            <segment>
+                <source>Brevo processes your subscribers’ addresses on your behalf. The GDPR (Art. 28) asks for a contract before the first real mail.</source>
+            </segment>
+        </unit>
+        <unit id="why.unsubscribeHeaders">
+            <segment>
+                <source>Mail programs show their own “Unsubscribe” button only with these headers, and large providers demand them. Brevo adds them; TYPO3 cannot check it, so somebody must have seen them.</source>
+            </segment>
+        </unit>
+        <unit id="why.reason">
+            <segment>
+                <source>The first line of the footer tells the reader why they get the mail. Without it the mail looks unsolicited.</source>
+            </segment>
+        </unit>
+        <unit id="key.label">
+            <segment>
+                <source>API key</source>
+            </segment>
+        </unit>
+        <unit id="key.storedAt">
+            <segment>
+                <source>Stored on {date}.</source>
+            </segment>
+        </unit>
+        <unit id="key.problem">
+            <segment>
+                <source>The vault holds a key but did not give it out ({reason}). Enter it again.</source>
+            </segment>
+        </unit>
+        <unit id="key.replace">
+            <segment>
+                <source>Replace the key</source>
+            </segment>
+        </unit>
+        <unit id="key.enter">
+            <segment>
+                <source>Enter the key</source>
+            </segment>
+        </unit>
+        <unit id="key.help">
+            <segment>
+                <source>Create the key in Brevo under “SMTP &amp; API”. It is stored encrypted in the vault and never shown again, not even here.</source>
+            </segment>
+        </unit>
+        <unit id="key.environment">
+            <segment>
+                <source>The vault extension (nr-vault) is not installed, so the key cannot be stored here. Ask your administrator to set the environment variable {name} on the server.</source>
+            </segment>
+        </unit>
+        <unit id="key.test">
+            <segment>
+                <source>Test connection</source>
+            </segment>
+        </unit>
+        <unit id="lists.error">
+            <segment>
+                <source>The lists could not be read from Brevo. You see what was read last.</source>
+            </segment>
+        </unit>
+        <unit id="lists.readAt">
+            <segment>
+                <source>Lists read from Brevo at {time}.</source>
+            </segment>
+        </unit>
+        <unit id="lists.reload">
+            <segment>
+                <source>Read again</source>
+            </segment>
+        </unit>
+        <unit id="list.create">
+            <segment>
+                <source>Create a list in Brevo</source>
+            </segment>
+        </unit>
+        <unit id="list.create.help">
+            <segment>
+                <source>Creates one empty list in your Brevo account. Afterwards tick it above and save.</source>
+            </segment>
+        </unit>
+        <unit id="list.name">
+            <segment>
+                <source>Name of the list</source>
+            </segment>
+        </unit>
+        <unit id="list.folder">
+            <segment>
+                <source>Folder in Brevo</source>
+            </segment>
+        </unit>
+        <unit id="list.noFolders">
+            <segment>
+                <source>Brevo names no folder. Create one in Brevo first.</source>
+            </segment>
+        </unit>
+        <unit id="list.create.submit">
+            <segment>
+                <source>Create list</source>
+            </segment>
+        </unit>
+        <unit id="sender.domain.title">
+            <segment>
+                <source>What Brevo says about the sender</source>
+            </segment>
+        </unit>
+        <unit id="sender.active">
+            <segment>
+                <source>active</source>
+            </segment>
+        </unit>
+        <unit id="sender.inactive">
+            <segment>
+                <source>not active: confirm the sender in Brevo</source>
+            </segment>
+        </unit>
+        <unit id="sender.domain">
+            <segment>
+                <source>Sending domain {domain}</source>
+            </segment>
+        </unit>
+        <unit id="sender.authenticated">
+            <segment>
+                <source>authenticated</source>
+            </segment>
+        </unit>
+        <unit id="sender.notAuthenticated">
+            <segment>
+                <source>not authenticated</source>
+            </segment>
+        </unit>
+        <unit id="sender.verified">
+            <segment>
+                <source>verified</source>
+            </segment>
+        </unit>
+        <unit id="sender.notVerified">
+            <segment>
+                <source>not verified</source>
+            </segment>
+        </unit>
+        <unit id="sender.domain.unknown">
+            <segment>
+                <source>Brevo does not list the domain {domain}. Add and authenticate it in Brevo, otherwise mails may land in spam.</source>
+            </segment>
+        </unit>
+        <unit id="sender.none">
+            <segment>
+                <source>Choose a sender and save. Its state appears here.</source>
+            </segment>
+        </unit>
+        <unit id="sender.domain.help">
+            <segment>
+                <source>A domain is authenticated when its DNS entries (DKIM, DMARC) are set. Mail providers reject mail from domains that are not.</source>
+            </segment>
+        </unit>
+        <unit id="sender.domain.link">
+            <segment>
+                <source>Open the domains in Brevo (new tab)</source>
+            </segment>
+        </unit>
+        <unit id="signup.doubleOptIn.yes">
+            <segment>
+                <source>Sign-up uses double opt-in: yes. Nobody is added to a list before they clicked the link in Brevo’s confirmation mail.</source>
+            </segment>
+        </unit>
+        <unit id="signup.doubleOptIn.no">
+            <segment>
+                <source>Sign-up uses double opt-in: no template is set, so no sign-up reaches Brevo.</source>
+            </segment>
+        </unit>
+        <unit id="versions.title">
+            <segment>
+                <source>Version of the consent text</source>
+            </segment>
+        </unit>
+        <unit id="versions.text">
+            <segment>
+                <source>Every sign-up stores the text the visitor saw and its version. Changing the text starts a new version for new sign-ups; older records keep theirs.</source>
+            </segment>
+        </unit>
+        <unit id="versions.language">
+            <segment>
+                <source>Language</source>
+            </segment>
+        </unit>
+        <unit id="versions.hash">
+            <segment>
+                <source>Version</source>
+            </segment>
+        </unit>
+        <unit id="versions.since">
+            <segment>
+                <source>In use since</source>
+            </segment>
+        </unit>
+        <unit id="versions.unused">
+            <segment>
+                <source>Not used yet</source>
+            </segment>
+        </unit>
+        <unit id="forms.title">
+            <segment>
+                <source>Forms that sign up for the newsletter</source>
+            </segment>
+        </unit>
+        <unit id="forms.form">
+            <segment>
+                <source>Form</source>
+            </segment>
+        </unit>
+        <unit id="forms.where">
+            <segment>
+                <source>Where</source>
+            </segment>
+        </unit>
+        <unit id="forms.list">
+            <segment>
+                <source>List</source>
+            </segment>
+        </unit>
+        <unit id="forms.state">
+            <segment>
+                <source>State</source>
+            </segment>
+        </unit>
+        <unit id="forms.none">
+            <segment>
+                <source>No form on this site uses the sign-up yet.</source>
+            </segment>
+        </unit>
+        <unit id="forms.page">
+            <segment>
+                <source>Page {id}</source>
+            </segment>
+        </unit>
+        <unit id="forms.defaultList">
+            <segment>
+                <source>List for new subscribers</source>
+            </segment>
+        </unit>
+        <unit id="forms.state.ready">
+            <segment>
+                <source>Ready</source>
+            </segment>
+        </unit>
+        <unit id="forms.state.twice">
+            <segment>
+                <source>Configured twice: the form also sends a confirmation of its own. Switch that off.</source>
+            </segment>
+        </unit>
+        <unit id="forms.state.listMissing">
+            <segment>
+                <source>List missing</source>
+            </segment>
+        </unit>
+        <unit id="forms.state.noTemplate">
+            <segment>
+                <source>No template</source>
+            </segment>
+        </unit>
+        <unit id="forms.kind.form">
+            <segment>
+                <source>Form</source>
+            </segment>
+        </unit>
+        <unit id="forms.kind.femanager">
+            <segment>
+                <source>Member registration and profile</source>
+            </segment>
+        </unit>
+        <unit id="forms.kind.powermail">
+            <segment>
+                <source>Powermail</source>
+            </segment>
+        </unit>
+        <unit id="requests.title">
+            <segment>
+                <source>Sign-ups that did not go through</source>
+            </segment>
+        </unit>
+        <unit id="requests.text">
+            <segment>
+                <source>Waiting, failed and suppressed requests. “Send again” asks Brevo once more, after you have fixed the cause.</source>
+            </segment>
+        </unit>
+        <unit id="requests.address">
+            <segment>
+                <source>Address</source>
+            </segment>
+        </unit>
+        <unit id="requests.requested">
+            <segment>
+                <source>Requested</source>
+            </segment>
+        </unit>
+        <unit id="requests.state">
+            <segment>
+                <source>What happened</source>
+            </segment>
+        </unit>
+        <unit id="requests.action">
+            <segment>
+                <source>Action</source>
+            </segment>
+        </unit>
+        <unit id="requests.again">
+            <segment>
+                <source>Send again</source>
+            </segment>
+        </unit>
+        <unit id="requests.again.for">
+            <segment>
+                <source>Send again for {address}</source>
+            </segment>
+        </unit>
+        <unit id="requests.none">
+            <segment>
+                <source>None. Every sign-up reached Brevo.</source>
+            </segment>
+        </unit>
+        <unit id="flash.token">
+            <segment>
+                <source>The form had expired. Nothing was changed. Please try again.</source>
+            </segment>
+        </unit>
+        <unit id="flash.keyStored">
+            <segment>
+                <source>The API key is stored in the vault.</source>
+            </segment>
+        </unit>
+        <unit id="flash.unchanged">
+            <segment>
+                <source>Nothing was changed, so nothing was saved.</source>
+            </segment>
+        </unit>
+        <unit id="flash.saved">
+            <segment>
+                <source>{count, plural, one {Saved. # setting changed.} other {Saved. # settings changed.}}</source>
+            </segment>
+        </unit>
+        <unit id="flash.test.failed">
+            <segment>
+                <source>The connection test failed</source>
+            </segment>
+        </unit>
+        <unit id="flash.test.dryrun">
+            <segment>
+                <source>Dry run: the fictional account “{name}” answered. No request went to Brevo.</source>
+            </segment>
+        </unit>
+        <unit id="flash.test.live">
+            <segment>
+                <source>Brevo answered: account “{name}”, plan {plan}, {credits, plural, one {# credit} other {# credits}} left.</source>
+            </segment>
+        </unit>
+        <unit id="flash.test.live.noCredits">
+            <segment>
+                <source>Brevo answered: account “{name}”, plan {plan}.</source>
+            </segment>
+        </unit>
+        <unit id="flash.reloaded">
+            <segment>
+                <source>The lists were read again.</source>
+            </segment>
+        </unit>
+        <unit id="flash.list.invalid">
+            <segment>
+                <source>The list was not created: it needs a name of at most 100 characters and a folder.</source>
+            </segment>
+        </unit>
+        <unit id="flash.list.failed">
+            <segment>
+                <source>The list was not created</source>
+            </segment>
+        </unit>
+        <unit id="flash.list.created">
+            <segment>
+                <source>List “{name}” (number {id}) was created. Tick it and save.</source>
+            </segment>
+        </unit>
+        <unit id="flash.sentAgain">
+            <segment>
+                <source>The request was sent again. The list below shows what came of it.</source>
+            </segment>
+        </unit>
+        <unit id="flash.notSentAgain">
+            <segment>
+                <source>There was nothing to send for this entry.</source>
+            </segment>
+        </unit>
+        <unit id="flash.noAnswer">
+            <segment>
+                <source>Brevo did not answer.</source>
+            </segment>
+        </unit>
+    </file>
+</xliff>

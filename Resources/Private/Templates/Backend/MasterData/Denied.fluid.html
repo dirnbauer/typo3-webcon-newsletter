@@ -1,0 +1,9 @@
+<html xmlns:f="http://typo3.org/ns/TYPO3/CMS/Fluid/ViewHelpers" data-namespace-typo3-fluid="true">
+<f:layout name="Module" />
+<f:section name="Content">
+    <h1><f:translate key="webcon_newsletter.modules:masterdata.title" /></h1>
+    <f:be.infobox title="{f:translate(key: 'webcon_newsletter.masterdata:denied.title')}" state="{f:constant(name: 'TYPO3\CMS\Core\Type\ContextualFeedbackSeverity::WARNING')}">
+        <p><f:translate key="webcon_newsletter.masterdata:denied.text" /></p>
+    </f:be.infobox>
+</f:section>
+</html>
