@@ -1,0 +1,28 @@
+<html xmlns:f="http://typo3.org/ns/TYPO3Fluid/Fluid/ViewHelpers" xmlns:em="http://typo3.org/ns/Webconsulting/WebconNewsletter/Components/EmailComponentCollection" data-namespace-typo3-fluid="true">
+<f:comment>
+    The head of the mail: the logo, or the name of the site as text when there is none, and the
+    link to the web version. The logo has a band of its own with a declared background, so a client
+    that inverts colours by itself inverts band and logo together. A second logo for dark
+    backgrounds is hidden until the dark rules show it and hide the first. Only one is ever shown,
+    so both carry the name as alt text: with images blocked the name still stands there.
+</f:comment>
+<f:argument name="name" type="string" />
+<f:argument name="logo" type="array" optional="{true}" />
+<f:argument name="logoDark" type="array" optional="{true}" />
+<f:argument name="webVersion" type="string" optional="{true}" default="" />
+<tr><td class="em-px {settings.k.bg}" bgcolor="{settings.c.bg}" style="padding:28px 24px 0;background-color:{settings.c.bg}">
+<table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0"><tr>
+<td align="{settings.start}" valign="middle" style="padding:0 0 20px">
+<f:if condition="{logo}">
+    <f:then>
+        <div class="{f:if(condition: logoDark, then: settings.k.light)}"><em:atom.image src="{logo.url}" alt="{logo.alt}" width="{logo.width}" height="{logo.height}" plain="{true}" /></div>
+        <f:if condition="{logoDark}"><!--[if !mso]><!--><div class="{settings.k.dark}" style="display:none;max-height:0;overflow:hidden"><em:atom.image src="{logoDark.url}" alt="{logoDark.alt}" width="{logoDark.width}" height="{logoDark.height}" plain="{true}" /></div><!--<![endif]--></f:if>
+    </f:then>
+    <f:else><p class="{settings.k.fg}" style="margin:0;font-family:{settings.fontHeading};font-size:18px;line-height:24px;font-weight:700;letter-spacing:-0.2px;color:{settings.c.fg}">{name}</p></f:else>
+</f:if>
+</td>
+<f:if condition="{webVersion}"><td align="{settings.end}" valign="middle" style="padding:0 0 20px;font-family:{settings.font};font-size:13px;line-height:18px;white-space:nowrap"><em:atom.link href="{webVersion}">{settings.l.header_webVersion}</em:atom.link></td></f:if>
+</tr></table>
+<em:atom.separator />
+</td></tr>
+</html>

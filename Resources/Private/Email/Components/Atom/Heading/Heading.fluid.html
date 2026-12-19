@@ -1,0 +1,14 @@
+<html xmlns:f="http://typo3.org/ns/TYPO3Fluid/Fluid/ViewHelpers" xmlns:em="http://typo3.org/ns/Webconsulting/WebconNewsletter/Components/EmailComponentCollection" data-namespace-typo3-fluid="true">
+<f:comment>h1 to h3. A mail has one h1, the title of the issue. A long word breaks instead of widening the mail; on a phone it is hyphenated (class em-hy), at full width that only tears headings apart.</f:comment>
+<f:argument name="level" type="integer" optional="{true}" default="2" />
+<f:argument name="surface" type="string" optional="{true}" default="background" description="background or card: which foreground token applies" />
+<f:argument name="bottom" type="integer" optional="{true}" default="0" />
+<f:variable name="color" value="{f:if(condition: '{surface} == \'card\'', then: settings.c.cardFg, else: settings.c.fg)}" />
+<f:variable name="class" value="{f:if(condition: '{surface} == \'card\'', then: settings.k.cardFg, else: settings.k.fg)}" />
+<f:variable name="break" value="word-break:break-word" />
+<f:switch expression="{level}">
+    <f:case value="1"><h1 class="em-h1 em-hy {class}" style="margin:0 0 {bottom}px;font-family:{settings.fontHeading};font-size:{f:if(condition: settings.mono, then: 27, else: 30)}px;line-height:{f:if(condition: settings.mono, then: 34, else: 36)}px;font-weight:700;letter-spacing:-0.3px;color:{color};{break}"><f:slot /></h1></f:case>
+    <f:case value="3"><h3 class="em-hy {class}" style="margin:0 0 {bottom}px;font-family:{settings.fontHeading};font-size:16px;line-height:22px;font-weight:600;color:{color};{break}"><f:slot /></h3></f:case>
+    <f:defaultCase><h2 class="em-hy {class}" style="margin:0 0 {bottom}px;font-family:{settings.fontHeading};font-size:20px;line-height:26px;font-weight:600;color:{color};{break}"><f:slot /></h2></f:defaultCase>
+</f:switch>
+</html>

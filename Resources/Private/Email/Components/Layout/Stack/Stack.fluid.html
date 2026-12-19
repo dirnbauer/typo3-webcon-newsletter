@@ -1,0 +1,10 @@
+<html xmlns:f="http://typo3.org/ns/TYPO3Fluid/Fluid/ViewHelpers" xmlns:em="http://typo3.org/ns/Webconsulting/WebconNewsletter/Components/EmailComponentCollection" data-namespace-typo3-fluid="true">
+<f:comment>
+    One row of a stack, with the gap above it as a spacer cell: margins between blocks are not
+    reliable in Outlook. Used inside em:layout.section with rows; "first" leaves the gap out.
+</f:comment>
+<f:argument name="gap" type="integer" optional="{true}" default="20" />
+<f:argument name="first" type="boolean" optional="{true}" default="{false}" />
+<f:if condition="!{first}"><tr><td height="{gap}" style="height:{gap}px;font-size:0;line-height:0">&nbsp;</td></tr></f:if>
+<tr><td style="padding:0"><f:slot /></td></tr>
+</html>

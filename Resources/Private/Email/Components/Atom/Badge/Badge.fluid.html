@@ -1,0 +1,10 @@
+<html xmlns:f="http://typo3.org/ns/TYPO3Fluid/Fluid/ViewHelpers" xmlns:em="http://typo3.org/ns/Webconsulting/WebconNewsletter/Components/EmailComponentCollection" data-namespace-typo3-fluid="true">
+<f:comment>A small label in a table cell. Variants: default (primary), secondary (muted surface), outline.</f:comment>
+<f:argument name="variant" type="string" optional="{true}" default="secondary" />
+<f:variable name="type" value="font-family:{settings.font};font-size:12px;line-height:16px;font-weight:600;white-space:nowrap" />
+<f:switch expression="{variant}">
+    <f:case value="default"><table role="presentation" cellpadding="0" cellspacing="0" border="0"><tr><td bgcolor="{settings.c.primary}" class="{settings.k.primary} {settings.k.primaryFg}" style="background-color:{settings.c.primary};border-radius:{settings.radiusSm}px;padding:3px 8px;{type};color:{settings.c.primaryFg}"><f:slot /></td></tr></table></f:case>
+    <f:case value="outline"><table role="presentation" cellpadding="0" cellspacing="0" border="0"><tr><td class="{settings.k.bd} {settings.k.cardFg}" style="border:1px solid {settings.c.border};border-radius:{settings.radiusSm}px;padding:2px 7px;{type};color:{settings.c.cardFg}"><f:slot /></td></tr></table></f:case>
+    <f:defaultCase><table role="presentation" cellpadding="0" cellspacing="0" border="0"><tr><td bgcolor="{settings.c.muted}" class="{settings.k.muted} {settings.k.fg}" style="background-color:{settings.c.muted};border-radius:{settings.radiusSm}px;padding:3px 8px;{type};color:{settings.c.fg}"><f:slot /></td></tr></table></f:defaultCase>
+</f:switch>
+</html>

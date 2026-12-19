@@ -1,0 +1,34 @@
+<html xmlns:f="http://typo3.org/ns/TYPO3Fluid/Fluid/ViewHelpers" xmlns:em="http://typo3.org/ns/Webconsulting/WebconNewsletter/Components/EmailComponentCollection" data-namespace-typo3-fluid="true">
+<f:comment>
+    One item of the issue: a bordered table with an optional image on top, a badge and the date,
+    the title, the text and a button. The image reaches the border, so its top corners are rounded
+    with the card (not in Outlook, where everything is square).
+</f:comment>
+<f:argument name="title" type="string" />
+<f:argument name="text" type="string" optional="{true}" default="" />
+<f:argument name="href" type="string" optional="{true}" default="" />
+<f:argument name="badge" type="string" optional="{true}" default="" />
+<f:argument name="date" type="string" optional="{true}" default="" />
+<f:argument name="image" type="array" optional="{true}" description="url, width, height, alt" />
+<f:argument name="button" type="string" optional="{true}" default="outline" />
+<f:argument name="buttonText" type="string" optional="{true}" default="" />
+<f:argument name="buttonLabel" type="string" optional="{true}" default="" />
+<f:variable name="inner" value="{settings.radius - 1}" />
+<table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" bgcolor="{settings.c.card}" class="{settings.k.card} {settings.k.bd}" style="background-color:{settings.c.card};border:1px solid {settings.c.border};border-radius:{settings.radius}px;border-collapse:separate">
+<f:if condition="{image}"><tr><td style="padding:0;font-size:0;line-height:0"><em:atom.image src="{image.url}" alt="{image.alt}" width="{image.width}" height="{image.height}" href="{href}" radius="{inner}px {inner}px 0 0" /></td></tr></f:if>
+<tr><td class="em-pc" style="padding:22px 24px 24px">
+<f:if condition="{badge} || {date}">
+<table role="presentation" cellpadding="0" cellspacing="0" border="0" style="margin:0 0 12px"><tr>
+<f:if condition="{badge}"><td style="padding:0"><em:atom.badge>{badge}</em:atom.badge></td></f:if>
+<f:if condition="{date}"><td class="{settings.k.mutedFg}" style="padding:0 {f:if(condition: badge, then: 10, else: 0)}px;font-family:{settings.font};font-size:13px;line-height:18px;color:{settings.c.mutedFg}">{date}</td></f:if>
+</tr></table>
+</f:if>
+<em:atom.heading level="2" surface="card" bottom="{f:if(condition: text, then: 8, else: 0)}">{title}</em:atom.heading>
+<f:if condition="{text}"><em:atom.text surface="card">{text}</em:atom.text></f:if>
+<f:if condition="{href}">
+<table role="presentation" cellpadding="0" cellspacing="0" border="0"><tr><td height="18" style="height:18px;font-size:0;line-height:0">&nbsp;</td></tr></table>
+<em:atom.button href="{href}" variant="{button}" label="{buttonLabel}">{buttonText}</em:atom.button>
+</f:if>
+</td></tr>
+</table>
+</html>

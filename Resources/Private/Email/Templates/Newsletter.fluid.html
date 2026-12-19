@@ -1,0 +1,30 @@
+<html xmlns:f="http://typo3.org/ns/TYPO3Fluid/Fluid/ViewHelpers" xmlns:em="http://typo3.org/ns/Webconsulting/WebconNewsletter/Components/EmailComponentCollection" data-namespace-typo3-fluid="true">
+<f:comment>
+    An issue: header, introduction, the items as cards, the closing line, the legal footer. One
+    column, 600 px wide, fluid below. The variables come from Email\EmailRenderer::variables().
+</f:comment>
+<em:layout.document lang="{lang}" title="{subject}" css="{cssMark}">
+    <f:fragment name="preheader"><em:molecule.preheader text="{preheader}" /></f:fragment>
+    <f:fragment>
+    <em:organism.header name="{header.siteName}" logo="{header.logo}" logoDark="{header.logoDark}" webVersion="{header.mirror}" />
+    <em:layout.section top="32">
+        <em:molecule.intro title="{title}" date="{dateLine}" dateIso="{dateIso}">{intro -> f:format.raw()}</em:molecule.intro>
+    </em:layout.section>
+    <f:if condition="{items}">
+        <em:layout.section top="28" rows="{true}">
+            <f:for each="{items}" as="item" iteration="i">
+                <em:layout.stack first="{i.isFirst}">
+                    <em:molecule.card title="{item.title}" text="{item.text}" href="{item.url}" badge="{item.badge}" date="{item.date}" image="{item.image}" button="{item.button}" buttonText="{settings.l.item_read}" buttonLabel="{item.readTitle}" />
+                </em:layout.stack>
+            </f:for>
+        </em:layout.section>
+    </f:if>
+    <f:if condition="{closing}">
+        <em:layout.section top="28">
+            <em:atom.text>{closing -> f:format.nl2br()}</em:atom.text>
+        </em:layout.section>
+    </f:if>
+    <em:organism.footer reason="{footer.reason}" unsubscribe="{footer.unsubscribe}" groups="{footer.groups}" links="{footer.links}" note="{footer.note}" />
+    </f:fragment>
+</em:layout.document>
+</html>

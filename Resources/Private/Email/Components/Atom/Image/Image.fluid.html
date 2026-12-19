@@ -1,0 +1,19 @@
+<html xmlns:f="http://typo3.org/ns/TYPO3Fluid/Fluid/ViewHelpers" xmlns:em="http://typo3.org/ns/Webconsulting/WebconNewsletter/Components/EmailComponentCollection" data-namespace-typo3-fluid="true">
+<f:comment>
+    An image with its size as attributes (Outlook needs them) and fluid below that width. Many
+    clients block images until the reader allows them: the alt text then stands on a muted area
+    in the text colour, so the place reads as content, not as a hole.
+</f:comment>
+<f:argument name="src" type="string" />
+<f:argument name="alt" type="string" />
+<f:argument name="width" type="integer" />
+<f:argument name="height" type="integer" />
+<f:argument name="href" type="string" optional="{true}" default="" />
+<f:argument name="radius" type="string" optional="{true}" default="0" description="CSS value, for example 9px 9px 0 0" />
+<f:argument name="plain" type="boolean" optional="{true}" default="{false}" description="No muted area behind it: for a logo" />
+<f:variable name="image"><img src="{src}" width="{width}" height="{height}" alt="{alt}" class="{f:if(condition: plain, then: settings.k.fg, else: '{settings.k.muted} {settings.k.mutedFg}')}" style="display:block;width:100%;max-width:{width}px;height:auto;border:0;outline:none;text-decoration:none;border-radius:{radius};font-family:{settings.font};font-size:14px;line-height:20px;{f:if(condition: plain, then: 'font-weight:700;color:{settings.c.fg}', else: 'color:{settings.c.mutedFg};background-color:{settings.c.muted}')}"></f:variable>
+<f:if condition="{href}">
+    <f:then><a href="{href}" style="display:block;text-decoration:none">{image -> f:format.raw()}</a></f:then>
+    <f:else>{image -> f:format.raw()}</f:else>
+</f:if>
+</html>

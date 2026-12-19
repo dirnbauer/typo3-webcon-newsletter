@@ -1,0 +1,21 @@
+<html xmlns:f="http://typo3.org/ns/TYPO3Fluid/Fluid/ViewHelpers" xmlns:em="http://typo3.org/ns/Webconsulting/WebconNewsletter/Components/EmailComponentCollection" data-namespace-typo3-fluid="true">
+<f:comment>
+    A button is a table cell with the colour and an anchor with the padding. Word ignores padding
+    on an anchor, so the cell repeats it for Outlook (mso-padding-alt), and it ignores border-radius:
+    the button is square there. Variants as in Desiderio: default, outline, link.
+    "label" names the target for assistive technology and begins with the visible text.
+</f:comment>
+<f:argument name="href" type="string" />
+<f:argument name="variant" type="string" optional="{true}" default="default" />
+<f:argument name="label" type="string" optional="{true}" default="" />
+<f:variable name="type" value="font-family:{settings.font};font-size:15px;line-height:20px;font-weight:600" />
+<f:switch expression="{variant}">
+    <f:case value="link"><a href="{href}" aria-label="{label}" class="{settings.k.link}" style="{type};color:{settings.c.link};text-decoration:underline"><f:slot />&nbsp;{settings.arrow}</a></f:case>
+    <f:case value="outline">
+        <table role="presentation" cellpadding="0" cellspacing="0" border="0"><tr><td bgcolor="{settings.c.card}" class="{settings.k.card} {settings.k.bd}" style="background-color:{settings.c.card};border:1px solid {settings.c.border};border-radius:{settings.radiusMd}px;mso-padding-alt:10px 18px"><a href="{href}" aria-label="{label}" class="{settings.k.cardFg}" style="display:inline-block;padding:10px 18px;{type};color:{settings.c.cardFg};text-decoration:none;border-radius:{settings.radiusMd}px"><f:slot />&nbsp;{settings.arrow}</a></td></tr></table>
+    </f:case>
+    <f:defaultCase>
+        <table role="presentation" cellpadding="0" cellspacing="0" border="0"><tr><td bgcolor="{settings.c.primary}" class="{settings.k.primary} {settings.k.bdPrimary}" style="background-color:{settings.c.primary};border:1px solid {settings.c.primary};border-radius:{settings.radiusMd}px;mso-padding-alt:10px 18px"><a href="{href}" aria-label="{label}" class="{settings.k.primaryFg}" style="display:inline-block;padding:10px 18px;{type};color:{settings.c.primaryFg};text-decoration:none;border-radius:{settings.radiusMd}px"><f:slot />&nbsp;{settings.arrow}</a></td></tr></table>
+    </f:defaultCase>
+</f:switch>
+</html>

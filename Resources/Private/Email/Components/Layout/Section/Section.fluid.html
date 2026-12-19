@@ -1,0 +1,18 @@
+<html xmlns:f="http://typo3.org/ns/TYPO3Fluid/Fluid/ViewHelpers" xmlns:em="http://typo3.org/ns/Webconsulting/WebconNewsletter/Components/EmailComponentCollection" data-namespace-typo3-fluid="true">
+<f:comment>
+    A full-width row of the mail with its padding. "surface" paints it: background (default) or
+    muted. "rows" wraps the content in a table, for a section whose content is em:layout.stack rows.
+</f:comment>
+<f:argument name="surface" type="string" optional="{true}" default="background" />
+<f:argument name="top" type="integer" optional="{true}" default="32" />
+<f:argument name="bottom" type="integer" optional="{true}" default="0" />
+<f:argument name="rows" type="boolean" optional="{true}" default="{false}" />
+<f:variable name="color" value="{f:if(condition: '{surface} == \'muted\'', then: settings.c.muted, else: settings.c.bg)}" />
+<f:variable name="class" value="{f:if(condition: '{surface} == \'muted\'', then: settings.k.muted, else: settings.k.bg)}" />
+<tr><td class="em-px {class}" bgcolor="{color}" style="padding:{top}px 24px {bottom}px;background-color:{color}">
+<f:if condition="{rows}">
+    <f:then><table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0"><f:slot /></table></f:then>
+    <f:else><f:slot /></f:else>
+</f:if>
+</td></tr>
+</html>

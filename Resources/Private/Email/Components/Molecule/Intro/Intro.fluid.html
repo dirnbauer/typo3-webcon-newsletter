@@ -1,0 +1,10 @@
+<html xmlns:f="http://typo3.org/ns/TYPO3Fluid/Fluid/ViewHelpers" xmlns:em="http://typo3.org/ns/Webconsulting/WebconNewsletter/Components/EmailComponentCollection" data-namespace-typo3-fluid="true">
+<f:comment>What opens the issue: the date as an eyebrow in the brand colour (as Desiderio's section intro), the title as the one h1, the introduction (slot, rich text).</f:comment>
+<f:argument name="title" type="string" />
+<f:argument name="date" type="string" optional="{true}" default="" />
+<f:argument name="dateIso" type="string" optional="{true}" default="" />
+<f:variable name="lead"><f:slot /></f:variable>
+<f:if condition="{date}"><p class="{settings.k.link}" style="margin:0 0 10px;font-family:{settings.font};font-size:13px;line-height:18px;font-weight:600;letter-spacing:0.6px;text-transform:uppercase;color:{settings.c.link}"><time datetime="{dateIso}">{date}</time></p></f:if>
+<em:atom.heading level="1" bottom="{f:if(condition: '{lead -> f:format.trim()}', then: 16, else: 0)}">{title}</em:atom.heading>
+<f:if condition="{lead -> f:format.trim()}"><em:atom.text tag="div">{lead -> f:format.raw()}</em:atom.text></f:if>
+</html>

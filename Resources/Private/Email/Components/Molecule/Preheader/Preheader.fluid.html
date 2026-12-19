@@ -1,0 +1,8 @@
+<html xmlns:f="http://typo3.org/ns/TYPO3Fluid/Fluid/ViewHelpers" xmlns:em="http://typo3.org/ns/Webconsulting/WebconNewsletter/Components/EmailComponentCollection" data-namespace-typo3-fluid="true">
+<f:comment>
+    The preview line a mail client shows beside the subject. Hidden in the mail itself. The spacing
+    characters after it keep the client from filling the line with the first words of the mail.
+</f:comment>
+<f:argument name="text" type="string" />
+<f:if condition="{text}"><div style="display:none;max-height:0;max-width:0;overflow:hidden;opacity:0;font-size:1px;line-height:1px;color:{settings.c.bg};mso-hide:all">{text}<f:for each="{0: 1, 1: 2, 2: 3, 3: 4, 4: 5, 5: 6}" as="i">&#847;&nbsp;&#847;&nbsp;&#847;&nbsp;&#847;&nbsp;&#847;&nbsp;&#847;&nbsp;&#847;&nbsp;&#847;&nbsp;</f:for></div></f:if>
+</html>

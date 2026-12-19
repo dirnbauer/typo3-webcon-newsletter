@@ -1,0 +1,37 @@
+<html xmlns:f="http://typo3.org/ns/TYPO3Fluid/Fluid/ViewHelpers" xmlns:em="http://typo3.org/ns/Webconsulting/WebconNewsletter/Components/EmailComponentCollection" data-namespace-typo3-fluid="true">
+<f:comment>
+    The shell of the mail. Everything the light version needs is inline in the components; the one
+    style block holds the phone and dark rules only, because some clients drop it. Outlook for
+    Windows renders with Word and ignores max-width: it gets a fixed table of 600 px.
+</f:comment>
+<f:argument name="lang" type="string" />
+<f:argument name="title" type="string" />
+<f:argument name="css" type="string" description="Rules of the style block, or the mark the renderer replaces with them" />
+<f:argument name="width" type="integer" optional="{true}" default="600" />
+<!DOCTYPE html>
+<html lang="{lang}" dir="{settings.dir}" xmlns:v="urn:schemas-microsoft-com:vml" xmlns:o="urn:schemas-microsoft-com:office:office">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="x-apple-disable-message-reformatting">
+<meta name="format-detection" content="telephone=no,date=no,address=no,email=no,url=no">
+<meta name="color-scheme" content="{f:if(condition: settings.dark, then: 'light dark', else: 'light only')}">
+<meta name="supported-color-schemes" content="{f:if(condition: settings.dark, then: 'light dark', else: 'light only')}">
+<title>{title}</title>
+<!--[if mso]><xml><o:OfficeDocumentSettings><o:PixelsPerInch>96</o:PixelsPerInch></o:OfficeDocumentSettings></xml><style>table,td,div,p,a,h1,h2,h3,li{font-family:{f:if(condition: settings.mono, then: 'Consolas,Courier New,monospace', else: 'Segoe UI,Arial,sans-serif')}!important}</style><![endif]-->
+<style>{css -> f:format.raw()}</style>
+</head>
+<body class="{settings.k.bg}" style="margin:0;padding:0;width:100%;background-color:{settings.c.bg};-webkit-text-size-adjust:100%;-ms-text-size-adjust:100%">
+<f:slot name="preheader" />
+<table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" bgcolor="{settings.c.bg}" class="{settings.k.bg}" style="background-color:{settings.c.bg}">
+<tr><td align="center" style="padding:0">
+<!--[if mso]><table role="presentation" width="{width}" align="center" cellpadding="0" cellspacing="0" border="0"><tr><td><![endif]-->
+<table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" style="width:100%;max-width:{width}px;margin:0 auto">
+<f:slot />
+</table>
+<!--[if mso]></td></tr></table><![endif]-->
+</td></tr>
+</table>
+</body>
+</html>
+</html>
