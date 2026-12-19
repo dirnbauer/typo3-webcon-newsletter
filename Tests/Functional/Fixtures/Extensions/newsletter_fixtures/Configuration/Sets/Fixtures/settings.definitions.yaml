@@ -1,0 +1,13 @@
+settings:
+  desiderio.shadcn.preset:
+    type: string
+    default: ''
+    label: Preset
+  desiderio.forms.brevo.listIds:
+    type: string
+    default: ''
+    label: Lists
+  desiderio.forms.brevo.doubleOptInTemplateId:
+    type: string
+    default: ''
+    label: Template

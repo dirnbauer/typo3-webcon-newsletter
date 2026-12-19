@@ -1,0 +1,5 @@
+name: webconsulting/webcon-newsletter
+label: 'Newsletter'
+optionalDependencies:
+  - georgringer/news
+  - webconsulting/desiderio

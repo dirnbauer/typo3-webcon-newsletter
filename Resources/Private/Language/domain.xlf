@@ -1,0 +1,360 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<xliff version="2.0" xmlns="urn:oasis:names:tc:xliff:document:2.0" srcLang="en">
+    <file id="webcon_newsletter.domain">
+        <unit id="state.draft">
+            <segment>
+                <source>Draft</source>
+            </segment>
+        </unit>
+        <unit id="state.approved">
+            <segment>
+                <source>Approved</source>
+            </segment>
+        </unit>
+        <unit id="state.handing_over">
+            <segment>
+                <source>Being handed over</source>
+            </segment>
+        </unit>
+        <unit id="state.unknown">
+            <segment>
+                <source>Unclear: Brevo did not answer</source>
+            </segment>
+        </unit>
+        <unit id="state.handed_over">
+            <segment>
+                <source>Draft in Brevo</source>
+            </segment>
+        </unit>
+        <unit id="state.scheduled">
+            <segment>
+                <source>Scheduled</source>
+            </segment>
+        </unit>
+        <unit id="state.sent">
+            <segment>
+                <source>Sent</source>
+            </segment>
+        </unit>
+        <unit id="state.failed">
+            <segment>
+                <source>Failed</source>
+            </segment>
+        </unit>
+        <unit id="transport.dryrun">
+            <segment>
+                <source>Dry run</source>
+            </segment>
+        </unit>
+        <unit id="transport.brevo">
+            <segment>
+                <source>Brevo</source>
+            </segment>
+        </unit>
+        <unit id="transportReason.live">
+            <segment>
+                <source>Connected to Brevo.</source>
+            </segment>
+        </unit>
+        <unit id="transportReason.configured">
+            <segment>
+                <source>Dry run: nothing leaves this installation.</source>
+            </segment>
+        </unit>
+        <unit id="transportReason.locked">
+            <segment>
+                <source>Dry run: this installation is locked to it. Nothing leaves it, whatever the settings say.</source>
+            </segment>
+        </unit>
+        <unit id="transportReason.key_missing">
+            <segment>
+                <source>Dry run: Brevo is chosen, but no API key was found. Nothing can be handed over.</source>
+            </segment>
+        </unit>
+        <unit id="textSource.none">
+            <segment>
+                <source>No text</source>
+            </segment>
+        </unit>
+        <unit id="textSource.abstract">
+            <segment>
+                <source>Abstract</source>
+            </segment>
+        </unit>
+        <unit id="textSource.description">
+            <segment>
+                <source>Description</source>
+            </segment>
+        </unit>
+        <unit id="textSource.teaser">
+            <segment>
+                <source>Teaser</source>
+            </segment>
+        </unit>
+        <unit id="textSource.excerpt">
+            <segment>
+                <source>Text excerpt</source>
+            </segment>
+        </unit>
+        <unit id="textSource.ai">
+            <segment>
+                <source>AI (accepted)</source>
+            </segment>
+        </unit>
+        <unit id="textSource.manual">
+            <segment>
+                <source>Manual</source>
+            </segment>
+        </unit>
+        <unit id="leftOut.hidden">
+            <segment>
+                <source>Hidden or deleted</source>
+            </segment>
+        </unit>
+        <unit id="leftOut.not_published">
+            <segment>
+                <source>Not published at the send date</source>
+            </segment>
+        </unit>
+        <unit id="leftOut.access_restricted">
+            <segment>
+                <source>Access restricted</source>
+            </segment>
+        </unit>
+        <unit id="leftOut.no_translation">
+            <segment>
+                <source>No translation in the language of the issue</source>
+            </segment>
+        </unit>
+        <unit id="leftOut.not_a_content_page">
+            <segment>
+                <source>Not a content page</source>
+            </segment>
+        </unit>
+        <unit id="leftOut.no_public_url">
+            <segment>
+                <source>No public URL</source>
+            </segment>
+        </unit>
+        <unit id="leftOut.no_detail_page">
+            <segment>
+                <source>No detail page for news is set</source>
+            </segment>
+        </unit>
+        <unit id="leftOut.duplicate">
+            <segment>
+                <source>Already in the list above</source>
+            </segment>
+        </unit>
+        <unit id="check.passed">
+            <segment>
+                <source>Passed</source>
+            </segment>
+        </unit>
+        <unit id="check.warning">
+            <segment>
+                <source>Warning</source>
+            </segment>
+        </unit>
+        <unit id="check.blocking">
+            <segment>
+                <source>Blocking</source>
+            </segment>
+        </unit>
+        <unit id="secret.vault">
+            <segment>
+                <source>Stored in the vault</source>
+            </segment>
+        </unit>
+        <unit id="secret.environment">
+            <segment>
+                <source>Found in the environment</source>
+            </segment>
+        </unit>
+        <unit id="secret.none">
+            <segment>
+                <source>Not found</source>
+            </segment>
+        </unit>
+        <unit id="law.de">
+            <segment>
+                <source>Germany</source>
+            </segment>
+        </unit>
+        <unit id="law.at">
+            <segment>
+                <source>Austria</source>
+            </segment>
+        </unit>
+        <unit id="law.ch">
+            <segment>
+                <source>Switzerland</source>
+            </segment>
+        </unit>
+        <unit id="log.created">
+            <segment>
+                <source>Created</source>
+            </segment>
+        </unit>
+        <unit id="log.collected">
+            <segment>
+                <source>Content collected</source>
+            </segment>
+        </unit>
+        <unit id="log.ai_suggested">
+            <segment>
+                <source>AI suggested a summary</source>
+            </segment>
+        </unit>
+        <unit id="log.ai_accepted">
+            <segment>
+                <source>AI summary accepted</source>
+            </segment>
+        </unit>
+        <unit id="log.consent_confirmed">
+            <segment>
+                <source>Consent statement confirmed</source>
+            </segment>
+        </unit>
+        <unit id="log.approved">
+            <segment>
+                <source>Approved</source>
+            </segment>
+        </unit>
+        <unit id="log.approval_withdrawn">
+            <segment>
+                <source>Approval withdrawn</source>
+            </segment>
+        </unit>
+        <unit id="log.test_sent">
+            <segment>
+                <source>Test mail sent</source>
+            </segment>
+        </unit>
+        <unit id="log.handed_over">
+            <segment>
+                <source>Handed over</source>
+            </segment>
+        </unit>
+        <unit id="log.scheduled">
+            <segment>
+                <source>Scheduled</source>
+            </segment>
+        </unit>
+        <unit id="log.cancelled">
+            <segment>
+                <source>Schedule cancelled</source>
+            </segment>
+        </unit>
+        <unit id="log.sent">
+            <segment>
+                <source>Sent</source>
+            </segment>
+        </unit>
+        <unit id="log.error">
+            <segment>
+                <source>Error</source>
+            </segment>
+        </unit>
+        <unit id="log.dry_run">
+            <segment>
+                <source>Dry run</source>
+            </segment>
+        </unit>
+        <unit id="log.state_changed">
+            <segment>
+                <source>State changed</source>
+            </segment>
+        </unit>
+        <unit id="transportError.invalid_request">
+            <segment>
+                <source>Brevo did not accept the request: {message}</source>
+            </segment>
+        </unit>
+        <unit id="transportError.key_refused">
+            <segment>
+                <source>The API key is not accepted.</source>
+            </segment>
+        </unit>
+        <unit id="transportError.forbidden">
+            <segment>
+                <source>The API key may not do this: {message}</source>
+            </segment>
+        </unit>
+        <unit id="transportError.no_credits">
+            <segment>
+                <source>Not enough credits in the Brevo plan.</source>
+            </segment>
+        </unit>
+        <unit id="transportError.not_found">
+            <segment>
+                <source>This no longer exists in Brevo.</source>
+            </segment>
+        </unit>
+        <unit id="transportError.not_in_plan">
+            <segment>
+                <source>Your Brevo plan does not include this function.</source>
+            </segment>
+        </unit>
+        <unit id="transportError.rate_limited">
+            <segment>
+                <source>Brevo allows no more requests for {seconds, plural, one {# second} other {# seconds}}.</source>
+            </segment>
+        </unit>
+        <unit id="transportError.server_error">
+            <segment>
+                <source>Brevo did not answer. Nothing was changed.</source>
+            </segment>
+        </unit>
+        <unit id="transportError.timeout">
+            <segment>
+                <source>Brevo did not answer. Nothing was changed.</source>
+            </segment>
+        </unit>
+        <unit id="transportError.unreachable">
+            <segment>
+                <source>Brevo cannot be reached. Nothing was changed.</source>
+            </segment>
+        </unit>
+        <unit id="transportError.unexpected_answer">
+            <segment>
+                <source>Brevo gave an answer that cannot be read.</source>
+            </segment>
+        </unit>
+        <unit id="error.invalidTransition">
+            <segment>
+                <source>The issue is in a state in which this is not possible.</source>
+            </segment>
+        </unit>
+        <unit id="error.concurrentChange">
+            <segment>
+                <source>Somebody else changed this issue in the meantime. Load it again.</source>
+            </segment>
+        </unit>
+        <unit id="error.notEditable">
+            <segment>
+                <source>This issue is on its way to Brevo, scheduled or sent. Cancel the schedule to change it.</source>
+            </segment>
+        </unit>
+        <unit id="error.settingsFile">
+            <segment>
+                <source>The settings file of the site cannot be written: {file}</source>
+            </segment>
+        </unit>
+        <unit id="error.placeholder">
+            <segment>
+                <source>Text between two percent signs is not allowed, because TYPO3 reads it as a placeholder: {setting}</source>
+            </segment>
+        </unit>
+        <unit id="error.vault">
+            <segment>
+                <source>The vault did not store the key.</source>
+            </segment>
+        </unit>
+        <unit id="error.vaultMissing">
+            <segment>
+                <source>The vault extension is not installed.</source>
+            </segment>
+        </unit>
+    </file>
+</xliff>

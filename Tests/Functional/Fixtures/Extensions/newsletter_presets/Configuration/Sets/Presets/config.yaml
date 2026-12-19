@@ -1,0 +1,4 @@
+name: webconsulting/newsletter-presets
+label: 'Presets for the newsletter (fixture)'
+dependencies:
+  - webconsulting/webcon-newsletter

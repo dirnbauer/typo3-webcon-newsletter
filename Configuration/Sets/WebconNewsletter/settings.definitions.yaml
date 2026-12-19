@@ -1,0 +1,402 @@
+categories:
+  newsletter:
+    label: 'Newsletter'
+  newsletter.general:
+    label: 'General'
+    parent: newsletter
+  newsletter.brevo:
+    label: 'Brevo and sender'
+    parent: newsletter
+  newsletter.company:
+    label: 'Company'
+    parent: newsletter
+  newsletter.legal:
+    label: 'Legal'
+    parent: newsletter
+  newsletter.design:
+    label: 'Design'
+    parent: newsletter
+  newsletter.sources:
+    label: 'Content sources'
+    parent: newsletter
+  newsletter.signup:
+    label: 'Sign-up'
+    parent: newsletter
+  newsletter.clientTest:
+    label: 'Client tests'
+    parent: newsletter
+  newsletter.texts:
+    label: 'Standard texts'
+    parent: newsletter
+
+settings:
+  newsletter.transport:
+    category: newsletter.general
+    type: string
+    default: 'dryrun'
+    enum:
+      dryrun: 'Dry run'
+      brevo: 'Brevo'
+  newsletter.storagePid:
+    category: newsletter.general
+    type: page
+    default: 0
+  newsletter.approval.fourEyes:
+    category: newsletter.general
+    type: bool
+    default: false
+  newsletter.utm.enabled:
+    category: newsletter.general
+    type: bool
+    default: true
+  newsletter.utm.source:
+    category: newsletter.general
+    type: string
+    default: 'newsletter'
+  newsletter.utm.medium:
+    category: newsletter.general
+    type: string
+    default: 'email'
+  newsletter.brevo.apiKeyIdentifier:
+    category: newsletter.brevo
+    type: string
+    default: ''
+  newsletter.brevo.apiKeyOwner:
+    category: newsletter.brevo
+    type: int
+    default: 0
+  newsletter.brevo.defaultListIds:
+    category: newsletter.brevo
+    type: stringlist
+    default: []
+  newsletter.brevo.exclusionListIds:
+    category: newsletter.brevo
+    type: stringlist
+    default: []
+  newsletter.brevo.senderId:
+    category: newsletter.brevo
+    type: int
+    default: 0
+  newsletter.brevo.replyTo:
+    category: newsletter.brevo
+    type: string
+    default: ''
+  newsletter.brevo.testAddresses:
+    category: newsletter.brevo
+    type: stringlist
+    default: []
+  newsletter.company.name:
+    category: newsletter.company
+    type: string
+    default: ''
+  newsletter.company.street:
+    category: newsletter.company
+    type: string
+    default: ''
+  newsletter.company.postcode:
+    category: newsletter.company
+    type: string
+    default: ''
+  newsletter.company.city:
+    category: newsletter.company
+    type: string
+    default: ''
+  newsletter.company.country:
+    category: newsletter.company
+    type: string
+    default: ''
+  newsletter.company.registerCourt:
+    category: newsletter.company
+    type: string
+    default: ''
+  newsletter.company.registerNumber:
+    category: newsletter.company
+    type: string
+    default: ''
+  newsletter.company.vatId:
+    category: newsletter.company
+    type: string
+    default: ''
+  newsletter.company.representatives:
+    category: newsletter.company
+    type: string
+    default: ''
+  newsletter.company.authority:
+    category: newsletter.company
+    type: string
+    default: ''
+  newsletter.company.chamber:
+    category: newsletter.company
+    type: string
+    default: ''
+  newsletter.company.mediaOwner:
+    category: newsletter.company
+    type: string
+    default: ''
+  newsletter.company.publisher:
+    category: newsletter.company
+    type: string
+    default: ''
+  newsletter.company.phone:
+    category: newsletter.company
+    type: string
+    default: ''
+  newsletter.company.email:
+    category: newsletter.company
+    type: string
+    default: ''
+  newsletter.legal.profiles:
+    category: newsletter.legal
+    type: stringlist
+    default: ['de', 'at', 'ch']
+  newsletter.legal.imprintPid:
+    category: newsletter.legal
+    type: page
+    default: 0
+  newsletter.legal.privacyPid:
+    category: newsletter.legal
+    type: page
+    default: 0
+  newsletter.legal.disclosurePid:
+    category: newsletter.legal
+    type: page
+    default: 0
+  newsletter.legal.processingAgreementDate:
+    category: newsletter.legal
+    type: string
+    default: ''
+  newsletter.legal.tracking:
+    category: newsletter.legal
+    type: string
+    default: 'undecided'
+    enum:
+      undecided: 'Undecided'
+      off: 'Off'
+      consent: 'With consent'
+  newsletter.legal.trackingVerifiedDate:
+    category: newsletter.legal
+    type: string
+    default: ''
+  newsletter.legal.listUnsubscribeSeenDate:
+    category: newsletter.legal
+    type: string
+    default: ''
+  newsletter.design.preset:
+    category: newsletter.design
+    type: string
+    default: ''
+  newsletter.design.colorScheme:
+    category: newsletter.design
+    type: string
+    default: 'light-dark'
+    enum:
+      light-dark: 'Light and dark'
+      light-only: 'Light only'
+  newsletter.design.logo:
+    category: newsletter.design
+    type: string
+    default: ''
+  newsletter.design.logoDark:
+    category: newsletter.design
+    type: string
+    default: ''
+  newsletter.design.footerNote:
+    category: newsletter.design
+    type: text
+    default: ''
+  newsletter.sources.pageDoktypes:
+    category: newsletter.sources
+    type: stringlist
+    default: ['1']
+  newsletter.sources.newsDetailPid:
+    category: newsletter.sources
+    type: page
+    default: 0
+  newsletter.sources.maxItems:
+    category: newsletter.sources
+    type: int
+    default: 40
+  newsletter.signup.listIds:
+    category: newsletter.signup
+    type: stringlist
+    default: []
+  newsletter.signup.femanagerListIds:
+    category: newsletter.signup
+    type: stringlist
+    default: []
+  newsletter.signup.topicListIds:
+    category: newsletter.signup
+    type: stringlist
+    default: []
+  newsletter.signup.doiTemplateId.en:
+    category: newsletter.signup
+    type: int
+    default: 0
+  newsletter.signup.doiTemplateId.de:
+    category: newsletter.signup
+    type: int
+    default: 0
+  newsletter.signup.doiTemplateId.zh:
+    category: newsletter.signup
+    type: int
+    default: 0
+  newsletter.signup.doiTemplateId.hu:
+    category: newsletter.signup
+    type: int
+    default: 0
+  newsletter.signup.pages.pending:
+    category: newsletter.signup
+    type: page
+    default: 0
+  newsletter.signup.pages.confirmed:
+    category: newsletter.signup
+    type: page
+    default: 0
+  newsletter.signup.pages.already:
+    category: newsletter.signup
+    type: page
+    default: 0
+  newsletter.signup.pages.expired:
+    category: newsletter.signup
+    type: page
+    default: 0
+  newsletter.signup.pages.unsubscribed:
+    category: newsletter.signup
+    type: page
+    default: 0
+  newsletter.signup.pages.preferences:
+    category: newsletter.signup
+    type: page
+    default: 0
+  newsletter.signup.pages.error:
+    category: newsletter.signup
+    type: page
+    default: 0
+  newsletter.signup.askTrackingConsent:
+    category: newsletter.signup
+    type: bool
+    default: false
+  newsletter.signup.storeIp:
+    category: newsletter.signup
+    type: bool
+    default: false
+  newsletter.signup.requestLifetimeDays:
+    category: newsletter.signup
+    type: int
+    default: 30
+  newsletter.clientTest.service:
+    category: newsletter.clientTest
+    type: string
+    default: ''
+  newsletter.clientTest.inboxAddress:
+    category: newsletter.clientTest
+    type: string
+    default: ''
+  newsletter.clientTest.reportUrl:
+    category: newsletter.clientTest
+    type: string
+    default: ''
+  newsletter.clientTest.apiKeyIdentifier:
+    category: newsletter.clientTest
+    type: string
+    default: ''
+  newsletter.clientTest.apiKeyOwner:
+    category: newsletter.clientTest
+    type: int
+    default: 0
+  newsletter.texts.en.intro:
+    category: newsletter.texts
+    type: text
+    default: 'Here is what is new on {siteName}.'
+  newsletter.texts.en.reason:
+    category: newsletter.texts
+    type: text
+    default: 'You receive this e-mail because you subscribed to the newsletter of {siteName}.'
+  newsletter.texts.en.closing:
+    category: newsletter.texts
+    type: text
+    default: ''
+  newsletter.texts.en.consent:
+    category: newsletter.texts
+    type: text
+    default: 'Yes, please send me the newsletter of {siteName}. I can unsubscribe at any time through the link in every mail.'
+  newsletter.texts.en.purpose:
+    category: newsletter.texts
+    type: text
+    default: 'New articles and news from {siteName}, sent by {companyName}.'
+  newsletter.texts.en.topics:
+    category: newsletter.texts
+    type: stringlist
+    default: []
+  newsletter.texts.de.intro:
+    category: newsletter.texts
+    type: text
+    default: 'Das ist neu auf {siteName}.'
+  newsletter.texts.de.reason:
+    category: newsletter.texts
+    type: text
+    default: 'Sie erhalten diese E-Mail, weil Sie den Newsletter von {siteName} abonniert haben.'
+  newsletter.texts.de.closing:
+    category: newsletter.texts
+    type: text
+    default: ''
+  newsletter.texts.de.consent:
+    category: newsletter.texts
+    type: text
+    default: 'Ja, bitte senden Sie mir den Newsletter von {siteName}. Ich kann mich jederzeit über den Link in jeder E-Mail abmelden.'
+  newsletter.texts.de.purpose:
+    category: newsletter.texts
+    type: text
+    default: 'Neue Artikel und Nachrichten von {siteName}, versendet von {companyName}.'
+  newsletter.texts.de.topics:
+    category: newsletter.texts
+    type: stringlist
+    default: []
+  newsletter.texts.zh.intro:
+    category: newsletter.texts
+    type: text
+    default: '以下是 {siteName} 的最新内容。'
+  newsletter.texts.zh.reason:
+    category: newsletter.texts
+    type: text
+    default: '您收到此邮件是因为您订阅了 {siteName} 的新闻通讯。'
+  newsletter.texts.zh.closing:
+    category: newsletter.texts
+    type: text
+    default: ''
+  newsletter.texts.zh.consent:
+    category: newsletter.texts
+    type: text
+    default: '是的，请向我发送 {siteName} 的新闻通讯。我可以随时通过每封邮件中的链接退订。'
+  newsletter.texts.zh.purpose:
+    category: newsletter.texts
+    type: text
+    default: '来自 {siteName} 的新文章和新闻，由 {companyName} 发送。'
+  newsletter.texts.zh.topics:
+    category: newsletter.texts
+    type: stringlist
+    default: []
+  newsletter.texts.hu.intro:
+    category: newsletter.texts
+    type: text
+    default: 'Ezek a {siteName} újdonságai.'
+  newsletter.texts.hu.reason:
+    category: newsletter.texts
+    type: text
+    default: 'Azért kapja ezt az e-mailt, mert feliratkozott a(z) {siteName} hírlevelére.'
+  newsletter.texts.hu.closing:
+    category: newsletter.texts
+    type: text
+    default: ''
+  newsletter.texts.hu.consent:
+    category: newsletter.texts
+    type: text
+    default: 'Igen, kérem a(z) {siteName} hírlevelét. Bármikor leiratkozhatok a minden levélben megtalálható hivatkozással.'
+  newsletter.texts.hu.purpose:
+    category: newsletter.texts
+    type: text
+    default: 'Új cikkek és hírek a(z) {siteName} oldalról, küldi: {companyName}.'
+  newsletter.texts.hu.topics:
+    category: newsletter.texts
+    type: stringlist
+    default: []

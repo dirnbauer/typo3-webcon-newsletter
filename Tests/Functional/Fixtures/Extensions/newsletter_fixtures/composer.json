@@ -1,0 +1,19 @@
+{
+    "name": "webconsulting/newsletter-fixtures",
+    "type": "typo3-cms-extension",
+    "description": "Fixture: opens the services of the newsletter for tests",
+    "license": "GPL-2.0-or-later",
+    "require": {
+        "typo3/cms-core": "^14.3",
+        "webconsulting/webcon-newsletter": "*"
+    },
+    "extra": {
+        "typo3/cms": {
+            "extension-key": "newsletter_fixtures",
+            "version": "1.0.0",
+            "Package": {
+                "providesPackages": {}
+            }
+        }
+    }
+}

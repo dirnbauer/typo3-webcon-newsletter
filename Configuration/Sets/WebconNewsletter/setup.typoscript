@@ -1,0 +1,35 @@
+# Presets for step 2 of the wizard. The backend reads them from the site's TypoScript; nothing here
+# is used in the frontend. Unknown keys inside a preset are handed to the content source as options.
+#
+# plugin.tx_webconnewsletter.settings.presets {
+#   # All subpages of a node page that are newer than 30 days.
+#   latestArticles {
+#     label = Articles of the last 30 days
+#     source = pages
+#     mode = container
+#     uids = 512
+#     depth = 2
+#     age = 30
+#     direction = newer
+#   }
+#
+#   # Two news folders, everything since the last monthly issue.
+#   pressAndProduct {
+#     label = Press and product news
+#     source = news
+#     mode = container
+#     uids = 640,641
+#     age = 31
+#     direction = newer
+#   }
+#
+#   # Pages that are always part of an issue.
+#   evergreen {
+#     label = Always included
+#     source = pages
+#     mode = fixed
+#     uids = 77,78
+#   }
+# }
+
+@import 'EXT:webcon_newsletter/Configuration/TypoScript/SignupPages.typoscript'

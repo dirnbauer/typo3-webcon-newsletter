@@ -1,0 +1,115 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<xliff version="2.0" xmlns="urn:oasis:names:tc:xliff:document:2.0" srcLang="en">
+    <file id="webcon_newsletter.modules">
+        <unit id="newsletter.title">
+            <segment>
+                <source>Newsletter</source>
+            </segment>
+        </unit>
+        <unit id="newsletter.short_description">
+            <segment>
+                <source>Put issues together and hand them to Brevo</source>
+            </segment>
+        </unit>
+        <unit id="newsletter.description">
+            <segment>
+                <source>Newsletter: put an issue together from pages and news, check it, approve it and hand it to Brevo.</source>
+            </segment>
+        </unit>
+        <unit id="issues.title">
+            <segment>
+                <source>Issues</source>
+            </segment>
+        </unit>
+        <unit id="issues.short_description">
+            <segment>
+                <source>Write, check and hand over issues</source>
+            </segment>
+        </unit>
+        <unit id="issues.description">
+            <segment>
+                <source>The issues of a site: write a new one in seven steps, check it, approve it and hand it to Brevo.</source>
+            </segment>
+        </unit>
+        <unit id="masterdata.title">
+            <segment>
+                <source>Master data</source>
+            </segment>
+        </unit>
+        <unit id="masterdata.short_description">
+            <segment>
+                <source>Sender, company data, sign-up and standard texts</source>
+            </segment>
+        </unit>
+        <unit id="masterdata.description">
+            <segment>
+                <source>What every issue of a site needs: the connection to Brevo, the sender, the company data for the footer, the sign-up, the design and the standard texts.</source>
+            </segment>
+        </unit>
+        <unit id="clienttests.title">
+            <segment>
+                <source>Client tests</source>
+            </segment>
+        </unit>
+        <unit id="clienttests.short_description">
+            <segment>
+                <source>See an issue in real mail programs</source>
+            </segment>
+        </unit>
+        <unit id="clienttests.description">
+            <segment>
+                <source>Built-in checks of an issue, and the way to a testing service that shows it in real mail programs.</source>
+            </segment>
+        </unit>
+        <unit id="permissions.header">
+            <segment>
+                <source>Newsletter</source>
+            </segment>
+        </unit>
+        <unit id="permissions.approve">
+            <segment>
+                <source>Approve issues</source>
+            </segment>
+        </unit>
+        <unit id="permissions.approve.description">
+            <segment>
+                <source>Without it an editor can prepare an issue and send test mails.</source>
+            </segment>
+        </unit>
+        <unit id="permissions.handover">
+            <segment>
+                <source>Hand issues over to Brevo</source>
+            </segment>
+        </unit>
+        <unit id="permissions.handover.description">
+            <segment>
+                <source>Create the campaign, schedule it and cancel the schedule.</source>
+            </segment>
+        </unit>
+        <unit id="permissions.masterdata">
+            <segment>
+                <source>Edit the master data</source>
+            </segment>
+        </unit>
+        <unit id="permissions.masterdata.description">
+            <segment>
+                <source>Sender, company data, sign-up, design, standard texts and the API key.</source>
+            </segment>
+        </unit>
+        <unit id="permissions.clienttests">
+            <segment>
+                <source>Use the client tests</source>
+            </segment>
+        </unit>
+        <unit id="permissions.clienttests.description">
+            <segment>
+                <source>Send an issue to the testing inbox.</source>
+            </segment>
+        </unit>
+        <unit id="placeholder.notBuilt">
+            <segment>
+                <source>This screen is not built yet.</source>
+            </segment>
+        </unit>
+    </file>
+</xliff>

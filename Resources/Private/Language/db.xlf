@@ -1,0 +1,445 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<xliff version="2.0" xmlns="urn:oasis:names:tc:xliff:document:2.0" srcLang="en">
+    <file id="webcon_newsletter.db">
+        <unit id="tx_webconnewsletter_issue">
+            <segment>
+                <source>Newsletter issue</source>
+            </segment>
+        </unit>
+        <unit id="tx_webconnewsletter_issue.site_identifier">
+            <segment>
+                <source>Site identifier</source>
+            </segment>
+        </unit>
+        <unit id="tx_webconnewsletter_issue.title">
+            <segment>
+                <source>Title</source>
+            </segment>
+        </unit>
+        <unit id="tx_webconnewsletter_issue.occasion">
+            <segment>
+                <source>Occasion</source>
+            </segment>
+        </unit>
+        <unit id="tx_webconnewsletter_issue.sys_language_uid">
+            <segment>
+                <source>Language</source>
+            </segment>
+        </unit>
+        <unit id="tx_webconnewsletter_issue.issue_date">
+            <segment>
+                <source>Issue date</source>
+            </segment>
+        </unit>
+        <unit id="tx_webconnewsletter_issue.send_at">
+            <segment>
+                <source>Send at</source>
+            </segment>
+        </unit>
+        <unit id="tx_webconnewsletter_issue.subject">
+            <segment>
+                <source>Subject</source>
+            </segment>
+        </unit>
+        <unit id="tx_webconnewsletter_issue.preheader">
+            <segment>
+                <source>Preheader</source>
+            </segment>
+        </unit>
+        <unit id="tx_webconnewsletter_issue.intro">
+            <segment>
+                <source>Introduction</source>
+            </segment>
+        </unit>
+        <unit id="tx_webconnewsletter_issue.sources">
+            <segment>
+                <source>Sources</source>
+            </segment>
+        </unit>
+        <unit id="tx_webconnewsletter_issue.list_ids">
+            <segment>
+                <source>Lists</source>
+            </segment>
+        </unit>
+        <unit id="tx_webconnewsletter_issue.segment_ids">
+            <segment>
+                <source>Segments</source>
+            </segment>
+        </unit>
+        <unit id="tx_webconnewsletter_issue.exclusion_list_ids">
+            <segment>
+                <source>Excluded lists</source>
+            </segment>
+        </unit>
+        <unit id="tx_webconnewsletter_issue.sender_id">
+            <segment>
+                <source>Sender</source>
+            </segment>
+        </unit>
+        <unit id="tx_webconnewsletter_issue.reply_to">
+            <segment>
+                <source>Reply to</source>
+            </segment>
+        </unit>
+        <unit id="tx_webconnewsletter_issue.consent_confirmed_by">
+            <segment>
+                <source>Consent confirmed by</source>
+            </segment>
+        </unit>
+        <unit id="tx_webconnewsletter_issue.consent_confirmed_at">
+            <segment>
+                <source>Consent confirmed at</source>
+            </segment>
+        </unit>
+        <unit id="tx_webconnewsletter_issue.preset">
+            <segment>
+                <source>Preset</source>
+            </segment>
+        </unit>
+        <unit id="tx_webconnewsletter_issue.state">
+            <segment>
+                <source>State</source>
+            </segment>
+        </unit>
+        <unit id="tx_webconnewsletter_issue.transport">
+            <segment>
+                <source>Transport</source>
+            </segment>
+        </unit>
+        <unit id="tx_webconnewsletter_issue.handover_uuid">
+            <segment>
+                <source>Hand-over id</source>
+            </segment>
+        </unit>
+        <unit id="tx_webconnewsletter_issue.brevo_campaign_id">
+            <segment>
+                <source>Brevo campaign id</source>
+            </segment>
+        </unit>
+        <unit id="tx_webconnewsletter_issue.html_snapshot">
+            <segment>
+                <source>HTML snapshot</source>
+            </segment>
+        </unit>
+        <unit id="tx_webconnewsletter_issue.text_snapshot">
+            <segment>
+                <source>Text snapshot</source>
+            </segment>
+        </unit>
+        <unit id="tx_webconnewsletter_issue.content_hash">
+            <segment>
+                <source>Content hash</source>
+            </segment>
+        </unit>
+        <unit id="tx_webconnewsletter_issue.html_bytes">
+            <segment>
+                <source>HTML size in bytes</source>
+            </segment>
+        </unit>
+        <unit id="tx_webconnewsletter_issue.approved_by">
+            <segment>
+                <source>Approved by</source>
+            </segment>
+        </unit>
+        <unit id="tx_webconnewsletter_issue.approved_at">
+            <segment>
+                <source>Approved at</source>
+            </segment>
+        </unit>
+        <unit id="tx_webconnewsletter_issue.edited_by">
+            <segment>
+                <source>Edited by</source>
+            </segment>
+        </unit>
+        <unit id="tx_webconnewsletter_issue.edited_at">
+            <segment>
+                <source>Edited at</source>
+            </segment>
+        </unit>
+        <unit id="tx_webconnewsletter_issue.test_sent_at">
+            <segment>
+                <source>Test sent at</source>
+            </segment>
+        </unit>
+        <unit id="tx_webconnewsletter_issue.handed_over_at">
+            <segment>
+                <source>Handed over at</source>
+            </segment>
+        </unit>
+        <unit id="tx_webconnewsletter_issue.sent_at">
+            <segment>
+                <source>Sent at</source>
+            </segment>
+        </unit>
+        <unit id="tx_webconnewsletter_issue.last_error">
+            <segment>
+                <source>Last error</source>
+            </segment>
+        </unit>
+        <unit id="tx_webconnewsletter_issue.statistics">
+            <segment>
+                <source>Statistics</source>
+            </segment>
+        </unit>
+        <unit id="tx_webconnewsletter_issue.statistics_read_at">
+            <segment>
+                <source>Statistics read at</source>
+            </segment>
+        </unit>
+        <unit id="tx_webconnewsletter_issue.cruser_id">
+            <segment>
+                <source>Created by</source>
+            </segment>
+        </unit>
+        <unit id="tx_webconnewsletter_item">
+            <segment>
+                <source>Newsletter item</source>
+            </segment>
+        </unit>
+        <unit id="tx_webconnewsletter_item.issue">
+            <segment>
+                <source>Issue</source>
+            </segment>
+        </unit>
+        <unit id="tx_webconnewsletter_item.sorting">
+            <segment>
+                <source>Sorting</source>
+            </segment>
+        </unit>
+        <unit id="tx_webconnewsletter_item.source">
+            <segment>
+                <source>Source</source>
+            </segment>
+        </unit>
+        <unit id="tx_webconnewsletter_item.record_table">
+            <segment>
+                <source>Record table</source>
+            </segment>
+        </unit>
+        <unit id="tx_webconnewsletter_item.record_uid">
+            <segment>
+                <source>Record uid</source>
+            </segment>
+        </unit>
+        <unit id="tx_webconnewsletter_item.origin">
+            <segment>
+                <source>Origin</source>
+            </segment>
+        </unit>
+        <unit id="tx_webconnewsletter_item.title">
+            <segment>
+                <source>Title</source>
+            </segment>
+        </unit>
+        <unit id="tx_webconnewsletter_item.text">
+            <segment>
+                <source>Text</source>
+            </segment>
+        </unit>
+        <unit id="tx_webconnewsletter_item.text_source">
+            <segment>
+                <source>Text source</source>
+            </segment>
+        </unit>
+        <unit id="tx_webconnewsletter_item.ai_draft">
+            <segment>
+                <source>AI draft</source>
+            </segment>
+        </unit>
+        <unit id="tx_webconnewsletter_item.ai_state">
+            <segment>
+                <source>AI state</source>
+            </segment>
+        </unit>
+        <unit id="tx_webconnewsletter_item.ai_model">
+            <segment>
+                <source>AI model</source>
+            </segment>
+        </unit>
+        <unit id="tx_webconnewsletter_item.ai_generated_at">
+            <segment>
+                <source>AI draft made at</source>
+            </segment>
+        </unit>
+        <unit id="tx_webconnewsletter_item.ai_accepted_by">
+            <segment>
+                <source>AI draft accepted by</source>
+            </segment>
+        </unit>
+        <unit id="tx_webconnewsletter_item.ai_accepted_at">
+            <segment>
+                <source>AI draft accepted at</source>
+            </segment>
+        </unit>
+        <unit id="tx_webconnewsletter_item.show_image">
+            <segment>
+                <source>Show image</source>
+            </segment>
+        </unit>
+        <unit id="tx_webconnewsletter_item.image_file">
+            <segment>
+                <source>Image</source>
+            </segment>
+        </unit>
+        <unit id="tx_webconnewsletter_item.url">
+            <segment>
+                <source>URL</source>
+            </segment>
+        </unit>
+        <unit id="tx_webconnewsletter_item.record_date">
+            <segment>
+                <source>Record date</source>
+            </segment>
+        </unit>
+        <unit id="tx_webconnewsletter_item.excluded">
+            <segment>
+                <source>Excluded</source>
+            </segment>
+        </unit>
+        <unit id="tx_webconnewsletter_log">
+            <segment>
+                <source>Newsletter log entry</source>
+            </segment>
+        </unit>
+        <unit id="tx_webconnewsletter_log.issue">
+            <segment>
+                <source>Issue</source>
+            </segment>
+        </unit>
+        <unit id="tx_webconnewsletter_log.be_user">
+            <segment>
+                <source>Backend user</source>
+            </segment>
+        </unit>
+        <unit id="tx_webconnewsletter_log.action">
+            <segment>
+                <source>Action</source>
+            </segment>
+        </unit>
+        <unit id="tx_webconnewsletter_log.detail">
+            <segment>
+                <source>Detail</source>
+            </segment>
+        </unit>
+        <unit id="tx_webconnewsletter_consent">
+            <segment>
+                <source>Newsletter consent record</source>
+            </segment>
+        </unit>
+        <unit id="tx_webconnewsletter_consent.site_identifier">
+            <segment>
+                <source>Site identifier</source>
+            </segment>
+        </unit>
+        <unit id="tx_webconnewsletter_consent.email">
+            <segment>
+                <source>E-mail</source>
+            </segment>
+        </unit>
+        <unit id="tx_webconnewsletter_consent.list_ids">
+            <segment>
+                <source>Lists</source>
+            </segment>
+        </unit>
+        <unit id="tx_webconnewsletter_consent.source">
+            <segment>
+                <source>Source</source>
+            </segment>
+        </unit>
+        <unit id="tx_webconnewsletter_consent.source_reference">
+            <segment>
+                <source>Source reference</source>
+            </segment>
+        </unit>
+        <unit id="tx_webconnewsletter_consent.page_uid">
+            <segment>
+                <source>Page</source>
+            </segment>
+        </unit>
+        <unit id="tx_webconnewsletter_consent.sys_language_uid">
+            <segment>
+                <source>Language</source>
+            </segment>
+        </unit>
+        <unit id="tx_webconnewsletter_consent.fe_user">
+            <segment>
+                <source>Frontend user</source>
+            </segment>
+        </unit>
+        <unit id="tx_webconnewsletter_consent.consent_text">
+            <segment>
+                <source>Consent text</source>
+            </segment>
+        </unit>
+        <unit id="tx_webconnewsletter_consent.consent_text_hash">
+            <segment>
+                <source>Consent text hash</source>
+            </segment>
+        </unit>
+        <unit id="tx_webconnewsletter_consent.tracking_consent">
+            <segment>
+                <source>Tracking consent</source>
+            </segment>
+        </unit>
+        <unit id="tx_webconnewsletter_consent.ip_address">
+            <segment>
+                <source>IP address</source>
+            </segment>
+        </unit>
+        <unit id="tx_webconnewsletter_consent.requested_at">
+            <segment>
+                <source>Requested at</source>
+            </segment>
+        </unit>
+        <unit id="tx_webconnewsletter_consent.confirm_token_hash">
+            <segment>
+                <source>Confirm token hash</source>
+            </segment>
+        </unit>
+        <unit id="tx_webconnewsletter_consent.confirmed_at">
+            <segment>
+                <source>Confirmed at</source>
+            </segment>
+        </unit>
+        <unit id="tx_webconnewsletter_consent.verified_at">
+            <segment>
+                <source>Verified at</source>
+            </segment>
+        </unit>
+        <unit id="tx_webconnewsletter_consent.withdrawn_at">
+            <segment>
+                <source>Withdrawn at</source>
+            </segment>
+        </unit>
+        <unit id="tx_webconnewsletter_consent.withdrawal_source">
+            <segment>
+                <source>Withdrawal source</source>
+            </segment>
+        </unit>
+        <unit id="tx_webconnewsletter_consent.state">
+            <segment>
+                <source>State</source>
+            </segment>
+        </unit>
+        <unit id="tx_webconnewsletter_consent.delivery">
+            <segment>
+                <source>Delivery</source>
+            </segment>
+        </unit>
+        <unit id="tx_webconnewsletter_consent.attempts">
+            <segment>
+                <source>Attempts</source>
+            </segment>
+        </unit>
+        <unit id="tx_webconnewsletter_consent.next_attempt_at">
+            <segment>
+                <source>Next attempt at</source>
+            </segment>
+        </unit>
+        <unit id="tx_webconnewsletter_consent.error_code">
+            <segment>
+                <source>Error code</source>
+            </segment>
+        </unit>
+    </file>
+</xliff>

@@ -1,0 +1,28 @@
+plugin.tx_webconnewsletter.settings.presets {
+  latestArticles {
+    label = Articles of the last 30 days
+    source = pages
+    mode = container
+    uids = 512
+    depth = 2
+    age = 30
+    direction = newer
+  }
+
+  pressAndProduct {
+    label = Press and product news
+    source = news
+    mode = container
+    uids = 640,641
+    age = 31
+    direction = newer
+    categories = 5,6
+  }
+
+  evergreen {
+    label = Always included
+    source = pages
+    mode = fixed
+    uids = 77,78
+  }
+}

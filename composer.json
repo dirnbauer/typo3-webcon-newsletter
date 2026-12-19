@@ -1,0 +1,90 @@
+{
+    "name": "webconsulting/webcon-newsletter",
+    "description": "Newsletter - Puts a newsletter issue together from pages and news records and hands it to Brevo as a campaign.",
+    "license": "GPL-2.0-or-later",
+    "type": "typo3-cms-extension",
+    "keywords": [
+        "TYPO3 CMS",
+        "newsletter",
+        "brevo",
+        "email"
+    ],
+    "homepage": "https://github.com/dirnbauer/typo3-webcon-newsletter",
+    "authors": [
+        {
+            "name": "Kurt Dirnbauer",
+            "homepage": "https://webconsulting.at",
+            "role": "Developer"
+        }
+    ],
+    "support": {
+        "issues": "https://github.com/dirnbauer/typo3-webcon-newsletter/issues",
+        "source": "https://github.com/dirnbauer/typo3-webcon-newsletter"
+    },
+    "require": {
+        "php": "^8.4",
+        "typo3/cms-backend": "^14.3",
+        "typo3/cms-core": "^14.3",
+        "typo3/cms-extbase": "^14.3",
+        "typo3/cms-fluid": "^14.3",
+        "typo3/cms-frontend": "^14.3"
+    },
+    "require-dev": {
+        "georgringer/news": "^14.1",
+        "netresearch/nr-llm": ">=0.55",
+        "netresearch/nr-vault": "^1.13",
+        "phpstan/phpstan": "^2.4",
+        "phpunit/phpunit": "^13.5",
+        "saschaegerer/phpstan-typo3": "^3.1",
+        "typo3/testing-framework": "^9.2"
+    },
+    "suggest": {
+        "georgringer/news": "News records as a content source",
+        "in2code/femanager": "Newsletter checkbox in registration and profile",
+        "in2code/powermail": "Newsletter sign-up with a Powermail form",
+        "netresearch/nr-llm": "AI drafts for item summaries, used only after an editor accepted them",
+        "netresearch/nr-vault": "Keeps the Brevo API key encrypted",
+        "typo3/cms-scheduler": "Runs the status, retry and clean-up commands",
+        "webconsulting/desiderio": "The theme whose presets the e-mail wears"
+    },
+    "autoload": {
+        "psr-4": {
+            "Webconsulting\\WebconNewsletter\\": "Classes/"
+        }
+    },
+    "autoload-dev": {
+        "psr-4": {
+            "Webconsulting\\WebconNewsletter\\Tests\\": "Tests/"
+        }
+    },
+    "config": {
+        "allow-plugins": {
+            "typo3/class-alias-loader": true,
+            "typo3/cms-composer-installers": true
+        },
+        "bin-dir": ".Build/bin",
+        "sort-packages": true,
+        "vendor-dir": ".Build/vendor"
+    },
+    "extra": {
+        "typo3/cms": {
+            "Package": {
+                "providesPackages": {}
+            },
+            "extension-key": "webcon_newsletter",
+            "version": "0.1.0",
+            "web-dir": ".Build/Web"
+        }
+    },
+    "scripts": {
+        "ci": [
+            "@ci:lint",
+            "@ci:phpstan",
+            "@ci:tests:unit"
+        ],
+        "ci:lint": "find Classes Configuration Tests Build -name '*.php' -print0 | xargs -0 -n1 php -l > /dev/null",
+        "ci:phpstan": ".Build/bin/phpstan analyse -c Build/phpstan/standalone.neon --no-progress --memory-limit=1G",
+        "ci:tests:functional": ".Build/bin/phpunit -c Build/phpunit/FunctionalTests.xml",
+        "ci:tests:unit": ".Build/bin/phpunit -c Build/phpunit/UnitTests.xml"
+    }
+}

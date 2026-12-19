@@ -1,0 +1,31 @@
+services:
+  _defaults:
+    autowire: true
+    autoconfigure: true
+    public: false
+
+  # Everything under Classes/ that is not data is a service. Interfaces are bound with #[AsAlias] on
+  # their implementation; sources, checks and client tests register themselves through the
+  # #[AutoconfigureTag] of their interface.
+  Webconsulting\WebconNewsletter\:
+    resource: '../Classes/*'
+    exclude:
+      - '../Classes/Configuration/*Data.php'
+      - '../Classes/Configuration/{LanguageTexts,ResolvedSecret,Secret,TextPlaceholders}.php'
+      - '../Classes/Domain/{Dto,Enum,Exception,Model}/*'
+      - '../Classes/Domain/ErrorCode.php'
+      - '../Classes/Event/*'
+      - '../Classes/Legal/LawProfile.php'
+      - '../Classes/Support/*'
+      # Built by TransportFactory, one per site.
+      - '../Classes/Transport/DryRunTransport.php'
+      - '../Classes/Transport/Brevo/*'
+      # Optional extensions: registered in Services.php when they are installed.
+      - '../Classes/Signup/Powermail/*'
+      - '../Classes/Signup/Femanager/*'
+
+  # What Brevo answered about the account, its lists and senders.
+  cache.webcon_newsletter:
+    class: TYPO3\CMS\Core\Cache\Frontend\FrontendInterface
+    factory: ['@TYPO3\CMS\Core\Cache\CacheManager', 'getCache']
+    arguments: ['webcon_newsletter']

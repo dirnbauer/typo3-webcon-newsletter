@@ -1,0 +1,20 @@
+# PHPStan for a clone of this repository on its own, with the packages in .Build/vendor. The same
+# level and settings as Build/phpstan.neon, which the TYPO3 lab uses.
+includes:
+    - ../../.Build/vendor/saschaegerer/phpstan-typo3/extension.neon
+
+parameters:
+    level: 8
+    phpVersion: 80400
+    paths:
+        - ../../Classes
+        - ../../Configuration
+        - ../../Tests
+    excludePaths:
+        analyseAndScan:
+            - ../../Tests/Fixtures (?)
+            - ../../Tests/Browser (?)
+    tmpDir: ../../var/phpstan
+    treatPhpDocTypesAsCertain: false
+    checkTooWideReturnTypesInProtectedAndPublicMethods: true
+    checkUninitializedProperties: true

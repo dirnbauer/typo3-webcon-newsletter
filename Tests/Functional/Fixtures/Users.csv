@@ -1,0 +1,7 @@
+"be_groups",,,,,
+,"uid","pid","title","groupMods","custom_options"
+,1,0,"Editors","webcon_newsletter,webcon_newsletter_issues",""
+"be_users",,,,,
+,"uid","pid","username","admin","usergroup","disable"
+,1,0,"admin",1,"",0
+,2,0,"editor",0,"1",0
