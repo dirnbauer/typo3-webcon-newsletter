@@ -1,1 +1,5 @@
-# The X-Robots-Tag header of the seven status pages of the sign-up (package 12).
+# The status pages of the sign-up tell crawlers that ignore the meta tag to stay away too. Found by
+# the page of the master data, or by the slug the seeder gives them.
+[traverse(page, "uid") in [{$newsletter.signup.pages.pending}, {$newsletter.signup.pages.confirmed}, {$newsletter.signup.pages.already}, {$newsletter.signup.pages.expired}, {$newsletter.signup.pages.unsubscribed}, {$newsletter.signup.pages.preferences}, {$newsletter.signup.pages.error}] || traverse(page, "slug") matches "#^/newsletter/(check-your-inbox|confirmed|already-subscribed|link-expired|unsubscribed|preferences|error)$#"]
+config.additionalHeaders.1766185100.header = X-Robots-Tag: noindex
+[global]

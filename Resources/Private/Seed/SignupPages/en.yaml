@@ -1,0 +1,95 @@
+# The status pages of the sign-up. Used once, when the seeder creates the pages, and by the plain
+# answer of a site without these pages. After that the texts belong to the editors.
+# {siteName} is replaced. "contact" is the button of the help box.
+parent: Newsletter
+contact: Write to us
+pending:
+  title: Please check your inbox
+  lead: 'We have sent you an e-mail with a link. Your subscription starts when you open that link.'
+  steps:
+    header: What happens next
+    items:
+      - title: Open the e-mail
+        content: 'It arrives within a few minutes. Its subject asks you to confirm your subscription.'
+      - title: Open the link in it
+        content: 'This shows us that the address is yours. After that you see the confirmation on this website.'
+  help:
+    header: 'No e-mail after ten minutes?'
+    content: 'Look in the spam folder first. If the e-mail is not there either, write to us and we will help you.'
+  demo:
+    header: 'Demo: no e-mail is sent'
+    description_text: 'This website only shows how a sign-up works. The button stands for the link in the e-mail.'
+    cta_text: Confirm the subscription
+confirmed:
+  title: Subscription confirmed
+  lead: 'Thank you. You will receive the next newsletter of {siteName}.'
+  expect:
+    header: What you can expect
+    items:
+      - icon: mail
+        title: New articles and news
+        description: 'One e-mail with short summaries and links to the full texts.'
+      - icon: calendar
+        title: Only when there is something new
+        description: 'We write when there is news, not to fill a calendar.'
+      - icon: check
+        title: You can leave at any time
+        description: 'Every newsletter has an unsubscribe link at the end.'
+  next:
+    header: Read on now
+    description_text: The latest articles are on the website.
+    cta_text: Go to the latest articles
+already:
+  title: This address is already subscribed
+  lead: 'You do not have to do anything else. The next newsletter will reach you.'
+  next:
+    header: Change something?
+    description_text: You can choose your topics or unsubscribe.
+    cta_text: Newsletter settings
+expired:
+  title: This link no longer works
+  lead: 'The link is too old or incomplete. You can ask for a new e-mail here.'
+  form:
+    header: Ask for a new e-mail
+    subheadline: Enter your address again. We will send you a new link.
+    privacy_text: 'You can unsubscribe at any time through the link in every newsletter.'
+    items:
+      - text: Short summaries with links to the full texts
+      - text: Only when there is something new
+      - text: No account needed
+unsubscribed:
+  title: You are unsubscribed
+  lead: 'We have taken your address off the newsletter list of {siteName}. You will receive no more newsletters from this list.'
+  form:
+    header: Changed your mind?
+    subheadline: You can subscribe again here. We will send you an e-mail to confirm.
+    privacy_text: 'You can unsubscribe at any time through the link in every newsletter.'
+    items:
+      - text: Short summaries with links to the full texts
+      - text: Only when there is something new
+      - text: No account needed
+preferences:
+  title: Newsletter settings
+  lead: Choose your topics, change your address or unsubscribe.
+  ways:
+    header: Two ways to your settings
+    items:
+      - icon: mail
+        title: Through the newsletter
+        description: 'Open a newsletter you received and choose “Manage preferences” at the end. This works without an account.'
+      - icon: user
+        title: Through your account
+        description: 'If you have an account on this website, log in and change the newsletter settings in your profile.'
+  profile:
+    header: Your account
+    description_text: 'Do you have an account? Change the newsletter settings in your profile.'
+    cta_text: Open my profile
+  help:
+    header: No newsletter at hand?
+    content: 'Write to us from the address you subscribed with. We will change the settings for you.'
+error:
+  title: Something went wrong
+  lead: 'The sign-up is not available right now. Please try again later or write to us.'
+  help:
+    header: What you can do
+    content: 'Try again in an hour. If it still does not work, write to us. We will take care of your subscription.'

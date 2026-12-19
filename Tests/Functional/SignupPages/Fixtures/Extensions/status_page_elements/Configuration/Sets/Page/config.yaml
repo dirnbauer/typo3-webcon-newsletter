@@ -1,0 +1,5 @@
+name: webconsulting/status-page-elements
+label: A page that renders its content elements as text
+dependencies:
+  - webconsulting/webcon-newsletter
+  - typo3/seo-sitemap

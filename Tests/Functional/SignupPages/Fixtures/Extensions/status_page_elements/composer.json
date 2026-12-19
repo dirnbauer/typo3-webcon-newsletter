@@ -1,0 +1,18 @@
+{
+    "name": "webconsulting/status-page-elements",
+    "type": "typo3-cms-extension",
+    "description": "Fixture: the content types of Desiderio that the status pages use",
+    "license": "GPL-2.0-or-later",
+    "require": {
+        "typo3/cms-core": "^14.3"
+    },
+    "extra": {
+        "typo3/cms": {
+            "extension-key": "status_page_elements",
+            "version": "1.0.0",
+            "Package": {
+                "providesPackages": {}
+            }
+        }
+    }
+}

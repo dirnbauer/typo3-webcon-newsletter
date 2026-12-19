@@ -1,0 +1,228 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<xliff version="2.0" xmlns="urn:oasis:names:tc:xliff:document:2.0" srcLang="en">
+    <file id="webcon_newsletter.signup">
+        <unit id="error.NL-1001.visitor">
+            <segment>
+                <source>Please check the e-mail address.</source>
+            </segment>
+        </unit>
+        <unit id="error.NL-1001.editor">
+            <segment>
+                <source>The e-mail address is missing or not written correctly.</source>
+            </segment>
+        </unit>
+        <unit id="error.NL-1002.visitor">
+            <segment>
+                <source>Please check the e-mail address.</source>
+            </segment>
+        </unit>
+        <unit id="error.NL-1002.editor">
+            <segment>
+                <source>Brevo does not accept this e-mail address.</source>
+            </segment>
+        </unit>
+        <unit id="error.NL-2001.visitor">
+            <segment>
+                <source>Please confirm that you want to receive the newsletter.</source>
+            </segment>
+        </unit>
+        <unit id="error.NL-2001.editor">
+            <segment>
+                <source>The consent was not given.</source>
+            </segment>
+        </unit>
+        <unit id="error.NL-3001.visitor">
+            <segment>
+                <source>Please check your inbox.</source>
+            </segment>
+        </unit>
+        <unit id="error.NL-3001.editor">
+            <segment>
+                <source>Brevo could not be reached.</source>
+            </segment>
+        </unit>
+        <unit id="error.NL-3002.visitor">
+            <segment>
+                <source>Please check your inbox.</source>
+            </segment>
+        </unit>
+        <unit id="error.NL-3002.editor">
+            <segment>
+                <source>Brevo did not answer in time.</source>
+            </segment>
+        </unit>
+        <unit id="error.NL-3003.visitor">
+            <segment>
+                <source>Please check your inbox.</source>
+            </segment>
+        </unit>
+        <unit id="error.NL-3003.editor">
+            <segment>
+                <source>Brevo takes no more requests for the moment.</source>
+            </segment>
+        </unit>
+        <unit id="error.NL-3004.visitor">
+            <segment>
+                <source>Please check your inbox.</source>
+            </segment>
+        </unit>
+        <unit id="error.NL-3004.editor">
+            <segment>
+                <source>Brevo reported an error of its own.</source>
+            </segment>
+        </unit>
+        <unit id="error.NL-3005.visitor">
+            <segment>
+                <source>Please check your inbox.</source>
+            </segment>
+        </unit>
+        <unit id="error.NL-3005.editor">
+            <segment>
+                <source>There were too many attempts from one client or for one address. Nothing was sent.</source>
+            </segment>
+        </unit>
+        <unit id="error.NL-4001.visitor">
+            <segment>
+                <source>Please check your inbox.</source>
+            </segment>
+        </unit>
+        <unit id="error.NL-4001.editor">
+            <segment>
+                <source>This address is blocked in Brevo. Nothing was sent. If the person writes to you, lift the block in Brevo. Then they can sign up again.</source>
+            </segment>
+        </unit>
+        <unit id="error.NL-4002.visitor">
+            <segment>
+                <source>Please check your inbox.</source>
+            </segment>
+        </unit>
+        <unit id="error.NL-4002.editor">
+            <segment>
+                <source>This address left this list before. Nothing was sent. If the person writes to you, lift the unsubscribe in Brevo. Then they can sign up again.</source>
+            </segment>
+        </unit>
+        <unit id="error.NL-5001.visitor">
+            <segment>
+                <source>The sign-up is not available right now. Please try again later or write to us.</source>
+            </segment>
+        </unit>
+        <unit id="error.NL-5001.editor">
+            <segment>
+                <source>The Brevo API key is missing or not accepted. Store a valid key in the master data.</source>
+            </segment>
+        </unit>
+        <unit id="error.NL-5002.visitor">
+            <segment>
+                <source>The sign-up is not available right now. Please try again later or write to us.</source>
+            </segment>
+        </unit>
+        <unit id="error.NL-5002.editor">
+            <segment>
+                <source>There is no double opt-in template for this language, or Brevo does not know it. Set the template in the master data, group “Sign-up”.</source>
+            </segment>
+        </unit>
+        <unit id="error.NL-5003.visitor">
+            <segment>
+                <source>The sign-up is not available right now. Please try again later or write to us.</source>
+            </segment>
+        </unit>
+        <unit id="error.NL-5003.editor">
+            <segment>
+                <source>There is no list for the sign-up, or the list no longer exists in Brevo. Choose a list in the master data, group “Sign-up”.</source>
+            </segment>
+        </unit>
+        <unit id="error.NL-5004.visitor">
+            <segment>
+                <source>The sign-up is not available right now. Please try again later or write to us.</source>
+            </segment>
+        </unit>
+        <unit id="error.NL-5004.editor">
+            <segment>
+                <source>The Brevo account or its sender is not ready, or the API key may not do this. Check the account and the sender in Brevo.</source>
+            </segment>
+        </unit>
+        <unit id="error.NL-5005.visitor">
+            <segment>
+                <source>The sign-up is not available right now. Please try again later or write to us.</source>
+            </segment>
+        </unit>
+        <unit id="error.NL-5005.editor">
+            <segment>
+                <source>The Brevo plan does not include this function, or the credits are used up. Check the plan in Brevo.</source>
+            </segment>
+        </unit>
+        <unit id="error.NL-5006.visitor">
+            <segment>
+                <source>The sign-up is not available right now. Please try again later or write to us.</source>
+            </segment>
+        </unit>
+        <unit id="error.NL-5006.editor">
+            <segment>
+                <source>Brevo refused the request. The log holds the reason Brevo gave.</source>
+            </segment>
+        </unit>
+        <unit id="delivery.queued">
+            <notes>
+                <note>{time}: a date with time, ready to show</note>
+            </notes>
+            <segment>
+                <source>Waiting: Brevo did not answer. Next attempt at {time}.</source>
+            </segment>
+        </unit>
+        <unit id="delivery.gaveUp">
+            <segment>
+                <source>Gave up after {count, plural, one {# attempt} other {# attempts}}.</source>
+            </segment>
+        </unit>
+        <unit id="confirmed.unverified">
+            <segment>
+                <source>Confirmed, not yet seen in Brevo.</source>
+            </segment>
+        </unit>
+        <unit id="report.title">
+            <segment>
+                <source>Newsletter sign-up</source>
+            </segment>
+        </unit>
+        <unit id="report.site">
+            <segment>
+                <source>Site “{site}”</source>
+            </segment>
+        </unit>
+        <unit id="report.ready">
+            <segment>
+                <source>Ready</source>
+            </segment>
+        </unit>
+        <unit id="report.dryrun">
+            <segment>
+                <source>Dry run: no sign-up reaches Brevo</source>
+            </segment>
+        </unit>
+        <unit id="report.broken">
+            <segment>
+                <source>Sign-up is not possible</source>
+            </segment>
+        </unit>
+        <unit id="report.last">
+            <segment>
+                <source>Last request that Brevo accepted: {date}</source>
+            </segment>
+        </unit>
+        <unit id="report.last.none">
+            <segment>
+                <source>Brevo has not accepted a request yet.</source>
+            </segment>
+        </unit>
+        <unit id="report.queued">
+            <segment>
+                <source>{count, plural, =0 {No request is waiting.} one {# request is waiting.} other {# requests are waiting.}}</source>
+            </segment>
+        </unit>
+        <unit id="report.failed">
+            <segment>
+                <source>{count, plural, =0 {No request failed.} one {# request failed. See the sign-up list in the master data.} other {# requests failed. See the sign-up list in the master data.}}</source>
+            </segment>
+        </unit>
+    </file>
+</xliff>

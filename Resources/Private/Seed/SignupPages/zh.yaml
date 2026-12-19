@@ -1,0 +1,92 @@
+parent: 新闻通讯
+contact: 联系我们
+pending:
+  title: 请查看您的收件箱
+  lead: '我们已向您发送一封包含链接的邮件。打开该链接后，订阅即开始生效。'
+  steps:
+    header: 接下来的步骤
+    items:
+      - title: 打开邮件
+        content: '邮件会在几分钟内送达，主题会请您确认订阅。'
+      - title: 打开邮件中的链接
+        content: '这样我们就知道该地址属于您。之后您会在本网站看到确认信息。'
+  help:
+    header: 十分钟后仍未收到邮件？
+    content: '请先查看垃圾邮件文件夹。如果那里也没有，请联系我们，我们会帮助您。'
+  demo:
+    header: '演示：不会发送邮件'
+    description_text: '本网站仅演示订阅流程。此按钮代表邮件中的链接。'
+    cta_text: 确认订阅
+confirmed:
+  title: 订阅已确认
+  lead: '谢谢。您将收到 {siteName} 的下一期新闻通讯。'
+  expect:
+    header: 您会收到什么
+    items:
+      - icon: mail
+        title: 新文章和新闻
+        description: '一封邮件，包含简短摘要和全文链接。'
+      - icon: calendar
+        title: 有新内容时才发送
+        description: '有值得分享的内容时我们才会写信。'
+      - icon: check
+        title: 随时可以退订
+        description: '每期新闻通讯末尾都有退订链接。'
+  next:
+    header: 现在继续阅读
+    description_text: 最新文章就在网站上。
+    cta_text: 查看最新文章
+already:
+  title: 该地址已订阅
+  lead: '您无需再做任何操作。下一期新闻通讯会发送给您。'
+  next:
+    header: 想更改设置？
+    description_text: 您可以选择主题或退订。
+    cta_text: 新闻通讯设置
+expired:
+  title: 此链接已失效
+  lead: '链接已过期或不完整。您可以在这里重新获取邮件。'
+  form:
+    header: 重新获取邮件
+    subheadline: 请再次输入您的地址，我们会向您发送新的链接。
+    privacy_text: '您可以随时通过每期新闻通讯中的链接退订。'
+    items:
+      - text: 简短摘要，附全文链接
+      - text: 有新内容时才发送
+      - text: 无需账户
+unsubscribed:
+  title: 您已退订
+  lead: '我们已将您的地址从 {siteName} 的新闻通讯列表中移除。您不会再收到该列表的新闻通讯。'
+  form:
+    header: 改变主意了？
+    subheadline: 您可以在这里重新订阅。我们会发送一封确认邮件。
+    privacy_text: '您可以随时通过每期新闻通讯中的链接退订。'
+    items:
+      - text: 简短摘要，附全文链接
+      - text: 有新内容时才发送
+      - text: 无需账户
+preferences:
+  title: 新闻通讯设置
+  lead: 选择主题、更改地址或退订。
+  ways:
+    header: 两种方式进入设置
+    items:
+      - icon: mail
+        title: 通过新闻通讯
+        description: '打开您收到的任意一期新闻通讯，在末尾选择“管理偏好”。无需账户。'
+      - icon: user
+        title: 通过您的账户
+        description: '如果您在本网站有账户，请登录并在个人资料中更改新闻通讯设置。'
+  profile:
+    header: 您的账户
+    description_text: '已有账户？请在个人资料中更改新闻通讯设置。'
+    cta_text: 打开我的个人资料
+  help:
+    header: 手边没有新闻通讯？
+    content: '请使用订阅时的地址写信给我们，我们会为您更改设置。'
+error:
+  title: 出现了问题
+  lead: '目前无法订阅。请稍后再试，或联系我们。'
+  help:
+    header: 您可以这样做
+    content: '请一小时后再试。如果仍然不行，请联系我们，我们会为您处理订阅。'

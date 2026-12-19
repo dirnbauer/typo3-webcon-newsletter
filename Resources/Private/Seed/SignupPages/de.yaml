@@ -1,0 +1,92 @@
+parent: Newsletter
+contact: Schreiben Sie uns
+pending:
+  title: Bitte sehen Sie in Ihr Postfach
+  lead: 'Wir haben Ihnen eine E-Mail mit einem Link geschickt. Ihr Abonnement beginnt, wenn Sie diesen Link öffnen.'
+  steps:
+    header: So geht es weiter
+    items:
+      - title: E-Mail öffnen
+        content: 'Sie kommt in wenigen Minuten an. Der Betreff bittet Sie, Ihr Abonnement zu bestätigen.'
+      - title: Link in der E-Mail öffnen
+        content: 'Damit wissen wir, dass die Adresse Ihnen gehört. Danach sehen Sie die Bestätigung auf dieser Website.'
+  help:
+    header: Nach zehn Minuten keine E-Mail?
+    content: 'Sehen Sie zuerst im Spam-Ordner nach. Ist die E-Mail auch dort nicht, schreiben Sie uns. Wir helfen Ihnen.'
+  demo:
+    header: 'Demo: Es wird keine E-Mail verschickt'
+    description_text: 'Diese Website zeigt nur, wie eine Anmeldung abläuft. Die Schaltfläche steht für den Link in der E-Mail.'
+    cta_text: Abonnement bestätigen
+confirmed:
+  title: Abonnement bestätigt
+  lead: 'Vielen Dank. Sie erhalten den nächsten Newsletter von {siteName}.'
+  expect:
+    header: Das können Sie erwarten
+    items:
+      - icon: mail
+        title: Neue Artikel und Nachrichten
+        description: 'Eine E-Mail mit kurzen Zusammenfassungen und Links zu den ganzen Texten.'
+      - icon: calendar
+        title: Nur wenn es Neues gibt
+        description: 'Wir schreiben, wenn es etwas zu berichten gibt, und nicht, um einen Kalender zu füllen.'
+      - icon: check
+        title: Abmelden jederzeit möglich
+        description: 'Am Ende jedes Newsletters steht ein Link zum Abmelden.'
+  next:
+    header: Gleich weiterlesen
+    description_text: Die neuesten Artikel finden Sie auf der Website.
+    cta_text: Zu den neuesten Artikeln
+already:
+  title: Diese Adresse ist bereits angemeldet
+  lead: 'Sie müssen nichts weiter tun. Der nächste Newsletter kommt zu Ihnen.'
+  next:
+    header: Etwas ändern?
+    description_text: Sie können Themen auswählen oder sich abmelden.
+    cta_text: Newsletter-Einstellungen
+expired:
+  title: Dieser Link funktioniert nicht mehr
+  lead: 'Der Link ist zu alt oder unvollständig. Hier können Sie eine neue E-Mail anfordern.'
+  form:
+    header: Neue E-Mail anfordern
+    subheadline: Geben Sie Ihre Adresse noch einmal ein. Wir schicken Ihnen einen neuen Link.
+    privacy_text: 'Sie können sich jederzeit über den Link in jedem Newsletter abmelden.'
+    items:
+      - text: Kurze Zusammenfassungen mit Links zu den ganzen Texten
+      - text: Nur wenn es Neues gibt
+      - text: Ohne Benutzerkonto
+unsubscribed:
+  title: Sie sind abgemeldet
+  lead: 'Wir haben Ihre Adresse von der Newsletter-Liste von {siteName} genommen. Sie erhalten über diese Liste keine Newsletter mehr.'
+  form:
+    header: Doch wieder dabei sein?
+    subheadline: Hier können Sie sich erneut anmelden. Wir schicken Ihnen eine E-Mail zur Bestätigung.
+    privacy_text: 'Sie können sich jederzeit über den Link in jedem Newsletter abmelden.'
+    items:
+      - text: Kurze Zusammenfassungen mit Links zu den ganzen Texten
+      - text: Nur wenn es Neues gibt
+      - text: Ohne Benutzerkonto
+preferences:
+  title: Newsletter-Einstellungen
+  lead: 'Wählen Sie Ihre Themen, ändern Sie Ihre Adresse oder melden Sie sich ab.'
+  ways:
+    header: Zwei Wege zu Ihren Einstellungen
+    items:
+      - icon: mail
+        title: Über den Newsletter
+        description: 'Öffnen Sie einen Newsletter, den Sie erhalten haben, und wählen Sie am Ende „Einstellungen verwalten“. Dafür brauchen Sie kein Konto.'
+      - icon: user
+        title: Über Ihr Konto
+        description: 'Wenn Sie auf dieser Website ein Konto haben, melden Sie sich an und ändern Sie die Newsletter-Einstellungen in Ihrem Profil.'
+  profile:
+    header: Ihr Konto
+    description_text: 'Sie haben ein Konto? Ändern Sie die Newsletter-Einstellungen in Ihrem Profil.'
+    cta_text: Mein Profil öffnen
+  help:
+    header: Keinen Newsletter zur Hand?
+    content: 'Schreiben Sie uns von der Adresse, mit der Sie angemeldet sind. Wir ändern die Einstellungen für Sie.'
+error:
+  title: Das hat nicht geklappt
+  lead: 'Die Anmeldung ist im Moment nicht möglich. Bitte versuchen Sie es später noch einmal oder schreiben Sie uns.'
+  help:
+    header: Das können Sie tun
+    content: 'Versuchen Sie es in einer Stunde noch einmal. Klappt es dann auch nicht, schreiben Sie uns. Wir kümmern uns um Ihr Abonnement.'

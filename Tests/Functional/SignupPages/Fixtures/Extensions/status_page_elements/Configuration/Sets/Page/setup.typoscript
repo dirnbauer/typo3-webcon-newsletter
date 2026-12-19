@@ -1,0 +1,16 @@
+page = PAGE
+page {
+  10 = CONTENT
+  10 {
+    table = tt_content
+    select.orderBy = sorting
+    renderObj = COA
+    renderObj {
+      10 = TEXT
+      10.field = CType
+      20 = TEXT
+      20.field = header
+      20.noTrimWrap = | | ;|
+    }
+  }
+}
