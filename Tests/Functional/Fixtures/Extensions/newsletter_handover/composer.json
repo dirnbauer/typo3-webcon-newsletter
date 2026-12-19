@@ -1,0 +1,19 @@
+{
+    "name": "webconsulting/newsletter-handover",
+    "type": "typo3-cms-extension",
+    "description": "Fixture: a simple e-mail and checks a test decides about",
+    "license": "GPL-2.0-or-later",
+    "require": {
+        "typo3/cms-core": "^14.3",
+        "webconsulting/webcon-newsletter": "*"
+    },
+    "extra": {
+        "typo3/cms": {
+            "extension-key": "newsletter_handover",
+            "version": "1.0.0",
+            "Package": {
+                "providesPackages": {}
+            }
+        }
+    }
+}

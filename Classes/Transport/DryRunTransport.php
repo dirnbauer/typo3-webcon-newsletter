@@ -209,6 +209,11 @@ final class DryRunTransport implements NewsletterTransportInterface
         return new RecipientList(3 + count($created), $name . ' (dry run)', $folderId, 0);
     }
 
+    public static function forgetLists(Registry $registry, string $siteIdentifier): void
+    {
+        $registry->remove(self::REGISTRY, 'dryrun.lists.' . $siteIdentifier);
+    }
+
     /** Only a catcher on this machine: a real server would turn the demo into an open relay. */
     public static function mailIsCaughtLocally(): bool
     {

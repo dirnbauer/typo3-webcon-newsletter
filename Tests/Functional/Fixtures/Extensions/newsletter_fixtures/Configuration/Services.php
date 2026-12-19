@@ -18,6 +18,7 @@ return static function (ContainerConfigurator $configurator, ContainerBuilder $b
             // Nothing reaches the network.
             $container->getDefinition(RequestFactory::class)
                 ->setClass(ScriptedRequestFactory::class)
+                ->setFactory(null)
                 ->setArguments([])
                 ->setPublic(true);
             foreach ([...$container->getDefinitions(), ...$container->getAliases()] as $id => $service) {

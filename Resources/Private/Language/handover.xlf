@@ -1,0 +1,80 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<xliff version="2.0" xmlns="urn:oasis:names:tc:xliff:document:2.0" srcLang="en">
+    <file id="webcon_newsletter.handover">
+        <unit id="refused.checks">
+            <segment>
+                <source>{count, plural, one {# check blocks} other {# checks block}} this step. Open the checks to see why.</source>
+            </segment>
+        </unit>
+        <unit id="refused.notDraft">
+            <segment>
+                <source>Only a draft can be approved.</source>
+            </segment>
+        </unit>
+        <unit id="refused.fourEyes">
+            <segment>
+                <source>You changed this issue last. Another person has to approve it.</source>
+            </segment>
+        </unit>
+        <unit id="refused.state">
+            <segment>
+                <source>The issue is in a state in which this is not possible.</source>
+            </segment>
+        </unit>
+        <unit id="refused.testAddresses">
+            <segment>
+                <source>Enter one to five valid e-mail addresses.</source>
+            </segment>
+        </unit>
+        <unit id="refused.testIncomplete">
+            <segment>
+                <source>A test mail needs a subject and a sender.</source>
+            </segment>
+        </unit>
+        <unit id="refused.keyMissing">
+            <segment>
+                <source>Brevo is chosen as transport, but no API key was found. Enter the key in the master data.</source>
+            </segment>
+        </unit>
+        <unit id="refused.notApproved">
+            <segment>
+                <source>Only an approved issue can be handed over.</source>
+            </segment>
+        </unit>
+        <unit id="refused.notHandedOver">
+            <segment>
+                <source>Only an issue that Brevo already has can be scheduled.</source>
+            </segment>
+        </unit>
+        <unit id="refused.noSendDate">
+            <segment>
+                <source>The issue has no send date.</source>
+            </segment>
+        </unit>
+        <unit id="refused.tooSoon">
+            <segment>
+                <source>The send date must be at least {minutes} minutes ahead.</source>
+            </segment>
+        </unit>
+        <unit id="refused.transportChanged">
+            <segment>
+                <source>The transport was changed after the hand-over. Hand the issue over again.</source>
+            </segment>
+        </unit>
+        <unit id="refused.transportGone">
+            <segment>
+                <source>This issue is in Brevo, but Brevo is no longer connected. Check the transport and the API key in the master data.</source>
+            </segment>
+        </unit>
+        <unit id="refused.notScheduled">
+            <segment>
+                <source>This issue is not scheduled.</source>
+            </segment>
+        </unit>
+        <unit id="refused.stillRunning">
+            <segment>
+                <source>Another request for this issue is still running. Try again in a moment.</source>
+            </segment>
+        </unit>
+    </file>
+</xliff>

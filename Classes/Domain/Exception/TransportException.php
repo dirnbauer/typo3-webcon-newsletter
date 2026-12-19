@@ -5,6 +5,7 @@ declare(strict_types=1);
 namespace Webconsulting\WebconNewsletter\Domain\Exception;
 
 use Webconsulting\WebconNewsletter\Domain\Enum\TransportErrorKind;
+use Webconsulting\WebconNewsletter\Support\Cast;
 
 /**
  * A call to Brevo failed. Never carries the key, the request or the whole answer: only the status,
@@ -43,5 +44,17 @@ final class TransportException extends NewsletterException
     public function toLog(): array
     {
         return ['call' => $this->call, 'kind' => $this->kind->value, 'status' => $this->status, 'code' => $this->brevoCode, 'message' => $this->brevoMessage];
+    }
+
+    /**
+     * The error again from what the log or Issue::$lastError kept, for label() and arguments().
+     *
+     * @param array<string, mixed> $data
+     */
+    public static function fromLog(array $data): ?self
+    {
+        $kind = TransportErrorKind::tryFrom(Cast::string($data['kind'] ?? ''));
+
+        return $kind === null ? null : new self($kind, Cast::string($data['call'] ?? ''), Cast::int($data['status'] ?? 0), Cast::string($data['code'] ?? ''), Cast::string($data['message'] ?? ''));
     }
 }

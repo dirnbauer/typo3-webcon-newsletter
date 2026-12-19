@@ -5,6 +5,8 @@ includes:
 
 parameters:
     level: 8
+    additionalConstructors:
+        - PHPUnit\Framework\TestCase::setUp
     phpVersion: 80500
     paths:
         - ../Classes

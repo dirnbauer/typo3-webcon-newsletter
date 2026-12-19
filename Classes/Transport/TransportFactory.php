@@ -5,7 +5,10 @@ declare(strict_types=1);
 namespace Webconsulting\WebconNewsletter\Transport;
 
 use Symfony\Component\DependencyInjection\Attribute\AsAlias;
+use Symfony\Component\DependencyInjection\Attribute\Autowire;
+use TYPO3\CMS\Core\Cache\Frontend\FrontendInterface;
 use TYPO3\CMS\Core\Database\ConnectionPool;
+use TYPO3\CMS\Core\Http\RequestFactory;
 use TYPO3\CMS\Core\Mail\MailerInterface;
 use TYPO3\CMS\Core\Registry;
 use TYPO3\CMS\Core\Site\Entity\Site;
@@ -17,6 +20,9 @@ use Webconsulting\WebconNewsletter\Domain\Dto\TransportDecision;
 use Webconsulting\WebconNewsletter\Domain\Enum\TransportName;
 use Webconsulting\WebconNewsletter\Domain\Enum\TransportReason;
 use Webconsulting\WebconNewsletter\Support\Cast;
+use Webconsulting\WebconNewsletter\Transport\Brevo\BrevoClient;
+use Webconsulting\WebconNewsletter\Transport\Brevo\BrevoTransport;
+use Webconsulting\WebconNewsletter\Transport\Brevo\RateLimit;
 
 #[AsAlias(TransportFactoryInterface::class)]
 readonly class TransportFactory implements TransportFactoryInterface
@@ -29,14 +35,25 @@ readonly class TransportFactory implements TransportFactoryInterface
         private ConnectionPool $connectionPool,
         private Registry $registry,
         private MailerInterface $mailer,
+        private RequestFactory $requestFactory,
+        #[Autowire(service: 'cache.webcon_newsletter')]
+        private FrontendInterface $cache,
     ) {}
 
     public function forSite(Site $site): NewsletterTransportInterface
     {
         if ($this->decide($site)->isLive()) {
-            throw new \LogicException('The Brevo transport is not built yet.', 1766180130);
+            $secret = $this->secretResolver->brevo($this->masterDataFactory->forSite($site))->secret;
+            if ($secret !== null) {
+                return new BrevoTransport(new BrevoClient($this->requestFactory, $secret, new RateLimit($this->cache, $site->getIdentifier())));
+            }
         }
 
+        return $this->dryRun($site);
+    }
+
+    public function dryRun(Site $site): NewsletterTransportInterface
+    {
         return new DryRunTransport($site->getIdentifier(), $this->connectionPool, $this->registry, $this->mailer);
     }
 
