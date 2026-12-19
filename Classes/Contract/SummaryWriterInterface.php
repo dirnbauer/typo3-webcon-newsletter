@@ -21,8 +21,16 @@ interface SummaryWriterInterface
      */
     public function suggest(Issue $issue, IssueItem $item, int $user): IssueItem;
 
-    /** Makes the draft the text of the item, as it is or as the editor changed it. */
+    /**
+     * Makes the draft the text of the item, as it is or as the editor changed it. The item passed is the
+     * one the editor saw: a draft that was replaced since is refused.
+     *
+     * @throws SummaryException
+     */
     public function accept(Issue $issue, IssueItem $item, int $user, ?string $editedText = null): IssueItem;
 
+    /**
+     * @throws SummaryException
+     */
     public function discard(Issue $issue, IssueItem $item, int $user): IssueItem;
 }
