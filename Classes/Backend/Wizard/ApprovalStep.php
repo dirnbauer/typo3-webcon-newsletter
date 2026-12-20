@@ -198,6 +198,9 @@ readonly class ApprovalStep implements StepInterface
             'step' => $step,
         ];
 
+        // Without a choice of its own the issue takes the theme of the master data, as in step 5.
+        $preset = $issue->preset !== '' ? $issue->preset : $context->masterData->design->preset;
+
         return [
             $row('name', $issue->title, 1),
             $row('subject', $issue->subject, 1),
@@ -207,7 +210,7 @@ readonly class ApprovalStep implements StepInterface
             $row('excluded', $issue->exclusionListIds === [] ? $this->labels->get(self::L . 'summary.none') : $names($issue->exclusionListIds, $lists), 4),
             $row('sender', $sender, 4),
             $row('replyTo', $issue->replyTo, 4),
-            $row('preset', $this->labels->get('webcon_newsletter.wizard:step5.preset.' . $issue->preset) ?: $issue->preset, 5),
+            $row('preset', $this->labels->get('webcon_newsletter.wizard:step5.preset.' . $preset) ?: $preset, 5),
             $row('size', $issue->htmlBytes > 0 ? $this->labels->get(self::L . 'summary.sizeValue', ['size' => round($issue->htmlBytes / 1000, 1)]) : $this->labels->get(self::L . 'summary.sizeLater'), 5),
             $row('transport', $this->labels->get($context->transport->reason->label()), 0),
         ];

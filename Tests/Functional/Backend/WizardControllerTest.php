@@ -161,6 +161,17 @@ final class WizardControllerTest extends HandoverTestCase
     }
 
     #[Test]
+    public function theLastStepNamesTheThemeOfTheSiteWhenTheIssueHasNone(): void
+    {
+        $issue = $this->ready(['preset' => '']);
+
+        $html = $this->body($this->show(['issue' => $issue->uid, 'step' => 7]));
+
+        self::assertStringNotContainsString('step5.preset.', $html);
+        self::assertStringContainsString('Default neutral', $html);
+    }
+
+    #[Test]
     public function aChangedItemWithdrawsTheApprovalAndTheTimelineSaysSo(): void
     {
         $issue = $this->ready();
