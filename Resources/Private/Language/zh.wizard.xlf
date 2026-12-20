@@ -2269,55 +2269,55 @@
                 <target>缺少替代文本</target>
             </segment>
         </unit>
-        <unit id="step6.gmail.title">
+        <unit id="step6.proof.title">
             <segment state="final">
-                <source>Gmail test delivery</source>
-                <target>Gmail 测试发送</target>
+                <source>{provider} test delivery</source>
+                <target>{provider} 测试发送</target>
             </segment>
         </unit>
-        <unit id="step6.gmail.help">
+        <unit id="step6.proof.help">
             <segment state="final">
-                <source>Only {address} will receive this email. This does not use the mailing list or count as a Brevo test.</source>
-                <target>仅发送至 {address}。不会使用收件人列表，也不计作 Brevo 测试。</target>
+                <source>Only {address} will receive this email. No mailing list is used. This does not count as a campaign test.</source>
+                <target>仅发送至 {address}。不会使用收件人列表，也不计作营销活动测试。</target>
             </segment>
         </unit>
-        <unit id="step6.gmail.missing">
+        <unit id="step6.proof.missing">
             <segment state="final">
-                <source>Configure a Google app password locally to enable delivery.</source>
-                <target>请在本地配置 Google 应用专用密码以启用发送。</target>
+                <source>Local credentials for {provider} are missing.</source>
+                <target>缺少 {provider} 的本地凭据。</target>
             </segment>
         </unit>
-        <unit id="step6.gmail.confirm">
+        <unit id="step6.proof.confirm">
             <segment state="final">
-                <source>I confirm sending one real email via Gmail to {address}.</source>
-                <target>我确认通过 Gmail 向 {address} 发送一封真实测试邮件。</target>
+                <source>I confirm sending one real email via {provider} to {address}.</source>
+                <target>我确认通过 {provider} 向 {address} 发送一封真实测试邮件。</target>
             </segment>
         </unit>
-        <unit id="step6.gmail.send">
+        <unit id="step6.proof.send">
             <segment state="final">
-                <source>Send via Gmail</source>
-                <target>通过 Gmail 发送</target>
+                <source>Send via {provider}</source>
+                <target>通过 {provider} 发送</target>
             </segment>
         </unit>
-        <unit id="step6.gmail.sent">
+        <unit id="step6.proof.sent">
             <segment state="final">
-                <source>Gmail accepted the test email for {address}.</source>
-                <target>Gmail 已接受发往 {address} 的测试邮件。</target>
+                <source>{provider} accepted the test email for {address}.</source>
+                <target>{provider} 已接受发往 {address} 的测试邮件。</target>
             </segment>
         </unit>
-        <unit id="step6.gmail.wait">
+        <unit id="step6.proof.wait">
             <segment state="final">
                 <source>Please wait one minute between test emails.</source>
                 <target>请间隔一分钟再发送测试邮件。</target>
             </segment>
         </unit>
-        <unit id="step6.gmail.failed">
+        <unit id="step6.proof.failed">
             <segment state="final">
-                <source>Could not confirm delivery. Check Gmail, the app password and the images before retrying.</source>
-                <target>无法确认发送。重试前请检查 Gmail、应用专用密码和图片。</target>
+                <source>Could not confirm delivery. Check the provider and public images before retrying.</source>
+                <target>无法确认发送。重试前请检查服务商和公开图片。</target>
             </segment>
         </unit>
-        <unit id="step6.gmail.required">
+        <unit id="step6.proof.required">
             <segment state="final">
                 <source>Please confirm delivery to {address} first.</source>
                 <target>请先确认发送至 {address}。</target>

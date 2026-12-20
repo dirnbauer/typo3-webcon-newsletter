@@ -81,22 +81,22 @@
             </f:if>
         </div>
     </fieldset>
-    <f:if condition="{gmailAddress}">
-        <fieldset class="nl-group" id="gmail" tabindex="-1">
-            <legend class="nl-legend"><f:translate key="{l}gmail.title" /></legend>
-            <p><f:translate key="{l}gmail.help" arguments="{address: gmailAddress}" /></p>
-            <f:if condition="{gmailReady}">
+    <f:if condition="{proofAddress}">
+        <fieldset class="nl-group" id="proof" tabindex="-1">
+            <legend class="nl-legend"><f:translate key="{l}proof.title" arguments="{provider: proofProvider}" /></legend>
+            <p><f:translate key="{l}proof.help" arguments="{address: proofAddress, provider: proofProvider}" /></p>
+            <f:if condition="{proofReady}">
                 <f:then>
                     <div class="form-check mb-3">
-                        <input class="form-check-input" type="checkbox" name="confirmGmail" id="confirm-gmail" value="{gmailAddress}" autocomplete="off" />
-                        <label class="form-check-label" for="confirm-gmail"><f:translate key="{l}gmail.confirm" arguments="{address: gmailAddress}" /></label>
+                        <input class="form-check-input" type="checkbox" name="confirmProof" id="confirm-proof" value="{proofAddress}" autocomplete="off" />
+                        <label class="form-check-label" for="confirm-proof"><f:translate key="{l}proof.confirm" arguments="{address: proofAddress, provider: proofProvider}" /></label>
                     </div>
                 </f:then>
-                <f:else><p class="text-warning"><f:translate key="{l}gmail.missing" /></p></f:else>
+                <f:else><p class="text-warning"><f:translate key="{l}proof.missing" arguments="{provider: proofProvider}" /></p></f:else>
             </f:if>
-            <button type="submit" class="btn btn-warning" name="action" value="sendGmail"
-                {f:if(condition: gmailReady, else: 'disabled="disabled"')}>
-                <core:icon identifier="actions-envelope" size="small" /> <f:translate key="{l}gmail.send" />
+            <button type="submit" class="btn btn-warning" name="action" value="sendProof"
+                {f:if(condition: proofReady, else: 'disabled="disabled"')}>
+                <core:icon identifier="actions-envelope" size="small" /> <f:translate key="{l}proof.send" arguments="{provider: proofProvider}" />
             </button>
         </fieldset>
     </f:if>

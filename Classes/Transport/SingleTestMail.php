@@ -13,15 +13,17 @@ use TYPO3\CMS\Core\Cache\Frontend\FrontendInterface;
 use TYPO3\CMS\Core\Core\Environment;
 use TYPO3\CMS\Core\Locking\LockFactory;
 use Webconsulting\WebconNewsletter\Backend\Access;
+use Webconsulting\WebconNewsletter\Configuration\Secret;
 use Webconsulting\WebconNewsletter\Domain\Model\Issue;
 use Webconsulting\WebconNewsletter\Email\EmailDocumentFactory;
 use Webconsulting\WebconNewsletter\Email\EmailRenderer;
 
 /** Opt-in developer self-test. Never a campaign transport or a replacement for the Brevo test. */
-class GmailTestMail
+class SingleTestMail
 {
     public function __construct(
         private readonly Access $access,
+        private readonly BrevoProof $brevo,
         private readonly EmailDocumentFactory $documents,
         private readonly EmailRenderer $renderer,
         private readonly LockFactory $locks,
@@ -29,15 +31,26 @@ class GmailTestMail
         private readonly FrontendInterface $cache,
     ) {}
 
+    public function provider(): string
+    {
+        return getenv('WEBCON_NEWSLETTER_PROOF_SITE') !== false ? 'Brevo' : 'Gmail';
+    }
+
+    private function origin(): string
+    {
+        return (string)getenv($this->provider() === 'Brevo' ? 'WEBCON_NEWSLETTER_PROOF_ORIGIN' : 'WEBCON_NEWSLETTER_GMAIL_ORIGIN');
+    }
+
     public function address(Issue $issue): string
     {
-        $address = (string)getenv('WEBCON_NEWSLETTER_GMAIL_USER');
+        $brevo = $this->provider() === 'Brevo';
+        $address = (string)getenv($brevo ? 'WEBCON_NEWSLETTER_PROOF_USER' : 'WEBCON_NEWSLETTER_GMAIL_USER');
         if (!Environment::getContext()->isDevelopment() || TransportFactory::isLocked()
             || !$this->access->isLive() || !$this->access->user()?->isAdmin()
             || !$issue->state->isEditable() || $issue->siteIdentifier === ''
-            || $issue->siteIdentifier !== getenv('WEBCON_NEWSLETTER_GMAIL_SITE')
+            || $issue->siteIdentifier !== getenv($brevo ? 'WEBCON_NEWSLETTER_PROOF_SITE' : 'WEBCON_NEWSLETTER_GMAIL_SITE')
             || !filter_var($address, FILTER_VALIDATE_EMAIL)
-            || !preg_match('~^https://[a-z0-9.-]+$~iD', (string)getenv('WEBCON_NEWSLETTER_GMAIL_ORIGIN'))
+            || !preg_match('~^https://[a-z0-9.-]+$~iD', $this->origin())
         ) {
             return '';
         }
@@ -52,11 +65,15 @@ class GmailTestMail
 
     private function password(): string
     {
-        $path = (string)getenv('WEBCON_NEWSLETTER_GMAIL_PASSWORD_FILE');
+        $path = (string)getenv($this->provider() === 'Brevo' ? 'WEBCON_NEWSLETTER_PROOF_KEY_FILE' : 'WEBCON_NEWSLETTER_GMAIL_PASSWORD_FILE');
         if (!str_starts_with($path, '/') || !is_file($path) || !is_readable($path)) {
             return '';
         }
-        $password = str_replace(' ', '', trim((string)file_get_contents($path, false, null, 0, 128)));
+        $value = trim((string)file_get_contents($path, false, null, 0, 512));
+        if ($this->provider() === 'Brevo') {
+            return preg_match('/^xkeysib-[a-zA-Z0-9_-]+$/D', $value) ? $value : '';
+        }
+        $password = str_replace(' ', '', $value);
 
         return preg_match('/^[a-zA-Z0-9]{16}$/D', $password) ? $password : '';
     }
@@ -69,7 +86,7 @@ class GmailTestMail
             return 'failed';
         }
 
-        $key = 'gmail_' . hash('sha256', $address);
+        $key = 'proof_' . hash('sha256', $issue->siteIdentifier);
         $lock = $this->locks->createLocker($key);
         if (!$lock->acquire()) {
             return 'wait';
@@ -78,14 +95,17 @@ class GmailTestMail
             if ($this->cache->has($key)) {
                 return 'wait';
             }
-            $mail = $this->renderer->testMessage($this->documents->forIssue($issue), (string)getenv('WEBCON_NEWSLETTER_GMAIL_ORIGIN'));
+            $mail = $this->renderer->testMessage($this->documents->forIssue($issue), $this->origin());
             $this->cache->set($key, true, [], 60);
+            if ($this->provider() === 'Brevo') {
+                return $this->brevo->send($mail, $address, $this->origin(), $issue->siteIdentifier, new Secret($password)) ? 'sent' : 'failed';
+            }
             $account = new Address($address);
             $this->deliver($mail->from($account)->to($account), new Envelope($account, [$account]), $password);
 
             return 'sent';
         } catch (\Throwable) {
-            // SMTP diagnostics and credentials must never reach the wizard or its logs.
+            // Provider diagnostics and credentials must never reach the wizard or its logs.
             return 'failed';
         } finally {
             $lock->release();
@@ -94,7 +114,7 @@ class GmailTestMail
 
     protected function deliver(Email $mail, Envelope $envelope, #[\SensitiveParameter] string $password): void
     {
-        $smtp = new EsmtpTransport('smtp.gmail.com', 465, true);
+        $smtp = new EsmtpTransport('smtp.proof.com', 465, true);
         $smtp->setUsername($envelope->getSender()->getAddress());
         $smtp->setPassword($password);
         $smtp->send($mail, $envelope);

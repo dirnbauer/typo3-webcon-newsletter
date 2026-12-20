@@ -41,6 +41,15 @@ final readonly class ScriptedRequestFactory extends RequestFactory
         return $this;
     }
 
+    public function bytes(string $bytes): self
+    {
+        $response = new Response();
+        $response->getBody()->write($bytes);
+        $this->answers->append($response);
+
+        return $this;
+    }
+
     public function fail(\Throwable $error): self
     {
         $this->answers->append($error);

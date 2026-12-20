@@ -26,26 +26,33 @@ With vision enabled, requesting a picture also requests a description of its cro
 An editor must review and accept each draft before it enters the mail. A description belongs to one
 newsletter item and leaves the original file metadata intact. Private drafts expire after one hour.
 
-## Send a single proof to your own Gmail account
+## Send a single proof in step 6
 
-In the TYPO3 Development context an administrator can enable a separate Gmail action in step 6.
-Set the following environment variables in the local PHP process.
+In the TYPO3 Development context, an administrator can enable a separate test button.
+Set these environment variables in the local PHP process to use Brevo.
 
 | Variable | Example |
 | --- | --- |
-| `WEBCON_NEWSLETTER_GMAIL_SITE` | `demo` |
-| `WEBCON_NEWSLETTER_GMAIL_USER` | `editor@example.org` |
-| `WEBCON_NEWSLETTER_GMAIL_ORIGIN` | `https://www.example.org` |
-| `WEBCON_NEWSLETTER_GMAIL_PASSWORD_FILE` | `/run/secrets/newsletter-gmail` |
+| `WEBCON_NEWSLETTER_PROOF_SITE` | `demo` |
+| `WEBCON_NEWSLETTER_PROOF_USER` | `editor@example.org` |
+| `WEBCON_NEWSLETTER_PROOF_ORIGIN` | `https://www.example.org` |
+| `WEBCON_NEWSLETTER_PROOF_KEY_FILE` | `/run/secrets/newsletter-brevo` |
 
-Store a [Google app password](https://support.google.com/accounts/answer/185833) in the file
-outside the web root and version control, readable only by the PHP user. Leave the file out to
-disable delivery. The global forced dry-run lock also disables this action.
+The verified sender is the only recipient. After confirmation, TYPO3 sends one transactional
+email via Brevo. The normal dry-run test, campaign, approval, contacts and lists stay unchanged.
+A proof does not satisfy the campaign test requirement. Allow one minute between attempts.
 
-Confirming the Gmail action sends a **real email** via Gmail SMTP over TLS to the configured
-account only. It embeds public JPEG and PNG crops and replaces the local site origin in links.
-The normal dry-run test, TYPO3 mail settings, campaign, approval and recipient lists stay unchanged.
-A Gmail proof does not satisfy the Brevo test requirement. Allow one minute between attempts.
+Publish each public JPEG or PNG crop at `/fileadmin/newsletter/proofs/<sha256>.<ext>` on the
+configured origin, using the SHA-256 of the file bytes and a lowercase jpg or png extension.
+TYPO3 checks the content before sending. A changed image needs a new public copy.
+
+For Gmail SMTP use `WEBCON_NEWSLETTER_GMAIL_SITE`, `WEBCON_NEWSLETTER_GMAIL_USER`,
+`WEBCON_NEWSLETTER_GMAIL_ORIGIN` and `WEBCON_NEWSLETTER_GMAIL_PASSWORD_FILE` with a
+[Google app password](https://support.google.com/accounts/answer/185833). Gmail proofs
+embed the crops. Configuring the Brevo proof site takes precedence and disables Gmail.
+
+Store the API key or password in a private file outside the web root and version control.
+Keep it out of SQL exports. The forced dry-run lock disables both delivery options.
 
 ## Requirements
 

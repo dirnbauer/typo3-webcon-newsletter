@@ -6,10 +6,10 @@ namespace Webconsulting\WebconNewsletter\Tests\Support;
 
 use Symfony\Component\Mailer\Envelope;
 use Symfony\Component\Mime\Email;
-use Webconsulting\WebconNewsletter\Transport\GmailTestMail;
+use Webconsulting\WebconNewsletter\Transport\SingleTestMail;
 
 /** The functional test container cannot connect to Gmail. */
-final class GmailRecorder extends GmailTestMail
+final class GmailRecorder extends SingleTestMail
 {
     public ?Email $mail = null;
     public ?Envelope $envelope = null;

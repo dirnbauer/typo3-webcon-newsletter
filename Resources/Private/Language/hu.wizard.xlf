@@ -2269,55 +2269,55 @@
                 <target>Hiányzó alternatív szöveg</target>
             </segment>
         </unit>
-        <unit id="step6.gmail.title">
+        <unit id="step6.proof.title">
             <segment state="final">
-                <source>Gmail test delivery</source>
-                <target>Gmail-próbaküldés</target>
+                <source>{provider} test delivery</source>
+                <target>{provider}-próbaküldés</target>
             </segment>
         </unit>
-        <unit id="step6.gmail.help">
+        <unit id="step6.proof.help">
             <segment state="final">
-                <source>Only {address} will receive this email. This does not use the mailing list or count as a Brevo test.</source>
-                <target>Csak {address} kapja meg a levelet. A címlista változatlan marad. Ez nem számít Brevo-tesztnek.</target>
+                <source>Only {address} will receive this email. No mailing list is used. This does not count as a campaign test.</source>
+                <target>Csak {address} kapja meg a levelet. A címlista változatlan marad. Ez nem számít kampánytesztnek.</target>
             </segment>
         </unit>
-        <unit id="step6.gmail.missing">
+        <unit id="step6.proof.missing">
             <segment state="final">
-                <source>Configure a Google app password locally to enable delivery.</source>
-                <target>A küldéshez állítson be helyben egy Google-alkalmazásjelszót.</target>
+                <source>Local credentials for {provider} are missing.</source>
+                <target>A helyi {provider} hozzáférési adatok hiányoznak.</target>
             </segment>
         </unit>
-        <unit id="step6.gmail.confirm">
+        <unit id="step6.proof.confirm">
             <segment state="final">
-                <source>I confirm sending one real email via Gmail to {address}.</source>
-                <target>Megerősítem, hogy egy valódi tesztlevelet küldök erre a címre: {address}.</target>
+                <source>I confirm sending one real email via {provider} to {address}.</source>
+                <target>Megerősítem, hogy a(z) {provider} szolgáltatáson keresztül tesztlevelet küldök erre a címre: {address}.</target>
             </segment>
         </unit>
-        <unit id="step6.gmail.send">
+        <unit id="step6.proof.send">
             <segment state="final">
-                <source>Send via Gmail</source>
-                <target>Küldés Gmailen keresztül</target>
+                <source>Send via {provider}</source>
+                <target>Küldés {provider}en keresztül</target>
             </segment>
         </unit>
-        <unit id="step6.gmail.sent">
+        <unit id="step6.proof.sent">
             <segment state="final">
-                <source>Gmail accepted the test email for {address}.</source>
-                <target>A Gmail átvette a tesztlevelet erre a címre: {address}.</target>
+                <source>{provider} accepted the test email for {address}.</source>
+                <target>A {provider} átvette a tesztlevelet erre a címre: {address}.</target>
             </segment>
         </unit>
-        <unit id="step6.gmail.wait">
+        <unit id="step6.proof.wait">
             <segment state="final">
                 <source>Please wait one minute between test emails.</source>
                 <target>Várjon egy percet két tesztlevél között.</target>
             </segment>
         </unit>
-        <unit id="step6.gmail.failed">
+        <unit id="step6.proof.failed">
             <segment state="final">
-                <source>Could not confirm delivery. Check Gmail, the app password and the images before retrying.</source>
-                <target>A küldés nem igazolható. Újabb próbálkozás előtt ellenőrizze a Gmailt, az alkalmazásjelszót és a képeket.</target>
+                <source>Could not confirm delivery. Check the provider and public images before retrying.</source>
+                <target>A küldés nem igazolható. Ellenőrizze a szolgáltatót és a nyilvános képeket.</target>
             </segment>
         </unit>
-        <unit id="step6.gmail.required">
+        <unit id="step6.proof.required">
             <segment state="final">
                 <source>Please confirm delivery to {address} first.</source>
                 <target>Előbb erősítse meg a küldést erre a címre: {address}.</target>

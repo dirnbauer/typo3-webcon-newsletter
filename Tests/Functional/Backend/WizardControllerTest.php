@@ -5,6 +5,7 @@ declare(strict_types=1);
 namespace Webconsulting\WebconNewsletter\Tests\Functional\Backend;
 
 use PHPUnit\Framework\Attributes\Test;
+use PHPUnit\Framework\Attributes\TestWith;
 use Psr\Http\Message\ResponseInterface;
 use TYPO3\CMS\Backend\Module\ModuleProvider;
 use TYPO3\CMS\Backend\Routing\Route;
@@ -25,7 +26,7 @@ use Webconsulting\WebconNewsletter\Domain\Repository\IssueRepository;
 use Webconsulting\WebconNewsletter\Domain\Repository\ItemRepository;
 use Webconsulting\WebconNewsletter\Tests\Functional\Handover\HandoverTestCase;
 use Webconsulting\WebconNewsletter\Tests\Support\GmailRecorder;
-use Webconsulting\WebconNewsletter\Transport\GmailTestMail;
+use Webconsulting\WebconNewsletter\Transport\SingleTestMail;
 use Webconsulting\WebconNewsletter\Transport\TransportFactory;
 
 /** The wizard as an editor meets it: one request per button, in the dry run. */
@@ -202,13 +203,15 @@ final class WizardControllerTest extends HandoverTestCase
     }
 
     #[Test]
-    public function gmailOnlySendsToTheConfiguredAccountAndNeverCompletesTheRegularTest(): void
+    #[TestWith(['Gmail'])]
+    #[TestWith(['Brevo'])]
+    public function proofOnlySendsToTheConfiguredAccountAndNeverCompletesTheRegularTest(string $provider): void
     {
         $issue = $this->ready();
         $query = ['issue' => $issue->uid, 'step' => 6];
-        $action = ['action' => 'sendGmail', 'confirmGmail' => 'self@example.org', 'addresses' => 'other@example.org'];
+        $action = ['action' => 'sendProof', 'confirmProof' => 'self@example.org', 'addresses' => 'other@example.org'];
         $recorder = $this->get(GmailRecorder::class);
-        self::assertSame($recorder, $this->get(GmailTestMail::class));
+        self::assertSame($recorder, $this->get(SingleTestMail::class));
         $file = tempnam(Environment::getVarPath(), 'gmail');
         self::assertIsString($file);
         $initialize = static fn(ApplicationContext $applicationContext) => Environment::initialize(
@@ -223,24 +226,26 @@ final class WizardControllerTest extends HandoverTestCase
             Environment::isWindows() ? 'WINDOWS' : 'UNIX',
         );
         $before = Environment::getContext();
+        $brevo = $provider === 'Brevo';
+        $prefix = $brevo ? 'WEBCON_NEWSLETTER_PROOF_' : 'WEBCON_NEWSLETTER_GMAIL_';
         $variables = [
-            'WEBCON_NEWSLETTER_GMAIL_SITE' => 'test',
-            'WEBCON_NEWSLETTER_GMAIL_USER' => 'self@example.org',
-            'WEBCON_NEWSLETTER_GMAIL_ORIGIN' => 'https://public.example',
-            'WEBCON_NEWSLETTER_GMAIL_PASSWORD_FILE' => $file,
+            $prefix . 'SITE' => 'test',
+            $prefix . 'USER' => 'self@example.org',
+            $prefix . 'ORIGIN' => 'https://public.example',
+            $prefix . ($brevo ? 'KEY_FILE' : 'PASSWORD_FILE') => $file,
         ];
         try {
             foreach ($variables as $name => $value) {
                 putenv($name . '=' . $value);
             }
-            self::assertStringNotContainsString('sendGmail', $this->body($this->show($query)));
+            self::assertStringNotContainsString('sendProof', $this->body($this->show($query)));
             $initialize(new ApplicationContext('Development'));
             $html = $this->body($this->show($query));
-            self::assertMatchesRegularExpression('#value="sendGmail"[^>]+disabled#', $html);
-            self::assertStringNotContainsString('name="confirmGmail"', $html);
+            self::assertMatchesRegularExpression('#value="sendProof"[^>]+disabled#', $html);
+            self::assertStringNotContainsString('name="confirmProof"', $html);
             $this->post($action, $query);
             self::assertStringContainsString('Could not confirm', $this->flash());
-            file_put_contents($file, 'abcd efgh ijkl mnop');
+            file_put_contents($file, $brevo ? self::KEY : 'abcd efgh ijkl mnop');
             putenv(TransportFactory::LOCK . '=1');
             $this->post($action, $query);
             self::assertNull($recorder->mail);
@@ -255,19 +260,33 @@ final class WizardControllerTest extends HandoverTestCase
             self::assertSame('self@example.org', $recorder->address($issue));
             $this->flash();
             $html = $this->body($this->show($query));
-            self::assertStringContainsString('via Gmail to self@example.org', $html);
-            self::assertDoesNotMatchRegularExpression('#value="sendGmail"[^>]+disabled#', $html);
-            $this->post(['action' => 'sendGmail', 'confirmGmail' => 'other@example.org'], $query);
+            self::assertStringContainsString('via ' . $provider . ' to self@example.org', $html);
+            self::assertDoesNotMatchRegularExpression('#value="sendProof"[^>]+disabled#', $html);
+            $this->post(['action' => 'sendProof', 'confirmProof' => 'other@example.org'], $query);
             self::assertStringContainsString('Please confirm delivery', $this->flash());
             self::assertNull($recorder->mail);
+            $http = $this->http()->answer(201, ['messageId' => 'test-id']);
             $this->post($action, $query);
-            self::assertStringContainsString('Gmail accepted', $this->flash());
-            self::assertNotNull($recorder->mail);
-            self::assertNotNull($recorder->envelope);
-            self::assertCount(1, $recorder->envelope->getRecipients());
-            self::assertSame('self@example.org', $recorder->envelope->getRecipients()[0]->getAddress());
-            self::assertSame('self@example.org', $recorder->mail->getTo()[0]->getAddress());
-            self::assertStringNotContainsString('other@example.org', $recorder->mail->toString());
+            self::assertStringContainsString($provider . ' accepted', $this->flash());
+            if ($brevo) {
+                self::assertNull($recorder->mail);
+                self::assertSame(['POST /v3/smtp/email'], $http->calls());
+                $request = $http->requests[0];
+                self::assertNotNull($request);
+                $body = $request['body'];
+                self::assertIsArray($body);
+                self::assertSame([['email' => 'self@example.org']], $body['to']);
+                self::assertSame(['email' => 'self@example.org'], $body['sender']);
+                self::assertSame(['sender', 'to', 'subject', 'htmlContent', 'textContent'], array_keys($body));
+            } else {
+                self::assertSame([], $http->calls());
+                self::assertNotNull($recorder->mail);
+                self::assertNotNull($recorder->envelope);
+                self::assertCount(1, $recorder->envelope->getRecipients());
+                self::assertSame('self@example.org', $recorder->envelope->getRecipients()[0]->getAddress());
+                self::assertSame('self@example.org', $recorder->mail->getTo()[0]->getAddress());
+                self::assertStringNotContainsString('other@example.org', $recorder->mail->toString());
+            }
             self::assertFalse($this->read($issue)->isTested());
             $this->post($action, $query);
             self::assertStringContainsString('wait one minute', $this->flash());

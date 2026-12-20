@@ -1891,47 +1891,47 @@
                 <source>Missing alt text</source>
             </segment>
         </unit>
-        <unit id="step6.gmail.title">
+        <unit id="step6.proof.title">
             <segment>
-                <source>Gmail test delivery</source>
+                <source>{provider} test delivery</source>
             </segment>
         </unit>
-        <unit id="step6.gmail.help">
+        <unit id="step6.proof.help">
             <segment>
-                <source>Only {address} will receive this email. This does not use the mailing list or count as a Brevo test.</source>
+                <source>Only {address} will receive this email. No mailing list is used. This does not count as a campaign test.</source>
             </segment>
         </unit>
-        <unit id="step6.gmail.missing">
+        <unit id="step6.proof.missing">
             <segment>
-                <source>Configure a Google app password locally to enable delivery.</source>
+                <source>Local credentials for {provider} are missing.</source>
             </segment>
         </unit>
-        <unit id="step6.gmail.confirm">
+        <unit id="step6.proof.confirm">
             <segment>
-                <source>I confirm sending one real email via Gmail to {address}.</source>
+                <source>I confirm sending one real email via {provider} to {address}.</source>
             </segment>
         </unit>
-        <unit id="step6.gmail.send">
+        <unit id="step6.proof.send">
             <segment>
-                <source>Send via Gmail</source>
+                <source>Send via {provider}</source>
             </segment>
         </unit>
-        <unit id="step6.gmail.sent">
+        <unit id="step6.proof.sent">
             <segment>
-                <source>Gmail accepted the test email for {address}.</source>
+                <source>{provider} accepted the test email for {address}.</source>
             </segment>
         </unit>
-        <unit id="step6.gmail.wait">
+        <unit id="step6.proof.wait">
             <segment>
                 <source>Please wait one minute between test emails.</source>
             </segment>
         </unit>
-        <unit id="step6.gmail.failed">
+        <unit id="step6.proof.failed">
             <segment>
-                <source>Could not confirm delivery. Check Gmail, the app password and the images before retrying.</source>
+                <source>Could not confirm delivery. Check the provider and public images before retrying.</source>
             </segment>
         </unit>
-        <unit id="step6.gmail.required">
+        <unit id="step6.proof.required">
             <segment>
                 <source>Please confirm delivery to {address} first.</source>
             </segment>
