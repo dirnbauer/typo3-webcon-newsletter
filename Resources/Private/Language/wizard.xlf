@@ -1936,5 +1936,15 @@
                 <source>Please confirm delivery to {address} first.</source>
             </segment>
         </unit>
+        <unit id="step6.proof.upload">
+            <segment>
+                <source>Sending will publish missing newsletter images on the public website and verify them before delivery.</source>
+            </segment>
+        </unit>
+        <unit id="step6.proof.images">
+            <segment>
+                <source>An image could not be published or verified. The test email was not sent.</source>
+            </segment>
+        </unit>
     </file>
 </xliff>

@@ -2323,5 +2323,17 @@
                 <target>Előbb erősítse meg a küldést erre a címre: {address}.</target>
             </segment>
         </unit>
+        <unit id="step6.proof.upload">
+            <segment state="final">
+                <source>Sending will publish missing newsletter images on the public website and verify them before delivery.</source>
+                <target>Küldéskor a TYPO3 feltölti a hiányzó hírlevélképeket a nyilvános webhelyre, majd ellenőrzi őket.</target>
+            </segment>
+        </unit>
+        <unit id="step6.proof.images">
+            <segment state="final">
+                <source>An image could not be published or verified. The test email was not sent.</source>
+                <target>Nem sikerült közzétenni vagy ellenőrizni egy képet. A tesztlevél nem lett elküldve.</target>
+            </segment>
+        </unit>
     </file>
 </xliff>

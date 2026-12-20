@@ -19,32 +19,29 @@ final readonly class BrevoProof
         private RequestFactory $http,
         #[Autowire(service: 'cache.webcon_newsletter')]
         private FrontendInterface $cache,
+        private ProofImagePublisher $publisher = new ProofImagePublisher(),
     ) {}
 
     public function send(Email $mail, string $address, string $origin, string $site, Secret $key): bool
     {
-        $html = $mail->getHtmlBody();
+        return $this->sendWithStatus($mail, $address, $origin, $site, $key) === 'sent';
+    }
+
+    /** @return 'sent'|'images'|'failed' */
+    public function sendWithStatus(Email $mail, string $address, string $origin, string $site, Secret $key): string
+    {
         $text = $mail->getTextBody();
-        if (!is_string($html) || !is_string($text)) {
-            return false;
+        if (!is_string($text)) {
+            return 'failed';
         }
-        // Brevo's transactional API does not preserve Content-ID. Only use
-        // public copies that exactly match the rendered, public FAL crops.
-        $images = [];
-        foreach ($mail->getAttachments() as $part) {
-            $hash = hash('sha256', $part->getBody());
-            $url = $origin . '/fileadmin/newsletter/proofs/' . $hash . ($part->getContentType() === 'image/png' ? '.png' : '.jpg');
-            if (!in_array($url, $images, true)) {
-                $response = $this->http->request($url, 'GET', ['allow_redirects' => false, 'timeout' => 5, 'http_errors' => false]);
-                if ($response->getStatusCode() !== 200 || hash('sha256', (string)$response->getBody()) !== $hash) {
-                    return false;
-                }
-            }
-            $images['cid:' . $part->getContentId()] = $url;
+        try {
+            $html = $this->prepareHtml($mail, $origin);
+        } catch (\Throwable) {
+            // No provider request has been made yet. Do not expose transport diagnostics.
+            return 'images';
         }
-        $html = strtr($html, $images);
-        if (str_contains($html, 'src="cid:')) {
-            return false;
+        if ($html === null) {
+            return 'images';
         }
 
         $client = new BrevoClient($this->http, $key, new RateLimit($this->cache, $site));
@@ -56,6 +53,65 @@ final readonly class BrevoProof
             'textContent' => $text,
         ]);
 
-        return is_string($result['messageId'] ?? null) && $result['messageId'] !== '';
+        return is_string($result['messageId'] ?? null) && $result['messageId'] !== '' ? 'sent' : 'failed';
+    }
+
+    /** Brevo needs public URLs in place of Content-ID. Never publish a source file or fetch a URL from the HTML. */
+    public function prepareHtml(Email $mail, string $origin): ?string
+    {
+        $html = $mail->getHtmlBody();
+        if (!is_string($html)) {
+            return null;
+        }
+        $base = $origin . '/fileadmin/newsletter/proofs/';
+        $images = [];
+        $crops = [];
+        foreach ($mail->getAttachments() as $part) {
+            $extension = match ($part->getContentType()) {
+                'image/jpeg' => '.jpg',
+                'image/png' => '.png',
+                default => null,
+            };
+            $cid = 'cid:' . $part->getContentId();
+            if ($extension === null || !str_contains($html, 'src="' . $cid . '"')) {
+                continue;
+            }
+            $bytes = $part->getBody();
+            $name = hash('sha256', $bytes) . $extension;
+            $images[$cid] = $base . $name;
+            $crops[$name] = $bytes;
+        }
+        $html = strtr($html, $images);
+        if (str_contains($html, 'src="cid:')) {
+            return null;
+        }
+
+        $missing = [];
+        foreach ($crops as $name => $bytes) {
+            $status = $this->check($base . $name, $bytes);
+            if ($status === 404) {
+                $missing[$name] = $bytes;
+            } elseif ($status !== 200) {
+                return null;
+            }
+        }
+        if ($missing !== [] && !$this->publisher->publish($missing)) {
+            return null;
+        }
+        foreach ($missing as $name => $bytes) {
+            if ($this->check($base . $name, $bytes) !== 200) {
+                return null;
+            }
+        }
+
+        return $html;
+    }
+
+    private function check(string $url, string $bytes): int
+    {
+        $response = $this->http->request($url, 'GET', ['allow_redirects' => false, 'timeout' => 5, 'http_errors' => false]);
+        $status = $response->getStatusCode();
+
+        return $status === 200 && (string)$response->getBody() !== $bytes ? 409 : $status;
     }
 }

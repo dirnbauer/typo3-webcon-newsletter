@@ -42,9 +42,16 @@ The verified sender is the only recipient. After confirmation, TYPO3 sends one t
 email via Brevo. The normal dry-run test, campaign, approval, contacts and lists stay unchanged.
 A proof does not satisfy the campaign test requirement. Allow one minute between attempts.
 
-Publish each public JPEG or PNG crop at `/fileadmin/newsletter/proofs/<sha256>.<ext>` on the
-configured origin, using the SHA-256 of the file bytes and a lowercase jpg or png extension.
-TYPO3 checks the content before sending. A changed image needs a new public copy.
+TYPO3 checks the public JPEG and PNG crops under `/fileadmin/newsletter/proofs/` on the
+configured origin. It uses each crop's SHA-256 digest and a lowercase jpg or png extension.
+Set `WEBCON_NEWSLETTER_PROOF_UPLOADER` to an absolute executable path to publish missing
+images automatically. The executable receives one JSON object on standard input, mapping
+each missing filename to its base64-encoded bytes. It has 30 seconds to publish the files.
+Keep upload credentials in the local deployment environment, outside the database and Git.
+
+Only a 404 triggers an upload. The publisher must leave existing files intact and exit zero on
+success. TYPO3 downloads each new file again and compares the bytes before contacting Brevo.
+Without a publisher, only proofs with all images already available can be sent.
 
 For Gmail SMTP use `WEBCON_NEWSLETTER_GMAIL_SITE`, `WEBCON_NEWSLETTER_GMAIL_USER`,
 `WEBCON_NEWSLETTER_GMAIL_ORIGIN` and `WEBCON_NEWSLETTER_GMAIL_PASSWORD_FILE` with a

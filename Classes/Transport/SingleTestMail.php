@@ -78,7 +78,7 @@ class SingleTestMail
         return preg_match('/^[a-zA-Z0-9]{16}$/D', $password) ? $password : '';
     }
 
-    /** @return 'sent'|'wait'|'failed' */
+    /** @return 'sent'|'wait'|'images'|'failed' */
     public function send(Issue $issue): string
     {
         $address = $this->address($issue);
@@ -98,7 +98,13 @@ class SingleTestMail
             $mail = $this->renderer->testMessage($this->documents->forIssue($issue), $this->origin());
             $this->cache->set($key, true, [], 60);
             if ($this->provider() === 'Brevo') {
-                return $this->brevo->send($mail, $address, $this->origin(), $issue->siteIdentifier, new Secret($password)) ? 'sent' : 'failed';
+                $status = $this->brevo->sendWithStatus($mail, $address, $this->origin(), $issue->siteIdentifier, new Secret($password));
+                if ($status === 'images') {
+                    // Safe to retry immediately. The message has not reached Brevo.
+                    $this->cache->remove($key);
+                }
+
+                return $status;
             }
             $account = new Address($address);
             $this->deliver($mail->from($account)->to($account), new Envelope($account, [$account]), $password);
@@ -114,7 +120,7 @@ class SingleTestMail
 
     protected function deliver(Email $mail, Envelope $envelope, #[\SensitiveParameter] string $password): void
     {
-        $smtp = new EsmtpTransport('smtp.proof.com', 465, true);
+        $smtp = new EsmtpTransport('smtp.gmail.com', 465, true);
         $smtp->setUsername($envelope->getSender()->getAddress());
         $smtp->setPassword($password);
         $smtp->send($mail, $envelope);

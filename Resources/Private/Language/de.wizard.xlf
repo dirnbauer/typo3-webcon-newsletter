@@ -2323,5 +2323,17 @@
                 <target>Bitte bestätige zuerst den Versand an {address}.</target>
             </segment>
         </unit>
+        <unit id="step6.proof.upload">
+            <segment state="final">
+                <source>Sending will publish missing newsletter images on the public website and verify them before delivery.</source>
+                <target>Beim Senden lädt TYPO3 fehlende Newsletter-Bilder auf die öffentliche Website hoch und prüft sie vor dem Versand.</target>
+            </segment>
+        </unit>
+        <unit id="step6.proof.images">
+            <segment state="final">
+                <source>An image could not be published or verified. The test email was not sent.</source>
+                <target>Ein Bild konnte nicht veröffentlicht oder geprüft werden. Die Testmail wurde nicht versendet.</target>
+            </segment>
+        </unit>
     </file>
 </xliff>

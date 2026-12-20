@@ -85,6 +85,7 @@
         <fieldset class="nl-group" id="proof" tabindex="-1">
             <legend class="nl-legend"><f:translate key="{l}proof.title" arguments="{provider: proofProvider}" /></legend>
             <p><f:translate key="{l}proof.help" arguments="{address: proofAddress, provider: proofProvider}" /></p>
+            <f:if condition="{proofUpload}"><p class="form-text"><f:translate key="{l}proof.upload" /></p></f:if>
             <f:if condition="{proofReady}">
                 <f:then>
                     <div class="form-check mb-3">

@@ -60,6 +60,7 @@ readonly class ChecksStep implements StepInterface
 
         return [
             ...$this->report($context, $issue),
+            'proofUpload' => $this->proof->provider() === 'Brevo' && (string)getenv('WEBCON_NEWSLETTER_PROOF_UPLOADER') !== '',
             'proofProvider' => $this->proof->provider(),
             'proofAddress' => $proofAddress,
             'proofReady' => $proofAddress !== '' && $this->proof->ready(),

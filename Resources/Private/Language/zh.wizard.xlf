@@ -2323,5 +2323,17 @@
                 <target>请先确认发送至 {address}。</target>
             </segment>
         </unit>
+        <unit id="step6.proof.upload">
+            <segment state="final">
+                <source>Sending will publish missing newsletter images on the public website and verify them before delivery.</source>
+                <target>发送时，TYPO3 会将缺失的简报图片上传至公开网站，并在发信前核对图片。</target>
+            </segment>
+        </unit>
+        <unit id="step6.proof.images">
+            <segment state="final">
+                <source>An image could not be published or verified. The test email was not sent.</source>
+                <target>图片发布或验证失败，测试邮件未发送。</target>
+            </segment>
+        </unit>
     </file>
 </xliff>
