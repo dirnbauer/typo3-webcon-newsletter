@@ -109,7 +109,7 @@ final readonly class BrevoTransport implements NewsletterTransportInterface
 
     public function createCampaign(CampaignPayload $payload): CampaignReference
     {
-        $id = Cast::int($this->client->request('createCampaign', 'POST', '/emailCampaigns', self::campaign($payload))['id'] ?? 0);
+        $id = Cast::int($this->writeDraft($payload)['id'] ?? 0);
         if ($id <= 0) {
             throw new TransportException(TransportErrorKind::UnexpectedAnswer, 'createCampaign', 201);
         }
@@ -119,7 +119,36 @@ final readonly class BrevoTransport implements NewsletterTransportInterface
 
     public function updateCampaign(CampaignReference $ref, CampaignPayload $payload): void
     {
-        $this->client->request('updateCampaign', 'PUT', '/emailCampaigns/' . $ref->id, self::campaign($payload));
+        $this->writeDraft($payload, $ref);
+    }
+
+    /** @return array<string, mixed> */
+    private function writeDraft(CampaignPayload $payload, ?CampaignReference $ref = null): array
+    {
+        $call = $ref === null ? 'createCampaign' : 'updateCampaign';
+        $method = $ref === null ? 'POST' : 'PUT';
+        $path = $ref === null ? '/emailCampaigns' : '/emailCampaigns/' . $ref->id;
+        $body = self::campaign($payload);
+        try {
+            return $this->client->request($call, $method, $path, $body);
+        } catch (TransportException $error) {
+            // Only a definitive refusal of the tag is safe to retry. Keep the UUID
+            // in the internal name so a lost response can still be reconciled.
+            if ($payload->tag === '' || $error->status !== 405 || $error->brevoCode !== 'method_not_allowed'
+                || $error->brevoMessage !== 'You are not allowed to avail tag option for your campaign'
+            ) {
+                throw $error;
+            }
+            unset($body['tag']);
+            $body['name'] = $payload->name . self::nameSuffix($payload->tag);
+
+            return $this->client->request($call, $method, $path, $body);
+        }
+    }
+
+    private static function nameSuffix(string $tag): string
+    {
+        return ' [TYPO3 ' . $tag . ']';
     }
 
     public function sendTest(CampaignReference $ref, array $addresses): TestResult
@@ -186,7 +215,10 @@ final readonly class BrevoTransport implements NewsletterTransportInterface
                 'offset' => $page * self::CAMPAIGN_PAGE,
             ])['campaigns'] ?? []);
             foreach ($rows as $row) {
-                if ($tag !== '' && Cast::string($row['tag'] ?? '') === $tag) {
+                $storedTag = Cast::string($row['tag'] ?? '');
+                if ($tag !== '' && ($storedTag === $tag
+                    || ($storedTag === '' && str_ends_with(Cast::string($row['name'] ?? ''), self::nameSuffix($tag)))
+                )) {
                     return new CampaignReference(Cast::int($row['id'] ?? 0));
                 }
             }

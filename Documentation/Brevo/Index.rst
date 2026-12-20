@@ -95,8 +95,16 @@ The mail asks for the confirmation and shows your company data. It holds no adve
 The first issue on a real account
 =================================
 
-Nobody has done this yet with this version. Take your time and use a list with your own addresses
-only.
+Use a separate list with your own addresses only. Check the recipients in the saved Brevo draft
+before you schedule it.
+
+If Brevo refuses campaign tags on your plan, the extension puts the issue's unique identifier
+at the end of the internal campaign name. Leave it there so TYPO3 can find the draft if a
+response gets lost. The identifier does not appear in the subject.
+
+In the live test, Brevo initially reported no contacts when creating a campaign, even though
+the new list already showed its subscriber. If this happens, check the list membership and
+wait a few minutes before trying again with the same list.
 
 #. Create a list that holds two or three addresses of your own.
 #. Build a short issue, send a test mail to yourself and read it on a phone and on a computer.

@@ -6,8 +6,12 @@ follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/), and the projec
 
 ## [Unreleased]
 
-Planned as 0.1.0, the first release. Nothing was tested with a live Brevo account or in real mail
-programs.
+Planned as 0.1.0, the first release. Brevo confirmed one delivery on a separate test list.
+
+### Fixed
+
+- When Brevo refuses campaign tags, TYPO3 keeps the recovery identifier in the internal campaign
+  name so it can still find the draft after a lost response.
 
 ### Added
 

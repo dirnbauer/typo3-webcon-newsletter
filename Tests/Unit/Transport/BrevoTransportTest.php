@@ -110,6 +110,47 @@ final class BrevoTransportTest extends TestCase
     }
 
     #[Test]
+    public function aPlanWithoutTagsKeepsTheRecoveryIdInTheDraftNameAndPreservesRecipients(): void
+    {
+        $refusal = ['code' => 'method_not_allowed', 'message' => 'You are not allowed to avail tag option for your campaign'];
+        $this->http->answer(405, $refusal)->answer(201, ['id' => 77])
+            ->answer(405, $refusal)->answer(204)
+            ->answer(200, ['campaigns' => [
+                ['id' => 75, 'name' => 'January [TYPO3 uuid] copy'],
+                ['id' => 76, 'name' => 'January [TYPO3 uuid]', 'tag' => 'other'],
+                ['id' => 77, 'name' => 'January [TYPO3 uuid]', 'tag' => ''],
+            ]]);
+
+        $ref = $this->brevo->createCampaign(self::payload());
+        $this->brevo->updateCampaign($ref, self::payload());
+
+        foreach ([0, 2] as $index) {
+            $expected = $this->http->requests[$index]['body'] ?? null;
+            self::assertIsArray($expected);
+            self::assertSame('uuid', $expected['tag']);
+            unset($expected['tag']);
+            $expected['name'] = 'January [TYPO3 uuid]';
+            self::assertSame($expected, $this->http->requests[$index + 1]['body'] ?? null);
+        }
+        self::assertSame(77, $this->brevo->findByTag('uuid')?->id);
+    }
+
+    #[Test]
+    public function otherCampaignFailuresNeverTriggerAnUntaggedRetry(): void
+    {
+        foreach ([400, 405, 500] as $status) {
+            $this->http->answer($status, ['code' => 'method_not_allowed', 'message' => 'Campaign refused']);
+            try {
+                $this->brevo->createCampaign(self::payload());
+                self::fail('Expected campaign creation to fail.');
+            } catch (TransportException $error) {
+                self::assertSame($status, $error->status);
+            }
+        }
+        self::assertCount(3, $this->http->requests);
+    }
+
+    #[Test]
     public function aTestMailNamesTheAddressesBrevoRefuses(): void
     {
         $this->http->answer(204)

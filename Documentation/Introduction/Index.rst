@@ -46,11 +46,15 @@ Tested by automated tests, without a network:
    published reference
 *  the sign-up with all three kinds of forms, in English and German
 
-Not tested:
+On 20 December 2026 the renderer and Brevo transport were tested directly on a live account.
+The test created a separate list and a draft, attached the list, scheduled the campaign and
+read back its status. Brevo reported one message sent, one delivered and no bounces.
+Separate drafts were used to check creation, updates and recovery without campaign tags.
 
-*  **A live Brevo account.** No request was ever sent to Brevo. Before the first real issue, walk
-   through :ref:`brevo-first-issue`. Before the first real sign-up, walk through
-   :ref:`signup-real-account-checklist`.
+Still to check:
+
+*  **The full workflow.** Test approval in the backend, cancellation and status synchronisation
+   with :ref:`brevo-first-issue`. For double opt-in, use :ref:`signup-real-account-checklist`.
 *  **Real mail programs.** The mail is built for Outlook, Gmail and Apple Mail with techniques known
    to work there, but nobody has opened it in them. Use the :ref:`client tests <client-tests>`.
 

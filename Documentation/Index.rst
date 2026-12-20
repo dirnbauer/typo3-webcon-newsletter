@@ -32,9 +32,9 @@ the double opt-in of Brevo and one consent record in TYPO3.
 
 .. important::
 
-   Nothing here has been tested with a live Brevo account, and no issue has been looked at in real
-   mail programs. The calls follow the published reference of Brevo, and the automated tests answer
-   them from a list. Read :ref:`introduction-status` before you use the extension for real mail.
+   Brevo confirmed delivery of one scheduled campaign to a single internal test address.
+   Read :ref:`introduction-status` for the scope of the test and the checks still needed
+   before you send to subscribers.
 
 .. toctree::
    :maxdepth: 2
