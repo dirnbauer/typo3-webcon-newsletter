@@ -44,7 +44,7 @@ final class PowermailFormTest extends PowermailTestCase
             [$rows[0]['source'], $rows[0]['email'], $rows[0]['list_ids'], $rows[0]['source_reference']],
         );
         self::assertSame(
-            "Newsletter\nYes, please send me the newsletter of Test site. I can unsubscribe at any time through the link in every mail.\nNew articles and news from Test site, sent by Test site.",
+            "Newsletter\nYes, please send me the newsletter from Test site. I can unsubscribe at any time using the link in each email.\nNew articles and news from Test site, sent by Test site.",
             $rows[0]['consent_text'],
         );
         self::assertSame(0, $this->mails(), 'This form only collects sign-ups: Powermail keeps no copy.');

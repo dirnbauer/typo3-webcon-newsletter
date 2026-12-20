@@ -327,7 +327,7 @@ settings:
   newsletter.texts.en.consent:
     category: newsletter.texts
     type: text
-    default: 'Yes, please send me the newsletter of {siteName}. I can unsubscribe at any time through the link in every mail.'
+    default: 'Yes, please send me the newsletter from {siteName}. I can unsubscribe at any time using the link in each email.'
   newsletter.texts.en.purpose:
     category: newsletter.texts
     type: text

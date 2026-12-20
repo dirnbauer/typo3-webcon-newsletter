@@ -21,7 +21,7 @@
         </unit>
         <unit id="state.unknown">
             <segment state="final">
-                <source>The state cannot be read right now. Your choice is kept.</source>
+                <source>We cannot check your subscription right now. Your selection will stay the same.</source>
                 <target>Az állapot most nem olvasható. A választása megmarad.</target>
             </segment>
         </unit>
@@ -39,13 +39,13 @@
         </unit>
         <unit id="notice.pending">
             <segment state="final">
-                <source>Newsletter: if this address is not subscribed yet, an e-mail with a link arrives within a few minutes. The subscription begins when you open that link.</source>
+                <source>If you are not already subscribed, you will receive a confirmation email within a few minutes. Open the link in the email to subscribe to the newsletter.</source>
                 <target>Hírlevél: ha ez a cím még nincs feliratkozva, néhány percen belül érkezik egy e-mail egy hivatkozással. A feliratkozás akkor kezdődik, amikor megnyitja ezt a hivatkozást.</target>
             </segment>
         </unit>
         <unit id="notice.unsubscribed">
             <segment state="final">
-                <source>Your account no longer asks for the newsletter. If one still arrives, use the link at its end.</source>
+                <source>You have turned off the newsletter in your profile. If you still receive it, use the unsubscribe link at the end of the email.</source>
                 <target>A fiókja már nem kéri a hírlevelet. Ha mégis érkezik egy, használja a végén lévő hivatkozást.</target>
             </segment>
         </unit>

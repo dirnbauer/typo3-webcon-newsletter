@@ -21,8 +21,8 @@
         </unit>
         <unit id="state.unknown">
             <segment state="final">
-                <source>The state cannot be read right now. Your choice is kept.</source>
-                <target>目前无法读取状态。您的选择会保留。</target>
+                <source>We cannot check your subscription right now. Your selection will stay the same.</source>
+                <target>暂时无法查询订阅状态。您的选择将保持不变。</target>
             </segment>
         </unit>
         <unit id="field.legend">
@@ -39,14 +39,14 @@
         </unit>
         <unit id="notice.pending">
             <segment state="final">
-                <source>Newsletter: if this address is not subscribed yet, an e-mail with a link arrives within a few minutes. The subscription begins when you open that link.</source>
-                <target>新闻通讯：如果该地址尚未订阅，几分钟内会收到一封包含链接的邮件。打开该链接后，订阅即开始生效。</target>
+                <source>If you are not already subscribed, you will receive a confirmation email within a few minutes. Open the link in the email to subscribe to the newsletter.</source>
+                <target>如果您尚未订阅新闻通讯，您将在几分钟内收到一封确认邮件。请点击邮件中的链接完成订阅。</target>
             </segment>
         </unit>
         <unit id="notice.unsubscribed">
             <segment state="final">
-                <source>Your account no longer asks for the newsletter. If one still arrives, use the link at its end.</source>
-                <target>您的账户不再请求新闻通讯。如果仍收到新闻通讯，请使用其末尾的链接。</target>
+                <source>You have turned off the newsletter in your profile. If you still receive it, use the unsubscribe link at the end of the email.</source>
+                <target>您已在个人资料中取消勾选新闻通讯。如果仍收到邮件，请点击邮件末尾的退订链接。</target>
             </segment>
         </unit>
         <unit id="notice.error">

@@ -76,7 +76,7 @@ final class FemanagerTest extends FormTestCase
             self::assertSame(1, preg_match('/<input[^>]+id="femanager_field_newsletter"[^>]*>/', $html, $box), strip_tags($html));
             self::assertStringNotContainsString('checked="checked"', $box[0] ?? '');
             self::assertStringNotContainsString('required=', $box[0] ?? '');
-            self::assertStringContainsString('Yes, please send me the newsletter of Test site.', $html);
+            self::assertStringContainsString('Yes, please send me the newsletter from Test site.', $html);
             self::assertStringContainsString('New articles and news from Test site', $html);
         }
         self::assertSame([], $this->http()->calls(), 'An address that the account has not proven is not looked up.');
@@ -98,10 +98,10 @@ final class FemanagerTest extends FormTestCase
         self::assertSame([SignupSource::FemanagerRegistration->value, self::EMAIL, '[7]'], [$rows[0]['source'], $rows[0]['email'], $rows[0]['list_ids']]);
         self::assertSame($this->member(self::EMAIL)['uid'], $rows[0]['fe_user']);
         self::assertSame(
-            "Yes, please send me the newsletter of Test site. I can unsubscribe at any time through the link in every mail.\nNew articles and news from Test site, sent by Test site.",
+            "Yes, please send me the newsletter from Test site. I can unsubscribe at any time using the link in each email.\nNew articles and news from Test site, sent by Test site.",
             $rows[0]['consent_text'],
         );
-        self::assertStringContainsString('an e-mail with a link arrives within a few minutes', $this->follow($response));
+        self::assertStringContainsString('a confirmation email within a few minutes', $this->follow($response));
     }
 
     #[Test]
@@ -198,13 +198,13 @@ final class FemanagerTest extends FormTestCase
         $profile = $this->open('/profile', self::MEMBER);
 
         self::assertTrue($this->isTicked($profile));
-        self::assertStringContainsString('cannot be read right now', $this->text($profile));
+        self::assertStringContainsString('cannot check your subscription right now', $this->text($profile));
         self::assertSame('confirmed', $this->record($uid)->state->value);
     }
 
     #[Test]
-    #[TestWith(['/profile', 'cannot log in with this account again. If you receive our newsletter, it ends as well.'])]
-    #[TestWith(['/de/profil', 'nicht mehr anmelden. Wenn Sie unseren Newsletter erhalten, endet er ebenfalls.'])]
+    #[TestWith(['/profile', 'will no longer be able to log in with this account. Any newsletter subscription will also end.'])]
+    #[TestWith(['/de/profil', 'nicht mehr anmelden. Ein bestehendes Newsletter-Abonnement endet ebenfalls.'])]
     public function beforeAnAccountIsDeletedThePageSaysThatTheNewsletterEnds(string $path, string $sentence): void
     {
         self::assertStringContainsString($sentence, $this->text($this->open($path, self::MEMBER)));
