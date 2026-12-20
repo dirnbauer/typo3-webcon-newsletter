@@ -15,6 +15,26 @@
   max-width: 68rem;
 }
 
+/* Keep the seven steps the same size when the current step changes. */
+.nl-wizard .nav-pills {
+  gap: 0.375rem;
+  --typo3-nav-link-padding-x: 0.75rem;
+}
+
+.nl-wizard .nav-pills .nav-link {
+  border: 1px solid transparent;
+}
+
+.nl-wizard .nav-pills .nav-link:not(.active) {
+  background-color: transparent;
+  border-color: color-mix(in srgb, currentColor 42%, transparent);
+}
+
+.nl-wizard .nav-pills button.nav-link:hover,
+.nl-wizard .nav-pills button.nav-link:focus-visible {
+  border-color: currentColor;
+}
+
 .nl-wizard [hidden] {
   display: none !important;
 }
