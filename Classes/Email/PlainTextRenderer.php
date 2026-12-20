@@ -20,7 +20,7 @@ class PlainTextRenderer
      * @param \Closure(string): string $link from LinkDecorator, for https links
      * @param \Closure(string): string $editorialLink the same, mail addresses allowed
      */
-    public function render(EmailDocument $document, array $labels, string $dateLine, \Closure $link, \Closure $editorialLink): string
+    public function render(EmailDocument $document, array $labels, string $dateLine, \Closure $link, \Closure $editorialLink, bool $test = false): string
     {
         $guard = TagEscaper::guard(...);
         $rule = str_repeat('-', self::WIDTH);
@@ -40,16 +40,16 @@ class PlainTextRenderer
         $blocks[] = $rule;
         $blocks[] = self::wrap($guard($document->closing));
         $blocks[] = implode("\n", array_filter([
-            self::wrap($guard($document->footer->reason)),
-            $labels['footer_unsubscribe'] . ': ' . TagEscaper::UNSUBSCRIBE,
-            $document->footer->preferencesFormId === '' ? '' : $labels['footer_preferences'] . ': ' . TagEscaper::PREFERENCES,
+            self::wrap($guard($test ? $labels['test_notice'] : $document->footer->reason)),
+            $test ? '' : $labels['footer_unsubscribe'] . ': ' . TagEscaper::UNSUBSCRIBE,
+            $test || $document->footer->preferencesFormId === '' ? '' : $labels['footer_preferences'] . ': ' . TagEscaper::PREFERENCES,
         ], static fn(string $line): bool => $line !== ''));
         foreach (FooterText::company($document->footer, $labels) as $group) {
             $blocks[] = implode("\n", array_map(static fn(string $line): string => self::wrap($guard($line)), $group));
         }
         $blocks[] = implode("\n", array_map(
             static fn(array $entry): string => $entry['label'] . ': ' . ($entry['url'] === TagEscaper::MIRROR ? $entry['url'] : TagEscaper::url($entry['url'])),
-            FooterText::links($document->footer, $labels, $link),
+            FooterText::links($document->footer, $labels, $link, $test),
         ));
         $blocks[] = self::wrap($guard($document->footer->note));
         $blocks = array_filter(array_map(trim(...), $blocks), static fn(string $block): bool => $block !== '');

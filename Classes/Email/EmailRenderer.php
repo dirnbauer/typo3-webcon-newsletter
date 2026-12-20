@@ -6,6 +6,7 @@ namespace Webconsulting\WebconNewsletter\Email;
 
 use Psr\EventDispatcher\EventDispatcherInterface;
 use Symfony\Component\DependencyInjection\Attribute\AsAlias;
+use Symfony\Component\Mime\Email;
 use TYPO3Fluid\Fluid\View\TemplateView;
 use Webconsulting\WebconNewsletter\Components\EmailComponentCollection;
 use Webconsulting\WebconNewsletter\Contract\EmailRendererInterface;
@@ -67,16 +68,30 @@ readonly class EmailRenderer implements EmailRendererInterface
 
     public function render(EmailDocument $document): RenderedEmail
     {
+        return $this->build($document, null);
+    }
+
+    public function testMessage(EmailDocument $document, string $publicOrigin): Email
+    {
+        $test = new TestMessage($document, $publicOrigin);
+        $rendered = $this->build($document, $test);
+
+        return $test->mail->html($rendered->html)->text($rendered->text);
+    }
+
+    private function build(EmailDocument $document, ?TestMessage $test): RenderedEmail
+    {
         $labels = $this->labels->forLanguage($document->language);
-        $link = fn(string $url): string => $this->links->decorate($url, $document->site, $document->utm);
-        $editorialLink = fn(string $url): string => $this->links->editorial($url, $document->site, $document->utm);
+        $destination = static fn(string $url): string => $test?->link($url) ?? $url;
+        $link = fn(string $url): string => $destination($this->links->decorate($url, $document->site, $document->utm));
+        $editorialLink = fn(string $url): string => $destination($this->links->editorial($url, $document->site, $document->utm));
         $locale = $document->language->getLocale()->getName();
         $dateLine = self::date($document->date, $locale, \IntlDateFormatter::LONG);
         $dark = $document->design->colorScheme === ColorScheme::LightDark;
         $preset = $this->tokens->forPreset($document->preset);
         $theme = self::theme($preset, $dark, $document->isRightToLeft(), $labels);
 
-        $event = new BeforeIssueRenderedEvent($document, $this->variables($document, $theme, $dateLine, $link, $editorialLink, $dark));
+        $event = new BeforeIssueRenderedEvent($document, $this->variables($document, $theme, $dateLine, $link, $editorialLink, $dark, $test));
         $this->eventDispatcher->dispatch($event);
 
         $view = new TemplateView();
@@ -92,7 +107,7 @@ readonly class EmailRenderer implements EmailRendererInterface
 
         return new RenderedEmail(
             TagEscaper::releaseHtml($html),
-            $this->plainText->render($document, $labels, $dateLine, $link, $editorialLink),
+            $this->plainText->render($document, $labels, $dateLine, $link, $editorialLink, $test !== null),
         );
     }
 
@@ -142,7 +157,7 @@ readonly class EmailRenderer implements EmailRendererInterface
      * @param \Closure(string): string $editorialLink
      * @return array<string, mixed>
      */
-    private function variables(EmailDocument $document, array $theme, string $dateLine, \Closure $link, \Closure $editorialLink, bool $dark): array
+    private function variables(EmailDocument $document, array $theme, string $dateLine, \Closure $link, \Closure $editorialLink, bool $dark, ?TestMessage $test): array
     {
         $guard = TagEscaper::guard(...);
         $labels = $theme['l'];
@@ -150,7 +165,7 @@ readonly class EmailRenderer implements EmailRendererInterface
         $items = [];
         foreach ($document->items as $index => $item) {
             $url = $link($item->url);
-            $image = self::image($this->images->item($item->imageFileUid, $document->site, $item->fallbackAlt ?: $item->title));
+            $image = self::image($this->images->item($item->imageFileUid, $document->site, $item->fallbackAlt ?: $item->title), $test);
             if ($image !== null && $item->aiImageAlt !== null) {
                 $image['alt'] = $guard($labels['item_aiImage'] . ' ' . ($item->aiImageAlt ?: $item->title));
             }
@@ -178,9 +193,9 @@ readonly class EmailRenderer implements EmailRendererInterface
             'cssMark' => self::CSS_MARK,
             'header' => [
                 'siteName' => $siteName,
-                'logo' => self::image($this->images->logo($document->design->logo, $document->site, $document->siteName)),
-                'logoDark' => $dark ? self::image($this->images->logo($document->design->logoDark, $document->site, $document->siteName)) : null,
-                'mirror' => TagEscaper::MIRROR,
+                'logo' => self::image($this->images->logo($document->design->logo, $document->site, $document->siteName), $test),
+                'logoDark' => $dark ? self::image($this->images->logo($document->design->logoDark, $document->site, $document->siteName), $test) : null,
+                'mirror' => $test === null ? TagEscaper::MIRROR : '',
             ],
             'title' => $guard($document->title),
             'dateLine' => $dateLine,
@@ -189,13 +204,13 @@ readonly class EmailRenderer implements EmailRendererInterface
             'items' => $items,
             'closing' => $guard($document->closing),
             'footer' => [
-                'reason' => $guard($document->footer->reason),
-                'unsubscribe' => TagEscaper::UNSUBSCRIBE,
-                'preferences' => $document->footer->preferencesFormId === '' ? '' : TagEscaper::PREFERENCES,
+                'reason' => $guard($test !== null ? $labels['test_notice'] : $document->footer->reason),
+                'unsubscribe' => $test === null ? TagEscaper::UNSUBSCRIBE : '',
+                'preferences' => $test !== null || $document->footer->preferencesFormId === '' ? '' : TagEscaper::PREFERENCES,
                 'groups' => array_map(static fn(array $lines): array => array_map($guard, $lines), FooterText::company($document->footer, $labels)),
                 'links' => array_map(
                     static fn(array $entry): array => ['label' => $entry['label'], 'url' => $entry['url'] === TagEscaper::MIRROR ? $entry['url'] : TagEscaper::url($entry['url'])],
-                    FooterText::links($document->footer, $labels, $link),
+                    FooterText::links($document->footer, $labels, $link, $test !== null),
                 ),
                 'note' => $guard($document->footer->note),
             ],
@@ -205,10 +220,10 @@ readonly class EmailRenderer implements EmailRendererInterface
     /**
      * @return array{url: string, width: int, height: int, alt: string}|null
      */
-    private static function image(?EmailImage $image): ?array
+    private static function image(?EmailImage $image, ?TestMessage $test): ?array
     {
         return $image === null ? null : [
-            'url' => TagEscaper::url($image->url),
+            'url' => $test?->embed($image) ?? TagEscaper::url($image->url),
             'width' => $image->width,
             'height' => $image->height,
             'alt' => TagEscaper::guard($image->alt),

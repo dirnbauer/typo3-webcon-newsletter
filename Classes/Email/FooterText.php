@@ -49,13 +49,13 @@ final class FooterText
      * @param \Closure(string): string $link
      * @return list<array{label: string, url: string}> imprint, disclosure, privacy and the web version
      */
-    public static function links(FooterData $footer, array $labels, \Closure $link): array
+    public static function links(FooterData $footer, array $labels, \Closure $link, bool $test = false): array
     {
         $links = [
             ['label' => $labels[$footer->disclosureInImprint ? 'footer_imprintAndDisclosure' : 'footer_imprint'], 'url' => $link($footer->imprintUrl)],
             ['label' => $labels['footer_disclosure'], 'url' => $link($footer->disclosureUrl)],
             ['label' => $labels['footer_privacy'], 'url' => $link($footer->privacyUrl)],
-            ['label' => $labels['footer_webVersion'], 'url' => TagEscaper::MIRROR],
+            ['label' => $labels['footer_webVersion'], 'url' => $test ? '' : TagEscaper::MIRROR],
         ];
 
         return array_values(array_filter($links, static fn(array $entry): bool => $entry['url'] !== ''));

@@ -85,7 +85,7 @@ class ImageResolver
             $image = $this->process($file, ['maxWidth' => self::LOGO_MAX_WIDTH * 2, 'maxHeight' => self::LOGO_HEIGHT * 2], $site, $alt, self::LOGO_MAX_WIDTH);
 
             // The alt text of a logo is the name it stands for, whatever the file's metadata say.
-            return $image === null ? null : new EmailImage($image->url, $image->width, $image->height, $alt);
+            return $image === null ? null : new EmailImage($image->url, $image->width, $image->height, $alt, $image->file);
         } catch (\Throwable) {
             return null;
         }
@@ -117,7 +117,7 @@ class ImageResolver
         }
         $alt = trim((string)$original->getProperty('alternative'));
 
-        return new EmailImage($url, $drawnWidth, (int)max(1, round($height * $drawnWidth / $width)), $alt !== '' ? $alt : $fallbackAlt);
+        return new EmailImage($url, $drawnWidth, (int)max(1, round($height * $drawnWidth / $width)), $alt !== '' ? $alt : $fallbackAlt, $original->getStorage()->isPublic() ? $processed : null);
     }
 
     /** @param array<string, int|string> $instructions */

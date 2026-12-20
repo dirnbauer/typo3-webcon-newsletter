@@ -29,5 +29,10 @@
                 <source>AI-generated image.</source>
             </segment>
         </unit>
+        <unit id="test.notice">
+            <segment>
+                <source>This is a test email. No subscription was created.</source>
+            </segment>
+        </unit>
     </file>
 </xliff>

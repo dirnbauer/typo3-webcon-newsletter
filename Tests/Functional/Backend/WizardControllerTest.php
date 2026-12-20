@@ -9,6 +9,8 @@ use Psr\Http\Message\ResponseInterface;
 use TYPO3\CMS\Backend\Module\ModuleProvider;
 use TYPO3\CMS\Backend\Routing\Route;
 use TYPO3\CMS\Core\Cache\CacheManager;
+use TYPO3\CMS\Core\Core\ApplicationContext;
+use TYPO3\CMS\Core\Core\Environment;
 use TYPO3\CMS\Core\Core\SystemEnvironmentBuilder;
 use TYPO3\CMS\Core\FormProtection\FormProtectionFactory;
 use TYPO3\CMS\Core\Http\NormalizedParams;
@@ -22,6 +24,9 @@ use Webconsulting\WebconNewsletter\Domain\Model\Issue;
 use Webconsulting\WebconNewsletter\Domain\Repository\IssueRepository;
 use Webconsulting\WebconNewsletter\Domain\Repository\ItemRepository;
 use Webconsulting\WebconNewsletter\Tests\Functional\Handover\HandoverTestCase;
+use Webconsulting\WebconNewsletter\Tests\Support\GmailRecorder;
+use Webconsulting\WebconNewsletter\Transport\GmailTestMail;
+use Webconsulting\WebconNewsletter\Transport\TransportFactory;
 
 /** The wizard as an editor meets it: one request per button, in the dry run. */
 final class WizardControllerTest extends HandoverTestCase
@@ -194,6 +199,86 @@ final class WizardControllerTest extends HandoverTestCase
             'items' => [$item->uid => ['picture_token' => hash('sha256', 'photo')]]], $query);
         self::assertFalse($cache->has($key));
         self::assertSame('', $items->find($item->uid)->aiImageAlt);
+    }
+
+    #[Test]
+    public function gmailOnlySendsToTheConfiguredAccountAndNeverCompletesTheRegularTest(): void
+    {
+        $issue = $this->ready();
+        $query = ['issue' => $issue->uid, 'step' => 6];
+        $action = ['action' => 'sendGmail', 'confirmGmail' => 'self@example.org', 'addresses' => 'other@example.org'];
+        $recorder = $this->get(GmailRecorder::class);
+        self::assertSame($recorder, $this->get(GmailTestMail::class));
+        $file = tempnam(Environment::getVarPath(), 'gmail');
+        self::assertIsString($file);
+        $initialize = static fn(ApplicationContext $applicationContext) => Environment::initialize(
+            $applicationContext,
+            Environment::isCli(),
+            Environment::isComposerMode(),
+            Environment::getProjectPath(),
+            Environment::getPublicPath(),
+            Environment::getVarPath(),
+            Environment::getConfigPath(),
+            Environment::getCurrentScript(),
+            Environment::isWindows() ? 'WINDOWS' : 'UNIX',
+        );
+        $before = Environment::getContext();
+        $variables = [
+            'WEBCON_NEWSLETTER_GMAIL_SITE' => 'test',
+            'WEBCON_NEWSLETTER_GMAIL_USER' => 'self@example.org',
+            'WEBCON_NEWSLETTER_GMAIL_ORIGIN' => 'https://public.example',
+            'WEBCON_NEWSLETTER_GMAIL_PASSWORD_FILE' => $file,
+        ];
+        try {
+            foreach ($variables as $name => $value) {
+                putenv($name . '=' . $value);
+            }
+            self::assertStringNotContainsString('sendGmail', $this->body($this->show($query)));
+            $initialize(new ApplicationContext('Development'));
+            $html = $this->body($this->show($query));
+            self::assertMatchesRegularExpression('#value="sendGmail"[^>]+disabled#', $html);
+            self::assertStringNotContainsString('name="confirmGmail"', $html);
+            $this->post($action, $query);
+            self::assertStringContainsString('Could not confirm', $this->flash());
+            file_put_contents($file, 'abcd efgh ijkl mnop');
+            putenv(TransportFactory::LOCK . '=1');
+            $this->post($action, $query);
+            self::assertNull($recorder->mail);
+            putenv(TransportFactory::LOCK);
+            $this->letEditorsEdit();
+            $this->loginAs(2);
+            self::assertStringNotContainsString('self@example.org', $this->body($this->show($query)));
+            $this->post($action, $query);
+            self::assertNull($recorder->mail);
+            $this->loginAs(1);
+            self::assertTrue($recorder->ready());
+            self::assertSame('self@example.org', $recorder->address($issue));
+            $this->flash();
+            $html = $this->body($this->show($query));
+            self::assertStringContainsString('via Gmail to self@example.org', $html);
+            self::assertDoesNotMatchRegularExpression('#value="sendGmail"[^>]+disabled#', $html);
+            $this->post(['action' => 'sendGmail', 'confirmGmail' => 'other@example.org'], $query);
+            self::assertStringContainsString('Please confirm delivery', $this->flash());
+            self::assertNull($recorder->mail);
+            $this->post($action, $query);
+            self::assertStringContainsString('Gmail accepted', $this->flash());
+            self::assertNotNull($recorder->mail);
+            self::assertNotNull($recorder->envelope);
+            self::assertCount(1, $recorder->envelope->getRecipients());
+            self::assertSame('self@example.org', $recorder->envelope->getRecipients()[0]->getAddress());
+            self::assertSame('self@example.org', $recorder->mail->getTo()[0]->getAddress());
+            self::assertStringNotContainsString('other@example.org', $recorder->mail->toString());
+            self::assertFalse($this->read($issue)->isTested());
+            $this->post($action, $query);
+            self::assertStringContainsString('wait one minute', $this->flash());
+        } finally {
+            unlink($file);
+            $initialize($before);
+            foreach (array_keys($variables) as $name) {
+                putenv($name);
+            }
+            putenv(TransportFactory::LOCK);
+        }
     }
 
     #[Test]

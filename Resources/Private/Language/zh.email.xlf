@@ -145,5 +145,11 @@
                 <target>AI 生成的图片。</target>
             </segment>
         </unit>
+        <unit id="test.notice">
+            <segment state="final">
+                <source>This is a test email. No subscription was created.</source>
+                <target>这是一封测试邮件，未创建订阅。</target>
+            </segment>
+        </unit>
     </file>
 </xliff>

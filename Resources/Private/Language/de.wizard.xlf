@@ -2269,5 +2269,59 @@
                 <target>Alt-Text fehlt</target>
             </segment>
         </unit>
+        <unit id="step6.gmail.title">
+            <segment state="final">
+                <source>Gmail test delivery</source>
+                <target>Echte Testmail über Gmail</target>
+            </segment>
+        </unit>
+        <unit id="step6.gmail.help">
+            <segment state="final">
+                <source>Only {address} will receive this email. This does not use the mailing list or count as a Brevo test.</source>
+                <target>Nur {address} erhält diese Mail. Die Empfängerliste bleibt unberührt. Der Versand zählt nicht als Brevo-Test.</target>
+            </segment>
+        </unit>
+        <unit id="step6.gmail.missing">
+            <segment state="final">
+                <source>Configure a Google app password locally to enable delivery.</source>
+                <target>Für den Versand fehlt noch das lokale Google-App-Passwort.</target>
+            </segment>
+        </unit>
+        <unit id="step6.gmail.confirm">
+            <segment state="final">
+                <source>I confirm sending one real email via Gmail to {address}.</source>
+                <target>Ich bestätige den einmaligen Versand an {address}.</target>
+            </segment>
+        </unit>
+        <unit id="step6.gmail.send">
+            <segment state="final">
+                <source>Send via Gmail</source>
+                <target>Über Gmail senden</target>
+            </segment>
+        </unit>
+        <unit id="step6.gmail.sent">
+            <segment state="final">
+                <source>Gmail accepted the test email for {address}.</source>
+                <target>Gmail hat die Testmail an {address} angenommen.</target>
+            </segment>
+        </unit>
+        <unit id="step6.gmail.wait">
+            <segment state="final">
+                <source>Please wait one minute between test emails.</source>
+                <target>Bitte zwischen zwei Testmails eine Minute warten.</target>
+            </segment>
+        </unit>
+        <unit id="step6.gmail.failed">
+            <segment state="final">
+                <source>Could not confirm delivery. Check Gmail, the app password and the images before retrying.</source>
+                <target>Versand nicht bestätigt. Bitte vor einem neuen Versuch Gmail, App-Passwort und Bilder prüfen.</target>
+            </segment>
+        </unit>
+        <unit id="step6.gmail.required">
+            <segment state="final">
+                <source>Please confirm delivery to {address} first.</source>
+                <target>Bitte bestätige zuerst den Versand an {address}.</target>
+            </segment>
+        </unit>
     </file>
 </xliff>

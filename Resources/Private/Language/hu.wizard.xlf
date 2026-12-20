@@ -2269,5 +2269,59 @@
                 <target>Hiányzó alternatív szöveg</target>
             </segment>
         </unit>
+        <unit id="step6.gmail.title">
+            <segment state="final">
+                <source>Gmail test delivery</source>
+                <target>Gmail-próbaküldés</target>
+            </segment>
+        </unit>
+        <unit id="step6.gmail.help">
+            <segment state="final">
+                <source>Only {address} will receive this email. This does not use the mailing list or count as a Brevo test.</source>
+                <target>Csak {address} kapja meg a levelet. A címlista változatlan marad. Ez nem számít Brevo-tesztnek.</target>
+            </segment>
+        </unit>
+        <unit id="step6.gmail.missing">
+            <segment state="final">
+                <source>Configure a Google app password locally to enable delivery.</source>
+                <target>A küldéshez állítson be helyben egy Google-alkalmazásjelszót.</target>
+            </segment>
+        </unit>
+        <unit id="step6.gmail.confirm">
+            <segment state="final">
+                <source>I confirm sending one real email via Gmail to {address}.</source>
+                <target>Megerősítem, hogy egy valódi tesztlevelet küldök erre a címre: {address}.</target>
+            </segment>
+        </unit>
+        <unit id="step6.gmail.send">
+            <segment state="final">
+                <source>Send via Gmail</source>
+                <target>Küldés Gmailen keresztül</target>
+            </segment>
+        </unit>
+        <unit id="step6.gmail.sent">
+            <segment state="final">
+                <source>Gmail accepted the test email for {address}.</source>
+                <target>A Gmail átvette a tesztlevelet erre a címre: {address}.</target>
+            </segment>
+        </unit>
+        <unit id="step6.gmail.wait">
+            <segment state="final">
+                <source>Please wait one minute between test emails.</source>
+                <target>Várjon egy percet két tesztlevél között.</target>
+            </segment>
+        </unit>
+        <unit id="step6.gmail.failed">
+            <segment state="final">
+                <source>Could not confirm delivery. Check Gmail, the app password and the images before retrying.</source>
+                <target>A küldés nem igazolható. Újabb próbálkozás előtt ellenőrizze a Gmailt, az alkalmazásjelszót és a képeket.</target>
+            </segment>
+        </unit>
+        <unit id="step6.gmail.required">
+            <segment state="final">
+                <source>Please confirm delivery to {address} first.</source>
+                <target>Előbb erősítse meg a küldést erre a címre: {address}.</target>
+            </segment>
+        </unit>
     </file>
 </xliff>

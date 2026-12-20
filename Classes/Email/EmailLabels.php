@@ -15,7 +15,7 @@ class EmailLabels
         'footer.unsubscribe', 'footer.preferences', 'footer.register', 'footer.vatId', 'footer.representatives', 'footer.authority',
         'footer.chamber', 'footer.mediaOwner', 'footer.publisher', 'footer.mediaOwnerAndPublisher', 'footer.email', 'footer.phone',
         'footer.imprint', 'footer.imprintAndDisclosure', 'footer.disclosure', 'footer.privacy', 'footer.webVersion',
-        'footer.links',
+        'footer.links', 'test.notice',
     ];
 
     public function __construct(

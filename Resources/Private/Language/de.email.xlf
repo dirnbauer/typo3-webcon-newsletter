@@ -145,5 +145,11 @@
                 <target>KI-generiertes Bild.</target>
             </segment>
         </unit>
+        <unit id="test.notice">
+            <segment state="final">
+                <source>This is a test email. No subscription was created.</source>
+                <target>Dies ist eine Testmail. Es wurde kein Abo angelegt.</target>
+            </segment>
+        </unit>
     </file>
 </xliff>

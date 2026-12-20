@@ -21,6 +21,7 @@ use Webconsulting\WebconNewsletter\Domain\Model\Issue;
 use Webconsulting\WebconNewsletter\Domain\Repository\IssueRepository;
 use Webconsulting\WebconNewsletter\Support\Cast;
 use Webconsulting\WebconNewsletter\Transport\DryRunTransport;
+use Webconsulting\WebconNewsletter\Transport\GmailTestMail;
 
 /** Step 6: the checks before the hand-over, and the test mail. */
 readonly class ChecksStep implements StepInterface
@@ -35,6 +36,7 @@ readonly class ChecksStep implements StepInterface
         private HandoverServiceInterface $handover,
         private UriBuilder $uriBuilder,
         private Labels $labels,
+        private GmailTestMail $gmail,
     ) {}
 
     public function number(): int
@@ -50,6 +52,7 @@ readonly class ChecksStep implements StepInterface
     public function view(WizardContext $context, array $input): array
     {
         $issue = $context->issue();
+        $gmailAddress = $this->gmail->address($issue);
         $locked = $context->transport->reason === TransportReason::Locked;
         $default = $context->masterData->testAddresses !== []
             ? $context->masterData->testAddresses
@@ -57,6 +60,8 @@ readonly class ChecksStep implements StepInterface
 
         return [
             ...$this->report($context, $issue),
+            'gmailAddress' => $gmailAddress,
+            'gmailReady' => $gmailAddress !== '' && $this->gmail->ready(),
             'addresses' => $locked ? self::DEMO_ADDRESS : Cast::string($input['addresses'] ?? implode(', ', array_slice($default, 0, self::MAX_ADDRESSES))),
             'locked' => $locked,
             'dryRun' => !$context->transport->isLive(),
@@ -75,6 +80,23 @@ readonly class ChecksStep implements StepInterface
             $result->stay = true;
             $result->focus = 'checks';
             $result->notice(StepResult::OK, $this->labels->get(self::L . 'rechecked'));
+
+            return $result;
+        }
+        if ($action === 'sendGmail') {
+            $result->stay = true;
+            $result->focus = 'gmail';
+            $address = $this->gmail->address($issue);
+            if ($address !== '' && ($input['confirmGmail'] ?? null) !== $address) {
+                $result->notice(StepResult::WARNING, $this->labels->get(self::L . 'gmail.required', ['address' => $address]));
+
+                return $result;
+            }
+            $status = $this->gmail->send($issue);
+            $result->notice(
+                $status === 'sent' ? StepResult::OK : StepResult::ERROR,
+                $this->labels->get(self::L . 'gmail.' . $status, ['address' => $address]),
+            );
 
             return $result;
         }

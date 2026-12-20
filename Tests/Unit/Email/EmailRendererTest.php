@@ -29,6 +29,28 @@ final class EmailRendererTest extends TestCase
     }
 
     #[Test]
+    public function standaloneTestsUsePublicLinksAndOmitSubscriptionActionsInBothParts(): void
+    {
+        $document = EmailFixture::withItems(EmailFixture::document(logo: false, preferencesFormId: 'form'), [
+            new EmailItem('Seite', 'Text', EmailFixture::BASE . 'de/item', 'pages', 0),
+            new EmailItem('Blog', 'Text', 'https://third.example/news', 'pages', 0),
+        ]);
+        $renderer = EmailFixture::renderer();
+        $test = $renderer->testMessage($document, 'https://public.example');
+        foreach ([$test->getHtmlBody(), $test->getTextBody()] as $body) {
+            self::assertIsString($body);
+            self::assertStringContainsString('https://public.example/de/item', $body);
+            self::assertStringContainsString('https://third.example/news', $body);
+            self::assertStringNotContainsString(EmailFixture::BASE, $body);
+            self::assertStringContainsString('Dies ist eine Testmail', $body);
+            foreach (TagEscaper::ALLOWED as $tag) {
+                self::assertStringNotContainsString($tag, $body);
+            }
+        }
+        self::assertStringContainsString(TagEscaper::UNSUBSCRIBE, $renderer->render($document)->html);
+    }
+
+    #[Test]
     public function theAiDisclosureIsTranslatedAndOnlyOnTheGeneratedImage(): void
     {
         $document = EmailFixture::withItems(EmailFixture::document(), [

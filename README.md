@@ -26,6 +26,27 @@ With vision enabled, requesting a picture also requests a description of its cro
 An editor must review and accept each draft before it enters the mail. A description belongs to one
 newsletter item and leaves the original file metadata intact. Private drafts expire after one hour.
 
+## Send a single proof to your own Gmail account
+
+In the TYPO3 Development context an administrator can enable a separate Gmail action in step 6.
+Set the following environment variables in the local PHP process.
+
+| Variable | Example |
+| --- | --- |
+| `WEBCON_NEWSLETTER_GMAIL_SITE` | `demo` |
+| `WEBCON_NEWSLETTER_GMAIL_USER` | `editor@example.org` |
+| `WEBCON_NEWSLETTER_GMAIL_ORIGIN` | `https://www.example.org` |
+| `WEBCON_NEWSLETTER_GMAIL_PASSWORD_FILE` | `/run/secrets/newsletter-gmail` |
+
+Store a [Google app password](https://support.google.com/accounts/answer/185833) in the file
+outside the web root and version control, readable only by the PHP user. Leave the file out to
+disable delivery. The global forced dry-run lock also disables this action.
+
+Confirming the Gmail action sends a **real email** via Gmail SMTP over TLS to the configured
+account only. It embeds public JPEG and PNG crops and replaces the local site origin in links.
+The normal dry-run test, TYPO3 mail settings, campaign, approval and recipient lists stay unchanged.
+A Gmail proof does not satisfy the Brevo test requirement. Allow one minute between attempts.
+
 ## Requirements
 
 TYPO3 14.3 and PHP 8.4. Optional: Desiderio (themes and status pages), News, Powermail, femanager,

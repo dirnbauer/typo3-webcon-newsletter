@@ -1891,5 +1891,50 @@
                 <source>Missing alt text</source>
             </segment>
         </unit>
+        <unit id="step6.gmail.title">
+            <segment>
+                <source>Gmail test delivery</source>
+            </segment>
+        </unit>
+        <unit id="step6.gmail.help">
+            <segment>
+                <source>Only {address} will receive this email. This does not use the mailing list or count as a Brevo test.</source>
+            </segment>
+        </unit>
+        <unit id="step6.gmail.missing">
+            <segment>
+                <source>Configure a Google app password locally to enable delivery.</source>
+            </segment>
+        </unit>
+        <unit id="step6.gmail.confirm">
+            <segment>
+                <source>I confirm sending one real email via Gmail to {address}.</source>
+            </segment>
+        </unit>
+        <unit id="step6.gmail.send">
+            <segment>
+                <source>Send via Gmail</source>
+            </segment>
+        </unit>
+        <unit id="step6.gmail.sent">
+            <segment>
+                <source>Gmail accepted the test email for {address}.</source>
+            </segment>
+        </unit>
+        <unit id="step6.gmail.wait">
+            <segment>
+                <source>Please wait one minute between test emails.</source>
+            </segment>
+        </unit>
+        <unit id="step6.gmail.failed">
+            <segment>
+                <source>Could not confirm delivery. Check Gmail, the app password and the images before retrying.</source>
+            </segment>
+        </unit>
+        <unit id="step6.gmail.required">
+            <segment>
+                <source>Please confirm delivery to {address} first.</source>
+            </segment>
+        </unit>
     </file>
 </xliff>

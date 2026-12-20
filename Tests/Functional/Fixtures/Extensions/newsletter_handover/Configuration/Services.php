@@ -11,15 +11,19 @@ use Webconsulting\WebconNewsletter\Contract\EmailRendererInterface;
 use Webconsulting\WebconNewsletter\Contract\PreflightRunnerInterface;
 use Webconsulting\WebconNewsletter\Tests\Support\FixturePreflight;
 use Webconsulting\WebconNewsletter\Tests\Support\FixtureRenderer;
+use Webconsulting\WebconNewsletter\Tests\Support\GmailRecorder;
+use Webconsulting\WebconNewsletter\Transport\GmailTestMail;
 
 /** The hand-over is tested without the real e-mail and without the real checks. */
 return static function (ContainerConfigurator $configurator, ContainerBuilder $builder): void {
     $services = $configurator->services()->defaults()->autowire()->public();
+    $services->set(GmailRecorder::class);
     $services->set(FixtureRenderer::class);
     $services->set(FixturePreflight::class);
     $builder->addCompilerPass(new class implements CompilerPassInterface {
         public function process(ContainerBuilder $container): void
         {
+            $container->setAlias(GmailTestMail::class, GmailRecorder::class)->setPublic(true);
             $container->setAlias(EmailRendererInterface::class, FixtureRenderer::class)->setPublic(true);
             $container->setAlias(PreflightRunnerInterface::class, FixturePreflight::class)->setPublic(true);
         }

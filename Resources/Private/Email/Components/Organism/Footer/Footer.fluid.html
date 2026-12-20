@@ -13,7 +13,7 @@
 <tr><td class="em-px {settings.k.bg}" bgcolor="{settings.c.bg}" style="padding:36px 24px 32px;background-color:{settings.c.bg}">
 <table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" bgcolor="{settings.c.muted}" class="{settings.k.muted}" style="background-color:{settings.c.muted};border-radius:{settings.radius}px;border-collapse:separate"><tr><td class="em-pc" style="padding:24px">
 <f:if condition="{reason}"><em:atom.text variant="small" bottom="6">{reason}</em:atom.text></f:if>
-<p style="margin:0 0 {f:if(condition: preferences, then: 10, else: 18)}px;font-family:{settings.font};font-size:15px;line-height:22px"><em:atom.link href="{unsubscribe}" weight="600">{settings.l.footer_unsubscribe}</em:atom.link></p>
+<f:if condition="{unsubscribe}"><p style="margin:0 0 {f:if(condition: preferences, then: 10, else: 18)}px;font-family:{settings.font};font-size:15px;line-height:22px"><em:atom.link href="{unsubscribe}" weight="600">{settings.l.footer_unsubscribe}</em:atom.link></p></f:if>
 <f:if condition="{preferences}"><p style="margin:0 0 18px;font-family:{settings.font};font-size:15px;line-height:22px"><em:atom.link href="{preferences}">{settings.l.footer_preferences}</em:atom.link></p></f:if>
 <em:atom.separator />
 <f:for each="{groups}" as="lines" iteration="group">

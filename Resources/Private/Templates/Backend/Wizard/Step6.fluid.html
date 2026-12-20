@@ -81,6 +81,25 @@
             </f:if>
         </div>
     </fieldset>
+    <f:if condition="{gmailAddress}">
+        <fieldset class="nl-group" id="gmail" tabindex="-1">
+            <legend class="nl-legend"><f:translate key="{l}gmail.title" /></legend>
+            <p><f:translate key="{l}gmail.help" arguments="{address: gmailAddress}" /></p>
+            <f:if condition="{gmailReady}">
+                <f:then>
+                    <div class="form-check mb-3">
+                        <input class="form-check-input" type="checkbox" name="confirmGmail" id="confirm-gmail" value="{gmailAddress}" autocomplete="off" />
+                        <label class="form-check-label" for="confirm-gmail"><f:translate key="{l}gmail.confirm" arguments="{address: gmailAddress}" /></label>
+                    </div>
+                </f:then>
+                <f:else><p class="text-warning"><f:translate key="{l}gmail.missing" /></p></f:else>
+            </f:if>
+            <button type="submit" class="btn btn-warning" name="action" value="sendGmail"
+                {f:if(condition: gmailReady, else: 'disabled="disabled"')}>
+                <core:icon identifier="actions-envelope" size="small" /> <f:translate key="{l}gmail.send" />
+            </button>
+        </fieldset>
+    </f:if>
 </f:render>
 </f:section>
 </html>
