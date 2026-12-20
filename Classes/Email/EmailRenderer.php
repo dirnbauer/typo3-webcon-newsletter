@@ -154,11 +154,12 @@ readonly class EmailRenderer implements EmailRendererInterface
             if ($image !== null && $item->aiImageAlt !== null) {
                 $image['alt'] = $guard($labels['item_aiImage'] . ' ' . ($item->aiImageAlt ?: $item->title));
             }
+            $readTitle = \MessageFormatter::formatMessage($locale, $labels['item_readTitle'], ['title' => $item->title]);
             $items[] = [
                 'title' => $guard($item->title),
                 'text' => $guard($item->text),
                 'url' => TagEscaper::url($url),
-                'readTitle' => $guard(sprintf($labels['item_readTitle'], $item->title)),
+                'readTitle' => $guard($readTitle === false ? $labels['item_read'] : $readTitle),
                 'badge' => $guard($labels['badge_' . $item->source] ?? ucfirst($item->source)),
                 'date' => $item->date === null ? '' : self::date($item->date, $locale, \IntlDateFormatter::MEDIUM),
                 'image' => $image,

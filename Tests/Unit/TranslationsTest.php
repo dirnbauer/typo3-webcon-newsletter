@@ -75,7 +75,11 @@ final class TranslationsTest extends TestCase
         foreach (['email.xlf' => 'source', 'de.email.xlf' => 'target', 'zh.email.xlf' => 'target', 'hu.email.xlf' => 'target'] as $file => $element) {
             $units = self::units($folder . $file, $element);
             self::assertNotSame('', $units['item.read'], $file);
-            self::assertTrue(str_starts_with($units['item.readTitle'], $units['item.read']), $file);
+            $title = 'Design & 100% {Fluid}';
+            $label = \MessageFormatter::formatMessage($element === 'source' ? 'en' : substr($file, 0, 2), $units['item.readTitle'], ['title' => $title]);
+            self::assertIsString($label, $file);
+            self::assertStringStartsWith($units['item.read'], $label, $file);
+            self::assertStringContainsString($title, $label, $file);
         }
     }
 

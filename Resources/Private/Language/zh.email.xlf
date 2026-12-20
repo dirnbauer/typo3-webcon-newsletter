@@ -15,8 +15,8 @@
         </unit>
         <unit id="item.readTitle">
             <segment state="final">
-                <source>Read on: %s</source>
-                <target>阅读更多：%s</target>
+                <source>Read on: {title}</source>
+                <target>阅读更多：{title}</target>
             </segment>
         </unit>
         <unit id="badge.pages">

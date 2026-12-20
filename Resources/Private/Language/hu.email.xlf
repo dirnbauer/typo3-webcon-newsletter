@@ -15,8 +15,8 @@
         </unit>
         <unit id="item.readTitle">
             <segment state="final">
-                <source>Read on: %s</source>
-                <target>Bővebben: %s</target>
+                <source>Read on: {title}</source>
+                <target>Bővebben: {title}</target>
             </segment>
         </unit>
         <unit id="badge.pages">

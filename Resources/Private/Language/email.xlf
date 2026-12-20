@@ -3,7 +3,7 @@
     <file id="webcon_newsletter.email">
         <unit id="header.webVersion"><segment><source>View in browser</source></segment></unit>
         <unit id="item.read"><segment><source>Read on</source></segment></unit>
-        <unit id="item.readTitle"><notes><note>%s is the title of the item. Must begin with the text of item.read.</note></notes><segment><source>Read on: %s</source></segment></unit>
+        <unit id="item.readTitle"><notes><note>{title} is the title of the item. Must begin with the text of item.read.</note></notes><segment><source>Read on: {title}</source></segment></unit>
         <unit id="badge.pages"><segment><source>Article</source></segment></unit>
         <unit id="badge.news"><segment><source>News</source></segment></unit>
         <unit id="footer.unsubscribe"><segment><source>Unsubscribe from this newsletter</source></segment></unit>
