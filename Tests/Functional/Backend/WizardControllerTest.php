@@ -33,6 +33,9 @@ final class WizardControllerTest extends HandoverTestCase
         self::assertStringContainsString('Step 1 of 7: Issue', $html);
         self::assertMatchesRegularExpression('#<h1 id="nl-heading"[^>]*tabindex="-1"#', $html);
         self::assertStringContainsString('data-nl-focus="nl-heading"', $html);
+        self::assertStringContainsString('class="nav-link active" aria-current="step"', $html);
+        self::assertStringContainsString('class="nav-link disabled" aria-disabled="true"', $html);
+        self::assertStringNotContainsString('value="goto:5"', $html);
         foreach (['title', 'occasion', 'language', 'issue_date', 'send_at', 'subject', 'preheader', 'intro'] as $name) {
             self::assertMatchesRegularExpression('#name="' . $name . '"#', $html, $name);
         }
@@ -141,6 +144,18 @@ final class WizardControllerTest extends HandoverTestCase
         self::assertSame(303, $response->getStatusCode(), $this->body($response));
         self::assertContains(LogAction::ConsentConfirmed, $this->timeline($issue));
         self::assertNotNull($this->read($issue)->consentConfirmedAt);
+    }
+
+    #[Test]
+    public function thePreviewMarksTheCurrentStepTabAndWidthAndKeepsStepChangesAsSubmits(): void
+    {
+        $issue = $this->ready();
+        $html = $this->body($this->show(['issue' => $issue->uid, 'step' => 5, 'width' => '360']));
+
+        self::assertStringContainsString('<button type="submit" class="nav-link" name="action" value="goto:3"', $html);
+        self::assertStringNotContainsString('value="goto:5"', $html);
+        self::assertMatchesRegularExpression('#class="nav-link active" href="[^"]*tab=html[^"]*" aria-current="page"#', $html);
+        self::assertMatchesRegularExpression('#class="btn btn-default active" href="[^"]*width=360[^"]*" aria-current="true"#', $html);
     }
 
     #[Test]

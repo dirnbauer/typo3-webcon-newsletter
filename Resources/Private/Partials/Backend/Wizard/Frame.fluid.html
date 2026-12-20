@@ -10,36 +10,36 @@
         <f:comment>Enter in a text field saves the draft: the first submit button of a form is its default.</f:comment>
         <button type="submit" name="action" value="save" hidden="hidden" tabindex="-1"><f:translate key="{l}button.save" /></button>
 
-        <p class="nl-kicker">
-            <span class="nl-kicker-title">{issueTitle}</span>
+        <p class="d-flex flex-wrap align-items-center gap-2">
+            <strong class="text-break">{issueTitle}</strong>
             <f:if condition="{issue}"><span class="badge badge-{f:if(condition: '{issue.state.value} == \'draft\'', then: 'default', else: 'info')}">{stateLabel}</span></f:if>
             <f:if condition="{dryRun}"><span class="badge badge-notice" title="{transportReason}"><f:translate key="{l}dryRun.badge" /></span></f:if>
         </p>
 
-        <nav class="nl-steps-nav" aria-label="{f:translate(key: '{l}steps.label')}">
-            <ol class="nl-steps">
+        <nav class="mb-3" aria-label="{f:translate(key: '{l}steps.label')}">
+            <ol class="nav nav-pills">
                 <f:for each="{steps}" as="item">
-                    <li class="nl-steps-item{f:if(condition: item.current, then: ' is-current')}{f:if(condition: item.done, then: ' is-done')}">
+                    <li class="nav-item">
                         <f:if condition="{item.current}">
                             <f:then>
-                                <span class="nl-step" aria-current="step">
-                                    <span class="nl-step-number" aria-hidden="true">{item.number}</span>
+                                <span class="nav-link active" aria-current="step">
+                                    <span class="me-1" aria-hidden="true">{item.number}</span>
                                     <span class="visually-hidden"><f:translate key="{l}steps.current" arguments="{step: item.number}" /></span>
-                                    <span class="nl-step-name">{item.name}</span>
+                                    {item.name}
                                 </span>
                             </f:then>
                             <f:else if="{item.open}">
-                                <button type="submit" class="nl-step" name="action" value="goto:{item.number}">
-                                    <span class="nl-step-number" aria-hidden="true"><f:if condition="{item.done}"><f:then><core:icon identifier="actions-check" size="small" /></f:then><f:else>{item.number}</f:else></f:if></span>
+                                <button type="submit" class="nav-link" name="action" value="goto:{item.number}">
+                                    <span class="me-1" aria-hidden="true"><f:if condition="{item.done}"><f:then><core:icon identifier="actions-check" size="small" /></f:then><f:else>{item.number}</f:else></f:if></span>
                                     <span class="visually-hidden"><f:translate key="{l}steps.{f:if(condition: item.done, then: 'done', else: 'open')}" arguments="{step: item.number}" /></span>
-                                    <span class="nl-step-name">{item.name}</span>
+                                    {item.name}
                                 </button>
                             </f:else>
                             <f:else>
-                                <span class="nl-step is-locked">
-                                    <span class="nl-step-number" aria-hidden="true">{item.number}</span>
+                                <span class="nav-link disabled" aria-disabled="true">
+                                    <span class="me-1" aria-hidden="true">{item.number}</span>
                                     <span class="visually-hidden"><f:translate key="{l}steps.locked" arguments="{step: item.number}" /></span>
-                                    <span class="nl-step-name">{item.name}</span>
+                                    {item.name}
                                 </span>
                             </f:else>
                         </f:if>
