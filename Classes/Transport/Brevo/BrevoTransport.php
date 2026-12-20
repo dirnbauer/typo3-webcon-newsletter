@@ -287,6 +287,7 @@ final readonly class BrevoTransport implements NewsletterTransportInterface
             'recipients' => self::recipients($payload->listIds, $payload->segmentIds, $payload->exclusionListIds),
             'tag' => $payload->tag,
             'mirrorActive' => $payload->mirrorActive,
+            'updateFormId' => $payload->updateFormId,
         ];
 
         return array_filter($body, static fn(mixed $value): bool => $value !== '' && $value !== []);

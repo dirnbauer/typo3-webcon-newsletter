@@ -92,7 +92,7 @@ final class BrevoTransportTest extends TestCase
         $this->http->answer(201, ['id' => 77])->answer(204)->answer(204)->answer(204);
 
         $reference = $this->brevo->createCampaign(self::payload());
-        $this->brevo->updateCampaign($reference, self::payload());
+        $this->brevo->updateCampaign($reference, self::payload('0123456789abcdef01234567'));
         $this->brevo->schedule($reference, new \DateTimeImmutable('2027-01-15 09:00', new \DateTimeZone('Europe/Vienna')));
         $this->brevo->cancelSchedule($reference);
 
@@ -104,7 +104,7 @@ final class BrevoTransportTest extends TestCase
         self::assertSame(77, $reference->id);
         self::assertSame(['POST /v3/emailCampaigns', 'PUT /v3/emailCampaigns/77', 'PUT /v3/emailCampaigns/77', 'PUT /v3/emailCampaigns/77/status'], $this->http->calls());
         self::assertSame($campaign, $this->http->requests[0]['body'] ?? null);
-        self::assertSame($campaign, $this->http->requests[1]['body'] ?? null);
+        self::assertSame([...$campaign, 'updateFormId' => '0123456789abcdef01234567'], $this->http->requests[1]['body'] ?? null);
         self::assertSame(['scheduledAt' => '2027-01-15T08:00:00.000Z', 'recipients' => $recipients], $this->http->requests[2]['body'] ?? null);
         self::assertSame(['status' => 'draft'], $this->http->requests[3]['body'] ?? null);
     }
@@ -288,8 +288,8 @@ final class BrevoTransportTest extends TestCase
         $this->brevo->createCampaign(self::payload());
     }
 
-    private static function payload(): CampaignPayload
+    private static function payload(string $updateFormId = ''): CampaignPayload
     {
-        return new CampaignPayload('January', 3, 'News', '<p>Hi</p>', 'Preview', 'reply@example.org', [4], [], [6], 'uuid');
+        return new CampaignPayload('January', 3, 'News', '<p>Hi</p>', 'Preview', 'reply@example.org', [4], [], [6], 'uuid', updateFormId: $updateFormId);
     }
 }

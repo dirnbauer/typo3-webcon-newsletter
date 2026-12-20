@@ -18,6 +18,7 @@ final readonly class MasterData
      * @param list<int> $defaultListIds
      * @param list<int> $exclusionListIds
      * @param list<string> $testAddresses
+     * @param string $updateFormId Brevo's form where a reader changes topics and address, empty for none
      * @param array<string, LanguageTexts> $texts by two-letter code
      * @param list<int> $pageDoktypes
      */
@@ -43,6 +44,7 @@ final readonly class MasterData
         public int $maxItems = 40,
         public bool $fourEyes = false,
         public UtmData $utm = new UtmData(),
+        public string $updateFormId = '',
     ) {}
 
     /** The standard texts of a language ("de" or "de-AT"), empty ones when the language has none. */

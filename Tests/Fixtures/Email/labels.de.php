@@ -10,6 +10,7 @@ return [
     'badge_pages' => 'Beitrag',
     'badge_news' => 'Aktuelles',
     'footer_unsubscribe' => 'Newsletter abbestellen',
+    'footer_preferences' => 'Einstellungen verwalten',
     'footer_register' => 'Firmenbuch',
     'footer_vatId' => 'UID',
     'footer_representatives' => 'Geschäftsführung',

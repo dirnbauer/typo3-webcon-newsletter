@@ -6,7 +6,7 @@ namespace Webconsulting\WebconNewsletter\Email;
 
 /**
  * Brevo evaluates "{{ }}" and "{% %}" in the HTML it gets. Only the templates may write such tags,
- * and only the two below. Every brace that comes from an editor, a record or the master data is
+ * and only the three below. Every brace that comes from an editor, a record or the master data is
  * swapped for a stand-in before rendering and written as a character reference afterwards, so it
  * reaches the reader as text and Brevo never sees it as a tag.
  */
@@ -14,7 +14,9 @@ final class TagEscaper
 {
     public const string UNSUBSCRIBE = '{{ unsubscribe }}';
     public const string MIRROR = '{{ mirror }}';
-    public const array ALLOWED = [self::UNSUBSCRIBE, self::MIRROR];
+    /** Brevo's "update profile" form. Written only when the master data name that form. */
+    public const string PREFERENCES = '{{ update_profile }}';
+    public const array ALLOWED = [self::UNSUBSCRIBE, self::MIRROR, self::PREFERENCES];
 
     // Private-use characters: they survive Fluid's escaping untouched and mean nothing in a text.
     private const string OPEN = "\u{E000}";

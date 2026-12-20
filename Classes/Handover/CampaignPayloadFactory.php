@@ -9,6 +9,7 @@ use Webconsulting\WebconNewsletter\Domain\Dto\CampaignPayload;
 use Webconsulting\WebconNewsletter\Domain\Enum\IssueState;
 use Webconsulting\WebconNewsletter\Domain\Model\Issue;
 use Webconsulting\WebconNewsletter\Email\EmailDocumentFactory;
+use Webconsulting\WebconNewsletter\Email\TagEscaper;
 
 /** What Brevo gets for an issue: the approved snapshot, or the mail as it is now for a test. */
 readonly class CampaignPayloadFactory
@@ -36,6 +37,7 @@ readonly class CampaignPayloadFactory
             segmentIds: $issue->segmentIds,
             exclusionListIds: $issue->exclusionListIds,
             tag: $handoverUuid,
+            updateFormId: str_contains($html, TagEscaper::PREFERENCES) ? $document->footer->preferencesFormId : '',
         );
     }
 }

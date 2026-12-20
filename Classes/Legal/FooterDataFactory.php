@@ -45,6 +45,7 @@ readonly class FooterDataFactory
             disclosureUrl: $austria && !$disclosureInImprint ? ($this->urlBuilder->page($site, $language, $legal->disclosurePid) ?? '') : '',
             disclosureInImprint: $disclosureInImprint,
             note: $masterData->design->footerNote,
+            preferencesFormId: $masterData->updateFormId,
         );
     }
 }

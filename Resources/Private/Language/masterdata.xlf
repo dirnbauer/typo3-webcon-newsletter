@@ -356,6 +356,16 @@
                 <source>For example a list of people who must not be written to. Preselected in every issue.</source>
             </segment>
         </unit>
+        <unit id="field.brevo.updateFormId.label">
+            <segment>
+                <source>Brevo form for preferences</source>
+            </segment>
+        </unit>
+        <unit id="field.brevo.updateFormId.help">
+            <segment>
+                <source>The 24 characters in the address bar while you edit the “update profile” form in Brevo. With it, every newsletter shows “Manage preferences” below the unsubscribe link. Leave it empty to show no such link.</source>
+            </segment>
+        </unit>
         <unit id="field.brevo.testAddresses.label">
             <segment>
                 <source>Test addresses</source>
@@ -954,6 +964,11 @@
         <unit id="error.topic">
             <segment>
                 <source>Write every line as number, colon, name, for example “12: Product news”.</source>
+            </segment>
+        </unit>
+        <unit id="error.formId">
+            <segment>
+                <source>The id of a Brevo form has exactly 24 letters and digits. Copy it from the address bar while you edit the form.</source>
             </segment>
         </unit>
         <unit id="error.url">

@@ -138,6 +138,7 @@ readonly class MasterDataFactory
             newsDetailPid: $int('sources.newsDetailPid'),
             maxItems: $int('sources.maxItems') ?: 40,
             fourEyes: Cast::bool($get('approval.fourEyes') ?? false),
+            updateFormId: $string('brevo.updateFormId'),
             utm: new UtmData(
                 enabled: Cast::bool($get('utm.enabled') ?? true),
                 source: $string('utm.source') ?: 'newsletter',

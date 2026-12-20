@@ -85,6 +85,10 @@ settings:
     category: newsletter.brevo
     type: stringlist
     default: []
+  newsletter.brevo.updateFormId:
+    category: newsletter.brevo
+    type: string
+    default: ''
   newsletter.company.name:
     category: newsletter.company
     type: string

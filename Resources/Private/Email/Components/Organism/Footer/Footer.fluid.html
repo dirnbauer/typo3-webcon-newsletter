@@ -1,18 +1,20 @@
 <html xmlns:f="http://typo3.org/ns/TYPO3Fluid/Fluid/ViewHelpers" xmlns:em="http://typo3.org/ns/Webconsulting/WebconNewsletter/Components/EmailComponentCollection" data-namespace-typo3-fluid="true">
 <f:comment>
     The legal footer, in the order of the plan's section 11: why the reader gets the mail, the
-    unsubscribe link, the company block, the legal links, a note. The unsubscribe link is at least
+    unsubscribe link, the link to Brevo's preferences form if there is one, the company block, the legal links, a note. The unsubscribe link is at least
     14 px, underlined and in the link colour: it must be found.
 </f:comment>
 <f:argument name="reason" type="string" optional="{true}" default="" />
 <f:argument name="unsubscribe" type="string" />
+<f:argument name="preferences" type="string" optional="{true}" default="" />
 <f:argument name="groups" type="array" optional="{true}" default="{}" description="Groups of lines of the company block" />
 <f:argument name="links" type="array" optional="{true}" default="{}" description="label and url each" />
 <f:argument name="note" type="string" optional="{true}" default="" />
 <tr><td class="em-px {settings.k.bg}" bgcolor="{settings.c.bg}" style="padding:36px 24px 32px;background-color:{settings.c.bg}">
 <table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" bgcolor="{settings.c.muted}" class="{settings.k.muted}" style="background-color:{settings.c.muted};border-radius:{settings.radius}px;border-collapse:separate"><tr><td class="em-pc" style="padding:24px">
 <f:if condition="{reason}"><em:atom.text variant="small" bottom="6">{reason}</em:atom.text></f:if>
-<p style="margin:0 0 18px;font-family:{settings.font};font-size:15px;line-height:22px"><em:atom.link href="{unsubscribe}" weight="600">{settings.l.footer_unsubscribe}</em:atom.link></p>
+<p style="margin:0 0 {f:if(condition: preferences, then: 10, else: 18)}px;font-family:{settings.font};font-size:15px;line-height:22px"><em:atom.link href="{unsubscribe}" weight="600">{settings.l.footer_unsubscribe}</em:atom.link></p>
+<f:if condition="{preferences}"><p style="margin:0 0 18px;font-family:{settings.font};font-size:15px;line-height:22px"><em:atom.link href="{preferences}">{settings.l.footer_preferences}</em:atom.link></p></f:if>
 <em:atom.separator />
 <f:for each="{groups}" as="lines" iteration="group">
 <p class="{settings.k.mutedFg}" style="margin:{f:if(condition: group.isFirst, then: 18, else: 10)}px 0 0;font-family:{settings.font};font-size:13px;line-height:20px;color:{settings.c.mutedFg};word-break:break-word"><f:for each="{lines}" as="line" iteration="i"><f:if condition="{group.isFirst} && {i.isFirst}"><f:then><strong class="{settings.k.fg}" style="font-weight:600;color:{settings.c.fg}">{line}</strong></f:then><f:else>{line}</f:else></f:if><f:if condition="!{i.isLast}"><br></f:if></f:for></p>

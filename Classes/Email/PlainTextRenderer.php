@@ -42,6 +42,7 @@ class PlainTextRenderer
         $blocks[] = implode("\n", array_filter([
             self::wrap($guard($document->footer->reason)),
             $labels['footer_unsubscribe'] . ': ' . TagEscaper::UNSUBSCRIBE,
+            $document->footer->preferencesFormId === '' ? '' : $labels['footer_preferences'] . ': ' . TagEscaper::PREFERENCES,
         ], static fn(string $line): bool => $line !== ''));
         foreach (FooterText::company($document->footer, $labels) as $group) {
             $blocks[] = implode("\n", array_map(static fn(string $line): string => self::wrap($guard($line)), $group));

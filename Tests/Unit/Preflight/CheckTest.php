@@ -107,6 +107,8 @@ final class CheckTest extends TestCase
         yield 'unsubscribe text missing' => [UnsubscribeTextCheck::class, ['email' => new RenderedEmail(self::LINK, 'Text')], $blocking, 'unsubscribeText.blocking'];
 
         yield 'allowed tags' => [TemplateTagsCheck::class, ['email' => $html(self::LINK . '<a href="{{ mirror }}">Web</a> { one } &#123;&#123; x }}')], $passed, 'templateTags.passed'];
+        yield 'preferences without a form' => [TemplateTagsCheck::class, ['email' => $html(self::LINK . '<a href="{{ update_profile }}">Manage</a>')], $blocking, 'templateTags.blocking'];
+        yield 'preferences with a form' => [TemplateTagsCheck::class, ['email' => $html(self::LINK . '<a href="{{ update_profile }}">Manage</a>'), 'updateFormId' => '0123456789abcdef01234567'], $passed, 'templateTags.passed'];
         yield 'another tag' => [TemplateTagsCheck::class, ['email' => $html(self::LINK . '{{ contact.EMAIL }}')], $blocking, 'templateTags.blocking'];
         yield 'a command' => [TemplateTagsCheck::class, ['email' => $html('{% if 1 %}')], $blocking, 'templateTags.blocking'];
         yield 'a tag in the subject' => [TemplateTagsCheck::class, ['issue' => ['subject' => 'Hi {{ contact.FIRSTNAME }}']], $blocking, 'templateTags.blocking'];
@@ -383,6 +385,7 @@ final class CheckTest extends TestCase
         bool $live = false,
         PreflightStage $stage = PreflightStage::Checks,
         string $base = 'https://www.example.com/',
+        string $updateFormId = '',
     ): PreflightContext {
         $site = new Site('test', 1, ['base' => $base]);
         $model = Issue::fromRow(['uid' => 1, 'title' => 'January', 'subject' => 'News', 'issue_date' => '2027-01-15', ...$issue]);
@@ -391,7 +394,7 @@ final class CheckTest extends TestCase
             issue: $model,
             items: array_map(IssueItem::fromRow(...), $items),
             site: $site,
-            masterData: new MasterData('test', company: $company ?? new CompanyData(), legal: $legal ?? new LegalData()),
+            masterData: new MasterData('test', company: $company ?? new CompanyData(), legal: $legal ?? new LegalData(), updateFormId: $updateFormId),
             document: new EmailDocument($model, $site, $site->getDefaultLanguage(), 'January', $model->issueDate, $model->subject, $preheader, '', '', [], $footer ?? new FooterData(), 'b0', new DesignData(), new UtmData(), 'Site'),
             email: $email ?? new RenderedEmail(self::LINK, 'Text {{ unsubscribe }}'),
             transport: $live ? new TransportDecision(TransportName::Brevo, TransportReason::Live) : new TransportDecision(TransportName::DryRun, TransportReason::Configured),

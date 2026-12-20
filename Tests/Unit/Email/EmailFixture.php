@@ -99,7 +99,7 @@ final class EmailFixture
     /**
      * @param int $items how many of the twelve items
      */
-    public static function document(string $preset = 'b0', int $items = 8, ColorScheme $scheme = ColorScheme::LightDark, bool $logo = true): EmailDocument
+    public static function document(string $preset = 'b0', int $items = 8, ColorScheme $scheme = ColorScheme::LightDark, bool $logo = true, string $preferencesFormId = ''): EmailDocument
     {
         $site = self::site();
         /** @var array{title: string, subject: string, preheader: string, intro: string, closing: string, items: list<array{title: string, text: string, path: string, source: string, image: int, date: string}>} $issue */
@@ -124,7 +124,7 @@ final class EmailFixture
                 imageFileUid: $item['image'],
                 date: $item['date'] === '' ? null : new \DateTimeImmutable($item['date'] . ' 12:00:00', new \DateTimeZone('Europe/Vienna')),
             ), array_slice($issue['items'], 0, $items)),
-            footer: self::footer(),
+            footer: self::footer($preferencesFormId),
             preset: $preset,
             design: new DesignData($preset, $scheme, $logo ? '1:/newsletter/logo.png' : '', $logo ? '1:/newsletter/logo-dark.png' : ''),
             utm: new UtmData(true, 'newsletter', 'email', '2027-01-lab-brief-jaenner-2027'),
@@ -156,7 +156,7 @@ final class EmailFixture
         );
     }
 
-    public static function footer(): FooterData
+    public static function footer(string $preferencesFormId = ''): FooterData
     {
         return new FooterData(
             reason: 'Sie erhalten diese E-Mail, weil Sie den Newsletter von Desiderio Lab abonniert haben.',
@@ -178,6 +178,7 @@ final class EmailFixture
             disclosureUrl: '',
             disclosureInImprint: true,
             note: 'Northstar Advisory Group ist ein erfundenes Unternehmen. Alle Angaben in dieser Fußzeile sind Beispieldaten.',
+            preferencesFormId: $preferencesFormId,
         );
     }
 }

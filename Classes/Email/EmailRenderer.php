@@ -186,6 +186,7 @@ readonly class EmailRenderer implements EmailRendererInterface
             'footer' => [
                 'reason' => $guard($document->footer->reason),
                 'unsubscribe' => TagEscaper::UNSUBSCRIBE,
+                'preferences' => $document->footer->preferencesFormId === '' ? '' : TagEscaper::PREFERENCES,
                 'groups' => array_map(static fn(array $lines): array => array_map($guard, $lines), FooterText::company($document->footer, $labels)),
                 'links' => array_map(
                     static fn(array $entry): array => ['label' => $entry['label'], 'url' => $entry['url'] === TagEscaper::MIRROR ? $entry['url'] : TagEscaper::url($entry['url'])],

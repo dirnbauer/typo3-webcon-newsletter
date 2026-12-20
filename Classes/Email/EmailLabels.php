@@ -12,7 +12,7 @@ class EmailLabels
 {
     public const array KEYS = [
         'header.webVersion', 'item.read', 'item.readTitle', 'badge.pages', 'badge.news',
-        'footer.unsubscribe', 'footer.register', 'footer.vatId', 'footer.representatives', 'footer.authority',
+        'footer.unsubscribe', 'footer.preferences', 'footer.register', 'footer.vatId', 'footer.representatives', 'footer.authority',
         'footer.chamber', 'footer.mediaOwner', 'footer.publisher', 'footer.mediaOwnerAndPublisher', 'footer.email', 'footer.phone',
         'footer.imprint', 'footer.imprintAndDisclosure', 'footer.disclosure', 'footer.privacy', 'footer.webVersion',
         'footer.links',

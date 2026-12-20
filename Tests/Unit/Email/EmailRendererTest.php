@@ -129,6 +129,20 @@ final class EmailRendererTest extends TestCase
     }
 
     #[Test]
+    public function thePreferencesLinkNeedsTheFormItOpens(): void
+    {
+        $without = EmailFixture::renderer()->render(EmailFixture::document('b0', 1));
+        self::assertStringNotContainsString('update_profile', $without->html . $without->text);
+
+        $mail = EmailFixture::renderer()->render(EmailFixture::document('b0', 1, preferencesFormId: '0123456789abcdef01234567'));
+        self::assertSame(1, preg_match('#<a href="\{\{ update_profile \}\}"[^>]*>([^<]+)</a>#', $mail->html, $link));
+        self::assertSame('Einstellungen verwalten', $link[1] ?? '');
+        self::assertGreaterThan(strpos($mail->html, '{{ unsubscribe }}'), strpos($mail->html, '{{ update_profile }}'));
+        self::assertStringContainsString("Newsletter abbestellen: {{ unsubscribe }}\nEinstellungen verwalten: {{ update_profile }}", $mail->text);
+        self::assertSame([], TagEscaper::foreignTags($mail->html));
+    }
+
+    #[Test]
     public function theFooterFollowsTheOrderOfThePlan(): void
     {
         $html = EmailFixture::renderer()->render(EmailFixture::document('b0', 2))->html;

@@ -7,6 +7,7 @@
         <unit id="badge.pages"><segment><source>Article</source></segment></unit>
         <unit id="badge.news"><segment><source>News</source></segment></unit>
         <unit id="footer.unsubscribe"><segment><source>Unsubscribe from this newsletter</source></segment></unit>
+        <unit id="footer.preferences"><segment><source>Manage preferences</source></segment></unit>
         <unit id="footer.register"><segment><source>Commercial register</source></segment></unit>
         <unit id="footer.vatId"><segment><source>VAT ID</source></segment></unit>
         <unit id="footer.representatives"><segment><source>Represented by</source></segment></unit>

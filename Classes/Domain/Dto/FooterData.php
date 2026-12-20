@@ -9,6 +9,7 @@ final readonly class FooterData
 {
     /**
      * @param string $reason why the person gets this mail
+     * @param string $preferencesFormId Brevo's "update profile" form: without it there is no "Manage preferences" link
      * @param list<string> $address lines: street, postcode and city, country
      * @param string $representatives managing directors or owner
      * @param string $mediaOwner media owner, publisher and their place: filled when Austria's rules apply
@@ -34,5 +35,6 @@ final readonly class FooterData
         public string $disclosureUrl = '',
         public bool $disclosureInImprint = false,
         public string $note = '',
+        public string $preferencesFormId = '',
     ) {}
 }

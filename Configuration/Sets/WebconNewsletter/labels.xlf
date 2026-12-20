@@ -176,6 +176,16 @@
                 <source>At most five. Brevo sends test mails only to existing contacts.</source>
             </segment>
         </unit>
+        <unit id="settings.newsletter.brevo.updateFormId">
+            <segment>
+                <source>Brevo form for preferences</source>
+            </segment>
+        </unit>
+        <unit id="settings.description.newsletter.brevo.updateFormId">
+            <segment>
+                <source>The 24 characters of Brevo’s “update profile” form. Empty: no “Manage preferences” link in the mail.</source>
+            </segment>
+        </unit>
         <unit id="settings.newsletter.company.name">
             <segment>
                 <source>Company name with legal form</source>

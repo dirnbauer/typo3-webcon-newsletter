@@ -106,6 +106,7 @@ readonly class MasterDataForm
                 $f('signup.listIds', 'checks', source: 'lists'),
                 $f('signup.femanagerListIds', 'checks', source: 'lists'),
                 $f('signup.topicListIds', 'checks', source: 'lists'),
+                $f('brevo.updateFormId', 'text', max: 24),
                 ...$perLanguage('signup.doiTemplateId.%s', 'int', 'signup.doiTemplateId', sub: 'templates'),
                 ...$perLanguage('texts.%s.consent', 'textarea', 'texts.consent', 1000, 'consent'),
                 ...$perLanguage('texts.%s.purpose', 'textarea', 'texts.purpose', 500),
@@ -260,6 +261,10 @@ readonly class MasterDataForm
         }
         if ($value === '' || $value === 0 || is_bool($value)) {
             return null;
+        }
+
+        if ($field['key'] === 'brevo.updateFormId') {
+            return preg_match('/^[0-9a-z]{24}$/i', (string)$value) === 1 ? null : $is('formId');
         }
 
         return match ($field['type']) {
