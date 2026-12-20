@@ -126,3 +126,18 @@ Where personal data go
 *  To the **AI provider** of nr-llm, only if you use the drafts: the published text of a page or a news
    record. No addresses.
 *  To a **testing service**, only if you use one: the mail.
+
+AI-generated pictures
+=====================
+
+The wizard embeds the European Commission’s black “AI GENERATED” icon in the lower right of
+every picture it generates. A translated disclosure also appears in the alternative text.
+Existing source images keep their original treatment. Check those images for disclosure needs
+yourself. The mail JPEG is a derivative and does not preserve the provider’s original file metadata.
+
+Article 50(4) of the EU AI Act covers, among other things, images that constitute deepfakes.
+The icon is optional and its use alone cannot establish compliance. Review the subject, context
+and rights before publishing. See the `Commission’s icon guidance and downloads
+<https://digital-strategy.ec.europa.eu/en/policies/eu-icons-labelling-ai-generated-content>`_
+and the `Austrian advertising industry’s guidance
+<https://www.wko.at/information-consulting/werbung-marktkommunikation/grundsaetze-medien-werbe-kommunikationsbrache-ki-kennzeichnung>`_.

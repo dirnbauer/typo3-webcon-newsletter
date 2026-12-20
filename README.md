@@ -11,14 +11,16 @@ from a list that follows Brevo's published reference.
 ## What it does
 
 - Collects single pages, everything below a page, news folders, or selections prepared in TypoScript
+- Crops existing pictures for the mail and offers an AI photo draft where an image is missing
 - Renders HTML and plain text in fifteen colour themes, light and dark
 - Runs 24 checks before the approval and again before the hand-over
 - Creates the campaign in Brevo, schedules it, reads state and statistics
 - Takes sign-ups with Brevo's double opt-in and keeps a record of each consent
 - Speaks English, German, Chinese and Hungarian
 
-Without an API key nothing leaves the server: the dry run is the default. The environment variable
-`WEBCON_NEWSLETTER_FORCE_DRYRUN=1` locks an installation to it.
+Brevo runs in dry-run mode by default. The environment variable
+`WEBCON_NEWSLETTER_FORCE_DRYRUN=1` locks an installation to it. AI requests are separate.
+Asking for a summary or picture sends published content to the configured provider and may incur costs.
 
 ## Requirements
 

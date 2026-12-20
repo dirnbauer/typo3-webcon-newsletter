@@ -16,5 +16,6 @@ final readonly class EmailItem
         /** uid in sys_file, 0 when the item shows no image. */
         public int $imageFileUid = 0,
         public ?\DateTimeImmutable $date = null,
+        public ?string $aiImageAlt = null,
     ) {}
 }

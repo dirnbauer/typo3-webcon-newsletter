@@ -29,6 +29,20 @@ final class EmailRendererTest extends TestCase
     }
 
     #[Test]
+    public function theAiDisclosureIsTranslatedAndOnlyOnTheGeneratedImage(): void
+    {
+        $document = EmailFixture::withItems(EmailFixture::document(), [
+            new EmailItem('Seite', 'Text', EmailFixture::BASE . 'de/a', 'pages', 1),
+            new EmailItem('Blog', 'Text', EmailFixture::BASE . 'de/b', 'pages', 2, aiImageAlt: 'Buch & "Stift"'),
+        ]);
+        $html = EmailFixture::renderer()->render($document)->html;
+
+        self::assertStringContainsString('alt="Foto: Seite"', $html);
+        self::assertStringContainsString('alt="KI-generiertes Bild. Buch &amp; &quot;Stift&quot;"', $html);
+        self::assertSame(1, substr_count($html, 'KI-generiertes Bild.'));
+    }
+
+    #[Test]
     #[DataProvider('presets')]
     public function twelveItemsStayFarBelowTheSizeGmailClipsAt(string $preset): void
     {

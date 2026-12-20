@@ -63,6 +63,8 @@ CREATE TABLE tx_webconnewsletter_item (
 	ai_accepted_at bigint(20) DEFAULT '0' NOT NULL,
 	show_image smallint(5) unsigned DEFAULT '0' NOT NULL,
 	image_file int(11) DEFAULT '0' NOT NULL,
+	ai_image_file int(11) DEFAULT '0' NOT NULL,
+	ai_image_alt varchar(255) DEFAULT '' NOT NULL,
 	url varchar(2048) DEFAULT '' NOT NULL,
 	record_date bigint(20) DEFAULT '0' NOT NULL,
 	excluded smallint(5) unsigned DEFAULT '0' NOT NULL,

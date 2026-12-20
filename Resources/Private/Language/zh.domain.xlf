@@ -427,5 +427,11 @@
                 <target>未安装保险库扩展。</target>
             </segment>
         </unit>
+        <unit id="log.ai_image_accepted">
+            <segment state="final">
+                <source>AI image accepted</source>
+                <target>已采用 AI 图片</target>
+            </segment>
+        </unit>
     </file>
 </xliff>

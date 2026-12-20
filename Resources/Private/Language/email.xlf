@@ -24,5 +24,10 @@
         <unit id="footer.privacy"><segment><source>Privacy</source></segment></unit>
         <unit id="footer.webVersion"><segment><source>Web version</source></segment></unit>
         <unit id="footer.links"><segment><source>Legal information</source></segment></unit>
+        <unit id="item.aiImage">
+            <segment>
+                <source>AI-generated image.</source>
+            </segment>
+        </unit>
     </file>
 </xliff>

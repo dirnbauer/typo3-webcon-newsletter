@@ -67,5 +67,23 @@
                 <target>Ez az elem már nem része a lapszámnak. Töltse újra az oldalt.</target>
             </segment>
         </unit>
+        <unit id="error.image">
+            <segment state="final">
+                <source>Could not create an image. Check the image service and try again.</source>
+                <target>Nem sikerült képet készíteni. Ellenőrizze a képszolgáltatást, majd próbálja újra.</target>
+            </segment>
+        </unit>
+        <unit id="error.imageGone">
+            <segment state="final">
+                <source>This draft has expired or changed. Review the current image.</source>
+                <target>A tervezet lejárt vagy megváltozott. Ellenőrizze az aktuális képet.</target>
+            </segment>
+        </unit>
+        <unit id="error.imageSave">
+            <segment state="final">
+                <source>Could not save the image. Check your public upload folder.</source>
+                <target>Nem sikerült menteni a képet. Ellenőrizze a nyilvános feltöltési mappát.</target>
+            </segment>
+        </unit>
     </file>
 </xliff>

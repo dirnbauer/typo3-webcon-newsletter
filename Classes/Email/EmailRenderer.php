@@ -150,6 +150,10 @@ readonly class EmailRenderer implements EmailRendererInterface
         $items = [];
         foreach ($document->items as $index => $item) {
             $url = $link($item->url);
+            $image = self::image($this->images->item($item->imageFileUid, $document->site, $item->title));
+            if ($image !== null && $item->aiImageAlt !== null) {
+                $image['alt'] = $guard($labels['item_aiImage'] . ' ' . ($item->aiImageAlt ?: $item->title));
+            }
             $items[] = [
                 'title' => $guard($item->title),
                 'text' => $guard($item->text),
@@ -157,7 +161,7 @@ readonly class EmailRenderer implements EmailRendererInterface
                 'readTitle' => $guard(sprintf($labels['item_readTitle'], $item->title)),
                 'badge' => $guard($labels['badge_' . $item->source] ?? ucfirst($item->source)),
                 'date' => $item->date === null ? '' : self::date($item->date, $locale, \IntlDateFormatter::MEDIUM),
-                'image' => self::image($this->images->item($item->imageFileUid, $document->site, $item->title)),
+                'image' => $image,
                 // One filled button per mail: the first item leads, the others follow quietly.
                 'button' => $index === 0 ? 'default' : 'outline',
             ];

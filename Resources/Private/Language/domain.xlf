@@ -356,5 +356,10 @@
                 <source>The vault extension is not installed.</source>
             </segment>
         </unit>
+        <unit id="log.ai_image_accepted">
+            <segment>
+                <source>AI image accepted</source>
+            </segment>
+        </unit>
     </file>
 </xliff>

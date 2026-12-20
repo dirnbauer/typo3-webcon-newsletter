@@ -2149,5 +2149,65 @@
                 <target>A küldésnek legalább {minutes} perccel későbbinek kell lennie. Válasszon későbbi időpontot.</target>
             </segment>
         </unit>
+        <unit id="step3.picture.generate">
+            <segment state="final">
+                <source>Generate AI image</source>
+                <target>MI-kép készítése</target>
+            </segment>
+        </unit>
+        <unit id="step3.picture.help">
+            <segment state="final">
+                <source>Uses the public article. Each image may incur a charge.</source>
+                <target>A nyilvános cikket használja. Minden kép díjköteles lehet.</target>
+            </segment>
+        </unit>
+        <unit id="step3.picture.wait">
+            <segment state="final">
+                <source>Creating your image. This may take a minute…</source>
+                <target>A kép készül. Ez eltarthat egy percig…</target>
+            </segment>
+        </unit>
+        <unit id="step3.picture.preview">
+            <segment state="final">
+                <source>AI image draft</source>
+                <target>MI-képtervezet</target>
+            </segment>
+        </unit>
+        <unit id="step3.picture.alt">
+            <segment state="final">
+                <source>Image description</source>
+                <target>Képleírás</target>
+            </segment>
+        </unit>
+        <unit id="step3.picture.review">
+            <segment state="final">
+                <source>Check the subject and details. The AI label is part of the image.</source>
+                <target>Ellenőrizze a témát és a részleteket. Az MI-jelölés a kép része.</target>
+            </segment>
+        </unit>
+        <unit id="step3.picture.accept">
+            <segment state="final">
+                <source>Use image</source>
+                <target>Kép használata</target>
+            </segment>
+        </unit>
+        <unit id="step3.picture.discard">
+            <segment state="final">
+                <source>Discard</source>
+                <target>Elvetés</target>
+            </segment>
+        </unit>
+        <unit id="step3.picture.again">
+            <segment state="final">
+                <source>Generate another</source>
+                <target>Új kép készítése</target>
+            </segment>
+        </unit>
+        <unit id="step3.picture.remove">
+            <segment state="final">
+                <source>Remove AI image</source>
+                <target>MI-kép eltávolítása</target>
+            </segment>
+        </unit>
     </file>
 </xliff>

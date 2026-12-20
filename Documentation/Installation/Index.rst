@@ -21,9 +21,14 @@ Package                            What it adds
 `in2code/powermail`                sign-up with Powermail forms
 `in2code/femanager`                a checkbox in the registration and the profile of members
 `netresearch/nr-vault`             keeps the API key encrypted
-`netresearch/nr-llm`               AI drafts for texts of items
+`netresearch/nr-llm`               AI drafts for summaries and missing images
 `typo3/cms-scheduler`              runs the :ref:`commands <commands>`
 =================================  ===============================================================
+
+To offer picture drafts, enable PHP GD with PNG and JPEG support. Set up the OpenAI image
+service in nr-llm (tested with 0.55.4) and give editors permission to add files to a public
+default upload folder. Text and image providers are checked independently. On upgrade, apply
+the database schema changes for ``ai_image_file`` and ``ai_image_alt`` on the item table.
 
 Install
 =======

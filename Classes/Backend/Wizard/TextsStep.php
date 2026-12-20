@@ -5,6 +5,7 @@ declare(strict_types=1);
 namespace Webconsulting\WebconNewsletter\Backend\Wizard;
 
 use TYPO3\CMS\Core\Resource\ResourceFactory;
+use Webconsulting\WebconNewsletter\Ai\ImageDrafts;
 use Webconsulting\WebconNewsletter\Backend\Labels;
 use Webconsulting\WebconNewsletter\Contract\CollectorInterface;
 use Webconsulting\WebconNewsletter\Contract\SummaryWriterInterface;
@@ -29,6 +30,7 @@ readonly class TextsStep implements StepInterface
         private ItemRepository $items,
         private CollectorInterface $collector,
         private SummaryWriterInterface $summaries,
+        private ImageDrafts $pictures,
         private ResourceFactory $resourceFactory,
         private Labels $labels,
     ) {}
@@ -60,6 +62,7 @@ readonly class TextsStep implements StepInterface
         $items = $this->items->findByIssue($issue->uid, false);
         $rows = [];
         $withoutText = 0;
+        $canGenerate = $this->pictures->available($issue);
         foreach ($items as $index => $item) {
             $own = Cast::map($posted[(string)$item->uid] ?? []);
             $text = array_key_exists('text', $own) ? Cast::string($own['text']) : $item->text;
@@ -74,6 +77,9 @@ readonly class TextsStep implements StepInterface
                 'hasSource' => $item->textSource !== TextSource::None,
                 'url' => $item->url,
                 'image' => $this->image($item),
+                'generated' => $item->aiImageFileUid > 0,
+                'canGenerate' => !$gone && $item->picture() === 0 && $canGenerate,
+                'pictureDraft' => !$gone && !$item->picture() ? $this->pictures->preview($item) : null,
                 'showImage' => $own === [] ? $item->showImage : Cast::bool($own['show_image'] ?? false),
                 'draft' => $item->hasOpenDraft() ? $item->aiDraft : '',
                 'draftEdit' => Cast::string(Cast::map($input['draft_edit'] ?? [])[(string)$item->uid] ?? $item->aiDraft),
@@ -128,7 +134,7 @@ readonly class TextsStep implements StepInterface
                     $result->error('item-' . $item->uid . '-text', $this->labels->get(self::L . 'error.text', ['number' => $index + 1, 'title' => $item->title]));
                 }
             }
-            if ($item->imageFileUid > 0) {
+            if ($item->picture() > 0) {
                 $fields['show_image'] = Cast::bool($own['show_image'] ?? false);
             }
             $this->items->update($issue, $item, $fields, $context->user);
@@ -143,6 +149,14 @@ readonly class TextsStep implements StepInterface
                 $item === null => null,
                 $action === 'up', $action === 'down' => $this->items->move($issue, $item, $action === 'up', $context->user),
                 $action === 'remove' => $this->items->remove($issue, $item, $context->user),
+                $action === 'picture' => $this->pictures->prepare($issue, $item),
+                $action === 'usePicture', $action === 'discardPicture' => $this->pictures->review(
+                    $issue, $item, Cast::string($posted[$uid]['picture_token'] ?? ''),
+                    $action === 'usePicture' ? Cast::string($posted[$uid]['picture_alt'] ?? '') : null,
+                ),
+                $action === 'removePicture' && $item->aiImageFileUid > 0 => $this->items->update($issue, $item, [
+                    'ai_image_file' => 0, 'ai_image_alt' => '', 'show_image' => false,
+                ], $context->user),
                 $action === 'suggest' => $this->summaries->suggest($issue, $item, $context->user),
                 $action === 'accept' => $this->summaries->accept($issue, $item, $context->user),
                 $action === 'editaccept' => $this->summaries->accept($issue, $item, $context->user, trim(Cast::string(Cast::map($input['draft_edit'] ?? [])[(string)$uid] ?? ''))),
@@ -166,6 +180,7 @@ readonly class TextsStep implements StepInterface
             $result->stay = true;
             $result->focus = match ($action) {
                 'remove' => 'items',
+                'picture', 'usePicture', 'discardPicture', 'removePicture' => 'item-' . $uid . '-picture',
                 'up', 'down' => 'item-' . $uid . '-' . $action,
                 'suggest', 'suggestAll' => $uid > 0 ? 'item-' . $uid . '-draft' : 'items',
                 default => 'item-' . $uid . '-text',
@@ -218,15 +233,15 @@ readonly class TextsStep implements StepInterface
      */
     private function image(IssueItem $item): ?array
     {
-        if ($item->imageFileUid <= 0) {
+        if ($item->picture() <= 0) {
             return null;
         }
         try {
-            $file = $this->resourceFactory->getFileObject($item->imageFileUid);
+            $file = $this->resourceFactory->getFileObject($item->picture());
         } catch (\Throwable) {
             return null;
         }
 
-        return ['file' => $file, 'alt' => trim(Cast::string($file->getProperty('alternative')))];
+        return ['file' => $file, 'alt' => $item->aiImageFileUid ? ($item->aiImageAlt ?: $item->title) : trim(Cast::string($file->getProperty('alternative')))];
     }
 }

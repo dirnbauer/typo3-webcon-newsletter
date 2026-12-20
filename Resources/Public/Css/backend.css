@@ -544,7 +544,30 @@ button.nl-step:hover {
 }
 
 .nl-item-image {
-  flex: 0 1 12rem;
+  flex: 1 1 17rem;
+  max-width: 25rem;
+}
+
+.nl-picture {
+  margin-top: 1rem;
+  padding-block: 0.875rem;
+  border-top: 1px solid var(--nl-line);
+}
+
+.nl-picture-review {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1rem;
+  margin-bottom: 0.75rem;
+}
+
+.nl-picture-review > div {
+  flex: 1 1 16rem;
+  max-width: 27rem;
+}
+
+.nl-picture .form-text {
+  margin-inline-start: 0.25rem;
 }
 
 .nl-thumb {

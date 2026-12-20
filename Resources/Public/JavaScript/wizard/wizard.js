@@ -291,6 +291,15 @@ if (root) {
   initDraftToggles();
   initConfirms();
   if (form) {
+    form.addEventListener('submit', (event) => {
+      if (form.getAttribute('aria-busy') === 'true') {
+        event.preventDefault();
+      } else if (event.submitter?.dataset.nlPicture) {
+        form.setAttribute('aria-busy', 'true');
+        event.submitter.nextElementSibling.textContent = event.submitter.dataset.nlPicture;
+        event.submitter.classList.add('disabled');
+      }
+    });
     initPickers();
     initAi();
   }

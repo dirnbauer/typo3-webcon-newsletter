@@ -10,6 +10,7 @@ enum LogAction: string
     case Collected = 'collected';
     case AiSuggested = 'ai_suggested';
     case AiAccepted = 'ai_accepted';
+    case AiImageAccepted = 'ai_image_accepted';
     case ConsentConfirmed = 'consent_confirmed';
     case Approved = 'approved';
     case ApprovalWithdrawn = 'approval_withdrawn';

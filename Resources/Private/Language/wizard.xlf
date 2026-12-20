@@ -1791,5 +1791,55 @@
                 <source>The time of sending must be at least {minutes} minutes from now. Choose a later time.</source>
             </segment>
         </unit>
+        <unit id="step3.picture.generate">
+            <segment>
+                <source>Generate AI image</source>
+            </segment>
+        </unit>
+        <unit id="step3.picture.help">
+            <segment>
+                <source>Uses the public article. Each image may incur a charge.</source>
+            </segment>
+        </unit>
+        <unit id="step3.picture.wait">
+            <segment>
+                <source>Creating your image. This may take a minute…</source>
+            </segment>
+        </unit>
+        <unit id="step3.picture.preview">
+            <segment>
+                <source>AI image draft</source>
+            </segment>
+        </unit>
+        <unit id="step3.picture.alt">
+            <segment>
+                <source>Image description</source>
+            </segment>
+        </unit>
+        <unit id="step3.picture.review">
+            <segment>
+                <source>Check the subject and details. The AI label is part of the image.</source>
+            </segment>
+        </unit>
+        <unit id="step3.picture.accept">
+            <segment>
+                <source>Use image</source>
+            </segment>
+        </unit>
+        <unit id="step3.picture.discard">
+            <segment>
+                <source>Discard</source>
+            </segment>
+        </unit>
+        <unit id="step3.picture.again">
+            <segment>
+                <source>Generate another</source>
+            </segment>
+        </unit>
+        <unit id="step3.picture.remove">
+            <segment>
+                <source>Remove AI image</source>
+            </segment>
+        </unit>
     </file>
 </xliff>

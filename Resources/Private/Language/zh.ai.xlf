@@ -67,5 +67,23 @@
                 <target>该条目已不属于本期。请重新加载页面。</target>
             </segment>
         </unit>
+        <unit id="error.image">
+            <segment state="final">
+                <source>Could not create an image. Check the image service and try again.</source>
+                <target>无法生成图片。请检查图片服务并重试。</target>
+            </segment>
+        </unit>
+        <unit id="error.imageGone">
+            <segment state="final">
+                <source>This draft has expired or changed. Review the current image.</source>
+                <target>图片草稿已过期或已更改。请检查当前图片。</target>
+            </segment>
+        </unit>
+        <unit id="error.imageSave">
+            <segment state="final">
+                <source>Could not save the image. Check your public upload folder.</source>
+                <target>无法保存图片。请检查公共上传文件夹。</target>
+            </segment>
+        </unit>
     </file>
 </xliff>

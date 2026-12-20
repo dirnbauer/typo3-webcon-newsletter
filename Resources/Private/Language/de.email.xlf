@@ -139,5 +139,11 @@
                 <target>Rechtliche Informationen</target>
             </segment>
         </unit>
+        <unit id="item.aiImage">
+            <segment state="final">
+                <source>AI-generated image.</source>
+                <target>KI-generiertes Bild.</target>
+            </segment>
+        </unit>
     </file>
 </xliff>

@@ -427,5 +427,11 @@
                 <target>A széf bővítmény nincs telepítve.</target>
             </segment>
         </unit>
+        <unit id="log.ai_image_accepted">
+            <segment state="final">
+                <source>AI image accepted</source>
+                <target>MI-kép elfogadva</target>
+            </segment>
+        </unit>
     </file>
 </xliff>

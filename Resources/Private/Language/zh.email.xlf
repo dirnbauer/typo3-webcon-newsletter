@@ -139,5 +139,11 @@
                 <target>法律信息</target>
             </segment>
         </unit>
+        <unit id="item.aiImage">
+            <segment state="final">
+                <source>AI-generated image.</source>
+                <target>AI 生成的图片。</target>
+            </segment>
+        </unit>
     </file>
 </xliff>

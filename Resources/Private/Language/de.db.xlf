@@ -535,5 +535,17 @@
                 <target>Fehlercode</target>
             </segment>
         </unit>
+        <unit id="tx_webconnewsletter_item.ai_image_file">
+            <segment state="final">
+                <source>AI image</source>
+                <target>KI-Bild</target>
+            </segment>
+        </unit>
+        <unit id="tx_webconnewsletter_item.ai_image_alt">
+            <segment state="final">
+                <source>AI image description</source>
+                <target>KI-Bildbeschreibung</target>
+            </segment>
+        </unit>
     </file>
 </xliff>

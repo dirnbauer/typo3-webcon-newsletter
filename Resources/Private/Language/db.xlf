@@ -446,5 +446,15 @@
                 <source>Error code</source>
             </segment>
         </unit>
+        <unit id="tx_webconnewsletter_item.ai_image_file">
+            <segment>
+                <source>AI image</source>
+            </segment>
+        </unit>
+        <unit id="tx_webconnewsletter_item.ai_image_alt">
+            <segment>
+                <source>AI image description</source>
+            </segment>
+        </unit>
     </file>
 </xliff>

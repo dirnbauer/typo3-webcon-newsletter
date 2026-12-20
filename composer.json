@@ -42,7 +42,8 @@
         "georgringer/news": "News records as a content source",
         "in2code/femanager": "Newsletter checkbox in registration and profile",
         "in2code/powermail": "Newsletter sign-up with a Powermail form",
-        "netresearch/nr-llm": "AI drafts for item summaries, used only after an editor accepted them",
+        "ext-gd": "Crop and label AI-generated newsletter images",
+        "netresearch/nr-llm": "Optional AI drafts for summaries and missing images",
         "netresearch/nr-vault": "Keeps the Brevo API key encrypted",
         "typo3/cms-scheduler": "Runs the status, retry and clean-up commands",
         "webconsulting/desiderio": "The theme whose presets the e-mail wears"

@@ -29,6 +29,7 @@ readonly class PagesSource implements ContentSourceInterface
         private VisibilityGuard $guard,
         private UrlBuilder $urlBuilder,
         private ImageFinder $images,
+        private PageContent $content,
         private MasterDataFactory $masterDataFactory,
     ) {}
 
@@ -127,9 +128,29 @@ readonly class PagesSource implements ContentSourceInterface
             textSource: $textSource,
             url: $url,
             date: self::date($page),
-            imageFileUid: $this->images->first('pages', 'media', [Cast::int($shown['uid']), $uid]),
+            imageFileUid: $this->image(Cast::int($shown['uid']), $uid, $context),
             noIndex: Cast::bool($shown['no_index'] ?? 0),
         );
+    }
+
+    private function image(int $translated, int $page, IssueContext $context): int
+    {
+        $image = $this->images->first('pages', 'media', [$translated, $page]);
+        if ($image > 0) {
+            return $image;
+        }
+        foreach ($this->content->visible($page, $context) as $element) {
+            foreach (['hero_image', 'image', 'assets', 'media'] as $field) {
+                if (Cast::int($element[$field] ?? 0) > 0) {
+                    $image = $this->images->first('tt_content', $field, [Cast::int($element['uid'])]);
+                    if ($image > 0) {
+                        return $image;
+                    }
+                }
+            }
+        }
+
+        return 0;
     }
 
     /**

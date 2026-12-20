@@ -535,5 +535,17 @@
                 <target>错误代码</target>
             </segment>
         </unit>
+        <unit id="tx_webconnewsletter_item.ai_image_file">
+            <segment state="final">
+                <source>AI image</source>
+                <target>AI 图片</target>
+            </segment>
+        </unit>
+        <unit id="tx_webconnewsletter_item.ai_image_alt">
+            <segment state="final">
+                <source>AI image description</source>
+                <target>AI 图片描述</target>
+            </segment>
+        </unit>
     </file>
 </xliff>

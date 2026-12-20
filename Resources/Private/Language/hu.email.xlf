@@ -139,5 +139,11 @@
                 <target>Jogi információk</target>
             </segment>
         </unit>
+        <unit id="item.aiImage">
+            <segment state="final">
+                <source>AI-generated image.</source>
+                <target>MI-vel készült kép.</target>
+            </segment>
+        </unit>
     </file>
 </xliff>

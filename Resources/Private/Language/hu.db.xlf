@@ -535,5 +535,17 @@
                 <target>Hibakód</target>
             </segment>
         </unit>
+        <unit id="tx_webconnewsletter_item.ai_image_file">
+            <segment state="final">
+                <source>AI image</source>
+                <target>MI-kép</target>
+            </segment>
+        </unit>
+        <unit id="tx_webconnewsletter_item.ai_image_alt">
+            <segment state="final">
+                <source>AI image description</source>
+                <target>MI-kép leírása</target>
+            </segment>
+        </unit>
     </file>
 </xliff>

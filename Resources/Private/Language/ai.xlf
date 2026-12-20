@@ -56,5 +56,20 @@
                 <source>This entry is not part of the issue any more. Reload the page.</source>
             </segment>
         </unit>
+        <unit id="error.image">
+            <segment>
+                <source>Could not create an image. Check the image service and try again.</source>
+            </segment>
+        </unit>
+        <unit id="error.imageGone">
+            <segment>
+                <source>This draft has expired or changed. Review the current image.</source>
+            </segment>
+        </unit>
+        <unit id="error.imageSave">
+            <segment>
+                <source>Could not save the image. Check your public upload folder.</source>
+            </segment>
+        </unit>
     </file>
 </xliff>

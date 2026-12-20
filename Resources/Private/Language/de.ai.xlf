@@ -67,5 +67,23 @@
                 <target>Dieser Beitrag gehört nicht mehr zur Ausgabe. Laden Sie die Seite neu.</target>
             </segment>
         </unit>
+        <unit id="error.image">
+            <segment state="final">
+                <source>Could not create an image. Check the image service and try again.</source>
+                <target>Bild konnte nicht erstellt werden. Bitte Bilddienst prüfen und erneut versuchen.</target>
+            </segment>
+        </unit>
+        <unit id="error.imageGone">
+            <segment state="final">
+                <source>This draft has expired or changed. Review the current image.</source>
+                <target>Dieser Entwurf ist abgelaufen oder wurde geändert. Bitte das aktuelle Bild prüfen.</target>
+            </segment>
+        </unit>
+        <unit id="error.imageSave">
+            <segment state="final">
+                <source>Could not save the image. Check your public upload folder.</source>
+                <target>Bild konnte nicht gespeichert werden. Bitte den öffentlichen Upload-Ordner prüfen.</target>
+            </segment>
+        </unit>
     </file>
 </xliff>

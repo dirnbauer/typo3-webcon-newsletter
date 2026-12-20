@@ -20,7 +20,7 @@ readonly class ItemRepository
     public const string TABLE = 'tx_webconnewsletter_item';
 
     /** Columns update() may write. Those of the AI draft are not part of the mail. */
-    private const array CONTENT_COLUMNS = ['title', 'text', 'text_source', 'show_image', 'image_file', 'url', 'excluded'];
+    private const array CONTENT_COLUMNS = ['title', 'text', 'text_source', 'show_image', 'image_file', 'ai_image_file', 'ai_image_alt', 'url', 'excluded'];
     private const array DRAFT_COLUMNS = ['ai_draft', 'ai_state', 'ai_model', 'ai_generated_at', 'ai_accepted_by', 'ai_accepted_at'];
 
     public function __construct(
@@ -77,6 +77,8 @@ readonly class ItemRepository
                 if ($item !== null) {
                     $connection->update(self::TABLE, [
                         'tstamp' => $now,
+                        ...($item->picture() === 0 && $candidate->imageFileUid > 0
+                            ? ['image_file' => $candidate->imageFileUid, 'show_image' => 1] : []),
                         'origin' => $candidate->origin,
                         'url' => $candidate->url,
                         'record_date' => $candidate->date?->getTimestamp() ?? 0,

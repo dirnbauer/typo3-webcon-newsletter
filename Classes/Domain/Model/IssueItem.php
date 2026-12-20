@@ -35,6 +35,8 @@ final readonly class IssueItem
         public ?\DateTimeImmutable $recordDate,
         /** Unchecked in step 2: kept, but not part of the mail. */
         public bool $excluded,
+        public int $aiImageFileUid = 0,
+        public string $aiImageAlt = '',
     ) {}
 
     /**
@@ -63,6 +65,8 @@ final readonly class IssueItem
             imageFileUid: Cast::int($row['image_file'] ?? 0),
             url: Cast::string($row['url'] ?? ''),
             recordDate: Cast::time($row['record_date'] ?? 0),
+            aiImageFileUid: Cast::int($row['ai_image_file'] ?? 0),
+            aiImageAlt: Cast::string($row['ai_image_alt'] ?? ''),
             excluded: Cast::bool($row['excluded'] ?? false),
         );
     }
@@ -71,6 +75,11 @@ final readonly class IssueItem
     public function key(): string
     {
         return $this->recordTable . ':' . $this->recordUid;
+    }
+
+    public function picture(): int
+    {
+        return $this->imageFileUid ?: $this->aiImageFileUid;
     }
 
     public function hasOpenDraft(): bool

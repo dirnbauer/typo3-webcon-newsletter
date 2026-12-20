@@ -23,7 +23,9 @@ programs.
   default and makes no request.
 - Sign-up with Brevo's double opt-in for the TYPO3 Form Framework (with Desiderio), Powermail and
   femanager, with a consent record, seven status pages, retries and error codes.
-- AI drafts for texts with nr-llm. A draft is used only after an editor accepted it.
+- AI drafts for texts and missing images with nr-llm. Editors review drafts before use.
+  Page media and visible content images take precedence. Generated images carry the EU
+  “AI GENERATED” icon and a translated disclosure in their alternative text.
 - The API key in nr-vault, or in an environment variable.
 - Commands `newsletter:signup:retry`, `newsletter:signup:expire`, `newsletter:pages:seed`,
   `newsletter:powermail:seed`, `webcon-newsletter:sync-status` and

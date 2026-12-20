@@ -30,6 +30,23 @@ The seven steps
 
 There is no "send now". The earliest time is some minutes away, so there is always a moment to cancel.
 
+Pictures in step 3
+==================
+
+The wizard takes the page media or news image first. For a page without media it also checks
+visible content elements in reading order. Both the thumbnail and the mail use a central 2:1 crop.
+The original file stays unchanged. Clear :guilabel:`Show image` to leave the picture out.
+
+Where a picture is missing, choose :guilabel:`Generate AI image`. The assistant uses the published
+headline and up to 1,200 characters of the article to suggest a wide editorial photograph. Each
+generation can cost money, even during a Brevo dry run. The temporary preview is private to your
+backend account for up to one hour. Clearing the cache removes previews.
+
+Check the subject, add an image description in the language of the issue and choose
+:guilabel:`Use image`, :guilabel:`Generate another` or :guilabel:`Discard`. Without a description
+the item title is used. Only an accepted picture enters the public upload folder. Removing it
+from the issue leaves the file available to other issues and previously delivered mails.
+
 Approval
 ========
 

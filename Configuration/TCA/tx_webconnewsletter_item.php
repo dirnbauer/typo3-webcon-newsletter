@@ -20,7 +20,7 @@ return [
         'iconfile' => 'EXT:webcon_newsletter/Resources/Public/Icons/issue.svg',
     ],
     'types' => [
-        '0' => ['showitem' => 'issue, sorting, source, record_table, record_uid, origin, title, text, text_source, ai_draft, ai_state, ai_model, ai_generated_at, ai_accepted_by, ai_accepted_at, show_image, image_file, url, record_date, excluded'],
+        '0' => ['showitem' => 'issue, sorting, source, record_table, record_uid, origin, title, text, text_source, ai_draft, ai_state, ai_model, ai_generated_at, ai_accepted_by, ai_accepted_at, show_image, image_file, ai_image_file, ai_image_alt, url, record_date, excluded'],
     ],
     'columns' => [
         'issue' => ['label' => 'webcon_newsletter.db:tx_webconnewsletter_item.issue', 'config' => ['type' => 'number', 'readOnly' => true]],
@@ -40,6 +40,8 @@ return [
         'ai_accepted_at' => ['label' => 'webcon_newsletter.db:tx_webconnewsletter_item.ai_accepted_at', 'config' => ['type' => 'datetime', 'readOnly' => true]],
         'show_image' => ['label' => 'webcon_newsletter.db:tx_webconnewsletter_item.show_image', 'config' => ['type' => 'check', 'renderType' => 'checkboxToggle', 'readOnly' => true]],
         'image_file' => ['label' => 'webcon_newsletter.db:tx_webconnewsletter_item.image_file', 'config' => ['type' => 'number', 'readOnly' => true]],
+        'ai_image_file' => ['label' => 'webcon_newsletter.db:tx_webconnewsletter_item.ai_image_file', 'config' => ['type' => 'number', 'readOnly' => true]],
+        'ai_image_alt' => ['label' => 'webcon_newsletter.db:tx_webconnewsletter_item.ai_image_alt', 'config' => ['type' => 'input', 'readOnly' => true]],
         'url' => ['label' => 'webcon_newsletter.db:tx_webconnewsletter_item.url', 'config' => ['type' => 'input', 'readOnly' => true]],
         'record_date' => ['label' => 'webcon_newsletter.db:tx_webconnewsletter_item.record_date', 'config' => ['type' => 'datetime', 'readOnly' => true]],
         'excluded' => ['label' => 'webcon_newsletter.db:tx_webconnewsletter_item.excluded', 'config' => ['type' => 'check', 'renderType' => 'checkboxToggle', 'readOnly' => true]],

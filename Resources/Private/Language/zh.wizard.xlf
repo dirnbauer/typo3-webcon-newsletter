@@ -2149,5 +2149,65 @@
                 <target>发送时间必须至少在 {minutes} 分钟之后。请选择更晚的时间。</target>
             </segment>
         </unit>
+        <unit id="step3.picture.generate">
+            <segment state="final">
+                <source>Generate AI image</source>
+                <target>生成 AI 图片</target>
+            </segment>
+        </unit>
+        <unit id="step3.picture.help">
+            <segment state="final">
+                <source>Uses the public article. Each image may incur a charge.</source>
+                <target>根据公开文章生成，每张图片可能产生费用。</target>
+            </segment>
+        </unit>
+        <unit id="step3.picture.wait">
+            <segment state="final">
+                <source>Creating your image. This may take a minute…</source>
+                <target>正在生成图片，请稍候…</target>
+            </segment>
+        </unit>
+        <unit id="step3.picture.preview">
+            <segment state="final">
+                <source>AI image draft</source>
+                <target>AI 图片草稿</target>
+            </segment>
+        </unit>
+        <unit id="step3.picture.alt">
+            <segment state="final">
+                <source>Image description</source>
+                <target>图片描述</target>
+            </segment>
+        </unit>
+        <unit id="step3.picture.review">
+            <segment state="final">
+                <source>Check the subject and details. The AI label is part of the image.</source>
+                <target>请检查主题与细节。AI 标识已嵌入图片。</target>
+            </segment>
+        </unit>
+        <unit id="step3.picture.accept">
+            <segment state="final">
+                <source>Use image</source>
+                <target>使用图片</target>
+            </segment>
+        </unit>
+        <unit id="step3.picture.discard">
+            <segment state="final">
+                <source>Discard</source>
+                <target>舍弃</target>
+            </segment>
+        </unit>
+        <unit id="step3.picture.again">
+            <segment state="final">
+                <source>Generate another</source>
+                <target>重新生成</target>
+            </segment>
+        </unit>
+        <unit id="step3.picture.remove">
+            <segment state="final">
+                <source>Remove AI image</source>
+                <target>移除 AI 图片</target>
+            </segment>
+        </unit>
     </file>
 </xliff>
