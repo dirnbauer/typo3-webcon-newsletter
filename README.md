@@ -5,8 +5,9 @@ renders it in the theme of the site, checks it and hands it to [Brevo](https://w
 campaign. Brevo sends it. Visitors sign up with the TYPO3 Form Framework, Powermail or femanager.
 
 **Version 0.1.0 is in development and has not been released.** Brevo confirmed delivery of one
-scheduled campaign to a single internal test address. The live test covered rendering and the
-Brevo transport. Double opt-in and appearance in mail programs still need separate checks.
+scheduled campaign to a single internal test address. The same address completed double opt-in
+and received a test mail from the wizard. The [test notes](Documentation/Introduction/Index.rst)
+describe which steps still need a live check.
 
 ## What it does
 

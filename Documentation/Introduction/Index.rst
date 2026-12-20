@@ -51,12 +51,20 @@ The test created a separate list and a draft, attached the list, scheduled the c
 read back its status. Brevo reported one message sent, one delivered and no bounces.
 Separate drafts were used to check creation, updates and recovery without campaign tags.
 
+The same address completed double opt-in. The test followed the link from the inbox and
+passed the signed redirect to the TYPO3 confirmation endpoint. TYPO3 verified membership
+with Brevo. A second request to the endpoint returned the already-subscribed page.
+
+The test ran all seven steps through the backend controller in an isolated database. The
+wizard created a Brevo draft and its test mail reached the inbox. With the processing
+agreement date missing, approval was blocked. A separate offline run used simulated Brevo
+responses for hand-over, scheduling, cancellation, rescheduling and status synchronisation.
+
 Still to check:
 
-*  **The full workflow.** Test approval in the backend, cancellation and status synchronisation
-   with :ref:`brevo-first-issue`. For double opt-in, use :ref:`signup-real-account-checklist`.
-*  **Real mail programs.** The mail is built for Outlook, Gmail and Apple Mail with techniques known
-   to work there, but nobody has opened it in them. Use the :ref:`client tests <client-tests>`.
+*  **Live approval through delivery.** Follow :ref:`brevo-first-issue` with verified account settings.
+*  **Sign-up forms and edge cases.** Test your forms and follow :ref:`signup-real-account-checklist`.
+*  **Appearance in mail programs.** Use the :ref:`client tests <client-tests>` to check the layout.
 
 Thanks
 ======

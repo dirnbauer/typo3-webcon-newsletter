@@ -8,6 +8,12 @@ Brevo does not document four cases of its double opt-in. Try them once on your o
 an address of your own, before the sign-up goes live. The sign-up works whatever the answers are;
 they tell you what your visitors will see.
 
+On 20 December 2026 an existing contact was removed from a dedicated test list and signed
+up again through the TYPO3 subscription service. Brevo sent a confirmation mail and left
+the list empty until the link was opened. TYPO3 then verified the membership. Replaying
+the TYPO3 redirect returned the already-subscribed page. The test did not reopen the
+original Brevo link or change the contact's block status.
+
 Before you start:
 
 *  Set a double opt-in template in the master data, group "Sign-up".
