@@ -1,0 +1,71 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<xliff version="2.0" xmlns="urn:oasis:names:tc:xliff:document:2.0" srcLang="en" trgLang="de">
+    <file id="ai">
+        <unit id="error.noProvider">
+            <segment state="final">
+                <source>No AI provider is available. Ask an administrator to set one up in the AI settings.</source>
+                <target>Es ist kein KI-Anbieter verfügbar. Bitten Sie die Administration, in den KI-Einstellungen einen einzurichten.</target>
+            </segment>
+        </unit>
+        <unit id="error.notPublic">
+            <segment state="final">
+                <source>This record is not public at the moment, so its text is not sent to the AI.</source>
+                <target>Dieser Datensatz ist derzeit nicht öffentlich. Deshalb wird sein Text nicht an die KI gesendet.</target>
+            </segment>
+        </unit>
+        <unit id="error.noSourceText">
+            <segment state="final">
+                <source>This record has no text the AI could summarise. Write the text yourself.</source>
+                <target>Dieser Datensatz hat keinen Text, den die KI zusammenfassen könnte. Schreiben Sie den Text selbst.</target>
+            </segment>
+        </unit>
+        <unit id="error.budget">
+            <segment state="final">
+                <source>The AI budget is used up. The text has not changed. Try again later or ask an administrator.</source>
+                <target>Das KI-Budget ist aufgebraucht. Der Text ist unverändert. Versuchen Sie es später noch einmal oder wenden Sie sich an die Administration.</target>
+            </segment>
+        </unit>
+        <unit id="error.provider">
+            <segment state="final">
+                <source>The AI provider did not answer. The text has not changed. Try again in a moment.</source>
+                <target>Der KI-Anbieter hat nicht geantwortet. Der Text ist unverändert. Versuchen Sie es gleich noch einmal.</target>
+            </segment>
+        </unit>
+        <unit id="error.unusable">
+            <segment state="final">
+                <source>The AI gave no usable answer. The text has not changed. Try again or write the text yourself.</source>
+                <target>Die KI hat keine brauchbare Antwort gegeben. Der Text ist unverändert. Versuchen Sie es noch einmal oder schreiben Sie den Text selbst.</target>
+            </segment>
+        </unit>
+        <unit id="error.tooLong">
+            <segment state="final">
+                <source>The AI wrote {length, number} characters, {limit, number} are allowed. The text has not changed. Try again or write the text yourself.</source>
+                <target>Die KI hat {length, number} Zeichen geschrieben, erlaubt sind {limit, number}. Der Text ist unverändert. Versuchen Sie es noch einmal oder schreiben Sie den Text selbst.</target>
+            </segment>
+        </unit>
+        <unit id="error.failed">
+            <segment state="final">
+                <source>The summary could not be made. The text has not changed. The log has the details.</source>
+                <target>Die Zusammenfassung konnte nicht erstellt werden. Der Text ist unverändert. Einzelheiten stehen im Protokoll.</target>
+            </segment>
+        </unit>
+        <unit id="error.noDraft">
+            <segment state="final">
+                <source>This draft is not open any more. Reload the page to see the current text.</source>
+                <target>Dieser Entwurf ist nicht mehr offen. Laden Sie die Seite neu, um den aktuellen Text zu sehen.</target>
+            </segment>
+        </unit>
+        <unit id="error.emptyText">
+            <segment state="final">
+                <source>The text is empty. Write a text, or discard the draft.</source>
+                <target>Der Text ist leer. Schreiben Sie einen Text oder verwerfen Sie den Entwurf.</target>
+            </segment>
+        </unit>
+        <unit id="error.gone">
+            <segment state="final">
+                <source>This entry is not part of the issue any more. Reload the page.</source>
+                <target>Dieser Beitrag gehört nicht mehr zur Ausgabe. Laden Sie die Seite neu.</target>
+            </segment>
+        </unit>
+    </file>
+</xliff>

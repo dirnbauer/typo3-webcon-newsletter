@@ -1,9 +1,58 @@
-# Newsletter for TYPO3
+# Newsletter for TYPO3 and Brevo
 
-Puts a newsletter issue together from pages and news records, renders it in the site's theme, checks
-it and hands it to Brevo as a campaign. Brevo sends it.
+An editor puts a newsletter issue together from pages and news of the site, in seven steps. TYPO3
+renders it in the theme of the site, checks it and hands it to [Brevo](https://www.brevo.com/) as a
+campaign. Brevo sends it. Visitors sign up with the TYPO3 Form Framework, Powermail or femanager.
 
-Without an API key nothing leaves the installation: the dry-run transport is the default, and the
-environment variable `WEBCON_NEWSLETTER_FORCE_DRYRUN=1` locks an installation to it.
+**Status: version 0.1.0 is in development and not released.** No request was ever sent to a live
+Brevo account, and no issue has been looked at in real mail programs. Automated tests answer the calls
+from a list that follows Brevo's published reference.
 
-Under development, not released.
+## What it does
+
+- Collects single pages, everything below a page, news folders, or selections prepared in TypoScript
+- Renders HTML and plain text in fifteen colour themes, light and dark
+- Runs 24 checks before the approval and again before the hand-over
+- Creates the campaign in Brevo, schedules it, reads state and statistics
+- Takes sign-ups with Brevo's double opt-in and keeps a record of each consent
+- Speaks English, German, Chinese and Hungarian
+
+Without an API key nothing leaves the server: the dry run is the default. The environment variable
+`WEBCON_NEWSLETTER_FORCE_DRYRUN=1` locks an installation to it.
+
+## Requirements
+
+TYPO3 14.3 and PHP 8.4. Optional: Desiderio (themes and status pages), News, Powermail, femanager,
+nr-vault (keeps the API key encrypted), nr-llm (AI drafts), Scheduler.
+
+## Start
+
+```bash
+composer require webconsulting/webcon-newsletter
+vendor/bin/typo3 extension:setup
+```
+
+Add the site set `webconsulting/webcon-newsletter` to a site, then open
+**Content > Newsletter > Master data**. It lists what is missing.
+
+## Documentation
+
+| Topic | |
+| --- | --- |
+| Set up | [Installation](Documentation/Installation/Index.rst), [Brevo account](Documentation/Brevo/Index.rst), [Master data](Documentation/MasterData/Index.rst), [Prepared selections](Documentation/Presets/Index.rst), [Permissions](Documentation/Permissions/Index.rst), [Commands](Documentation/Commands/Index.rst) |
+| Use | [Writing an issue](Documentation/Editor/Index.rst), [Client tests](Documentation/ClientTests/Index.rst), [Sign-up](Documentation/Signup/Index.rst), [Data protection and law](Documentation/Law/Index.rst), [Troubleshooting](Documentation/Troubleshooting/Index.rst) |
+| Extend | [Developers](Documentation/Developer/Index.rst), [Languages](Documentation/Languages/Index.rst) |
+| Before you go live | [The first issue](Documentation/Brevo/Index.rst), [Checklist before the first real sign-up](Documentation/Signup/RealAccountChecklist.rst) |
+
+Changes are in the [changelog](CHANGELOG.md). Report security problems as described in
+[SECURITY.md](SECURITY.md).
+
+## Thanks
+
+To Sebastian Mendel (Lufox) for nr-llm and nr-vault.
+
+## Licence
+
+GPL-2.0-or-later, see [LICENSE](LICENSE). Copyright (C) 2026 webconsulting GmbH.
+
+The extension gives no legal advice.

@@ -1,0 +1,137 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<xliff version="2.0" xmlns="urn:oasis:names:tc:xliff:document:2.0" srcLang="en" trgLang="zh">
+    <file id="webcon_newsletter.modules">
+        <unit id="newsletter.title">
+            <segment state="final">
+                <source>Newsletter</source>
+                <target>新闻通讯</target>
+            </segment>
+        </unit>
+        <unit id="newsletter.short_description">
+            <segment state="final">
+                <source>Put issues together and hand them to Brevo</source>
+                <target>编排期次并移交给 Brevo</target>
+            </segment>
+        </unit>
+        <unit id="newsletter.description">
+            <segment state="final">
+                <source>Newsletter: put an issue together from pages and news, check it, approve it and hand it to Brevo.</source>
+                <target>新闻通讯：用页面和新闻编排一期内容，检查、批准并移交给 Brevo。</target>
+            </segment>
+        </unit>
+        <unit id="issues.title">
+            <segment state="final">
+                <source>Issues</source>
+                <target>期次</target>
+            </segment>
+        </unit>
+        <unit id="issues.short_description">
+            <segment state="final">
+                <source>Write, check and hand over issues</source>
+                <target>撰写、检查和移交期次</target>
+            </segment>
+        </unit>
+        <unit id="issues.description">
+            <segment state="final">
+                <source>The issues of a site: write a new one in seven steps, check it, approve it and hand it to Brevo.</source>
+                <target>一个站点的所有期次：分七步撰写新的一期，检查、批准并移交给 Brevo。</target>
+            </segment>
+        </unit>
+        <unit id="masterdata.title">
+            <segment state="final">
+                <source>Master data</source>
+                <target>主数据</target>
+            </segment>
+        </unit>
+        <unit id="masterdata.short_description">
+            <segment state="final">
+                <source>Sender, company data, sign-up and standard texts</source>
+                <target>发件人、公司数据、订阅和标准文本</target>
+            </segment>
+        </unit>
+        <unit id="masterdata.description">
+            <segment state="final">
+                <source>What every issue of a site needs: the connection to Brevo, the sender, the company data for the footer, the sign-up, the design and the standard texts.</source>
+                <target>一个站点的每一期都需要的内容：与 Brevo 的连接、发件人、页脚的公司数据、订阅、设计和标准文本。</target>
+            </segment>
+        </unit>
+        <unit id="clienttests.title">
+            <segment state="final">
+                <source>Client tests</source>
+                <target>客户端测试</target>
+            </segment>
+        </unit>
+        <unit id="clienttests.short_description">
+            <segment state="final">
+                <source>See an issue in real mail programs</source>
+                <target>在真实的邮件程序中查看一期内容</target>
+            </segment>
+        </unit>
+        <unit id="clienttests.description">
+            <segment state="final">
+                <source>Built-in checks of an issue, and the way to a testing service that shows it in real mail programs.</source>
+                <target>对一期内容的内置检查，以及通往测试服务的途径，该服务可在真实的邮件程序中显示它。</target>
+            </segment>
+        </unit>
+        <unit id="permissions.header">
+            <segment state="final">
+                <source>Newsletter</source>
+                <target>新闻通讯</target>
+            </segment>
+        </unit>
+        <unit id="permissions.approve">
+            <segment state="final">
+                <source>Approve issues</source>
+                <target>批准期次</target>
+            </segment>
+        </unit>
+        <unit id="permissions.approve.description">
+            <segment state="final">
+                <source>Without it an editor can prepare an issue and send test mails.</source>
+                <target>没有此权限的编辑人员可以准备期次并发送测试邮件。</target>
+            </segment>
+        </unit>
+        <unit id="permissions.handover">
+            <segment state="final">
+                <source>Hand issues over to Brevo</source>
+                <target>将期次移交给 Brevo</target>
+            </segment>
+        </unit>
+        <unit id="permissions.handover.description">
+            <segment state="final">
+                <source>Create the campaign, schedule it and cancel the schedule.</source>
+                <target>创建营销活动、安排发送时间和取消排期。</target>
+            </segment>
+        </unit>
+        <unit id="permissions.masterdata">
+            <segment state="final">
+                <source>Edit the master data</source>
+                <target>编辑主数据</target>
+            </segment>
+        </unit>
+        <unit id="permissions.masterdata.description">
+            <segment state="final">
+                <source>Sender, company data, sign-up, design, standard texts and the API key.</source>
+                <target>发件人、公司数据、订阅、设计、标准文本和 API 密钥。</target>
+            </segment>
+        </unit>
+        <unit id="permissions.clienttests">
+            <segment state="final">
+                <source>Use the client tests</source>
+                <target>使用客户端测试</target>
+            </segment>
+        </unit>
+        <unit id="permissions.clienttests.description">
+            <segment state="final">
+                <source>Send an issue to the testing inbox.</source>
+                <target>将一期内容发送到测试收件箱。</target>
+            </segment>
+        </unit>
+        <unit id="placeholder.notBuilt">
+            <segment state="final">
+                <source>This screen is not built yet.</source>
+                <target>此界面尚未完成。</target>
+            </segment>
+        </unit>
+    </file>
+</xliff>

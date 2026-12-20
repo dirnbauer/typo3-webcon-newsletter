@@ -1363,12 +1363,12 @@
         </unit>
         <unit id="step6.group.blocking">
             <segment>
-                <source>{count, plural, one {Blocks the hand-over} other {Block the hand-over}} ({count})</source>
+                <source>{count, plural, one {Blocks the hand-over (#)} other {Block the hand-over (#)}}</source>
             </segment>
         </unit>
         <unit id="step6.group.warning">
             <segment>
-                <source>{count, plural, one {Warning} other {Warnings}} ({count})</source>
+                <source>{count, plural, one {Warning (#)} other {Warnings (#)}}</source>
             </segment>
         </unit>
         <unit id="step6.group.passed">

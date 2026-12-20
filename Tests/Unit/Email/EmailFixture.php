@@ -63,25 +63,22 @@ final class EmailFixture
     }
 
     /**
-     * The English labels of email.xlf, and for the picture of a German issue the German words.
+     * The shipped words of the mail: email.xlf, or its translation.
      *
      * @return array<string, string>
      */
     public static function labels(string $language = 'en'): array
     {
         $labels = [];
-        $xml = simplexml_load_file(__DIR__ . '/../../../Resources/Private/Language/email.xlf');
+        $xml = simplexml_load_file(__DIR__ . '/../../../Resources/Private/Language/' . ($language === 'en' ? '' : $language . '.') . 'email.xlf');
         if ($xml === false) {
             throw new \RuntimeException('email.xlf cannot be read.', 1766190001);
         }
         foreach ($xml->file->unit as $unit) {
-            $labels[str_replace('.', '_', (string)$unit['id'])] = (string)$unit->segment->source;
-        }
-        if ($language !== 'de') {
-            return $labels;
+            $labels[str_replace('.', '_', (string)$unit['id'])] = (string)($language === 'en' ? $unit->segment->source : $unit->segment->target);
         }
 
-        return [...$labels, ...require __DIR__ . '/../../Fixtures/Email/labels.de.php'];
+        return $labels;
     }
 
     public static function site(): Site

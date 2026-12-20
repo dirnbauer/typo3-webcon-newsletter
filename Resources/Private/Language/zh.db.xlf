@@ -1,0 +1,539 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<xliff version="2.0" xmlns="urn:oasis:names:tc:xliff:document:2.0" srcLang="en" trgLang="zh">
+    <file id="webcon_newsletter.db">
+        <unit id="tx_webconnewsletter_issue">
+            <segment state="final">
+                <source>Newsletter issue</source>
+                <target>新闻通讯期次</target>
+            </segment>
+        </unit>
+        <unit id="tx_webconnewsletter_issue.site_identifier">
+            <segment state="final">
+                <source>Site identifier</source>
+                <target>站点标识符</target>
+            </segment>
+        </unit>
+        <unit id="tx_webconnewsletter_issue.title">
+            <segment state="final">
+                <source>Title</source>
+                <target>标题</target>
+            </segment>
+        </unit>
+        <unit id="tx_webconnewsletter_issue.occasion">
+            <segment state="final">
+                <source>Occasion</source>
+                <target>事由</target>
+            </segment>
+        </unit>
+        <unit id="tx_webconnewsletter_issue.sys_language_uid">
+            <segment state="final">
+                <source>Language</source>
+                <target>语言</target>
+            </segment>
+        </unit>
+        <unit id="tx_webconnewsletter_issue.issue_date">
+            <segment state="final">
+                <source>Issue date</source>
+                <target>期次日期</target>
+            </segment>
+        </unit>
+        <unit id="tx_webconnewsletter_issue.send_at">
+            <segment state="final">
+                <source>Send at</source>
+                <target>发送时间</target>
+            </segment>
+        </unit>
+        <unit id="tx_webconnewsletter_issue.subject">
+            <segment state="final">
+                <source>Subject</source>
+                <target>邮件主题</target>
+            </segment>
+        </unit>
+        <unit id="tx_webconnewsletter_issue.preheader">
+            <segment state="final">
+                <source>Preheader</source>
+                <target>预览文本</target>
+            </segment>
+        </unit>
+        <unit id="tx_webconnewsletter_issue.intro">
+            <segment state="final">
+                <source>Introduction</source>
+                <target>引言</target>
+            </segment>
+        </unit>
+        <unit id="tx_webconnewsletter_issue.sources">
+            <segment state="final">
+                <source>Sources</source>
+                <target>来源</target>
+            </segment>
+        </unit>
+        <unit id="tx_webconnewsletter_issue.list_ids">
+            <segment state="final">
+                <source>Lists</source>
+                <target>列表</target>
+            </segment>
+        </unit>
+        <unit id="tx_webconnewsletter_issue.segment_ids">
+            <segment state="final">
+                <source>Segments</source>
+                <target>细分</target>
+            </segment>
+        </unit>
+        <unit id="tx_webconnewsletter_issue.exclusion_list_ids">
+            <segment state="final">
+                <source>Excluded lists</source>
+                <target>排除的列表</target>
+            </segment>
+        </unit>
+        <unit id="tx_webconnewsletter_issue.sender_id">
+            <segment state="final">
+                <source>Sender</source>
+                <target>发件人</target>
+            </segment>
+        </unit>
+        <unit id="tx_webconnewsletter_issue.reply_to">
+            <segment state="final">
+                <source>Reply to</source>
+                <target>回复至</target>
+            </segment>
+        </unit>
+        <unit id="tx_webconnewsletter_issue.consent_confirmed_by">
+            <segment state="final">
+                <source>Consent confirmed by</source>
+                <target>同意声明确认人</target>
+            </segment>
+        </unit>
+        <unit id="tx_webconnewsletter_issue.consent_confirmed_at">
+            <segment state="final">
+                <source>Consent confirmed at</source>
+                <target>同意声明确认时间</target>
+            </segment>
+        </unit>
+        <unit id="tx_webconnewsletter_issue.preset">
+            <segment state="final">
+                <source>Preset</source>
+                <target>预设</target>
+            </segment>
+        </unit>
+        <unit id="tx_webconnewsletter_issue.state">
+            <segment state="final">
+                <source>State</source>
+                <target>状态</target>
+            </segment>
+        </unit>
+        <unit id="tx_webconnewsletter_issue.transport">
+            <segment state="final">
+                <source>Transport</source>
+                <target>发送通道</target>
+            </segment>
+        </unit>
+        <unit id="tx_webconnewsletter_issue.handover_uuid">
+            <segment state="final">
+                <source>Hand-over id</source>
+                <target>移交标识</target>
+            </segment>
+        </unit>
+        <unit id="tx_webconnewsletter_issue.brevo_campaign_id">
+            <segment state="final">
+                <source>Brevo campaign id</source>
+                <target>Brevo 营销活动编号</target>
+            </segment>
+        </unit>
+        <unit id="tx_webconnewsletter_issue.html_snapshot">
+            <segment state="final">
+                <source>HTML snapshot</source>
+                <target>HTML 快照</target>
+            </segment>
+        </unit>
+        <unit id="tx_webconnewsletter_issue.text_snapshot">
+            <segment state="final">
+                <source>Text snapshot</source>
+                <target>纯文本快照</target>
+            </segment>
+        </unit>
+        <unit id="tx_webconnewsletter_issue.content_hash">
+            <segment state="final">
+                <source>Content hash</source>
+                <target>内容哈希值</target>
+            </segment>
+        </unit>
+        <unit id="tx_webconnewsletter_issue.html_bytes">
+            <segment state="final">
+                <source>HTML size in bytes</source>
+                <target>HTML 大小（字节）</target>
+            </segment>
+        </unit>
+        <unit id="tx_webconnewsletter_issue.approved_by">
+            <segment state="final">
+                <source>Approved by</source>
+                <target>批准人</target>
+            </segment>
+        </unit>
+        <unit id="tx_webconnewsletter_issue.approved_at">
+            <segment state="final">
+                <source>Approved at</source>
+                <target>批准时间</target>
+            </segment>
+        </unit>
+        <unit id="tx_webconnewsletter_issue.edited_by">
+            <segment state="final">
+                <source>Edited by</source>
+                <target>编辑人</target>
+            </segment>
+        </unit>
+        <unit id="tx_webconnewsletter_issue.edited_at">
+            <segment state="final">
+                <source>Edited at</source>
+                <target>编辑时间</target>
+            </segment>
+        </unit>
+        <unit id="tx_webconnewsletter_issue.test_sent_at">
+            <segment state="final">
+                <source>Test sent at</source>
+                <target>测试邮件发送时间</target>
+            </segment>
+        </unit>
+        <unit id="tx_webconnewsletter_issue.handed_over_at">
+            <segment state="final">
+                <source>Handed over at</source>
+                <target>移交时间</target>
+            </segment>
+        </unit>
+        <unit id="tx_webconnewsletter_issue.sent_at">
+            <segment state="final">
+                <source>Sent at</source>
+                <target>实际发送时间</target>
+            </segment>
+        </unit>
+        <unit id="tx_webconnewsletter_issue.last_error">
+            <segment state="final">
+                <source>Last error</source>
+                <target>最近一次错误</target>
+            </segment>
+        </unit>
+        <unit id="tx_webconnewsletter_issue.statistics">
+            <segment state="final">
+                <source>Statistics</source>
+                <target>统计</target>
+            </segment>
+        </unit>
+        <unit id="tx_webconnewsletter_issue.statistics_read_at">
+            <segment state="final">
+                <source>Statistics read at</source>
+                <target>统计读取时间</target>
+            </segment>
+        </unit>
+        <unit id="tx_webconnewsletter_issue.cruser_id">
+            <segment state="final">
+                <source>Created by</source>
+                <target>创建人</target>
+            </segment>
+        </unit>
+        <unit id="tx_webconnewsletter_item">
+            <segment state="final">
+                <source>Newsletter item</source>
+                <target>新闻通讯条目</target>
+            </segment>
+        </unit>
+        <unit id="tx_webconnewsletter_item.issue">
+            <segment state="final">
+                <source>Issue</source>
+                <target>期次</target>
+            </segment>
+        </unit>
+        <unit id="tx_webconnewsletter_item.sorting">
+            <segment state="final">
+                <source>Sorting</source>
+                <target>排序</target>
+            </segment>
+        </unit>
+        <unit id="tx_webconnewsletter_item.source">
+            <segment state="final">
+                <source>Source</source>
+                <target>来源</target>
+            </segment>
+        </unit>
+        <unit id="tx_webconnewsletter_item.record_table">
+            <segment state="final">
+                <source>Record table</source>
+                <target>记录所在表</target>
+            </segment>
+        </unit>
+        <unit id="tx_webconnewsletter_item.record_uid">
+            <segment state="final">
+                <source>Record uid</source>
+                <target>记录 UID</target>
+            </segment>
+        </unit>
+        <unit id="tx_webconnewsletter_item.origin">
+            <segment state="final">
+                <source>Origin</source>
+                <target>出处</target>
+            </segment>
+        </unit>
+        <unit id="tx_webconnewsletter_item.title">
+            <segment state="final">
+                <source>Title</source>
+                <target>标题</target>
+            </segment>
+        </unit>
+        <unit id="tx_webconnewsletter_item.text">
+            <segment state="final">
+                <source>Text</source>
+                <target>文本</target>
+            </segment>
+        </unit>
+        <unit id="tx_webconnewsletter_item.text_source">
+            <segment state="final">
+                <source>Text source</source>
+                <target>文本来源</target>
+            </segment>
+        </unit>
+        <unit id="tx_webconnewsletter_item.ai_draft">
+            <segment state="final">
+                <source>AI draft</source>
+                <target>AI 草稿</target>
+            </segment>
+        </unit>
+        <unit id="tx_webconnewsletter_item.ai_state">
+            <segment state="final">
+                <source>AI state</source>
+                <target>AI 状态</target>
+            </segment>
+        </unit>
+        <unit id="tx_webconnewsletter_item.ai_model">
+            <segment state="final">
+                <source>AI model</source>
+                <target>AI 模型</target>
+            </segment>
+        </unit>
+        <unit id="tx_webconnewsletter_item.ai_generated_at">
+            <segment state="final">
+                <source>AI draft made at</source>
+                <target>AI 草稿生成时间</target>
+            </segment>
+        </unit>
+        <unit id="tx_webconnewsletter_item.ai_accepted_by">
+            <segment state="final">
+                <source>AI draft accepted by</source>
+                <target>AI 草稿采纳人</target>
+            </segment>
+        </unit>
+        <unit id="tx_webconnewsletter_item.ai_accepted_at">
+            <segment state="final">
+                <source>AI draft accepted at</source>
+                <target>AI 草稿采纳时间</target>
+            </segment>
+        </unit>
+        <unit id="tx_webconnewsletter_item.show_image">
+            <segment state="final">
+                <source>Show image</source>
+                <target>显示图片</target>
+            </segment>
+        </unit>
+        <unit id="tx_webconnewsletter_item.image_file">
+            <segment state="final">
+                <source>Image</source>
+                <target>图片</target>
+            </segment>
+        </unit>
+        <unit id="tx_webconnewsletter_item.url">
+            <segment state="final">
+                <source>URL</source>
+                <target>URL</target>
+            </segment>
+        </unit>
+        <unit id="tx_webconnewsletter_item.record_date">
+            <segment state="final">
+                <source>Record date</source>
+                <target>记录日期</target>
+            </segment>
+        </unit>
+        <unit id="tx_webconnewsletter_item.excluded">
+            <segment state="final">
+                <source>Excluded</source>
+                <target>已排除</target>
+            </segment>
+        </unit>
+        <unit id="tx_webconnewsletter_log">
+            <segment state="final">
+                <source>Newsletter log entry</source>
+                <target>新闻通讯日志条目</target>
+            </segment>
+        </unit>
+        <unit id="tx_webconnewsletter_log.issue">
+            <segment state="final">
+                <source>Issue</source>
+                <target>期次</target>
+            </segment>
+        </unit>
+        <unit id="tx_webconnewsletter_log.be_user">
+            <segment state="final">
+                <source>Backend user</source>
+                <target>后台用户</target>
+            </segment>
+        </unit>
+        <unit id="tx_webconnewsletter_log.action">
+            <segment state="final">
+                <source>Action</source>
+                <target>操作</target>
+            </segment>
+        </unit>
+        <unit id="tx_webconnewsletter_log.detail">
+            <segment state="final">
+                <source>Detail</source>
+                <target>详情</target>
+            </segment>
+        </unit>
+        <unit id="tx_webconnewsletter_consent">
+            <segment state="final">
+                <source>Newsletter consent record</source>
+                <target>新闻通讯同意记录</target>
+            </segment>
+        </unit>
+        <unit id="tx_webconnewsletter_consent.site_identifier">
+            <segment state="final">
+                <source>Site identifier</source>
+                <target>站点标识符</target>
+            </segment>
+        </unit>
+        <unit id="tx_webconnewsletter_consent.email">
+            <segment state="final">
+                <source>E-mail</source>
+                <target>电子邮件</target>
+            </segment>
+        </unit>
+        <unit id="tx_webconnewsletter_consent.list_ids">
+            <segment state="final">
+                <source>Lists</source>
+                <target>列表</target>
+            </segment>
+        </unit>
+        <unit id="tx_webconnewsletter_consent.source">
+            <segment state="final">
+                <source>Source</source>
+                <target>来源</target>
+            </segment>
+        </unit>
+        <unit id="tx_webconnewsletter_consent.source_reference">
+            <segment state="final">
+                <source>Source reference</source>
+                <target>来源引用</target>
+            </segment>
+        </unit>
+        <unit id="tx_webconnewsletter_consent.page_uid">
+            <segment state="final">
+                <source>Page</source>
+                <target>页面</target>
+            </segment>
+        </unit>
+        <unit id="tx_webconnewsletter_consent.sys_language_uid">
+            <segment state="final">
+                <source>Language</source>
+                <target>语言</target>
+            </segment>
+        </unit>
+        <unit id="tx_webconnewsletter_consent.fe_user">
+            <segment state="final">
+                <source>Frontend user</source>
+                <target>前台用户</target>
+            </segment>
+        </unit>
+        <unit id="tx_webconnewsletter_consent.consent_text">
+            <segment state="final">
+                <source>Consent text</source>
+                <target>同意文本</target>
+            </segment>
+        </unit>
+        <unit id="tx_webconnewsletter_consent.consent_text_hash">
+            <segment state="final">
+                <source>Consent text hash</source>
+                <target>同意文本哈希值</target>
+            </segment>
+        </unit>
+        <unit id="tx_webconnewsletter_consent.attributes">
+            <segment state="final">
+                <source>Contact attributes, until Brevo has them</source>
+                <target>联系人属性（保留到 Brevo 收到为止）</target>
+            </segment>
+        </unit>
+        <unit id="tx_webconnewsletter_consent.tracking_consent">
+            <segment state="final">
+                <source>Tracking consent</source>
+                <target>跟踪同意</target>
+            </segment>
+        </unit>
+        <unit id="tx_webconnewsletter_consent.ip_address">
+            <segment state="final">
+                <source>IP address</source>
+                <target>IP 地址</target>
+            </segment>
+        </unit>
+        <unit id="tx_webconnewsletter_consent.requested_at">
+            <segment state="final">
+                <source>Requested at</source>
+                <target>请求时间</target>
+            </segment>
+        </unit>
+        <unit id="tx_webconnewsletter_consent.confirm_token_hash">
+            <segment state="final">
+                <source>Confirm token hash</source>
+                <target>确认令牌哈希值</target>
+            </segment>
+        </unit>
+        <unit id="tx_webconnewsletter_consent.confirmed_at">
+            <segment state="final">
+                <source>Confirmed at</source>
+                <target>确认时间</target>
+            </segment>
+        </unit>
+        <unit id="tx_webconnewsletter_consent.verified_at">
+            <segment state="final">
+                <source>Verified at</source>
+                <target>核实时间</target>
+            </segment>
+        </unit>
+        <unit id="tx_webconnewsletter_consent.withdrawn_at">
+            <segment state="final">
+                <source>Withdrawn at</source>
+                <target>撤回时间</target>
+            </segment>
+        </unit>
+        <unit id="tx_webconnewsletter_consent.withdrawal_source">
+            <segment state="final">
+                <source>Withdrawal source</source>
+                <target>撤回来源</target>
+            </segment>
+        </unit>
+        <unit id="tx_webconnewsletter_consent.state">
+            <segment state="final">
+                <source>State</source>
+                <target>状态</target>
+            </segment>
+        </unit>
+        <unit id="tx_webconnewsletter_consent.delivery">
+            <segment state="final">
+                <source>Delivery</source>
+                <target>传送</target>
+            </segment>
+        </unit>
+        <unit id="tx_webconnewsletter_consent.attempts">
+            <segment state="final">
+                <source>Attempts</source>
+                <target>尝试次数</target>
+            </segment>
+        </unit>
+        <unit id="tx_webconnewsletter_consent.next_attempt_at">
+            <segment state="final">
+                <source>Next attempt at</source>
+                <target>下次尝试时间</target>
+            </segment>
+        </unit>
+        <unit id="tx_webconnewsletter_consent.error_code">
+            <segment state="final">
+                <source>Error code</source>
+                <target>错误代码</target>
+            </segment>
+        </unit>
+    </file>
+</xliff>

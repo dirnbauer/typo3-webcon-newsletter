@@ -203,12 +203,12 @@
         </unit>
         <unit id="check.contrastLight.passed">
             <segment>
-                <source>The weakest pair of text and background reaches {ratio}:1. At least 4.5:1 is needed to read text easily.</source>
+                <source>The weakest pair of text and background reaches {ratio, number, ::.0}:1. At least 4.5:1 is needed to read text easily.</source>
             </segment>
         </unit>
         <unit id="check.contrastLight.blocking">
             <segment>
-                <source>Text is too pale on its background; the weakest pair reaches {ratio}:1 and 4.5:1 is needed. Choose another design preset in the master data. Pairs below the limit:</source>
+                <source>Text is too pale on its background; the weakest pair reaches {ratio, number, ::.0}:1 and 4.5:1 is needed. Choose another design preset in the master data. Pairs below the limit:</source>
             </segment>
         </unit>
         <unit id="check.contrastDark.title">
@@ -218,12 +218,12 @@
         </unit>
         <unit id="check.contrastDark.passed">
             <segment>
-                <source>The weakest pair of text and background reaches {ratio}:1. At least 4.5:1 is needed to read text easily.</source>
+                <source>The weakest pair of text and background reaches {ratio, number, ::.0}:1. At least 4.5:1 is needed to read text easily.</source>
             </segment>
         </unit>
         <unit id="check.contrastDark.blocking">
             <segment>
-                <source>Text is too pale on its background in dark mode; the weakest pair reaches {ratio}:1 and 4.5:1 is needed. Choose another design preset in the master data, or send in light colours only. Pairs below the limit:</source>
+                <source>Text is too pale on its background in dark mode; the weakest pair reaches {ratio, number, ::.0}:1 and 4.5:1 is needed. Choose another design preset in the master data, or send in light colours only. Pairs below the limit:</source>
             </segment>
         </unit>
         <unit id="check.headings.title">

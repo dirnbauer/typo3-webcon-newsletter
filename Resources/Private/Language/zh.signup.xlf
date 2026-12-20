@@ -1,0 +1,269 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<xliff version="2.0" xmlns="urn:oasis:names:tc:xliff:document:2.0" srcLang="en" trgLang="zh">
+    <file id="webcon_newsletter.signup">
+        <unit id="error.NL-1001.visitor">
+            <segment state="final">
+                <source>Please check the e-mail address.</source>
+                <target>请检查电子邮件地址。</target>
+            </segment>
+        </unit>
+        <unit id="error.NL-1001.editor">
+            <segment state="final">
+                <source>The e-mail address is missing or not written correctly.</source>
+                <target>电子邮件地址缺失或书写不正确。</target>
+            </segment>
+        </unit>
+        <unit id="error.NL-1002.visitor">
+            <segment state="final">
+                <source>Please check the e-mail address.</source>
+                <target>请检查电子邮件地址。</target>
+            </segment>
+        </unit>
+        <unit id="error.NL-1002.editor">
+            <segment state="final">
+                <source>Brevo does not accept this e-mail address.</source>
+                <target>Brevo 不接受此电子邮件地址。</target>
+            </segment>
+        </unit>
+        <unit id="error.NL-2001.visitor">
+            <segment state="final">
+                <source>Please confirm that you want to receive the newsletter.</source>
+                <target>请确认您希望接收新闻通讯。</target>
+            </segment>
+        </unit>
+        <unit id="error.NL-2001.editor">
+            <segment state="final">
+                <source>The consent was not given.</source>
+                <target>未给予同意。</target>
+            </segment>
+        </unit>
+        <unit id="error.NL-3001.visitor">
+            <segment state="final">
+                <source>Please check your inbox.</source>
+                <target>请查看您的收件箱。</target>
+            </segment>
+        </unit>
+        <unit id="error.NL-3001.editor">
+            <segment state="final">
+                <source>Brevo could not be reached.</source>
+                <target>无法连接到 Brevo。</target>
+            </segment>
+        </unit>
+        <unit id="error.NL-3002.visitor">
+            <segment state="final">
+                <source>Please check your inbox.</source>
+                <target>请查看您的收件箱。</target>
+            </segment>
+        </unit>
+        <unit id="error.NL-3002.editor">
+            <segment state="final">
+                <source>Brevo did not answer in time.</source>
+                <target>Brevo 未及时响应。</target>
+            </segment>
+        </unit>
+        <unit id="error.NL-3003.visitor">
+            <segment state="final">
+                <source>Please check your inbox.</source>
+                <target>请查看您的收件箱。</target>
+            </segment>
+        </unit>
+        <unit id="error.NL-3003.editor">
+            <segment state="final">
+                <source>Brevo takes no more requests for the moment.</source>
+                <target>Brevo 暂时不再接受请求。</target>
+            </segment>
+        </unit>
+        <unit id="error.NL-3004.visitor">
+            <segment state="final">
+                <source>Please check your inbox.</source>
+                <target>请查看您的收件箱。</target>
+            </segment>
+        </unit>
+        <unit id="error.NL-3004.editor">
+            <segment state="final">
+                <source>Brevo reported an error of its own.</source>
+                <target>Brevo 报告了自身的错误。</target>
+            </segment>
+        </unit>
+        <unit id="error.NL-3005.visitor">
+            <segment state="final">
+                <source>Please check your inbox.</source>
+                <target>请查看您的收件箱。</target>
+            </segment>
+        </unit>
+        <unit id="error.NL-3005.editor">
+            <segment state="final">
+                <source>There were too many attempts from one client or for one address. Nothing was sent.</source>
+                <target>来自同一客户端或针对同一地址的尝试次数过多。未发送任何内容。</target>
+            </segment>
+        </unit>
+        <unit id="error.NL-4001.visitor">
+            <segment state="final">
+                <source>Please check your inbox.</source>
+                <target>请查看您的收件箱。</target>
+            </segment>
+        </unit>
+        <unit id="error.NL-4001.editor">
+            <segment state="final">
+                <source>This address is blocked in Brevo. Nothing was sent. If the person writes to you, lift the block in Brevo. Then they can sign up again.</source>
+                <target>该地址在 Brevo 中已被屏蔽。未发送任何内容。如果此人写信给您，请在 Brevo 中解除屏蔽，之后即可重新订阅。</target>
+            </segment>
+        </unit>
+        <unit id="error.NL-4002.visitor">
+            <segment state="final">
+                <source>Please check your inbox.</source>
+                <target>请查看您的收件箱。</target>
+            </segment>
+        </unit>
+        <unit id="error.NL-4002.editor">
+            <segment state="final">
+                <source>This address left this list before. Nothing was sent. If the person writes to you, lift the unsubscribe in Brevo. Then they can sign up again.</source>
+                <target>该地址以前已退出此列表。未发送任何内容。如果此人写信给您，请在 Brevo 中解除退订，之后即可重新订阅。</target>
+            </segment>
+        </unit>
+        <unit id="error.NL-5001.visitor">
+            <segment state="final">
+                <source>The sign-up is not available right now. Please try again later or write to us.</source>
+                <target>目前无法订阅。请稍后再试，或联系我们。</target>
+            </segment>
+        </unit>
+        <unit id="error.NL-5001.editor">
+            <segment state="final">
+                <source>The Brevo API key is missing or not accepted. Store a valid key in the master data.</source>
+                <target>Brevo 的 API 密钥缺失或未被接受。请在主数据中存储有效的密钥。</target>
+            </segment>
+        </unit>
+        <unit id="error.NL-5002.visitor">
+            <segment state="final">
+                <source>The sign-up is not available right now. Please try again later or write to us.</source>
+                <target>目前无法订阅。请稍后再试，或联系我们。</target>
+            </segment>
+        </unit>
+        <unit id="error.NL-5002.editor">
+            <segment state="final">
+                <source>There is no double opt-in template for this language, or Brevo does not know it. Set the template in the master data, group “Sign-up”.</source>
+                <target>该语言没有双重确认模板，或 Brevo 找不到该模板。请在主数据的“订阅”组中设置模板。</target>
+            </segment>
+        </unit>
+        <unit id="error.NL-5003.visitor">
+            <segment state="final">
+                <source>The sign-up is not available right now. Please try again later or write to us.</source>
+                <target>目前无法订阅。请稍后再试，或联系我们。</target>
+            </segment>
+        </unit>
+        <unit id="error.NL-5003.editor">
+            <segment state="final">
+                <source>There is no list for the sign-up, or the list no longer exists in Brevo. Choose a list in the master data, group “Sign-up”.</source>
+                <target>没有用于订阅的列表，或该列表在 Brevo 中已不存在。请在主数据的“订阅”组中选择列表。</target>
+            </segment>
+        </unit>
+        <unit id="error.NL-5004.visitor">
+            <segment state="final">
+                <source>The sign-up is not available right now. Please try again later or write to us.</source>
+                <target>目前无法订阅。请稍后再试，或联系我们。</target>
+            </segment>
+        </unit>
+        <unit id="error.NL-5004.editor">
+            <segment state="final">
+                <source>The Brevo account or its sender is not ready, or the API key may not do this. Check the account and the sender in Brevo.</source>
+                <target>Brevo 账户或其发件人尚未就绪，或 API 密钥无权执行此操作。请在 Brevo 中检查账户和发件人。</target>
+            </segment>
+        </unit>
+        <unit id="error.NL-5005.visitor">
+            <segment state="final">
+                <source>The sign-up is not available right now. Please try again later or write to us.</source>
+                <target>目前无法订阅。请稍后再试，或联系我们。</target>
+            </segment>
+        </unit>
+        <unit id="error.NL-5005.editor">
+            <segment state="final">
+                <source>The Brevo plan does not include this function, or the credits are used up. Check the plan in Brevo.</source>
+                <target>Brevo 套餐不包含此功能，或额度已用完。请在 Brevo 中检查套餐。</target>
+            </segment>
+        </unit>
+        <unit id="error.NL-5006.visitor">
+            <segment state="final">
+                <source>The sign-up is not available right now. Please try again later or write to us.</source>
+                <target>目前无法订阅。请稍后再试，或联系我们。</target>
+            </segment>
+        </unit>
+        <unit id="error.NL-5006.editor">
+            <segment state="final">
+                <source>Brevo refused the request. The log holds the reason Brevo gave.</source>
+                <target>Brevo 拒绝了请求。日志中有 Brevo 给出的原因。</target>
+            </segment>
+        </unit>
+        <unit id="delivery.queued">
+            <segment state="final">
+                <source>Waiting: Brevo did not answer. Next attempt at {time}.</source>
+                <target>等待中：Brevo 没有响应。下次尝试时间：{time}。</target>
+            </segment>
+        </unit>
+        <unit id="delivery.gaveUp">
+            <segment state="final">
+                <source>Gave up after {count, plural, one {# attempt} other {# attempts}}.</source>
+                <target>{count, plural, other {尝试 # 次后放弃。}}</target>
+            </segment>
+        </unit>
+        <unit id="confirmed.unverified">
+            <segment state="final">
+                <source>Confirmed, not yet seen in Brevo.</source>
+                <target>已确认，尚未在 Brevo 中看到。</target>
+            </segment>
+        </unit>
+        <unit id="report.title">
+            <segment state="final">
+                <source>Newsletter sign-up</source>
+                <target>新闻通讯订阅</target>
+            </segment>
+        </unit>
+        <unit id="report.site">
+            <segment state="final">
+                <source>Site “{site}”</source>
+                <target>站点“{site}”</target>
+            </segment>
+        </unit>
+        <unit id="report.ready">
+            <segment state="final">
+                <source>Ready</source>
+                <target>就绪</target>
+            </segment>
+        </unit>
+        <unit id="report.dryrun">
+            <segment state="final">
+                <source>Dry run: no sign-up reaches Brevo</source>
+                <target>试运行：订阅不会到达 Brevo</target>
+            </segment>
+        </unit>
+        <unit id="report.broken">
+            <segment state="final">
+                <source>Sign-up is not possible</source>
+                <target>无法订阅</target>
+            </segment>
+        </unit>
+        <unit id="report.last">
+            <segment state="final">
+                <source>Last request that Brevo accepted: {date}</source>
+                <target>Brevo 最近接受的请求：{date}</target>
+            </segment>
+        </unit>
+        <unit id="report.last.none">
+            <segment state="final">
+                <source>Brevo has not accepted a request yet.</source>
+                <target>Brevo 尚未接受任何请求。</target>
+            </segment>
+        </unit>
+        <unit id="report.queued">
+            <segment state="final">
+                <source>{count, plural, =0 {No request is waiting.} one {# request is waiting.} other {# requests are waiting.}}</source>
+                <target>{count, plural, =0 {没有请求在等待。} other {有 # 个请求在等待。}}</target>
+            </segment>
+        </unit>
+        <unit id="report.failed">
+            <segment state="final">
+                <source>{count, plural, =0 {No request failed.} one {# request failed. See the sign-up list in the master data.} other {# requests failed. See the sign-up list in the master data.}}</source>
+                <target>{count, plural, =0 {没有请求失败。} other {有 # 个请求失败。请查看主数据中的订阅列表。}}</target>
+            </segment>
+        </unit>
+    </file>
+</xliff>

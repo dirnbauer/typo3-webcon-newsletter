@@ -7,6 +7,7 @@ namespace Webconsulting\WebconNewsletter\Tests\Functional\Signup\Femanager;
 use In2code\Femanager\Domain\Model\User;
 use PHPUnit\Framework\Attributes\DataProvider;
 use PHPUnit\Framework\Attributes\Test;
+use PHPUnit\Framework\Attributes\TestWith;
 use Psr\Http\Message\ResponseInterface;
 use TYPO3\CMS\Core\Cache\CacheManager;
 use Webconsulting\WebconNewsletter\Backend\MasterData\FemanagerForm;
@@ -199,6 +200,14 @@ final class FemanagerTest extends FormTestCase
         self::assertTrue($this->isTicked($profile));
         self::assertStringContainsString('cannot be read right now', $this->text($profile));
         self::assertSame('confirmed', $this->record($uid)->state->value);
+    }
+
+    #[Test]
+    #[TestWith(['/profile', 'cannot log in with this account again. If you receive our newsletter, it ends as well.'])]
+    #[TestWith(['/de/profil', 'nicht mehr anmelden. Wenn Sie unseren Newsletter erhalten, endet er ebenfalls.'])]
+    public function beforeAnAccountIsDeletedThePageSaysThatTheNewsletterEnds(string $path, string $sentence): void
+    {
+        self::assertStringContainsString($sentence, $this->text($this->open($path, self::MEMBER)));
     }
 
     #[Test]

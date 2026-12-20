@@ -1,0 +1,599 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<xliff version="2.0" xmlns="urn:oasis:names:tc:xliff:document:2.0" srcLang="en" trgLang="de">
+    <file id="webcon_newsletter.issues">
+        <unit id="heading">
+            <segment state="final">
+                <source>Issues of {site}</source>
+                <target>Ausgaben von {site}</target>
+            </segment>
+        </unit>
+        <unit id="caption">
+            <segment state="final">
+                <source>Newsletter issues of {site}, newest first</source>
+                <target>Newsletter-Ausgaben von {site}, neueste zuerst</target>
+            </segment>
+        </unit>
+        <unit id="site">
+            <segment state="final">
+                <source>Site</source>
+                <target>Website</target>
+            </segment>
+        </unit>
+        <unit id="new">
+            <segment state="final">
+                <source>New issue</source>
+                <target>Neue Ausgabe</target>
+            </segment>
+        </unit>
+        <unit id="noSite.title">
+            <segment state="final">
+                <source>No site uses the newsletter yet</source>
+                <target>Noch keine Website verwendet den Newsletter</target>
+            </segment>
+        </unit>
+        <unit id="noSite.text">
+            <segment state="final">
+                <source>Add the set “Newsletter” to a site in the site configuration. If a site has it and you do not see it, the site is outside your page mounts.</source>
+                <target>Fügen Sie einer Website in der Websitekonfiguration das Set „Newsletter“ hinzu. Hat eine Website das Set und Sie sehen sie nicht, liegt sie außerhalb Ihrer Seitenfreigaben.</target>
+            </segment>
+        </unit>
+        <unit id="workspace.title">
+            <segment state="final">
+                <source>You are in a workspace</source>
+                <target>Sie sind in einem Workspace</target>
+            </segment>
+        </unit>
+        <unit id="workspace.text">
+            <segment state="final">
+                <source>Issues exist in the live workspace only: an issue leaves TYPO3 for Brevo, and Brevo knows no workspaces. Switch to the live workspace to work on issues.</source>
+                <target>Ausgaben gibt es nur im Live-Workspace: Eine Ausgabe verlässt TYPO3 in Richtung Brevo, und Brevo kennt keine Workspaces. Wechseln Sie in den Live-Workspace, um an Ausgaben zu arbeiten.</target>
+            </segment>
+        </unit>
+        <unit id="transport.brevo">
+            <segment state="final">
+                <source>Brevo: account {name}, plan {plan}</source>
+                <target>Brevo: Konto {name}, Tarif {plan}</target>
+            </segment>
+        </unit>
+        <unit id="transport.brevoNoAccount">
+            <segment state="final">
+                <source>Brevo: connected. The account could not be read just now.</source>
+                <target>Brevo: verbunden. Das Konto konnte gerade nicht gelesen werden.</target>
+            </segment>
+        </unit>
+        <unit id="filter">
+            <segment state="final">
+                <source>Show</source>
+                <target>Anzeigen</target>
+            </segment>
+        </unit>
+        <unit id="filter.all">
+            <segment state="final">
+                <source>All states</source>
+                <target>Alle Status</target>
+            </segment>
+        </unit>
+        <unit id="filter.apply">
+            <segment state="final">
+                <source>Apply</source>
+                <target>Anwenden</target>
+            </segment>
+        </unit>
+        <unit id="filter.reset">
+            <segment state="final">
+                <source>Show all issues</source>
+                <target>Alle Ausgaben anzeigen</target>
+            </segment>
+        </unit>
+        <unit id="filter.empty.title">
+            <segment state="final">
+                <source>No issue is in this state</source>
+                <target>Keine Ausgabe hat diesen Status</target>
+            </segment>
+        </unit>
+        <unit id="filter.empty.text">
+            <segment state="final">
+                <source>Other issues of this site exist.</source>
+                <target>Es gibt andere Ausgaben dieser Website.</target>
+            </segment>
+        </unit>
+        <unit id="count">
+            <segment state="final">
+                <source>{count, plural, one {One issue} other {# issues}} of {total}</source>
+                <target>{count, plural, one {Eine Ausgabe} other {# Ausgaben}} von {total}</target>
+            </segment>
+        </unit>
+        <unit id="column.name">
+            <segment state="final">
+                <source>Name</source>
+                <target>Name</target>
+            </segment>
+        </unit>
+        <unit id="column.issueDate">
+            <segment state="final">
+                <source>Date of the issue</source>
+                <target>Datum der Ausgabe</target>
+            </segment>
+        </unit>
+        <unit id="column.language">
+            <segment state="final">
+                <source>Language</source>
+                <target>Sprache</target>
+            </segment>
+        </unit>
+        <unit id="column.state">
+            <segment state="final">
+                <source>State</source>
+                <target>Status</target>
+            </segment>
+        </unit>
+        <unit id="column.sendDate">
+            <segment state="final">
+                <source>Sending</source>
+                <target>Versand</target>
+            </segment>
+        </unit>
+        <unit id="column.recipients">
+            <segment state="final">
+                <source>Recipients</source>
+                <target>Empfängerkreis</target>
+            </segment>
+        </unit>
+        <unit id="column.changed">
+            <segment state="final">
+                <source>Last change</source>
+                <target>Letzte Änderung</target>
+            </segment>
+        </unit>
+        <unit id="column.actions">
+            <segment state="final">
+                <source>Actions</source>
+                <target>Aktionen</target>
+            </segment>
+        </unit>
+        <unit id="sendDate.open">
+            <segment state="final">
+                <source>not set yet</source>
+                <target>noch nicht festgelegt</target>
+            </segment>
+        </unit>
+        <unit id="recipients.none">
+            <segment state="final">
+                <source>not chosen yet</source>
+                <target>noch nicht gewählt</target>
+            </segment>
+        </unit>
+        <unit id="action.continue">
+            <segment state="final">
+                <source>Continue</source>
+                <target>Fortsetzen</target>
+            </segment>
+        </unit>
+        <unit id="action.continue.label">
+            <segment state="final">
+                <source>Continue “{name}”</source>
+                <target>„{name}“ fortsetzen</target>
+            </segment>
+        </unit>
+        <unit id="action.details">
+            <segment state="final">
+                <source>Details</source>
+                <target>Details</target>
+            </segment>
+        </unit>
+        <unit id="action.details.label">
+            <segment state="final">
+                <source>Details of “{name}”</source>
+                <target>Details zu „{name}“</target>
+            </segment>
+        </unit>
+        <unit id="action.statistics">
+            <segment state="final">
+                <source>Statistics</source>
+                <target>Statistik</target>
+            </segment>
+        </unit>
+        <unit id="action.statistics.label">
+            <segment state="final">
+                <source>Statistics of “{name}”</source>
+                <target>Statistik zu „{name}“</target>
+            </segment>
+        </unit>
+        <unit id="action.preview">
+            <segment state="final">
+                <source>Preview</source>
+                <target>Vorschau</target>
+            </segment>
+        </unit>
+        <unit id="action.preview.label">
+            <segment state="final">
+                <source>Preview of “{name}” (opens in a new tab)</source>
+                <target>Vorschau von „{name}“ (öffnet in neuem Tab)</target>
+            </segment>
+        </unit>
+        <unit id="action.brevo">
+            <segment state="final">
+                <source>Open Brevo</source>
+                <target>Brevo öffnen</target>
+            </segment>
+        </unit>
+        <unit id="action.brevo.label">
+            <segment state="final">
+                <source>Open Brevo for “{name}” (opens in a new tab)</source>
+                <target>Brevo öffnen für „{name}“ (öffnet in neuem Tab)</target>
+            </segment>
+        </unit>
+        <unit id="action.cancel">
+            <segment state="final">
+                <source>Cancel schedule</source>
+                <target>Planung aufheben</target>
+            </segment>
+        </unit>
+        <unit id="action.cancel.label">
+            <segment state="final">
+                <source>Cancel schedule of “{name}”</source>
+                <target>Planung aufheben für „{name}“</target>
+            </segment>
+        </unit>
+        <unit id="action.duplicate">
+            <segment state="final">
+                <source>Duplicate</source>
+                <target>Duplizieren</target>
+            </segment>
+        </unit>
+        <unit id="action.duplicate.label">
+            <segment state="final">
+                <source>Duplicate “{name}”</source>
+                <target>„{name}“ duplizieren</target>
+            </segment>
+        </unit>
+        <unit id="action.delete">
+            <segment state="final">
+                <source>Delete</source>
+                <target>Löschen</target>
+            </segment>
+        </unit>
+        <unit id="action.delete.label">
+            <segment state="final">
+                <source>Delete “{name}”</source>
+                <target>„{name}“ löschen</target>
+            </segment>
+        </unit>
+        <unit id="action.lookUp">
+            <segment state="final">
+                <source>Look in Brevo</source>
+                <target>In Brevo nachsehen</target>
+            </segment>
+        </unit>
+        <unit id="delete.confirm">
+            <segment state="final">
+                <source>Delete the draft “{name}”? Its items and texts go with it.</source>
+                <target>Entwurf „{name}“ löschen? Seine Beiträge und Texte werden mitgelöscht.</target>
+            </segment>
+        </unit>
+        <unit id="cancel.confirm">
+            <segment state="final">
+                <source>Cancel the schedule of “{name}”? The issue stays a draft in Brevo and is not sent.</source>
+                <target>Planung von „{name}“ aufheben? Die Ausgabe bleibt ein Entwurf in Brevo und wird nicht versendet.</target>
+            </segment>
+        </unit>
+        <unit id="deleted">
+            <segment state="final">
+                <source>“{name}” is deleted.</source>
+                <target>„{name}“ ist gelöscht.</target>
+            </segment>
+        </unit>
+        <unit id="duplicated">
+            <segment state="final">
+                <source>This is a copy of “{name}”. Give it a name of its own, then collect the content again in step 2.</source>
+                <target>Das ist eine Kopie von „{name}“. Geben Sie ihr einen eigenen Namen und sammeln Sie dann in Schritt 2 den Inhalt neu.</target>
+            </segment>
+        </unit>
+        <unit id="copyOf">
+            <segment state="final">
+                <source>{number, plural, one {Copy of {name}} other {Copy # of {name}}}</source>
+                <target>{number, plural, one {Kopie von {name}} other {Kopie # von {name}}}</target>
+            </segment>
+        </unit>
+        <unit id="cancelled">
+            <segment state="final">
+                <source>The schedule of “{name}” is cancelled. The issue is not sent.</source>
+                <target>Die Planung von „{name}“ ist aufgehoben. Die Ausgabe wird nicht versendet.</target>
+            </segment>
+        </unit>
+        <unit id="lookedUp.found">
+            <segment state="final">
+                <source>Brevo has “{name}”. It is a draft there.</source>
+                <target>Brevo hat „{name}“. Die Ausgabe ist dort ein Entwurf.</target>
+            </segment>
+        </unit>
+        <unit id="lookedUp.notFound">
+            <segment state="final">
+                <source>Brevo does not have “{name}”. It is approved and can be handed over again.</source>
+                <target>Brevo hat „{name}“ nicht. Die Ausgabe ist freigegeben und kann noch einmal übergeben werden.</target>
+            </segment>
+        </unit>
+        <unit id="error.denied">
+            <segment state="final">
+                <source>This was not possible: the issue is gone, the page was open for too long, or you lack the permission.</source>
+                <target>Das war nicht möglich: Die Ausgabe existiert nicht mehr, die Seite war zu lange offen, oder Ihnen fehlt die Berechtigung.</target>
+            </segment>
+        </unit>
+        <unit id="empty.title">
+            <segment state="final">
+                <source>No issues yet</source>
+                <target>Noch keine Ausgaben</target>
+            </segment>
+        </unit>
+        <unit id="empty.text">
+            <segment state="final">
+                <source>An issue is one newsletter: a wizard puts it together from pages and news of the site, in seven steps, and hands it to Brevo.</source>
+                <target>Eine Ausgabe ist ein einzelner Newsletter: Ein Assistent stellt sie in sieben Schritten aus Seiten und News der Website zusammen und übergibt sie an Brevo.</target>
+            </segment>
+        </unit>
+        <unit id="empty.denied">
+            <segment state="final">
+                <source>You may read issues, but not create them. Please ask an administrator for write access.</source>
+                <target>Sie dürfen Ausgaben lesen, aber nicht anlegen. Bitten Sie die Administration um Schreibzugriff.</target>
+            </segment>
+        </unit>
+        <unit id="gaps.title">
+            <segment state="final">
+                <source>The master data are not complete</source>
+                <target>Die Stammdaten sind unvollständig</target>
+            </segment>
+        </unit>
+        <unit id="gaps.text">
+            <segment state="final">
+                <source>You can prepare an issue now. It can be handed over once these are filled in:</source>
+                <target>Sie können schon jetzt eine Ausgabe vorbereiten. Übergeben lässt sie sich, sobald diese Angaben ausgefüllt sind:</target>
+            </segment>
+        </unit>
+        <unit id="gaps.link">
+            <segment state="final">
+                <source>Open the master data</source>
+                <target>Stammdaten öffnen</target>
+            </segment>
+        </unit>
+        <unit id="gaps.ask">
+            <segment state="final">
+                <source>Please ask somebody who may edit the master data.</source>
+                <target>Bitte wenden Sie sich an jemanden, der die Stammdaten bearbeiten darf.</target>
+            </segment>
+        </unit>
+        <unit id="gap.imprint">
+            <segment state="final">
+                <source>Imprint page</source>
+                <target>Impressumsseite</target>
+            </segment>
+        </unit>
+        <unit id="gap.privacy">
+            <segment state="final">
+                <source>Privacy page</source>
+                <target>Datenschutzseite</target>
+            </segment>
+        </unit>
+        <unit id="gap.tracking">
+            <segment state="final">
+                <source>Decision on tracking</source>
+                <target>Entscheidung zum Tracking</target>
+            </segment>
+        </unit>
+        <unit id="detail.facts">
+            <segment state="final">
+                <source>The issue</source>
+                <target>Die Ausgabe</target>
+            </segment>
+        </unit>
+        <unit id="detail.subject">
+            <segment state="final">
+                <source>Subject</source>
+                <target>Betreff</target>
+            </segment>
+        </unit>
+        <unit id="detail.campaign">
+            <segment state="final">
+                <source>Campaign number in Brevo</source>
+                <target>Kampagnennummer in Brevo</target>
+            </segment>
+        </unit>
+        <unit id="detail.campaignDryRun">
+            <segment state="final">
+                <source>Campaign number (dry run, fictional)</source>
+                <target>Kampagnennummer (Probelauf, erfunden)</target>
+            </segment>
+        </unit>
+        <unit id="detail.approved">
+            <segment state="final">
+                <source>Approved by</source>
+                <target>Freigegeben von</target>
+            </segment>
+        </unit>
+        <unit id="detail.sent">
+            <segment state="final">
+                <source>Sent on</source>
+                <target>Versendet am</target>
+            </segment>
+        </unit>
+        <unit id="detail.error">
+            <segment state="final">
+                <source>The last call to Brevo failed</source>
+                <target>Der letzte Aufruf von Brevo ist fehlgeschlagen</target>
+            </segment>
+        </unit>
+        <unit id="state.draft.help">
+            <segment state="final">
+                <source>This issue is a draft.</source>
+                <target>Diese Ausgabe ist ein Entwurf.</target>
+            </segment>
+        </unit>
+        <unit id="state.approved.help">
+            <segment state="final">
+                <source>This issue is approved and waits for the hand-over.</source>
+                <target>Diese Ausgabe ist freigegeben und wartet auf die Übergabe.</target>
+            </segment>
+        </unit>
+        <unit id="state.handing_over.help">
+            <segment state="final">
+                <source>The hand-over is running. If this does not change within a minute, choose “Look in Brevo”.</source>
+                <target>Die Übergabe läuft. Ändert sich das nicht innerhalb einer Minute, wählen Sie „In Brevo nachsehen“.</target>
+            </segment>
+        </unit>
+        <unit id="state.unknown.help">
+            <segment state="final">
+                <source>Brevo did not answer in time, so it is unclear whether the campaign exists there. “Look in Brevo” finds out. Nothing is created twice.</source>
+                <target>Brevo hat nicht rechtzeitig geantwortet. Deshalb ist unklar, ob es die Kampagne dort gibt. „In Brevo nachsehen“ klärt das. Nichts wird doppelt angelegt.</target>
+            </segment>
+        </unit>
+        <unit id="state.handed_over.help">
+            <segment state="final">
+                <source>This issue is a draft in Brevo. It is not sent before it is scheduled.</source>
+                <target>Diese Ausgabe ist ein Entwurf in Brevo. Sie wird erst versendet, wenn ihr Versand geplant ist.</target>
+            </segment>
+        </unit>
+        <unit id="state.scheduled.help">
+            <segment state="final">
+                <source>This issue is scheduled for {time}. Until the sending starts, the schedule can be cancelled.</source>
+                <target>Der Versand dieser Ausgabe ist geplant für: {time}. Bis der Versand beginnt, kann die Planung aufgehoben werden.</target>
+            </segment>
+        </unit>
+        <unit id="state.sent.help">
+            <segment state="final">
+                <source>This issue was sent. It cannot be changed any more.</source>
+                <target>Diese Ausgabe wurde versendet. Sie kann nicht mehr geändert werden.</target>
+            </segment>
+        </unit>
+        <unit id="state.failed.help">
+            <segment state="final">
+                <source>Brevo refused this issue. Continue it to correct it.</source>
+                <target>Brevo hat diese Ausgabe abgelehnt. Setzen Sie sie fort, um sie zu korrigieren.</target>
+            </segment>
+        </unit>
+        <unit id="statistics">
+            <segment state="final">
+                <source>Statistics</source>
+                <target>Statistik</target>
+            </segment>
+        </unit>
+        <unit id="statistics.delivered">
+            <segment state="final">
+                <source>Delivered</source>
+                <target>Zugestellt</target>
+            </segment>
+        </unit>
+        <unit id="statistics.hardBounces">
+            <segment state="final">
+                <source>Hard bounces</source>
+                <target>Hard Bounces</target>
+            </segment>
+        </unit>
+        <unit id="statistics.softBounces">
+            <segment state="final">
+                <source>Soft bounces</source>
+                <target>Soft Bounces</target>
+            </segment>
+        </unit>
+        <unit id="statistics.unsubscriptions">
+            <segment state="final">
+                <source>Unsubscribes</source>
+                <target>Abmeldungen</target>
+            </segment>
+        </unit>
+        <unit id="statistics.complaints">
+            <segment state="final">
+                <source>Complaints</source>
+                <target>Beschwerden</target>
+            </segment>
+        </unit>
+        <unit id="statistics.uniqueViews">
+            <segment state="final">
+                <source>Opens</source>
+                <target>Öffnungen</target>
+            </segment>
+        </unit>
+        <unit id="statistics.uniqueClicks">
+            <segment state="final">
+                <source>Clicks</source>
+                <target>Klicks</target>
+            </segment>
+        </unit>
+        <unit id="statistics.readAt">
+            <segment state="final">
+                <source>Read from Brevo on {time}.</source>
+                <target>Aus Brevo gelesen: {time}.</target>
+            </segment>
+        </unit>
+        <unit id="statistics.noTracking">
+            <segment state="final">
+                <source>Opens and clicks are not counted: tracking is off for this site.</source>
+                <target>Öffnungen und Klicks werden nicht gezählt: Das Tracking ist für diese Website ausgeschaltet.</target>
+            </segment>
+        </unit>
+        <unit id="statistics.tracking">
+            <segment state="final">
+                <source>Apple Mail opens every mail in advance, so the number of opens is too high.</source>
+                <target>Apple Mail öffnet jede Mail im Voraus, deshalb ist die Zahl der Öffnungen zu hoch.</target>
+            </segment>
+        </unit>
+        <unit id="timeline">
+            <segment state="final">
+                <source>What happened</source>
+                <target>Verlauf</target>
+            </segment>
+        </unit>
+        <unit id="log.system">
+            <segment state="final">
+                <source>System</source>
+                <target>System</target>
+            </segment>
+        </unit>
+        <unit id="log.fromTo">
+            <segment state="final">
+                <source>from “{from}” to “{to}”</source>
+                <target>von „{from}“ zu „{to}“</target>
+            </segment>
+        </unit>
+        <unit id="log.collected">
+            <segment state="final">
+                <source>{included} included, {excluded} left out</source>
+                <target>{included} aufgenommen, {excluded} ausgelassen</target>
+            </segment>
+        </unit>
+        <unit id="log.testSent">
+            <segment state="final">
+                <source>{count, plural, =0 {to no address} one {to one address} other {to # addresses}}</source>
+                <target>{count, plural, =0 {an keine Adresse} one {an eine Adresse} other {an # Adressen}}</target>
+            </segment>
+        </unit>
+        <unit id="log.dryRun">
+            <segment state="final">
+                <source>recorded instead of the call “{call}”</source>
+                <target>aufgezeichnet statt des Aufrufs „{call}“</target>
+            </segment>
+        </unit>
+        <unit id="snapshot">
+            <segment state="final">
+                <source>The mail</source>
+                <target>Die Mail</target>
+            </segment>
+        </unit>
+        <unit id="snapshot.title">
+            <segment state="final">
+                <source>The mail as it was approved</source>
+                <target>Die Mail, wie sie freigegeben wurde</target>
+            </segment>
+        </unit>
+        <unit id="snapshot.help">
+            <segment state="final">
+                <source>The mail exactly as it was approved.</source>
+                <target>Die Mail genau so, wie sie freigegeben wurde.</target>
+            </segment>
+        </unit>
+        <unit id="snapshot.live">
+            <segment state="final">
+                <source>The mail as it would be built now. It was not approved yet.</source>
+                <target>Die Mail, wie sie jetzt gebaut würde. Sie wurde noch nicht freigegeben.</target>
+            </segment>
+        </unit>
+    </file>
+</xliff>

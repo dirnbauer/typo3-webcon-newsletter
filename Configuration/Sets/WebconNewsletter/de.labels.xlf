@@ -1,0 +1,947 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<xliff version="2.0" xmlns="urn:oasis:names:tc:xliff:document:2.0" srcLang="en" trgLang="de">
+    <file id="webcon_newsletter.set">
+        <unit id="label">
+            <segment state="final">
+                <source>Newsletter</source>
+                <target>Newsletter</target>
+            </segment>
+        </unit>
+        <unit id="description">
+            <segment state="final">
+                <source>Newsletter issues for Brevo: transport, sender, company data, legal decisions, design, sources, sign-up and standard texts.</source>
+                <target>Newsletter-Ausgaben für Brevo: Versandweg, Absender, Firmendaten, rechtliche Entscheidungen, Gestaltung, Quellen, Anmeldung und Standardtexte.</target>
+            </segment>
+        </unit>
+        <unit id="categories.newsletter">
+            <segment state="final">
+                <source>Newsletter</source>
+                <target>Newsletter</target>
+            </segment>
+        </unit>
+        <unit id="categories.newsletter.general">
+            <segment state="final">
+                <source>General</source>
+                <target>Allgemein</target>
+            </segment>
+        </unit>
+        <unit id="categories.newsletter.brevo">
+            <segment state="final">
+                <source>Brevo and sender</source>
+                <target>Brevo und Absender</target>
+            </segment>
+        </unit>
+        <unit id="categories.newsletter.company">
+            <segment state="final">
+                <source>Company</source>
+                <target>Firma</target>
+            </segment>
+        </unit>
+        <unit id="categories.newsletter.legal">
+            <segment state="final">
+                <source>Legal</source>
+                <target>Recht</target>
+            </segment>
+        </unit>
+        <unit id="categories.newsletter.design">
+            <segment state="final">
+                <source>Design</source>
+                <target>Gestaltung</target>
+            </segment>
+        </unit>
+        <unit id="categories.newsletter.sources">
+            <segment state="final">
+                <source>Content sources</source>
+                <target>Inhaltsquellen</target>
+            </segment>
+        </unit>
+        <unit id="categories.newsletter.signup">
+            <segment state="final">
+                <source>Sign-up</source>
+                <target>Anmeldung</target>
+            </segment>
+        </unit>
+        <unit id="categories.newsletter.clientTest">
+            <segment state="final">
+                <source>Client tests</source>
+                <target>Mailprogramm-Tests</target>
+            </segment>
+        </unit>
+        <unit id="categories.newsletter.texts">
+            <segment state="final">
+                <source>Standard texts</source>
+                <target>Standardtexte</target>
+            </segment>
+        </unit>
+        <unit id="settings.newsletter.transport">
+            <segment state="final">
+                <source>Transport</source>
+                <target>Versandweg</target>
+            </segment>
+        </unit>
+        <unit id="settings.description.newsletter.transport">
+            <segment state="final">
+                <source>Dry run sends nothing to Brevo. The environment variable WEBCON_NEWSLETTER_FORCE_DRYRUN=1 overrules this setting.</source>
+                <target>Der Probelauf sendet nichts an Brevo. Die Umgebungsvariable WEBCON_NEWSLETTER_FORCE_DRYRUN=1 geht dieser Einstellung vor.</target>
+            </segment>
+        </unit>
+        <unit id="settings.newsletter.storagePid">
+            <segment state="final">
+                <source>Folder for issues</source>
+                <target>Ordner für Ausgaben</target>
+            </segment>
+        </unit>
+        <unit id="settings.description.newsletter.storagePid">
+            <segment state="final">
+                <source>The folder that holds the issues and the consent records of this site.</source>
+                <target>Der Ordner mit den Ausgaben und Einwilligungsnachweisen dieser Website.</target>
+            </segment>
+        </unit>
+        <unit id="settings.newsletter.approval.fourEyes">
+            <segment state="final">
+                <source>Four eyes</source>
+                <target>Vier-Augen-Prinzip</target>
+            </segment>
+        </unit>
+        <unit id="settings.description.newsletter.approval.fourEyes">
+            <segment state="final">
+                <source>The person who approves must not be the person who edited last.</source>
+                <target>Wer zuletzt bearbeitet hat, darf nicht freigeben.</target>
+            </segment>
+        </unit>
+        <unit id="settings.newsletter.utm.enabled">
+            <segment state="final">
+                <source>UTM parameters</source>
+                <target>UTM-Parameter</target>
+            </segment>
+        </unit>
+        <unit id="settings.description.newsletter.utm.enabled">
+            <segment state="final">
+                <source>Adds utm_source, utm_medium and utm_campaign to links to the pages of this site. The same for every recipient.</source>
+                <target>Ergänzt Links zu Seiten dieser Website um utm_source, utm_medium und utm_campaign. Für alle Kontakte gleich.</target>
+            </segment>
+        </unit>
+        <unit id="settings.newsletter.utm.source">
+            <segment state="final">
+                <source>UTM source</source>
+                <target>UTM-Quelle</target>
+            </segment>
+        </unit>
+        <unit id="settings.newsletter.utm.medium">
+            <segment state="final">
+                <source>UTM medium</source>
+                <target>UTM-Medium</target>
+            </segment>
+        </unit>
+        <unit id="settings.newsletter.brevo.apiKeyIdentifier">
+            <segment state="final">
+                <source>API key: identifier in the vault</source>
+                <target>API-Schlüssel: Kennung im Tresor</target>
+            </segment>
+        </unit>
+        <unit id="settings.description.newsletter.brevo.apiKeyIdentifier">
+            <segment state="final">
+                <source>The name of the secret in nr-vault, never the key itself. The master data module fills it. Empty means: the environment variable BREVO_API_KEY.</source>
+                <target>Der Name des Geheimnisses in nr-vault, nie der Schlüssel selbst. Das Modul „Stammdaten“ füllt ihn aus. Leer bedeutet: die Umgebungsvariable BREVO_API_KEY.</target>
+            </segment>
+        </unit>
+        <unit id="settings.newsletter.brevo.apiKeyOwner">
+            <segment state="final">
+                <source>API key: owner in the vault</source>
+                <target>API-Schlüssel: Besitz im Tresor</target>
+            </segment>
+        </unit>
+        <unit id="settings.description.newsletter.brevo.apiKeyOwner">
+            <segment state="final">
+                <source>The backend user who stored the key. The key is read in the name of this user.</source>
+                <target>Das Backend-Konto, das den Schlüssel gespeichert hat. Der Schlüssel wird im Namen dieses Kontos gelesen.</target>
+            </segment>
+        </unit>
+        <unit id="settings.newsletter.brevo.defaultListIds">
+            <segment state="final">
+                <source>Default lists</source>
+                <target>Standardlisten</target>
+            </segment>
+        </unit>
+        <unit id="settings.description.newsletter.brevo.defaultListIds">
+            <segment state="final">
+                <source>Ids of the lists a new issue goes to. Empty means: desiderio.forms.brevo.listIds.</source>
+                <target>Nummern der Listen, an die eine neue Ausgabe geht. Leer bedeutet: desiderio.forms.brevo.listIds.</target>
+            </segment>
+        </unit>
+        <unit id="settings.newsletter.brevo.exclusionListIds">
+            <segment state="final">
+                <source>Default excluded lists</source>
+                <target>Standardmäßig ausgeschlossene Listen</target>
+            </segment>
+        </unit>
+        <unit id="settings.newsletter.brevo.senderId">
+            <segment state="final">
+                <source>Sender</source>
+                <target>Absender</target>
+            </segment>
+        </unit>
+        <unit id="settings.description.newsletter.brevo.senderId">
+            <segment state="final">
+                <source>Id of the sender in Brevo.</source>
+                <target>Nummer des Absenders in Brevo.</target>
+            </segment>
+        </unit>
+        <unit id="settings.newsletter.brevo.replyTo">
+            <segment state="final">
+                <source>Reply-to</source>
+                <target>Antwortadresse</target>
+            </segment>
+        </unit>
+        <unit id="settings.description.newsletter.brevo.replyTo">
+            <segment state="final">
+                <source>A mailbox somebody reads. Stop requests arrive here too.</source>
+                <target>Ein Postfach, das jemand liest. Auch Bitten um Abmeldung kommen hier an.</target>
+            </segment>
+        </unit>
+        <unit id="settings.newsletter.brevo.testAddresses">
+            <segment state="final">
+                <source>Test addresses</source>
+                <target>Testadressen</target>
+            </segment>
+        </unit>
+        <unit id="settings.description.newsletter.brevo.testAddresses">
+            <segment state="final">
+                <source>At most five. Brevo sends test mails only to existing contacts.</source>
+                <target>Höchstens fünf. Brevo sendet Testmails nur an vorhandene Kontakte.</target>
+            </segment>
+        </unit>
+        <unit id="settings.newsletter.brevo.updateFormId">
+            <segment state="final">
+                <source>Brevo form for preferences</source>
+                <target>Brevo-Formular für Einstellungen</target>
+            </segment>
+        </unit>
+        <unit id="settings.description.newsletter.brevo.updateFormId">
+            <segment state="final">
+                <source>The 24 characters of Brevo’s “update profile” form. Empty: no “Manage preferences” link in the mail.</source>
+                <target>Die 24 Zeichen des Brevo-Formulars „Profil aktualisieren“. Leer: kein Link „Einstellungen verwalten“ in der Mail.</target>
+            </segment>
+        </unit>
+        <unit id="settings.newsletter.company.name">
+            <segment state="final">
+                <source>Company name with legal form</source>
+                <target>Firmenname mit Rechtsform</target>
+            </segment>
+        </unit>
+        <unit id="settings.newsletter.company.street">
+            <segment state="final">
+                <source>Street</source>
+                <target>Straße</target>
+            </segment>
+        </unit>
+        <unit id="settings.newsletter.company.postcode">
+            <segment state="final">
+                <source>Postcode</source>
+                <target>Postleitzahl</target>
+            </segment>
+        </unit>
+        <unit id="settings.newsletter.company.city">
+            <segment state="final">
+                <source>City</source>
+                <target>Ort</target>
+            </segment>
+        </unit>
+        <unit id="settings.newsletter.company.country">
+            <segment state="final">
+                <source>Country</source>
+                <target>Land</target>
+            </segment>
+        </unit>
+        <unit id="settings.newsletter.company.registerCourt">
+            <segment state="final">
+                <source>Register court</source>
+                <target>Registergericht</target>
+            </segment>
+        </unit>
+        <unit id="settings.newsletter.company.registerNumber">
+            <segment state="final">
+                <source>Register number</source>
+                <target>Registernummer</target>
+            </segment>
+        </unit>
+        <unit id="settings.newsletter.company.vatId">
+            <segment state="final">
+                <source>VAT id</source>
+                <target>USt-IdNr./UID</target>
+            </segment>
+        </unit>
+        <unit id="settings.newsletter.company.representatives">
+            <segment state="final">
+                <source>Managing directors or owner</source>
+                <target>Geschäftsführung oder Inhaberschaft</target>
+            </segment>
+        </unit>
+        <unit id="settings.description.newsletter.company.representatives">
+            <segment state="final">
+                <source>Surname and at least one first name of each.</source>
+                <target>Jeweils Nachname und mindestens ein Vorname.</target>
+            </segment>
+        </unit>
+        <unit id="settings.newsletter.company.authority">
+            <segment state="final">
+                <source>Supervisory authority</source>
+                <target>Aufsichtsbehörde</target>
+            </segment>
+        </unit>
+        <unit id="settings.newsletter.company.chamber">
+            <segment state="final">
+                <source>Chamber</source>
+                <target>Kammer</target>
+            </segment>
+        </unit>
+        <unit id="settings.newsletter.company.mediaOwner">
+            <segment state="final">
+                <source>Media owner</source>
+                <target>Medieninhaber</target>
+            </segment>
+        </unit>
+        <unit id="settings.newsletter.company.publisher">
+            <segment state="final">
+                <source>Publisher</source>
+                <target>Herausgeber</target>
+            </segment>
+        </unit>
+        <unit id="settings.newsletter.company.phone">
+            <segment state="final">
+                <source>Phone</source>
+                <target>Telefon</target>
+            </segment>
+        </unit>
+        <unit id="settings.newsletter.company.email">
+            <segment state="final">
+                <source>E-mail</source>
+                <target>E-Mail</target>
+            </segment>
+        </unit>
+        <unit id="settings.newsletter.legal.profiles">
+            <segment state="final">
+                <source>Law profiles</source>
+                <target>Rechtsprofile</target>
+            </segment>
+        </unit>
+        <unit id="settings.description.newsletter.legal.profiles">
+            <segment state="final">
+                <source>Whose rules the footer and the checks follow: de, at, ch.</source>
+                <target>Nach wessen Regeln sich Fußzeile und Prüfungen richten: de, at, ch.</target>
+            </segment>
+        </unit>
+        <unit id="settings.newsletter.legal.imprintPid">
+            <segment state="final">
+                <source>Imprint page</source>
+                <target>Impressumsseite</target>
+            </segment>
+        </unit>
+        <unit id="settings.newsletter.legal.privacyPid">
+            <segment state="final">
+                <source>Privacy page</source>
+                <target>Datenschutzseite</target>
+            </segment>
+        </unit>
+        <unit id="settings.newsletter.legal.disclosurePid">
+            <segment state="final">
+                <source>Disclosure page</source>
+                <target>Offenlegungsseite</target>
+            </segment>
+        </unit>
+        <unit id="settings.description.newsletter.legal.disclosurePid">
+            <segment state="final">
+                <source>Empty means: the imprint page holds the disclosure too.</source>
+                <target>Leer bedeutet: Die Impressumsseite enthält auch die Offenlegung.</target>
+            </segment>
+        </unit>
+        <unit id="settings.newsletter.legal.processingAgreementDate">
+            <segment state="final">
+                <source>Processing agreement with Brevo concluded on</source>
+                <target>Auftragsverarbeitungsvertrag mit Brevo abgeschlossen am</target>
+            </segment>
+        </unit>
+        <unit id="settings.description.newsletter.legal.processingAgreementDate">
+            <segment state="final">
+                <source>A day as 2027-01-31. Without it no issue goes to Brevo.</source>
+                <target>Ein Tag in der Form 2027-01-31. Ohne ihn geht keine Ausgabe an Brevo.</target>
+            </segment>
+        </unit>
+        <unit id="settings.newsletter.legal.tracking">
+            <segment state="final">
+                <source>Tracking of opens and clicks</source>
+                <target>Tracking von Öffnungen und Klicks</target>
+            </segment>
+        </unit>
+        <unit id="settings.description.newsletter.legal.tracking">
+            <segment state="final">
+                <source>Undecided blocks the hand-over.</source>
+                <target>„undecided“ (nicht entschieden) blockiert die Übergabe.</target>
+            </segment>
+        </unit>
+        <unit id="settings.newsletter.legal.trackingVerifiedDate">
+            <segment state="final">
+                <source>Tracking seen as off on</source>
+                <target>Tracking als ausgeschaltet gesehen am</target>
+            </segment>
+        </unit>
+        <unit id="settings.description.newsletter.legal.trackingVerifiedDate">
+            <segment state="final">
+                <source>A day as 2027-01-31: when somebody checked in Brevo that tracking is off.</source>
+                <target>Ein Tag in der Form 2027-01-31: wann jemand in Brevo geprüft hat, dass das Tracking ausgeschaltet ist.</target>
+            </segment>
+        </unit>
+        <unit id="settings.newsletter.legal.listUnsubscribeSeenDate">
+            <segment state="final">
+                <source>List-Unsubscribe headers seen on</source>
+                <target>List-Unsubscribe-Kopfzeilen gesehen am</target>
+            </segment>
+        </unit>
+        <unit id="settings.description.newsletter.legal.listUnsubscribeSeenDate">
+            <segment state="final">
+                <source>A day as 2027-01-31: when somebody saw the headers in a received test mail.</source>
+                <target>Ein Tag in der Form 2027-01-31: wann jemand die Kopfzeilen in einer empfangenen Testmail gesehen hat.</target>
+            </segment>
+        </unit>
+        <unit id="settings.newsletter.design.preset">
+            <segment state="final">
+                <source>Theme preset</source>
+                <target>Theme-Preset</target>
+            </segment>
+        </unit>
+        <unit id="settings.description.newsletter.design.preset">
+            <segment state="final">
+                <source>Empty means: the preset of the site (desiderio.shadcn.preset).</source>
+                <target>Leer bedeutet: das Preset der Website (desiderio.shadcn.preset).</target>
+            </segment>
+        </unit>
+        <unit id="settings.newsletter.design.colorScheme">
+            <segment state="final">
+                <source>Colour scheme</source>
+                <target>Farbschema</target>
+            </segment>
+        </unit>
+        <unit id="settings.newsletter.design.logo">
+            <segment state="final">
+                <source>Logo for a light background</source>
+                <target>Logo für hellen Hintergrund</target>
+            </segment>
+        </unit>
+        <unit id="settings.description.newsletter.design.logo">
+            <segment state="final">
+                <source>File identifier such as 1:/logo.png. PNG or JPEG.</source>
+                <target>Dateikennung, zum Beispiel 1:/logo.png. PNG oder JPEG.</target>
+            </segment>
+        </unit>
+        <unit id="settings.newsletter.design.logoDark">
+            <segment state="final">
+                <source>Logo for a dark background</source>
+                <target>Logo für dunklen Hintergrund</target>
+            </segment>
+        </unit>
+        <unit id="settings.description.newsletter.design.logoDark">
+            <segment state="final">
+                <source>File identifier such as 1:/logo-dark.png. PNG or JPEG.</source>
+                <target>Dateikennung, zum Beispiel 1:/logo-dark.png. PNG oder JPEG.</target>
+            </segment>
+        </unit>
+        <unit id="settings.newsletter.design.footerNote">
+            <segment state="final">
+                <source>Footer note</source>
+                <target>Hinweis in der Fußzeile</target>
+            </segment>
+        </unit>
+        <unit id="settings.newsletter.sources.pageDoktypes">
+            <segment state="final">
+                <source>Page types that may become items</source>
+                <target>Seitentypen, die Beiträge werden können</target>
+            </segment>
+        </unit>
+        <unit id="settings.newsletter.sources.newsDetailPid">
+            <segment state="final">
+                <source>Detail page for news</source>
+                <target>Detailseite für News</target>
+            </segment>
+        </unit>
+        <unit id="settings.description.newsletter.sources.newsDetailPid">
+            <segment state="final">
+                <source>Where links to news lead. Without it news are left out.</source>
+                <target>Wohin Links zu News führen. Ohne sie werden News ausgelassen.</target>
+            </segment>
+        </unit>
+        <unit id="settings.newsletter.sources.maxItems">
+            <segment state="final">
+                <source>Most items in one issue</source>
+                <target>Höchstzahl der Beiträge in einer Ausgabe</target>
+            </segment>
+        </unit>
+        <unit id="settings.newsletter.signup.listIds">
+            <segment state="final">
+                <source>Default list for sign-ups</source>
+                <target>Standardliste für Anmeldungen</target>
+            </segment>
+        </unit>
+        <unit id="settings.description.newsletter.signup.listIds">
+            <segment state="final">
+                <source>Empty means: the default lists of an issue.</source>
+                <target>Leer bedeutet: die Standardlisten einer Ausgabe.</target>
+            </segment>
+        </unit>
+        <unit id="settings.newsletter.signup.femanagerListIds">
+            <segment state="final">
+                <source>List for the femanager checkbox</source>
+                <target>Liste für das Kontrollkästchen in femanager</target>
+            </segment>
+        </unit>
+        <unit id="settings.description.newsletter.signup.femanagerListIds">
+            <segment state="final">
+                <source>Empty means: the default list for sign-ups.</source>
+                <target>Leer bedeutet: die Standardliste für Anmeldungen.</target>
+            </segment>
+        </unit>
+        <unit id="settings.newsletter.signup.topicListIds">
+            <segment state="final">
+                <source>Topics</source>
+                <target>Themen</target>
+            </segment>
+        </unit>
+        <unit id="settings.description.newsletter.signup.topicListIds">
+            <segment state="final">
+                <source>Ids of the lists a subscriber may choose between. Their names are in the standard texts of each language.</source>
+                <target>Nummern der Listen, die zur Wahl stehen. Ihre Namen stehen in den Standardtexten jeder Sprache.</target>
+            </segment>
+        </unit>
+        <unit id="settings.newsletter.signup.doiTemplateId.en">
+            <segment state="final">
+                <source>Double opt-in template: English</source>
+                <target>Double-Opt-in-Vorlage: Englisch</target>
+            </segment>
+        </unit>
+        <unit id="settings.description.newsletter.signup.doiTemplateId.en">
+            <segment state="final">
+                <source>Id of the template in Brevo. Empty means: desiderio.forms.brevo.doubleOptInTemplateId.</source>
+                <target>Nummer der Vorlage in Brevo. Leer bedeutet: desiderio.forms.brevo.doubleOptInTemplateId.</target>
+            </segment>
+        </unit>
+        <unit id="settings.newsletter.signup.doiTemplateId.de">
+            <segment state="final">
+                <source>Double opt-in template: German</source>
+                <target>Double-Opt-in-Vorlage: Deutsch</target>
+            </segment>
+        </unit>
+        <unit id="settings.description.newsletter.signup.doiTemplateId.de">
+            <segment state="final">
+                <source>Id of the template in Brevo. Empty means: desiderio.forms.brevo.doubleOptInTemplateId.</source>
+                <target>Nummer der Vorlage in Brevo. Leer bedeutet: desiderio.forms.brevo.doubleOptInTemplateId.</target>
+            </segment>
+        </unit>
+        <unit id="settings.newsletter.signup.doiTemplateId.zh">
+            <segment state="final">
+                <source>Double opt-in template: Chinese</source>
+                <target>Double-Opt-in-Vorlage: Chinesisch</target>
+            </segment>
+        </unit>
+        <unit id="settings.description.newsletter.signup.doiTemplateId.zh">
+            <segment state="final">
+                <source>Id of the template in Brevo. Empty means: desiderio.forms.brevo.doubleOptInTemplateId.</source>
+                <target>Nummer der Vorlage in Brevo. Leer bedeutet: desiderio.forms.brevo.doubleOptInTemplateId.</target>
+            </segment>
+        </unit>
+        <unit id="settings.newsletter.signup.doiTemplateId.hu">
+            <segment state="final">
+                <source>Double opt-in template: Hungarian</source>
+                <target>Double-Opt-in-Vorlage: Ungarisch</target>
+            </segment>
+        </unit>
+        <unit id="settings.description.newsletter.signup.doiTemplateId.hu">
+            <segment state="final">
+                <source>Id of the template in Brevo. Empty means: desiderio.forms.brevo.doubleOptInTemplateId.</source>
+                <target>Nummer der Vorlage in Brevo. Leer bedeutet: desiderio.forms.brevo.doubleOptInTemplateId.</target>
+            </segment>
+        </unit>
+        <unit id="settings.newsletter.signup.pages.pending">
+            <segment state="final">
+                <source>Status page: Check your inbox</source>
+                <target>Statusseite: Postfach prüfen</target>
+            </segment>
+        </unit>
+        <unit id="settings.newsletter.signup.pages.confirmed">
+            <segment state="final">
+                <source>Status page: Subscription confirmed</source>
+                <target>Statusseite: Abonnement bestätigt</target>
+            </segment>
+        </unit>
+        <unit id="settings.newsletter.signup.pages.already">
+            <segment state="final">
+                <source>Status page: Already subscribed</source>
+                <target>Statusseite: Bereits angemeldet</target>
+            </segment>
+        </unit>
+        <unit id="settings.newsletter.signup.pages.expired">
+            <segment state="final">
+                <source>Status page: Link expired</source>
+                <target>Statusseite: Link abgelaufen</target>
+            </segment>
+        </unit>
+        <unit id="settings.newsletter.signup.pages.unsubscribed">
+            <segment state="final">
+                <source>Status page: Unsubscribed</source>
+                <target>Statusseite: Abgemeldet</target>
+            </segment>
+        </unit>
+        <unit id="settings.newsletter.signup.pages.preferences">
+            <segment state="final">
+                <source>Status page: Preferences</source>
+                <target>Statusseite: Einstellungen</target>
+            </segment>
+        </unit>
+        <unit id="settings.newsletter.signup.pages.error">
+            <segment state="final">
+                <source>Status page: Something went wrong</source>
+                <target>Statusseite: Etwas hat nicht geklappt</target>
+            </segment>
+        </unit>
+        <unit id="settings.newsletter.signup.askTrackingConsent">
+            <segment state="final">
+                <source>Ask for tracking consent</source>
+                <target>Nach der Einwilligung in das Tracking fragen</target>
+            </segment>
+        </unit>
+        <unit id="settings.description.newsletter.signup.askTrackingConsent">
+            <segment state="final">
+                <source>Only used when tracking runs with consent.</source>
+                <target>Wirkt nur, wenn das Tracking mit Einwilligung läuft.</target>
+            </segment>
+        </unit>
+        <unit id="settings.newsletter.signup.storeIp">
+            <segment state="final">
+                <source>Store the IP address with a request</source>
+                <target>IP-Adresse mit einer Anfrage speichern</target>
+            </segment>
+        </unit>
+        <unit id="settings.newsletter.signup.requestLifetimeDays">
+            <segment state="final">
+                <source>Lifetime of an unconfirmed request in days</source>
+                <target>Lebensdauer einer unbestätigten Anfrage in Tagen</target>
+            </segment>
+        </unit>
+        <unit id="settings.description.newsletter.signup.requestLifetimeDays">
+            <segment state="final">
+                <source>Then the request expires and loses the address.</source>
+                <target>Danach verfällt die Anfrage und verliert die Adresse.</target>
+            </segment>
+        </unit>
+        <unit id="settings.newsletter.clientTest.service">
+            <segment state="final">
+                <source>Testing service</source>
+                <target>Testdienst</target>
+            </segment>
+        </unit>
+        <unit id="settings.description.newsletter.clientTest.service">
+            <segment state="final">
+                <source>Identifier of the service, such as "manual". Empty means: none.</source>
+                <target>Kennung des Dienstes, zum Beispiel „manual“. Leer bedeutet: keiner.</target>
+            </segment>
+        </unit>
+        <unit id="settings.newsletter.clientTest.inboxAddress">
+            <segment state="final">
+                <source>Address of the testing inbox</source>
+                <target>Adresse des Testpostfachs</target>
+            </segment>
+        </unit>
+        <unit id="settings.description.newsletter.clientTest.inboxAddress">
+            <segment state="final">
+                <source>The address the testing service gave the account. It must exist as a contact in Brevo.</source>
+                <target>Die Adresse, die der Testdienst dem Konto gegeben hat. Sie muss in Brevo als Kontakt vorhanden sein.</target>
+            </segment>
+        </unit>
+        <unit id="settings.newsletter.clientTest.reportUrl">
+            <segment state="final">
+                <source>Report page of the testing service</source>
+                <target>Berichtsseite des Testdienstes</target>
+            </segment>
+        </unit>
+        <unit id="settings.newsletter.clientTest.apiKeyIdentifier">
+            <segment state="final">
+                <source>API key of the testing service: identifier in the vault</source>
+                <target>API-Schlüssel des Testdienstes: Kennung im Tresor</target>
+            </segment>
+        </unit>
+        <unit id="settings.description.newsletter.clientTest.apiKeyIdentifier">
+            <segment state="final">
+                <source>Empty means: the environment variable NEWSLETTER_CLIENTTEST_API_KEY.</source>
+                <target>Leer bedeutet: die Umgebungsvariable NEWSLETTER_CLIENTTEST_API_KEY.</target>
+            </segment>
+        </unit>
+        <unit id="settings.newsletter.clientTest.apiKeyOwner">
+            <segment state="final">
+                <source>API key of the testing service: owner in the vault</source>
+                <target>API-Schlüssel des Testdienstes: Besitz im Tresor</target>
+            </segment>
+        </unit>
+        <unit id="settings.newsletter.texts.en.intro">
+            <segment state="final">
+                <source>Introduction: English</source>
+                <target>Einleitung: Englisch</target>
+            </segment>
+        </unit>
+        <unit id="settings.description.newsletter.texts.en.intro">
+            <segment state="final">
+                <source>Used when an issue has no introduction of its own. May use {siteName}, {issueDate} and {occasion}.</source>
+                <target>Gilt, wenn eine Ausgabe keine eigene Einleitung hat. Möglich sind {siteName}, {issueDate} und {occasion}.</target>
+            </segment>
+        </unit>
+        <unit id="settings.newsletter.texts.en.reason">
+            <segment state="final">
+                <source>Footer: why this mail: English</source>
+                <target>Fußzeile, warum diese Mail kommt: Englisch</target>
+            </segment>
+        </unit>
+        <unit id="settings.description.newsletter.texts.en.reason">
+            <segment state="final">
+                <source>May use {siteName}.</source>
+                <target>Möglich ist {siteName}.</target>
+            </segment>
+        </unit>
+        <unit id="settings.newsletter.texts.en.closing">
+            <segment state="final">
+                <source>Closing line: English</source>
+                <target>Schlusszeile: Englisch</target>
+            </segment>
+        </unit>
+        <unit id="settings.newsletter.texts.en.consent">
+            <segment state="final">
+                <source>Consent text: English</source>
+                <target>Einwilligungstext: Englisch</target>
+            </segment>
+        </unit>
+        <unit id="settings.description.newsletter.texts.en.consent">
+            <segment state="final">
+                <source>What a person agrees to. A draft: have it checked by a lawyer. May use {siteName} and {companyName}.</source>
+                <target>Worin eingewilligt wird. Ein Entwurf: Lassen Sie ihn rechtlich prüfen. Möglich sind {siteName} und {companyName}.</target>
+            </segment>
+        </unit>
+        <unit id="settings.newsletter.texts.en.purpose">
+            <segment state="final">
+                <source>Purpose line: English</source>
+                <target>Zweck in einer Zeile: Englisch</target>
+            </segment>
+        </unit>
+        <unit id="settings.description.newsletter.texts.en.purpose">
+            <segment state="final">
+                <source>What is sent, how often and by whom. A draft: have it checked by a lawyer. May use {siteName} and {companyName}.</source>
+                <target>Was gesendet wird, wie oft und von wem. Ein Entwurf: Lassen Sie ihn rechtlich prüfen. Möglich sind {siteName} und {companyName}.</target>
+            </segment>
+        </unit>
+        <unit id="settings.newsletter.texts.en.topics">
+            <segment state="final">
+                <source>Names of the topics: English</source>
+                <target>Namen der Themen: Englisch</target>
+            </segment>
+        </unit>
+        <unit id="settings.description.newsletter.texts.en.topics">
+            <segment state="final">
+                <source>One per list, as "12: Product news".</source>
+                <target>Eine Zeile je Liste, zum Beispiel „12: Produktneuigkeiten“.</target>
+            </segment>
+        </unit>
+        <unit id="settings.newsletter.texts.de.intro">
+            <segment state="final">
+                <source>Introduction: German</source>
+                <target>Einleitung: Deutsch</target>
+            </segment>
+        </unit>
+        <unit id="settings.description.newsletter.texts.de.intro">
+            <segment state="final">
+                <source>Used when an issue has no introduction of its own. May use {siteName}, {issueDate} and {occasion}.</source>
+                <target>Gilt, wenn eine Ausgabe keine eigene Einleitung hat. Möglich sind {siteName}, {issueDate} und {occasion}.</target>
+            </segment>
+        </unit>
+        <unit id="settings.newsletter.texts.de.reason">
+            <segment state="final">
+                <source>Footer: why this mail: German</source>
+                <target>Fußzeile, warum diese Mail kommt: Deutsch</target>
+            </segment>
+        </unit>
+        <unit id="settings.description.newsletter.texts.de.reason">
+            <segment state="final">
+                <source>May use {siteName}.</source>
+                <target>Möglich ist {siteName}.</target>
+            </segment>
+        </unit>
+        <unit id="settings.newsletter.texts.de.closing">
+            <segment state="final">
+                <source>Closing line: German</source>
+                <target>Schlusszeile: Deutsch</target>
+            </segment>
+        </unit>
+        <unit id="settings.newsletter.texts.de.consent">
+            <segment state="final">
+                <source>Consent text: German</source>
+                <target>Einwilligungstext: Deutsch</target>
+            </segment>
+        </unit>
+        <unit id="settings.description.newsletter.texts.de.consent">
+            <segment state="final">
+                <source>What a person agrees to. A draft: have it checked by a lawyer. May use {siteName} and {companyName}.</source>
+                <target>Worin eingewilligt wird. Ein Entwurf: Lassen Sie ihn rechtlich prüfen. Möglich sind {siteName} und {companyName}.</target>
+            </segment>
+        </unit>
+        <unit id="settings.newsletter.texts.de.purpose">
+            <segment state="final">
+                <source>Purpose line: German</source>
+                <target>Zweck in einer Zeile: Deutsch</target>
+            </segment>
+        </unit>
+        <unit id="settings.description.newsletter.texts.de.purpose">
+            <segment state="final">
+                <source>What is sent, how often and by whom. A draft: have it checked by a lawyer. May use {siteName} and {companyName}.</source>
+                <target>Was gesendet wird, wie oft und von wem. Ein Entwurf: Lassen Sie ihn rechtlich prüfen. Möglich sind {siteName} und {companyName}.</target>
+            </segment>
+        </unit>
+        <unit id="settings.newsletter.texts.de.topics">
+            <segment state="final">
+                <source>Names of the topics: German</source>
+                <target>Namen der Themen: Deutsch</target>
+            </segment>
+        </unit>
+        <unit id="settings.description.newsletter.texts.de.topics">
+            <segment state="final">
+                <source>One per list, as "12: Product news".</source>
+                <target>Eine Zeile je Liste, zum Beispiel „12: Produktneuigkeiten“.</target>
+            </segment>
+        </unit>
+        <unit id="settings.newsletter.texts.zh.intro">
+            <segment state="final">
+                <source>Introduction: Chinese</source>
+                <target>Einleitung: Chinesisch</target>
+            </segment>
+        </unit>
+        <unit id="settings.description.newsletter.texts.zh.intro">
+            <segment state="final">
+                <source>Used when an issue has no introduction of its own. May use {siteName}, {issueDate} and {occasion}.</source>
+                <target>Gilt, wenn eine Ausgabe keine eigene Einleitung hat. Möglich sind {siteName}, {issueDate} und {occasion}.</target>
+            </segment>
+        </unit>
+        <unit id="settings.newsletter.texts.zh.reason">
+            <segment state="final">
+                <source>Footer: why this mail: Chinese</source>
+                <target>Fußzeile, warum diese Mail kommt: Chinesisch</target>
+            </segment>
+        </unit>
+        <unit id="settings.description.newsletter.texts.zh.reason">
+            <segment state="final">
+                <source>May use {siteName}.</source>
+                <target>Möglich ist {siteName}.</target>
+            </segment>
+        </unit>
+        <unit id="settings.newsletter.texts.zh.closing">
+            <segment state="final">
+                <source>Closing line: Chinese</source>
+                <target>Schlusszeile: Chinesisch</target>
+            </segment>
+        </unit>
+        <unit id="settings.newsletter.texts.zh.consent">
+            <segment state="final">
+                <source>Consent text: Chinese</source>
+                <target>Einwilligungstext: Chinesisch</target>
+            </segment>
+        </unit>
+        <unit id="settings.description.newsletter.texts.zh.consent">
+            <segment state="final">
+                <source>What a person agrees to. A draft: have it checked by a lawyer. May use {siteName} and {companyName}.</source>
+                <target>Worin eingewilligt wird. Ein Entwurf: Lassen Sie ihn rechtlich prüfen. Möglich sind {siteName} und {companyName}.</target>
+            </segment>
+        </unit>
+        <unit id="settings.newsletter.texts.zh.purpose">
+            <segment state="final">
+                <source>Purpose line: Chinese</source>
+                <target>Zweck in einer Zeile: Chinesisch</target>
+            </segment>
+        </unit>
+        <unit id="settings.description.newsletter.texts.zh.purpose">
+            <segment state="final">
+                <source>What is sent, how often and by whom. A draft: have it checked by a lawyer. May use {siteName} and {companyName}.</source>
+                <target>Was gesendet wird, wie oft und von wem. Ein Entwurf: Lassen Sie ihn rechtlich prüfen. Möglich sind {siteName} und {companyName}.</target>
+            </segment>
+        </unit>
+        <unit id="settings.newsletter.texts.zh.topics">
+            <segment state="final">
+                <source>Names of the topics: Chinese</source>
+                <target>Namen der Themen: Chinesisch</target>
+            </segment>
+        </unit>
+        <unit id="settings.description.newsletter.texts.zh.topics">
+            <segment state="final">
+                <source>One per list, as "12: Product news".</source>
+                <target>Eine Zeile je Liste, zum Beispiel „12: Produktneuigkeiten“.</target>
+            </segment>
+        </unit>
+        <unit id="settings.newsletter.texts.hu.intro">
+            <segment state="final">
+                <source>Introduction: Hungarian</source>
+                <target>Einleitung: Ungarisch</target>
+            </segment>
+        </unit>
+        <unit id="settings.description.newsletter.texts.hu.intro">
+            <segment state="final">
+                <source>Used when an issue has no introduction of its own. May use {siteName}, {issueDate} and {occasion}.</source>
+                <target>Gilt, wenn eine Ausgabe keine eigene Einleitung hat. Möglich sind {siteName}, {issueDate} und {occasion}.</target>
+            </segment>
+        </unit>
+        <unit id="settings.newsletter.texts.hu.reason">
+            <segment state="final">
+                <source>Footer: why this mail: Hungarian</source>
+                <target>Fußzeile, warum diese Mail kommt: Ungarisch</target>
+            </segment>
+        </unit>
+        <unit id="settings.description.newsletter.texts.hu.reason">
+            <segment state="final">
+                <source>May use {siteName}.</source>
+                <target>Möglich ist {siteName}.</target>
+            </segment>
+        </unit>
+        <unit id="settings.newsletter.texts.hu.closing">
+            <segment state="final">
+                <source>Closing line: Hungarian</source>
+                <target>Schlusszeile: Ungarisch</target>
+            </segment>
+        </unit>
+        <unit id="settings.newsletter.texts.hu.consent">
+            <segment state="final">
+                <source>Consent text: Hungarian</source>
+                <target>Einwilligungstext: Ungarisch</target>
+            </segment>
+        </unit>
+        <unit id="settings.description.newsletter.texts.hu.consent">
+            <segment state="final">
+                <source>What a person agrees to. A draft: have it checked by a lawyer. May use {siteName} and {companyName}.</source>
+                <target>Worin eingewilligt wird. Ein Entwurf: Lassen Sie ihn rechtlich prüfen. Möglich sind {siteName} und {companyName}.</target>
+            </segment>
+        </unit>
+        <unit id="settings.newsletter.texts.hu.purpose">
+            <segment state="final">
+                <source>Purpose line: Hungarian</source>
+                <target>Zweck in einer Zeile: Ungarisch</target>
+            </segment>
+        </unit>
+        <unit id="settings.description.newsletter.texts.hu.purpose">
+            <segment state="final">
+                <source>What is sent, how often and by whom. A draft: have it checked by a lawyer. May use {siteName} and {companyName}.</source>
+                <target>Was gesendet wird, wie oft und von wem. Ein Entwurf: Lassen Sie ihn rechtlich prüfen. Möglich sind {siteName} und {companyName}.</target>
+            </segment>
+        </unit>
+        <unit id="settings.newsletter.texts.hu.topics">
+            <segment state="final">
+                <source>Names of the topics: Hungarian</source>
+                <target>Namen der Themen: Ungarisch</target>
+            </segment>
+        </unit>
+        <unit id="settings.description.newsletter.texts.hu.topics">
+            <segment state="final">
+                <source>One per list, as "12: Product news".</source>
+                <target>Eine Zeile je Liste, zum Beispiel „12: Produktneuigkeiten“.</target>
+            </segment>
+        </unit>
+    </file>
+</xliff>

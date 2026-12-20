@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<guides
+    xmlns="https://www.phpdoc.org/guides"
+    xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+    xsi:schemaLocation="https://www.phpdoc.org/guides ../vendor/phpdocumentor/guides-cli/resources/schema/guides.xsd"
+>
+    <project
+        title="Newsletter for TYPO3 and Brevo"
+        release="0.1.0"
+        version="0.1.0"
+        copyright="2026 webconsulting GmbH"
+    />
+    <extension
+        class="\T3Docs\Typo3DocsTheme\DependencyInjection\Typo3DocsThemeExtension"
+        interlink-shortcode="webconsulting/webcon-newsletter"
+        project-home="https://github.com/dirnbauer/typo3-webcon-newsletter"
+        project-contact="https://github.com/dirnbauer/typo3-webcon-newsletter/issues"
+        project-repository="https://github.com/dirnbauer/typo3-webcon-newsletter"
+        project-issues="https://github.com/dirnbauer/typo3-webcon-newsletter/issues"
+        edit-on-github-branch="main"
+        edit-on-github="dirnbauer/typo3-webcon-newsletter"
+        typo3-core-preferred="14.3"
+    />
+</guides>

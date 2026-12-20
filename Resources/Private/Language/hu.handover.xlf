@@ -1,0 +1,95 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<xliff version="2.0" xmlns="urn:oasis:names:tc:xliff:document:2.0" srcLang="en" trgLang="hu">
+    <file id="webcon_newsletter.handover">
+        <unit id="refused.checks">
+            <segment state="final">
+                <source>{count, plural, one {# check blocks} other {# checks block}} this step. Open the checks to see why.</source>
+                <target>{count, plural, one {# ellenőrzés akadályozza} other {# ellenőrzés akadályozza}} ezt a lépést. Az okot az ellenőrzéseknél találja.</target>
+            </segment>
+        </unit>
+        <unit id="refused.notDraft">
+            <segment state="final">
+                <source>Only a draft can be approved.</source>
+                <target>Csak piszkozat hagyható jóvá.</target>
+            </segment>
+        </unit>
+        <unit id="refused.fourEyes">
+            <segment state="final">
+                <source>You changed this issue last. Another person has to approve it.</source>
+                <target>Ezt a lapszámot Ön módosította utoljára. Másvalakinek kell jóváhagynia.</target>
+            </segment>
+        </unit>
+        <unit id="refused.state">
+            <segment state="final">
+                <source>The issue is in a state in which this is not possible.</source>
+                <target>A lapszám jelenlegi állapotában ez nem lehetséges.</target>
+            </segment>
+        </unit>
+        <unit id="refused.testAddresses">
+            <segment state="final">
+                <source>Enter one to five valid e-mail addresses.</source>
+                <target>Adjon meg egy–öt érvényes e-mail-címet.</target>
+            </segment>
+        </unit>
+        <unit id="refused.testIncomplete">
+            <segment state="final">
+                <source>A test mail needs a subject and a sender.</source>
+                <target>A tesztlevélhez tárgy és feladó szükséges.</target>
+            </segment>
+        </unit>
+        <unit id="refused.keyMissing">
+            <segment state="final">
+                <source>Brevo is chosen as transport, but no API key was found. Enter the key in the master data.</source>
+                <target>A Brevo van kiválasztva küldési módként, de nem található API-kulcs. Adja meg a kulcsot a törzsadatokban.</target>
+            </segment>
+        </unit>
+        <unit id="refused.notApproved">
+            <segment state="final">
+                <source>Only an approved issue can be handed over.</source>
+                <target>Csak jóváhagyott lapszám adható át.</target>
+            </segment>
+        </unit>
+        <unit id="refused.notHandedOver">
+            <segment state="final">
+                <source>Only an issue that Brevo already has can be scheduled.</source>
+                <target>Csak olyan lapszám ütemezhető, amely már a Brevóban van.</target>
+            </segment>
+        </unit>
+        <unit id="refused.noSendDate">
+            <segment state="final">
+                <source>The issue has no send date.</source>
+                <target>A lapszámnak nincs küldési időpontja.</target>
+            </segment>
+        </unit>
+        <unit id="refused.tooSoon">
+            <segment state="final">
+                <source>The send date must be at least {minutes} minutes ahead.</source>
+                <target>A küldési időpontnak legalább {minutes} perccel későbbinek kell lennie.</target>
+            </segment>
+        </unit>
+        <unit id="refused.transportChanged">
+            <segment state="final">
+                <source>The transport was changed after the hand-over. Hand the issue over again.</source>
+                <target>A küldési mód az átadás után megváltozott. Adja át újra a lapszámot.</target>
+            </segment>
+        </unit>
+        <unit id="refused.transportGone">
+            <segment state="final">
+                <source>This issue is in Brevo, but Brevo is no longer connected. Check the transport and the API key in the master data.</source>
+                <target>Ez a lapszám a Brevóban van, de a Brevo már nincs csatlakoztatva. Ellenőrizze a küldési módot és az API-kulcsot a törzsadatokban.</target>
+            </segment>
+        </unit>
+        <unit id="refused.notScheduled">
+            <segment state="final">
+                <source>This issue is not scheduled.</source>
+                <target>Ez a lapszám nincs ütemezve.</target>
+            </segment>
+        </unit>
+        <unit id="refused.stillRunning">
+            <segment state="final">
+                <source>Another request for this issue is still running. Try again in a moment.</source>
+                <target>Ehhez a lapszámhoz még fut egy másik kérés. Próbálja meg újra egy pillanat múlva.</target>
+            </segment>
+        </unit>
+    </file>
+</xliff>

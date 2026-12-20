@@ -15,6 +15,7 @@ use TYPO3\CMS\Core\FormProtection\FormProtectionFactory;
 use TYPO3\CMS\Core\Http\RedirectResponse;
 use TYPO3\CMS\Core\Localization\LanguageService;
 use TYPO3\CMS\Core\Localization\LanguageServiceFactory;
+use TYPO3\CMS\Core\Page\PageRenderer;
 use TYPO3\CMS\Core\Site\Entity\Site;
 use TYPO3\CMS\Core\Type\ContextualFeedbackSeverity;
 use Webconsulting\WebconNewsletter\Backend\Access;
@@ -62,6 +63,7 @@ final class ClientTestController
         private readonly ProviderCatalogue $providers,
         private readonly MasterDataFactory $masterDataFactory,
         private readonly TransportFactoryInterface $transportFactory,
+        private readonly PageRenderer $pageRenderer,
     ) {}
 
     public function handleRequest(ServerRequestInterface $request): ResponseInterface
@@ -76,6 +78,7 @@ final class ClientTestController
         if ($site === null) {
             return $view->renderResponse('Backend/ClientTest/NoSite');
         }
+        $this->pageRenderer->addCssFile('EXT:webcon_newsletter/Resources/Public/Css/backend.css');
         $body = Cast::map($request->getParsedBody());
         $all = $this->issues->findBySite($site->getIdentifier());
         $issue = $this->chosen($all, Cast::int($body['issue'] ?? $request->getQueryParams()['issue'] ?? 0));

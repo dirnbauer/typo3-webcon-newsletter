@@ -1,2 +1,11 @@
 # Fills the empty partial "Fields/Newsletter" of Desiderio's registration and profile.
 plugin.tx_femanager.view.partialRootPaths.400 = EXT:webcon_newsletter/Resources/Private/Partials/Femanager/
+
+# Desiderio's text above the button that deletes an account, with one sentence more. TYPO3 reads an
+# override for one label per site only from here, so these words are not in the label files.
+plugin.tx_desiderio._LOCAL_LANG {
+  default.profile.delete.text = You are logged out at once and cannot log in with this account again. If you receive our newsletter, it ends as well.
+  de.profile.delete.text = Sie werden sofort abgemeldet und können sich mit diesem Konto nicht mehr anmelden. Wenn Sie unseren Newsletter erhalten, endet er ebenfalls.
+  zh.profile.delete.text = 您将立即退出登录，且无法再使用此账户登录。如果您订阅了我们的新闻通讯，订阅也将同时终止。
+  hu.profile.delete.text = Azonnal kijelentkeztetjük, és ezzel a fiókkal többé nem tud bejelentkezni. Ha hírlevelünket is kapja, a feliratkozása is megszűnik.
+}

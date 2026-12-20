@@ -1,0 +1,509 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<xliff version="2.0" xmlns="urn:oasis:names:tc:xliff:document:2.0" srcLang="en" trgLang="de">
+    <file id="webcon_newsletter.preflight">
+        <unit id="dryRun">
+            <segment state="final">
+                <source>Not checked in the dry run.</source>
+                <target>Im Probelauf nicht geprüft.</target>
+            </segment>
+        </unit>
+        <unit id="broken">
+            <segment state="final">
+                <source>The check “{check}” could not run. The log says why.</source>
+                <target>Die Prüfung „{check}“ konnte nicht laufen. Der Grund steht im Protokoll.</target>
+            </segment>
+        </unit>
+        <unit id="subject.passed">
+            <segment state="final">
+                <source>The subject is set.</source>
+                <target>Der Betreff ist gesetzt.</target>
+            </segment>
+        </unit>
+        <unit id="subject.missing">
+            <segment state="final">
+                <source>The subject is missing.</source>
+                <target>Der Betreff fehlt.</target>
+            </segment>
+        </unit>
+        <unit id="subjectLength.passed">
+            <segment state="final">
+                <source>The subject is short enough.</source>
+                <target>Der Betreff ist kurz genug.</target>
+            </segment>
+        </unit>
+        <unit id="subjectLength.warning">
+            <segment state="final">
+                <source>The subject has {length} characters. Mail programs often show no more than {limit}.</source>
+                <target>Der Betreff hat {length} Zeichen. Mailprogramme zeigen oft nicht mehr als {limit}.</target>
+            </segment>
+        </unit>
+        <unit id="preheader.passed">
+            <segment state="final">
+                <source>There is a preview text.</source>
+                <target>Es gibt einen Vorschautext.</target>
+            </segment>
+        </unit>
+        <unit id="preheader.warning">
+            <segment state="final">
+                <source>There is no preview text. Mail programs then show the first words of the mail.</source>
+                <target>Es gibt keinen Vorschautext. Mailprogramme zeigen dann die ersten Wörter der Mail.</target>
+            </segment>
+        </unit>
+        <unit id="items.passed">
+            <segment state="final">
+                <source>{count, plural, one {# item} other {# items}}, each with a text.</source>
+                <target>{count, plural, one {# Beitrag} other {# Beiträge}}, jeweils mit Text.</target>
+            </segment>
+        </unit>
+        <unit id="items.none">
+            <segment state="final">
+                <source>The issue has no items.</source>
+                <target>Die Ausgabe hat keine Beiträge.</target>
+            </segment>
+        </unit>
+        <unit id="items.openDraft">
+            <segment state="final">
+                <source>{count, plural, one {# AI draft} other {# AI drafts}} waiting for a decision: accept or discard.</source>
+                <target>{count, plural, one {# KI-Entwurf wartet} other {# KI-Entwürfe warten}} auf eine Entscheidung: übernehmen oder verwerfen.</target>
+            </segment>
+        </unit>
+        <unit id="items.noText">
+            <segment state="final">
+                <source>{count, plural, one {# item} other {# items}} without a title or a text.</source>
+                <target>{count, plural, one {# Beitrag} other {# Beiträge}} ohne Titel oder Text.</target>
+            </segment>
+        </unit>
+        <unit id="itemCount.passed">
+            <segment state="final">
+                <source>The number of items is fine.</source>
+                <target>Die Zahl der Beiträge passt.</target>
+            </segment>
+        </unit>
+        <unit id="itemCount.warning">
+            <segment state="final">
+                <source>{count} items are many. Up to {limit} are read more often.</source>
+                <target>{count} Beiträge sind viel. Bis zu {limit} werden eher gelesen.</target>
+            </segment>
+        </unit>
+        <unit id="itemCount.blocking">
+            <segment state="final">
+                <source>{count} items are more than the {limit} this site allows.</source>
+                <target>{count} Beiträge sind mehr als die {limit}, die diese Website erlaubt.</target>
+            </segment>
+        </unit>
+        <unit id="itemsPublished.passed">
+            <segment state="final">
+                <source>Every item is public at the send date.</source>
+                <target>Alle Beiträge sind zum Versandtermin öffentlich.</target>
+            </segment>
+        </unit>
+        <unit id="itemsPublished.blocking">
+            <segment state="final">
+                <source>{count, plural, one {# item} other {# items}} that readers could not open at the send date.</source>
+                <target>{count, plural, one {# Beitrag lässt} other {# Beiträge lassen}} sich zum Versandtermin nicht öffnen.</target>
+            </segment>
+        </unit>
+        <unit id="itemsPublished.gone">
+            <segment state="final">
+                <source>deleted</source>
+                <target>gelöscht</target>
+            </segment>
+        </unit>
+        <unit id="earlierIssue.passed">
+            <segment state="final">
+                <source>No item was part of an earlier issue.</source>
+                <target>Kein Beitrag war Teil einer früheren Ausgabe.</target>
+            </segment>
+        </unit>
+        <unit id="earlierIssue.warning">
+            <segment state="final">
+                <source>{count, plural, one {# item} other {# items}} that earlier issues already had.</source>
+                <target>{count, plural, one {# Beitrag kam} other {# Beiträge kamen}} schon in früheren Ausgaben vor.</target>
+            </segment>
+        </unit>
+        <unit id="recipients.passed">
+            <segment state="final">
+                <source>The chosen lists and segments have contacts.</source>
+                <target>Die gewählten Listen und Segmente haben Kontakte.</target>
+            </segment>
+        </unit>
+        <unit id="recipients.none">
+            <segment state="final">
+                <source>No list and no segment is chosen.</source>
+                <target>Es ist weder eine Liste noch ein Segment gewählt.</target>
+            </segment>
+        </unit>
+        <unit id="recipients.consent">
+            <segment state="final">
+                <source>The consent statement is not confirmed.</source>
+                <target>Die Erklärung zur Einwilligung ist nicht bestätigt.</target>
+            </segment>
+        </unit>
+        <unit id="recipients.unread">
+            <segment state="final">
+                <source>The recipients cannot be read from Brevo at the moment.</source>
+                <target>Der Empfängerkreis kann derzeit nicht aus Brevo gelesen werden.</target>
+            </segment>
+        </unit>
+        <unit id="recipients.gone">
+            <segment state="final">
+                <source>A chosen list no longer exists in Brevo.</source>
+                <target>Eine gewählte Liste existiert in Brevo nicht mehr.</target>
+            </segment>
+        </unit>
+        <unit id="recipients.counting">
+            <segment state="final">
+                <source>Brevo is still counting the contacts of the segment.</source>
+                <target>Brevo zählt die Kontakte des Segments noch.</target>
+            </segment>
+        </unit>
+        <unit id="recipients.empty">
+            <segment state="final">
+                <source>The chosen lists and segments have no contacts.</source>
+                <target>Die gewählten Listen und Segmente haben keine Kontakte.</target>
+            </segment>
+        </unit>
+        <unit id="sender.passed">
+            <segment state="final">
+                <source>The sender is active, and its domain is authenticated.</source>
+                <target>Der Absender ist aktiv, und seine Domain ist authentifiziert.</target>
+            </segment>
+        </unit>
+        <unit id="sender.none">
+            <segment state="final">
+                <source>No sender is chosen.</source>
+                <target>Es ist kein Absender gewählt.</target>
+            </segment>
+        </unit>
+        <unit id="sender.noReplyTo">
+            <segment state="final">
+                <source>The reply-to address is missing.</source>
+                <target>Die Antwortadresse fehlt.</target>
+            </segment>
+        </unit>
+        <unit id="sender.unread">
+            <segment state="final">
+                <source>The senders cannot be read from Brevo at the moment.</source>
+                <target>Die Absender können derzeit nicht aus Brevo gelesen werden.</target>
+            </segment>
+        </unit>
+        <unit id="sender.inactive">
+            <segment state="final">
+                <source>The chosen sender is not active in Brevo.</source>
+                <target>Der gewählte Absender ist in Brevo nicht aktiv.</target>
+            </segment>
+        </unit>
+        <unit id="sender.domain">
+            <segment state="final">
+                <source>The domain {domain} is not authenticated in Brevo.</source>
+                <target>Die Domain {domain} ist in Brevo nicht authentifiziert.</target>
+            </segment>
+        </unit>
+        <unit id="size.passed">
+            <segment state="final">
+                <source>The mail has {size} KB.</source>
+                <target>Die Mail hat {size} KB.</target>
+            </segment>
+        </unit>
+        <unit id="size.warning">
+            <segment state="final">
+                <source>The mail has {size} KB. From {limit} KB it cannot be sent, because Gmail would cut off the footer.</source>
+                <target>Die Mail hat {size} KB. Ab {limit} KB kann sie nicht versendet werden, weil Gmail die Fußzeile abschneiden würde.</target>
+            </segment>
+        </unit>
+        <unit id="size.blocking">
+            <segment state="final">
+                <source>The mail has {size} KB. The limit is {limit} KB, because Gmail would cut off the footer with the unsubscribe link.</source>
+                <target>Die Mail hat {size} KB. Die Grenze liegt bei {limit} KB, weil Gmail die Fußzeile mit dem Abmeldelink abschneiden würde.</target>
+            </segment>
+        </unit>
+        <unit id="unsubscribeLink.passed">
+            <segment state="final">
+                <source>The mail has a visible unsubscribe link.</source>
+                <target>Die Mail hat einen sichtbaren Abmeldelink.</target>
+            </segment>
+        </unit>
+        <unit id="unsubscribeLink.blocking">
+            <segment state="final">
+                <source>The mail has no visible unsubscribe link.</source>
+                <target>Die Mail hat keinen sichtbaren Abmeldelink.</target>
+            </segment>
+        </unit>
+        <unit id="unsubscribeText.passed">
+            <segment state="final">
+                <source>The text version has the unsubscribe address.</source>
+                <target>Die Textfassung enthält die Abmeldeadresse.</target>
+            </segment>
+        </unit>
+        <unit id="unsubscribeText.blocking">
+            <segment state="final">
+                <source>The text version has no unsubscribe address.</source>
+                <target>Die Textfassung enthält keine Abmeldeadresse.</target>
+            </segment>
+        </unit>
+        <unit id="templateTags.passed">
+            <segment state="final">
+                <source>No text would be read as a command by Brevo.</source>
+                <target>Kein Text würde von Brevo als Befehl gelesen.</target>
+            </segment>
+        </unit>
+        <unit id="templateTags.blocking">
+            <segment state="final">
+                <source>{count, plural, one {# place} other {# places}} with double braces that Brevo would read as a command.</source>
+                <target>{count, plural, one {# Stelle} other {# Stellen}} mit doppelten geschweiften Klammern, die Brevo als Befehl lesen würde.</target>
+            </segment>
+        </unit>
+        <unit id="links.passed">
+            <segment state="final">
+                <source>{count, plural, one {# link answers} other {All # links answer}}.</source>
+                <target>{count, plural, one {# Link antwortet} other {Alle # Links antworten}}.</target>
+            </segment>
+        </unit>
+        <unit id="links.blocking">
+            <segment state="final">
+                <source>{count, plural, one {# link} other {# links}} that cannot be opened.</source>
+                <target>{count, plural, one {# Link lässt} other {# Links lassen}} sich nicht öffnen.</target>
+            </segment>
+        </unit>
+        <unit id="links.warning">
+            <segment state="final">
+                <source>{count, plural, one {# link} other {# links}} that did not answer in time. Open them yourself.</source>
+                <target>{count, plural, one {# Link hat} other {# Links haben}} nicht rechtzeitig geantwortet. Öffnen Sie sie selbst.</target>
+            </segment>
+        </unit>
+        <unit id="images.passed">
+            <segment state="final">
+                <source>{count, plural, =0 {The mail has no images} one {# image is fine} other {All # images are fine}}.</source>
+                <target>{count, plural, =0 {Die Mail hat keine Bilder} one {# Bild ist in Ordnung} other {Alle # Bilder sind in Ordnung}}.</target>
+            </segment>
+        </unit>
+        <unit id="images.blocking">
+            <segment state="final">
+                <source>{count, plural, one {# image} other {# images}} that mail programs cannot show or that has no alternative text.</source>
+                <target>{count, plural, one {# Bild} other {# Bilder}} ohne Alternativtext oder in einer Form, die Mailprogramme nicht anzeigen können.</target>
+            </segment>
+        </unit>
+        <unit id="images.warning">
+            <segment state="final">
+                <source>{count, plural, one {# image} other {# images}} that did not answer in time.</source>
+                <target>{count, plural, one {# Bild hat} other {# Bilder haben}} nicht rechtzeitig geantwortet.</target>
+            </segment>
+        </unit>
+        <unit id="images.noAlt">
+            <segment state="final">
+                <source>no alternative text</source>
+                <target>kein Alternativtext</target>
+            </segment>
+        </unit>
+        <unit id="imageWeight.passed">
+            <segment state="final">
+                <source>The images are small enough.</source>
+                <target>Die Bilder sind klein genug.</target>
+            </segment>
+        </unit>
+        <unit id="imageWeight.warning">
+            <segment state="final">
+                <source>The images have {size} KB together. Above 1,024 KB the mail opens slowly on phones.</source>
+                <target>Die Bilder haben zusammen {size} KB. Über 1.024 KB öffnet sich die Mail auf Mobiltelefonen langsam.</target>
+            </segment>
+        </unit>
+        <unit id="companyData.passed">
+            <segment state="final">
+                <source>The company data are complete for the chosen law profiles.</source>
+                <target>Die Firmendaten sind für die gewählten Rechtsprofile vollständig.</target>
+            </segment>
+        </unit>
+        <unit id="companyData.blocking">
+            <segment state="final">
+                <source>{count, plural, one {# field} other {# fields}} missing in the company data.</source>
+                <target>In den Firmendaten {count, plural, one {fehlt # Feld} other {fehlen # Felder}}.</target>
+            </segment>
+        </unit>
+        <unit id="companyData.register">
+            <segment state="final">
+                <source>Register court and number are empty. That is right only for a business that is not in the commercial register.</source>
+                <target>Registergericht und Registernummer sind leer. Das ist nur bei einem Unternehmen richtig, das in keinem Register steht.</target>
+            </segment>
+        </unit>
+        <unit id="legalPages.passed">
+            <segment state="final">
+                <source>Imprint and privacy page can be opened.</source>
+                <target>Impressum und Datenschutzseite lassen sich öffnen.</target>
+            </segment>
+        </unit>
+        <unit id="legalPages.notSet">
+            <segment state="final">
+                <source>The imprint page or the privacy page is not set.</source>
+                <target>Die Impressumsseite oder die Datenschutzseite ist nicht festgelegt.</target>
+            </segment>
+        </unit>
+        <unit id="legalPages.noUrl">
+            <segment state="final">
+                <source>The imprint page or the privacy page has no public address in this language.</source>
+                <target>Die Impressumsseite oder die Datenschutzseite hat in dieser Sprache keine öffentliche Adresse.</target>
+            </segment>
+        </unit>
+        <unit id="legalPages.blocking">
+            <segment state="final">
+                <source>A legal page cannot be opened.</source>
+                <target>Eine rechtliche Seite lässt sich nicht öffnen.</target>
+            </segment>
+        </unit>
+        <unit id="legalPages.warning">
+            <segment state="final">
+                <source>A legal page did not answer in time.</source>
+                <target>Eine rechtliche Seite hat nicht rechtzeitig geantwortet.</target>
+            </segment>
+        </unit>
+        <unit id="tracking.off">
+            <segment state="final">
+                <source>Tracking is off and was verified.</source>
+                <target>Das Tracking ist ausgeschaltet, und das wurde überprüft.</target>
+            </segment>
+        </unit>
+        <unit id="tracking.consent">
+            <segment state="final">
+                <source>Tracking runs with consent.</source>
+                <target>Das Tracking läuft mit Einwilligung.</target>
+            </segment>
+        </unit>
+        <unit id="tracking.undecided">
+            <segment state="final">
+                <source>Nobody has decided yet whether Brevo may track opens and clicks.</source>
+                <target>Es ist noch nicht entschieden, ob Brevo Öffnungen und Klicks messen darf.</target>
+            </segment>
+        </unit>
+        <unit id="tracking.notVerified">
+            <segment state="final">
+                <source>Tracking is set to off, but the day on which somebody verified it is missing.</source>
+                <target>Das Tracking ist auf „Aus“ gesetzt, aber der Tag der Überprüfung fehlt.</target>
+            </segment>
+        </unit>
+        <unit id="processingAgreement.passed">
+            <segment state="final">
+                <source>The processing agreement with Brevo is concluded.</source>
+                <target>Der Auftragsverarbeitungsvertrag mit Brevo ist abgeschlossen.</target>
+            </segment>
+        </unit>
+        <unit id="processingAgreement.blocking">
+            <segment state="final">
+                <source>The date of the processing agreement with Brevo is missing.</source>
+                <target>Das Datum des Auftragsverarbeitungsvertrags mit Brevo fehlt.</target>
+            </segment>
+        </unit>
+        <unit id="listUnsubscribe.passed">
+            <segment state="final">
+                <source>The List-Unsubscribe headers were seen in a received mail.</source>
+                <target>Die List-Unsubscribe-Kopfzeilen wurden in einer empfangenen Mail gesehen.</target>
+            </segment>
+        </unit>
+        <unit id="listUnsubscribe.blocking">
+            <segment state="final">
+                <source>Nobody has confirmed yet that a received mail has the List-Unsubscribe headers.</source>
+                <target>Es ist noch nicht bestätigt, dass eine empfangene Mail die List-Unsubscribe-Kopfzeilen hat.</target>
+            </segment>
+        </unit>
+        <unit id="publicBase.passed">
+            <segment state="final">
+                <source>The site has a public address.</source>
+                <target>Die Website hat eine öffentliche Adresse.</target>
+            </segment>
+        </unit>
+        <unit id="publicBase.blocking">
+            <segment state="final">
+                <source>The site’s address {host} cannot be reached by recipients.</source>
+                <target>Die Adresse der Website, {host}, ist von außen nicht erreichbar.</target>
+            </segment>
+        </unit>
+        <unit id="testMail.passed">
+            <segment state="final">
+                <source>A test mail was sent after the last change.</source>
+                <target>Nach der letzten Änderung wurde eine Testmail gesendet.</target>
+            </segment>
+        </unit>
+        <unit id="testMail.warning">
+            <segment state="final">
+                <source>No test mail was sent since the last change.</source>
+                <target>Seit der letzten Änderung wurde keine Testmail gesendet.</target>
+            </segment>
+        </unit>
+        <unit id="approvedContent.later">
+            <segment state="final">
+                <source>The content is fixed with the approval.</source>
+                <target>Der Inhalt wird mit der Freigabe festgelegt.</target>
+            </segment>
+        </unit>
+        <unit id="approvedContent.passed">
+            <segment state="final">
+                <source>The mail is the one that was approved.</source>
+                <target>Es ist die Mail, die freigegeben wurde.</target>
+            </segment>
+        </unit>
+        <unit id="approvedContent.blocking">
+            <segment state="final">
+                <source>The mail has changed since the approval. Approve it again.</source>
+                <target>Die Mail hat sich seit der Freigabe geändert. Geben Sie sie noch einmal frei.</target>
+            </segment>
+        </unit>
+        <unit id="field.name">
+            <segment state="final">
+                <source>Company name</source>
+                <target>Firmenname</target>
+            </segment>
+        </unit>
+        <unit id="field.street">
+            <segment state="final">
+                <source>Street</source>
+                <target>Straße</target>
+            </segment>
+        </unit>
+        <unit id="field.postcode">
+            <segment state="final">
+                <source>Postcode</source>
+                <target>Postleitzahl</target>
+            </segment>
+        </unit>
+        <unit id="field.city">
+            <segment state="final">
+                <source>City</source>
+                <target>Ort</target>
+            </segment>
+        </unit>
+        <unit id="field.email">
+            <segment state="final">
+                <source>E-mail</source>
+                <target>E-Mail</target>
+            </segment>
+        </unit>
+        <unit id="field.representatives">
+            <segment state="final">
+                <source>Managing directors or owner</source>
+                <target>Geschäftsführung oder Inhaberschaft</target>
+            </segment>
+        </unit>
+        <unit id="field.mediaOwner">
+            <segment state="final">
+                <source>Media owner</source>
+                <target>Medieninhaber</target>
+            </segment>
+        </unit>
+        <unit id="field.publisher">
+            <segment state="final">
+                <source>Publisher</source>
+                <target>Herausgeber</target>
+            </segment>
+        </unit>
+        <unit id="field.registerCourt">
+            <segment state="final">
+                <source>Register court</source>
+                <target>Registergericht</target>
+            </segment>
+        </unit>
+        <unit id="field.registerNumber">
+            <segment state="final">
+                <source>Register number</source>
+                <target>Registernummer</target>
+            </segment>
+        </unit>
+    </file>
+</xliff>

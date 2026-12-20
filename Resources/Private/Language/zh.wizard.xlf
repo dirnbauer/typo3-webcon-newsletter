@@ -1,0 +1,2153 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<xliff version="2.0" xmlns="urn:oasis:names:tc:xliff:document:2.0" srcLang="en" trgLang="zh">
+    <file id="webcon_newsletter.wizard">
+        <unit id="steps.label">
+            <segment state="final">
+                <source>Steps of the issue</source>
+                <target>期次的步骤</target>
+            </segment>
+        </unit>
+        <unit id="steps.1">
+            <segment state="final">
+                <source>Issue</source>
+                <target>期次</target>
+            </segment>
+        </unit>
+        <unit id="steps.2">
+            <segment state="final">
+                <source>Content</source>
+                <target>内容</target>
+            </segment>
+        </unit>
+        <unit id="steps.3">
+            <segment state="final">
+                <source>Texts</source>
+                <target>文本</target>
+            </segment>
+        </unit>
+        <unit id="steps.4">
+            <segment state="final">
+                <source>Recipients</source>
+                <target>收件人</target>
+            </segment>
+        </unit>
+        <unit id="steps.5">
+            <segment state="final">
+                <source>Design</source>
+                <target>设计</target>
+            </segment>
+        </unit>
+        <unit id="steps.6">
+            <segment state="final">
+                <source>Checks</source>
+                <target>检查</target>
+            </segment>
+        </unit>
+        <unit id="steps.7">
+            <segment state="final">
+                <source>Hand-over</source>
+                <target>移交</target>
+            </segment>
+        </unit>
+        <unit id="steps.current">
+            <segment state="final">
+                <source>Step {step}, current step:</source>
+                <target>第 {step} 步，当前步骤：</target>
+            </segment>
+        </unit>
+        <unit id="steps.open">
+            <segment state="final">
+                <source>Go to step {step}:</source>
+                <target>转到第 {step} 步：</target>
+            </segment>
+        </unit>
+        <unit id="steps.done">
+            <segment state="final">
+                <source>Go to step {step}, complete:</source>
+                <target>转到第 {step} 步，已完成：</target>
+            </segment>
+        </unit>
+        <unit id="steps.locked">
+            <segment state="final">
+                <source>Step {step}, opens when the steps before it are complete:</source>
+                <target>第 {step} 步，前面的步骤完成后开放：</target>
+            </segment>
+        </unit>
+        <unit id="stepOf">
+            <segment state="final">
+                <source>Step {step} of {steps}: {name}</source>
+                <target>第 {step} 步，共 {steps} 步：{name}</target>
+            </segment>
+        </unit>
+        <unit id="title.new">
+            <segment state="final">
+                <source>New issue</source>
+                <target>新建期次</target>
+            </segment>
+        </unit>
+        <unit id="dryRun.badge">
+            <segment state="final">
+                <source>Dry run</source>
+                <target>试运行</target>
+            </segment>
+        </unit>
+        <unit id="button.back">
+            <segment state="final">
+                <source>Back</source>
+                <target>返回</target>
+            </segment>
+        </unit>
+        <unit id="button.save">
+            <segment state="final">
+                <source>Save draft</source>
+                <target>保存草稿</target>
+            </segment>
+        </unit>
+        <unit id="button.close">
+            <segment state="final">
+                <source>Save and close</source>
+                <target>保存并关闭</target>
+            </segment>
+        </unit>
+        <unit id="button.next">
+            <segment state="final">
+                <source>Next: {name}</source>
+                <target>下一步：{name}</target>
+            </segment>
+        </unit>
+        <unit id="saved">
+            <segment state="final">
+                <source>The draft is saved.</source>
+                <target>草稿已保存。</target>
+            </segment>
+        </unit>
+        <unit id="saved.closed">
+            <segment state="final">
+                <source>“{name}” is saved. Continue it from this list at any time.</source>
+                <target>“{name}”已保存。您可以随时从此列表继续。</target>
+            </segment>
+        </unit>
+        <unit id="left.incomplete">
+            <segment state="final">
+                <source>Step “{name}” is not complete yet. What could be stored is stored.</source>
+                <target>步骤“{name}”尚未完成。能存储的内容均已存储。</target>
+            </segment>
+        </unit>
+        <unit id="approval.notice">
+            <segment state="final">
+                <source>This issue is in the state “{state}”. A change to content, recipients or design withdraws the approval, and the issue has to be approved again.</source>
+                <target>本期处于“{state}”状态。更改内容、收件人或设计会撤销批准，本期必须重新批准。</target>
+            </segment>
+        </unit>
+        <unit id="approval.withdrawn">
+            <segment state="final">
+                <source>The issue changed, so its approval was withdrawn. It has to be approved again in step 7.</source>
+                <target>本期已更改，因此批准已撤销。必须在第 7 步中重新批准。</target>
+            </segment>
+        </unit>
+        <unit id="errors.title">
+            <segment state="final">
+                <source>{count, plural, one {One point needs your attention} other {# points need your attention}}</source>
+                <target>{count, plural, other {有 # 处需要您注意}}</target>
+            </segment>
+        </unit>
+        <unit id="error.issueGone">
+            <segment state="final">
+                <source>This issue does not exist any more, or it belongs to another site.</source>
+                <target>该期次已不存在，或属于其他站点。</target>
+            </segment>
+        </unit>
+        <unit id="error.notYet">
+            <segment state="final">
+                <source>Step {step} opens when the steps before it are complete. You are in step {open}: {name}.</source>
+                <target>前面的步骤完成后，第 {step} 步才会开放。您在第 {open} 步：{name}。</target>
+            </segment>
+        </unit>
+        <unit id="error.token">
+            <segment state="final">
+                <source>The page was open for too long, so nothing was stored. Please send it again.</source>
+                <target>页面打开时间过长，因此未存储任何内容。请重新提交。</target>
+            </segment>
+        </unit>
+        <unit id="field.required">
+            <segment state="final">
+                <source>(required)</source>
+                <target>（必填）</target>
+            </segment>
+        </unit>
+        <unit id="field.optional">
+            <segment state="final">
+                <source>(optional)</source>
+                <target>（可选）</target>
+            </segment>
+        </unit>
+        <unit id="field.error">
+            <segment state="final">
+                <source>Error:</source>
+                <target>错误：</target>
+            </segment>
+        </unit>
+        <unit id="field.count">
+            <segment state="final">
+                <source>{count} of {max} characters</source>
+                <target>{count} / {max} 个字符</target>
+            </segment>
+        </unit>
+        <unit id="field.countOver">
+            <segment state="final">
+                <source>{count} of {max} characters: {over} too many</source>
+                <target>{count} / {max} 个字符：超出 {over} 个</target>
+            </segment>
+        </unit>
+        <unit id="field.countAdvice">
+            <segment state="final">
+                <source>{count} of {max} characters. Many inboxes cut a subject after {advice}.</source>
+                <target>{count} / {max} 个字符。许多收件箱会在 {advice} 个字符后截断主题。</target>
+            </segment>
+        </unit>
+        <unit id="newTab">
+            <segment state="final">
+                <source>(opens in a new tab)</source>
+                <target>（在新标签页中打开）</target>
+            </segment>
+        </unit>
+        <unit id="denied.rights.title">
+            <segment state="final">
+                <source>You may not edit issues of this site</source>
+                <target>您无权编辑此站点的期次</target>
+            </segment>
+        </unit>
+        <unit id="denied.rights.text">
+            <segment state="final">
+                <source>Your user group needs write access to the three newsletter tables and to the folder the issues are stored in. Please ask an administrator.</source>
+                <target>您的用户组需要对三个新闻通讯表以及存放期次的文件夹拥有写入权限。请联系管理员。</target>
+            </segment>
+        </unit>
+        <unit id="denied.workspace.title">
+            <segment state="final">
+                <source>Issues are edited in the live workspace</source>
+                <target>期次在 Live 工作区中编辑</target>
+            </segment>
+        </unit>
+        <unit id="denied.workspace.text">
+            <segment state="final">
+                <source>An issue leaves TYPO3 for Brevo, and Brevo knows no workspaces. Switch to the live workspace to continue.</source>
+                <target>期次会离开 TYPO3 进入 Brevo，而 Brevo 没有工作区的概念。请切换到 Live 工作区以继续。</target>
+            </segment>
+        </unit>
+        <unit id="step1.lead">
+            <segment state="final">
+                <source>Name the issue and write what readers see first in their inbox.</source>
+                <target>为本期命名，并撰写读者在收件箱中首先看到的内容。</target>
+            </segment>
+        </unit>
+        <unit id="step1.group.issue">
+            <segment state="final">
+                <source>The issue</source>
+                <target>本期</target>
+            </segment>
+        </unit>
+        <unit id="step1.group.dates">
+            <segment state="final">
+                <source>Dates</source>
+                <target>日期</target>
+            </segment>
+        </unit>
+        <unit id="step1.group.inbox">
+            <segment state="final">
+                <source>In the inbox</source>
+                <target>收件箱中</target>
+            </segment>
+        </unit>
+        <unit id="step1.group.intro">
+            <segment state="final">
+                <source>Introduction</source>
+                <target>引言</target>
+            </segment>
+        </unit>
+        <unit id="step1.name">
+            <segment state="final">
+                <source>Name</source>
+                <target>名称</target>
+            </segment>
+        </unit>
+        <unit id="step1.name.help">
+            <segment state="final">
+                <source>For this list and for Brevo. Readers do not see it. Each issue of a site needs a name of its own.</source>
+                <target>用于此列表和 Brevo，读者看不到。同一站点的每一期都需要自己的名称。</target>
+            </segment>
+        </unit>
+        <unit id="step1.occasion">
+            <segment state="final">
+                <source>Occasion</source>
+                <target>事由</target>
+            </segment>
+        </unit>
+        <unit id="step1.occasion.help">
+            <segment state="final">
+                <source>For example “Spring fair” or “New opening hours”. It can appear in the subject and in the standard introduction.</source>
+                <target>例如“春季展会”或“新的营业时间”。它可以出现在主题和标准引言中。</target>
+            </segment>
+        </unit>
+        <unit id="step1.language">
+            <segment state="final">
+                <source>Language</source>
+                <target>语言</target>
+            </segment>
+        </unit>
+        <unit id="step1.language.help">
+            <segment state="final">
+                <source>One issue has one language. Only pages and news that exist in this language are collected.</source>
+                <target>一期只有一种语言。仅收集以该语言存在的页面和新闻。</target>
+            </segment>
+        </unit>
+        <unit id="step1.language.locked">
+            <segment state="final">
+                <source>The language is fixed because content was already collected in it. To change it, remove all items in step 3 first.</source>
+                <target>语言已固定，因为已用该语言收集了内容。如需更改，请先在第 3 步中移除所有条目。</target>
+            </segment>
+        </unit>
+        <unit id="step1.issueDate">
+            <segment state="final">
+                <source>Date of the issue</source>
+                <target>期次日期</target>
+            </segment>
+        </unit>
+        <unit id="step1.issueDate.help">
+            <segment state="final">
+                <source>Printed in the mail. Age filters in step 2 count from this day.</source>
+                <target>显示在邮件中。第 2 步中的时间筛选从这一天算起。</target>
+            </segment>
+        </unit>
+        <unit id="step1.sendAt">
+            <segment state="final">
+                <source>Date and time of sending</source>
+                <target>发送日期和时间</target>
+            </segment>
+        </unit>
+        <unit id="step1.sendAt.help">
+            <segment state="final">
+                <source>Leave empty to decide in step 7. Time zone: {zone}. The earliest time is {minutes} minutes from now.</source>
+                <target>留空则在第 7 步中决定。时区：{zone}。最早时间为 {minutes} 分钟之后。</target>
+            </segment>
+        </unit>
+        <unit id="step1.subject">
+            <segment state="final">
+                <source>Subject</source>
+                <target>邮件主题</target>
+            </segment>
+        </unit>
+        <unit id="step1.subject.help">
+            <segment state="final">
+                <source>Left empty, the name and the occasion are used. The subject must not hide who sends the mail or that it is advertising.</source>
+                <target>留空则使用名称和事由。主题不得隐瞒邮件的发送者或其广告性质。</target>
+            </segment>
+        </unit>
+        <unit id="step1.preheader">
+            <segment state="final">
+                <source>Preview text</source>
+                <target>预览文本</target>
+            </segment>
+        </unit>
+        <unit id="step1.preheader.help">
+            <segment state="final">
+                <source>The line many inboxes show after the subject. Left empty, the first 110 characters of the introduction are used.</source>
+                <target>许多收件箱在主题之后显示的一行文字。留空则使用引言的前 110 个字符。</target>
+            </segment>
+        </unit>
+        <unit id="step1.intro">
+            <segment state="final">
+                <source>Introduction</source>
+                <target>引言</target>
+            </segment>
+        </unit>
+        <unit id="step1.intro.help">
+            <segment state="final">
+                <source>Bold, italic, links and lists are possible. At most 1,500 characters.</source>
+                <target>可以使用粗体、斜体、链接和列表。最多 1,500 个字符。</target>
+            </segment>
+        </unit>
+        <unit id="step1.intro.standard">
+            <segment state="final">
+                <source>Left empty, this standard text is used ({language}):</source>
+                <target>留空则使用此标准文本（{language}）：</target>
+            </segment>
+        </unit>
+        <unit id="step1.intro.noStandard">
+            <segment state="final">
+                <source>There is no standard introduction for {language}. Write one here, or add it to the master data.</source>
+                <target>{language}没有标准引言。请在此撰写，或将其添加到主数据中。</target>
+            </segment>
+        </unit>
+        <unit id="step1.intro.toMasterData">
+            <segment state="final">
+                <source>Open the standard texts in the master data</source>
+                <target>打开主数据中的标准文本</target>
+            </segment>
+        </unit>
+        <unit id="step1.error.titleEmpty">
+            <segment state="final">
+                <source>The issue needs a name.</source>
+                <target>本期需要名称。</target>
+            </segment>
+        </unit>
+        <unit id="step1.error.titleTaken">
+            <segment state="final">
+                <source>Another issue of this site already has this name. Add the month or a number, for example.</source>
+                <target>本站点的另一期已使用此名称。例如，可以加上月份或数字。</target>
+            </segment>
+        </unit>
+        <unit id="step1.error.tooLong">
+            <segment state="final">
+                <source>This text has {length} characters. At most {max} are possible.</source>
+                <target>此文本有 {length} 个字符。最多允许 {max} 个。</target>
+            </segment>
+        </unit>
+        <unit id="step1.error.language">
+            <segment state="final">
+                <source>Choose one of the languages of this site.</source>
+                <target>请选择本站点的一种语言。</target>
+            </segment>
+        </unit>
+        <unit id="step1.error.issueDate">
+            <segment state="final">
+                <source>Enter the date of the issue as day, month and year.</source>
+                <target>请输入期次日期的年、月、日。</target>
+            </segment>
+        </unit>
+        <unit id="step1.error.sendAt">
+            <segment state="final">
+                <source>Enter the date and the time of sending, or leave the field empty.</source>
+                <target>请输入发送日期和时间，或将该字段留空。</target>
+            </segment>
+        </unit>
+        <unit id="step1.error.sendAtSoon">
+            <segment state="final">
+                <source>The time of sending must be at least {minutes} minutes from now, so there is always a moment to cancel.</source>
+                <target>发送时间必须至少在 {minutes} 分钟之后，以便始终留有取消的时间。</target>
+            </segment>
+        </unit>
+        <unit id="step1.error.subjectEmpty">
+            <segment state="final">
+                <source>The issue needs a subject.</source>
+                <target>本期需要邮件主题。</target>
+            </segment>
+        </unit>
+        <unit id="step1.error.noStandardText">
+            <segment state="final">
+                <source>The introduction is empty, and there is no standard text for {language}. Write an introduction, or add the standard text to the master data.</source>
+                <target>引言为空，且{language}没有标准文本。请撰写引言，或将标准文本添加到主数据中。</target>
+            </segment>
+        </unit>
+        <unit id="step2.lead">
+            <segment state="final">
+                <source>Choose where the items come from. Then let the wizard collect them and check the list.</source>
+                <target>选择条目的来源，然后让向导收集条目并检查列表。</target>
+            </segment>
+        </unit>
+        <unit id="step2.pages">
+            <segment state="final">
+                <source>Pages</source>
+                <target>页面</target>
+            </segment>
+        </unit>
+        <unit id="step2.pages.fixed">
+            <segment state="final">
+                <source>Single pages</source>
+                <target>单个页面</target>
+            </segment>
+        </unit>
+        <unit id="step2.pages.fixed.help">
+            <segment state="final">
+                <source>These pages are part of the issue, whatever their age.</source>
+                <target>无论时间远近，这些页面都属于本期。</target>
+            </segment>
+        </unit>
+        <unit id="step2.pages.fixed.add">
+            <segment state="final">
+                <source>Add a page</source>
+                <target>添加页面</target>
+            </segment>
+        </unit>
+        <unit id="step2.pages.nodes">
+            <segment state="final">
+                <source>All subpages of a page</source>
+                <target>某页面的所有子页面</target>
+            </segment>
+        </unit>
+        <unit id="step2.pages.nodes.help">
+            <segment state="final">
+                <source>The page itself is not included, only the pages below it.</source>
+                <target>不包含该页面本身，只包含其下的页面。</target>
+            </segment>
+        </unit>
+        <unit id="step2.pages.nodes.add">
+            <segment state="final">
+                <source>Add a page with subpages</source>
+                <target>添加含子页面的页面</target>
+            </segment>
+        </unit>
+        <unit id="step2.news">
+            <segment state="final">
+                <source>News</source>
+                <target>新闻</target>
+            </segment>
+        </unit>
+        <unit id="step2.news.fixed">
+            <segment state="final">
+                <source>Single news</source>
+                <target>单条新闻</target>
+            </segment>
+        </unit>
+        <unit id="step2.news.fixed.help">
+            <segment state="final">
+                <source>These news are part of the issue, whatever their age.</source>
+                <target>无论时间远近，这些新闻都属于本期。</target>
+            </segment>
+        </unit>
+        <unit id="step2.news.fixed.add">
+            <segment state="final">
+                <source>Add a news record</source>
+                <target>添加新闻记录</target>
+            </segment>
+        </unit>
+        <unit id="step2.news.folders">
+            <segment state="final">
+                <source>All news of a folder</source>
+                <target>某文件夹的所有新闻</target>
+            </segment>
+        </unit>
+        <unit id="step2.news.folders.help">
+            <segment state="final">
+                <source>Choose the folder or page in which the news are stored.</source>
+                <target>选择存放新闻的文件夹或页面。</target>
+            </segment>
+        </unit>
+        <unit id="step2.news.folders.add">
+            <segment state="final">
+                <source>Add a news folder</source>
+                <target>添加新闻文件夹</target>
+            </segment>
+        </unit>
+        <unit id="step2.presets">
+            <segment state="final">
+                <source>Prepared selections</source>
+                <target>预先准备的选择</target>
+            </segment>
+        </unit>
+        <unit id="step2.presets.help">
+            <segment state="final">
+                <source>Set up for this site by an integrator.</source>
+                <target>由集成人员为本站点设置。</target>
+            </segment>
+        </unit>
+        <unit id="step2.presets.unavailable">
+            <segment state="final">
+                <source>Not available</source>
+                <target>不可用</target>
+            </segment>
+        </unit>
+        <unit id="step2.preset.fixed">
+            <segment state="final">
+                <source>{count, plural, one {One fixed record} other {# fixed records}} ({source})</source>
+                <target>{count, plural, other {# 条固定记录}}（{source}）</target>
+            </segment>
+        </unit>
+        <unit id="step2.preset.container">
+            <segment state="final">
+                <source>{count, plural, one {Everything below one page} other {Everything below # pages}} ({source})</source>
+                <target>{count, plural, other {# 个页面之下的所有内容}}（{source}）</target>
+            </segment>
+        </unit>
+        <unit id="step2.preset.depth">
+            <segment state="final">
+                <source>{depth, plural, one {one level deep} other {# levels deep}}</source>
+                <target>{depth, plural, other {深度 # 级}}</target>
+            </segment>
+        </unit>
+        <unit id="step2.preset.newer">
+            <segment state="final">
+                <source>{days, plural, one {newer than one day} other {newer than # days}}</source>
+                <target>{days, plural, other {# 天以内}}</target>
+            </segment>
+        </unit>
+        <unit id="step2.preset.older">
+            <segment state="final">
+                <source>{days, plural, one {older than one day} other {older than # days}}</source>
+                <target>{days, plural, other {早于 # 天}}</target>
+            </segment>
+        </unit>
+        <unit id="step2.remove">
+            <segment state="final">
+                <source>Remove</source>
+                <target>移除</target>
+            </segment>
+        </unit>
+        <unit id="step2.remove.label">
+            <segment state="final">
+                <source>Remove “{title}” from the selection</source>
+                <target>移除所选的“{title}”</target>
+            </segment>
+        </unit>
+        <unit id="step2.depth">
+            <segment state="final">
+                <source>Levels below this page</source>
+                <target>此页面之下的级数</target>
+            </segment>
+        </unit>
+        <unit id="step2.depth.levels">
+            <segment state="final">
+                <source>{count, plural, one {1 level} other {# levels}}</source>
+                <target>{count, plural, other {# 级}}</target>
+            </segment>
+        </unit>
+        <unit id="step2.subfolders">
+            <segment state="final">
+                <source>Include subfolders</source>
+                <target>包含子文件夹</target>
+            </segment>
+        </unit>
+        <unit id="step2.age.filter">
+            <segment state="final">
+                <source>Filter by age</source>
+                <target>按时间筛选</target>
+            </segment>
+        </unit>
+        <unit id="step2.age.direction">
+            <segment state="final">
+                <source>Newer or older</source>
+                <target>较新或较旧</target>
+            </segment>
+        </unit>
+        <unit id="step2.age.newer">
+            <segment state="final">
+                <source>newer than</source>
+                <target>较新，不超过</target>
+            </segment>
+        </unit>
+        <unit id="step2.age.older">
+            <segment state="final">
+                <source>older than</source>
+                <target>较旧，超过</target>
+            </segment>
+        </unit>
+        <unit id="step2.age.number">
+            <segment state="final">
+                <source>Number of days</source>
+                <target>天数</target>
+            </segment>
+        </unit>
+        <unit id="step2.age.days">
+            <segment state="final">
+                <source>days, counted from the date of the issue ({date})</source>
+                <target>天，从期次日期（{date}）算起</target>
+            </segment>
+        </unit>
+        <unit id="step2.collect">
+            <segment state="final">
+                <source>Collect</source>
+                <target>收集</target>
+            </segment>
+        </unit>
+        <unit id="step2.collect.again">
+            <segment state="final">
+                <source>Collect again</source>
+                <target>重新收集</target>
+            </segment>
+        </unit>
+        <unit id="step2.collect.help">
+            <segment state="final">
+                <source>Looks up all selections above, as of {date}. Nothing is sent.</source>
+                <target>查找上方所有选择的内容，截至 {date}。不会发送任何内容。</target>
+            </segment>
+        </unit>
+        <unit id="step2.recollected">
+            <segment state="final">
+                <source>The selection changed, so the items were collected again. Check the list, then choose “Next”.</source>
+                <target>选择已更改，因此条目已重新收集。请检查列表，然后选择“下一步”。</target>
+            </segment>
+        </unit>
+        <unit id="step2.included.heading">
+            <segment state="final">
+                <source>Collected items</source>
+                <target>已收集的条目</target>
+            </segment>
+        </unit>
+        <unit id="step2.included.help">
+            <segment state="final">
+                <source>Remove the tick to leave an item out.</source>
+                <target>取消勾选即可排除条目。</target>
+            </segment>
+        </unit>
+        <unit id="step2.chosen">
+            <segment state="final">
+                <source>{count, plural, one {One item is included} other {# items are included}}, out of {total}.</source>
+                <target>{count, plural, other {已纳入 # 个条目}}，共 {total} 个。</target>
+            </segment>
+        </unit>
+        <unit id="step2.leftOut.heading">
+            <segment state="final">
+                <source>{count, plural, one {One record was left out, with the reason} other {# records were left out, with the reasons}}</source>
+                <target>{count, plural, other {# 条记录被排除，附原因}}</target>
+            </segment>
+        </unit>
+        <unit id="step2.column.include">
+            <segment state="final">
+                <source>Include</source>
+                <target>纳入</target>
+            </segment>
+        </unit>
+        <unit id="step2.column.title">
+            <segment state="final">
+                <source>Title</source>
+                <target>标题</target>
+            </segment>
+        </unit>
+        <unit id="step2.column.type">
+            <segment state="final">
+                <source>Type</source>
+                <target>类型</target>
+            </segment>
+        </unit>
+        <unit id="step2.column.date">
+            <segment state="final">
+                <source>Date</source>
+                <target>日期</target>
+            </segment>
+        </unit>
+        <unit id="step2.column.origin">
+            <segment state="final">
+                <source>Comes from</source>
+                <target>出处</target>
+            </segment>
+        </unit>
+        <unit id="step2.column.reason">
+            <segment state="final">
+                <source>Reason</source>
+                <target>原因</target>
+            </segment>
+        </unit>
+        <unit id="step2.include.label">
+            <segment state="final">
+                <source>Include “{title}”</source>
+                <target>纳入“{title}”</target>
+            </segment>
+        </unit>
+        <unit id="step2.origin.fixed">
+            <segment state="final">
+                <source>Single choice</source>
+                <target>单独选择</target>
+            </segment>
+        </unit>
+        <unit id="step2.origin.node">
+            <segment state="final">
+                <source>Subpage of “{title}”</source>
+                <target>“{title}”的子页面</target>
+            </segment>
+        </unit>
+        <unit id="step2.origin.folder">
+            <segment state="final">
+                <source>Folder “{title}”</source>
+                <target>文件夹“{title}”</target>
+            </segment>
+        </unit>
+        <unit id="step2.origin.preset">
+            <segment state="final">
+                <source>Prepared selection “{label}”</source>
+                <target>预先准备的选择“{label}”</target>
+            </segment>
+        </unit>
+        <unit id="step2.earlier">
+            <segment state="final">
+                <source>Already in “{name}” of {date}. Tick it to send it again.</source>
+                <target>已在 {date} 的“{name}”中。勾选即可再次发送。</target>
+            </segment>
+        </unit>
+        <unit id="step2.earlier.badge">
+            <segment state="final">
+                <source>Sent before</source>
+                <target>以前发送过</target>
+            </segment>
+        </unit>
+        <unit id="step2.noIndex">
+            <segment state="final">
+                <source>Search engines are told not to list this page. Check that it is meant for the public.</source>
+                <target>已要求搜索引擎不收录此页面。请检查它是否面向公众。</target>
+            </segment>
+        </unit>
+        <unit id="step2.noIndex.badge">
+            <segment state="final">
+                <source>Check</source>
+                <target>请检查</target>
+            </segment>
+        </unit>
+        <unit id="step2.untitled">
+            <segment state="final">
+                <source>(no title)</source>
+                <target>（无标题）</target>
+            </segment>
+        </unit>
+        <unit id="step2.gone">
+            <segment state="final">
+                <source>Record {uid} (deleted)</source>
+                <target>记录 {uid}（已删除）</target>
+            </segment>
+        </unit>
+        <unit id="step2.empty.title">
+            <segment state="final">
+                <source>Nothing was found</source>
+                <target>未找到任何内容</target>
+            </segment>
+        </unit>
+        <unit id="step2.error.noSources">
+            <segment state="final">
+                <source>Nothing is selected yet. Add a page, a page with subpages, news or a prepared selection.</source>
+                <target>尚未选择任何内容。请添加页面、含子页面的页面、新闻或预先准备的选择。</target>
+            </segment>
+        </unit>
+        <unit id="step2.error.nothingFound">
+            <segment state="final">
+                <source>No records match. Widen the age filter or add single pages.</source>
+                <target>没有匹配的记录。请放宽时间筛选或添加单个页面。</target>
+            </segment>
+        </unit>
+        <unit id="step2.error.noneChosen">
+            <segment state="final">
+                <source>Every collected item is left out. Tick at least one.</source>
+                <target>收集到的所有条目都被排除。请至少勾选一个。</target>
+            </segment>
+        </unit>
+        <unit id="step2.error.tooMany">
+            <segment state="final">
+                <source>{count} items are included. An issue holds at most {max}. Leave some out or narrow the age filter.</source>
+                <target>已纳入 {count} 个条目。一期最多容纳 {max} 个。请排除一些或收紧时间筛选。</target>
+            </segment>
+        </unit>
+        <unit id="step2.error.age">
+            <segment state="final">
+                <source>For “{title}”, enter the age in days as a number between 1 and {max}, or switch the age filter off.</source>
+                <target>请为“{title}”输入 1 到 {max} 之间的天数，或关闭时间筛选。</target>
+            </segment>
+        </unit>
+        <unit id="step2.error.pick">
+            <segment state="final">
+                <source>This record could not be added. It may have been deleted in the meantime.</source>
+                <target>无法添加此记录。它可能在此期间已被删除。</target>
+            </segment>
+        </unit>
+        <unit id="step2.warning.many">
+            <segment state="final">
+                <source>{count} items are included. Above {advised}, many readers stop scrolling. You can go on anyway.</source>
+                <target>已纳入 {count} 个条目。超过 {advised} 个时，许多读者不会读到最后。您仍可继续。</target>
+            </segment>
+        </unit>
+        <unit id="step3.lead">
+            <segment state="final">
+                <source>Each item shows a title, a short text of at most {max} characters and a link. Check them in the order they are sent.</source>
+                <target>每个条目显示标题、最多 {max} 个字符的短文本和链接。请按发送顺序检查。</target>
+            </segment>
+        </unit>
+        <unit id="step3.item">
+            <segment state="final">
+                <source>Item {number} of {count}</source>
+                <target>第 {number} 个条目，共 {count} 个</target>
+            </segment>
+        </unit>
+        <unit id="step3.source">
+            <segment state="final">
+                <source>Text taken from</source>
+                <target>文本取自</target>
+            </segment>
+        </unit>
+        <unit id="step3.title">
+            <segment state="final">
+                <source>Title</source>
+                <target>标题</target>
+            </segment>
+        </unit>
+        <unit id="step3.text">
+            <segment state="final">
+                <source>Text</source>
+                <target>文本</target>
+            </segment>
+        </unit>
+        <unit id="step3.link">
+            <segment state="final">
+                <source>Links to</source>
+                <target>链接到</target>
+            </segment>
+        </unit>
+        <unit id="step3.image.show">
+            <segment state="final">
+                <source>Show image</source>
+                <target>显示图片</target>
+            </segment>
+        </unit>
+        <unit id="step3.image.alt">
+            <segment state="final">
+                <source>Alternative text: “{alt}”</source>
+                <target>替代文本：“{alt}”</target>
+            </segment>
+        </unit>
+        <unit id="step3.image.noAlt">
+            <segment state="final">
+                <source>The image has no alternative text. Add one in the file list, or switch the image off.</source>
+                <target>该图片没有替代文本。请在文件列表中添加，或关闭图片。</target>
+            </segment>
+        </unit>
+        <unit id="step3.image.noAlt.badge">
+            <segment state="final">
+                <source>Missing</source>
+                <target>缺失</target>
+            </segment>
+        </unit>
+        <unit id="step3.up">
+            <segment state="final">
+                <source>Move up</source>
+                <target>上移</target>
+            </segment>
+        </unit>
+        <unit id="step3.up.label">
+            <segment state="final">
+                <source>Move up: “{title}”</source>
+                <target>上移：“{title}”</target>
+            </segment>
+        </unit>
+        <unit id="step3.down">
+            <segment state="final">
+                <source>Move down</source>
+                <target>下移</target>
+            </segment>
+        </unit>
+        <unit id="step3.down.label">
+            <segment state="final">
+                <source>Move down: “{title}”</source>
+                <target>下移：“{title}”</target>
+            </segment>
+        </unit>
+        <unit id="step3.remove">
+            <segment state="final">
+                <source>Remove</source>
+                <target>移除</target>
+            </segment>
+        </unit>
+        <unit id="step3.remove.label">
+            <segment state="final">
+                <source>Remove “{title}” from the issue</source>
+                <target>移除本期中的“{title}”</target>
+            </segment>
+        </unit>
+        <unit id="step3.removed">
+            <segment state="final">
+                <source>“{title}” was removed. “Collect again” in step 2 brings it back.</source>
+                <target>“{title}”已移除。在第 2 步中选择“重新收集”可将其恢复。</target>
+            </segment>
+        </unit>
+        <unit id="step3.gone">
+            <segment state="final">
+                <source>This page or record was hidden, deleted or restricted since it was collected. Remove the item before you go on.</source>
+                <target>该页面或记录在收集后已被隐藏、删除或限制访问。请先移除此条目再继续。</target>
+            </segment>
+        </unit>
+        <unit id="step3.empty.title">
+            <segment state="final">
+                <source>No items yet</source>
+                <target>尚无条目</target>
+            </segment>
+        </unit>
+        <unit id="step3.ai.suggestAll">
+            <segment state="final">
+                <source>{count, plural, one {Suggest a summary for the one item without text} other {Suggest summaries for # items without text}}</source>
+                <target>{count, plural, other {为 # 个没有文本的条目建议摘要}}</target>
+            </segment>
+        </unit>
+        <unit id="step3.ai.help">
+            <segment state="final">
+                <source>AI writes a draft from the published page. Nothing is used before you accept it.</source>
+                <target>AI 根据已发布的页面撰写草稿。在您采纳之前不会使用任何内容。</target>
+            </segment>
+        </unit>
+        <unit id="step3.ai.suggest">
+            <segment state="final">
+                <source>Suggest a summary</source>
+                <target>建议摘要</target>
+            </segment>
+        </unit>
+        <unit id="step3.ai.progress">
+            <segment state="final">
+                <source>Writing draft {current} of {total} …</source>
+                <target>正在撰写第 {current} 份草稿，共 {total} 份 …</target>
+            </segment>
+        </unit>
+        <unit id="step3.ai.done">
+            <segment state="final">
+                <source>{count, plural, one {One draft is ready} other {# drafts are ready}}. Accept or discard each one.</source>
+                <target>{count, plural, other {# 份草稿已就绪。}}请逐一采纳或放弃。</target>
+            </segment>
+        </unit>
+        <unit id="step3.ai.failed">
+            <segment state="final">
+                <source>{count, plural, one {One draft} other {# drafts}} could not be written. The reason is shown at the item.</source>
+                <target>{count, plural, other {有 # 份草稿无法撰写。}}原因显示在相应条目处。</target>
+            </segment>
+        </unit>
+        <unit id="step3.ai.draft.badge">
+            <segment state="final">
+                <source>AI draft, not used yet</source>
+                <target>AI 草稿，尚未使用</target>
+            </segment>
+        </unit>
+        <unit id="step3.ai.draft.note">
+            <segment state="final">
+                <source>Accept it to replace the text above, or discard it.</source>
+                <target>采纳即可替换上方的文本，或将其放弃。</target>
+            </segment>
+        </unit>
+        <unit id="step3.ai.accept">
+            <segment state="final">
+                <source>Accept</source>
+                <target>采纳</target>
+            </segment>
+        </unit>
+        <unit id="step3.ai.edit">
+            <segment state="final">
+                <source>Edit and accept</source>
+                <target>编辑并采纳</target>
+            </segment>
+        </unit>
+        <unit id="step3.ai.edit.label">
+            <segment state="final">
+                <source>Change the draft, then accept it</source>
+                <target>更改草稿，然后采纳</target>
+            </segment>
+        </unit>
+        <unit id="step3.ai.edit.accept">
+            <segment state="final">
+                <source>Accept the changed text</source>
+                <target>采纳更改后的文本</target>
+            </segment>
+        </unit>
+        <unit id="step3.ai.discard">
+            <segment state="final">
+                <source>Discard</source>
+                <target>放弃</target>
+            </segment>
+        </unit>
+        <unit id="step3.error.empty">
+            <segment state="final">
+                <source>The issue has no items. Go back to step 2 and collect some.</source>
+                <target>本期没有条目。请返回第 2 步收集一些。</target>
+            </segment>
+        </unit>
+        <unit id="step3.error.title">
+            <segment state="final">
+                <source>Item {number} needs a title.</source>
+                <target>第 {number} 个条目需要标题。</target>
+            </segment>
+        </unit>
+        <unit id="step3.error.titleLong">
+            <segment state="final">
+                <source>The title of item {number} is too long. At most {max} characters are possible.</source>
+                <target>第 {number} 个条目的标题过长。最多允许 {max} 个字符。</target>
+            </segment>
+        </unit>
+        <unit id="step3.error.text">
+            <segment state="final">
+                <source>Item {number}, “{title}”, needs a text. The page has no abstract and no description.</source>
+                <target>第 {number} 个条目“{title}”需要文本。该页面既没有内容提要，也没有描述。</target>
+            </segment>
+        </unit>
+        <unit id="step3.error.textLong">
+            <segment state="final">
+                <source>The text of item {number} has {length} characters. At most {max} are possible.</source>
+                <target>第 {number} 个条目的文本有 {length} 个字符。最多允许 {max} 个。</target>
+            </segment>
+        </unit>
+        <unit id="step3.error.openDraft">
+            <segment state="final">
+                <source>Item {number}, “{title}”, has an open AI draft. Accept or discard it.</source>
+                <target>第 {number} 个条目“{title}”有未处理的 AI 草稿。请采纳或放弃。</target>
+            </segment>
+        </unit>
+        <unit id="step3.error.gone">
+            <segment state="final">
+                <source>Item {number}, “{title}”, is no longer public. Remove it.</source>
+                <target>第 {number} 个条目“{title}”已不再公开。请将其移除。</target>
+            </segment>
+        </unit>
+        <unit id="step4.lead">
+            <segment state="final">
+                <source>Choose who receives the issue, and who it comes from.</source>
+                <target>选择谁会收到本期，以及由谁发出。</target>
+            </segment>
+        </unit>
+        <unit id="step4.dryRun">
+            <segment state="final">
+                <source>Dry run: lists, segments and the sender are fictional. No contact exists and nothing is sent.</source>
+                <target>试运行：列表、细分和发件人均为虚构。没有真实联系人，也不会发送任何内容。</target>
+            </segment>
+        </unit>
+        <unit id="step4.problem.title">
+            <segment state="final">
+                <source>Brevo could not be asked just now</source>
+                <target>目前无法查询 Brevo</target>
+            </segment>
+        </unit>
+        <unit id="step4.retry">
+            <segment state="final">
+                <source>Try again in {seconds, plural, one {one second} other {# seconds}}.</source>
+                <target>{seconds, plural, other {请在 # 秒后重试。}}</target>
+            </segment>
+        </unit>
+        <unit id="step4.cache.age">
+            <segment state="final">
+                <source>The lists below are the ones Brevo named on {time}.</source>
+                <target>下方的列表是 Brevo 于 {time} 给出的。</target>
+            </segment>
+        </unit>
+        <unit id="step4.cache.none">
+            <segment state="final">
+                <source>No earlier answer is stored, so no lists can be shown.</source>
+                <target>没有存储以前的响应，因此无法显示列表。</target>
+            </segment>
+        </unit>
+        <unit id="step4.lists">
+            <segment state="final">
+                <source>Lists</source>
+                <target>列表</target>
+            </segment>
+        </unit>
+        <unit id="step4.contacts">
+            <segment state="final">
+                <source>{count, plural, =0 {no contacts} one {1 contact} other {# contacts}}</source>
+                <target>{count, plural, =0 {没有联系人} other {# 个联系人}}</target>
+            </segment>
+        </unit>
+        <unit id="step4.readAt">
+            <segment state="final">
+                <source>Numbers read on {time}.</source>
+                <target>数字读取于 {time}。</target>
+            </segment>
+        </unit>
+        <unit id="step4.reload">
+            <segment state="final">
+                <source>Reload from Brevo</source>
+                <target>从 Brevo 重新加载</target>
+            </segment>
+        </unit>
+        <unit id="step4.noLists.title">
+            <segment state="final">
+                <source>This Brevo account has no lists</source>
+                <target>此 Brevo 账户没有列表</target>
+            </segment>
+        </unit>
+        <unit id="step4.noLists.text">
+            <segment state="final">
+                <source>Create a list in Brevo, then choose “Reload from Brevo”.</source>
+                <target>请在 Brevo 中创建列表，然后选择“从 Brevo 重新加载”。</target>
+            </segment>
+        </unit>
+        <unit id="step4.noLists.link">
+            <segment state="final">
+                <source>Open the lists in Brevo</source>
+                <target>打开 Brevo 中的列表</target>
+            </segment>
+        </unit>
+        <unit id="step4.segments">
+            <segment state="final">
+                <source>Segments</source>
+                <target>细分</target>
+            </segment>
+        </unit>
+        <unit id="step4.segments.help">
+            <segment state="final">
+                <source>A segment is a filtered group of contacts. Brevo counts it only on request.</source>
+                <target>细分是经过筛选的一组联系人。Brevo 仅在请求时统计人数。</target>
+            </segment>
+        </unit>
+        <unit id="step4.count">
+            <segment state="final">
+                <source>Count</source>
+                <target>统计</target>
+            </segment>
+        </unit>
+        <unit id="step4.count.label">
+            <segment state="final">
+                <source>Count the contacts of the segment “{name}”</source>
+                <target>统计细分“{name}”的联系人</target>
+            </segment>
+        </unit>
+        <unit id="step4.count.pending">
+            <segment state="final">
+                <source>Brevo is still counting</source>
+                <target>Brevo 仍在统计</target>
+            </segment>
+        </unit>
+        <unit id="step4.count.failed">
+            <segment state="final">
+                <source>could not be counted</source>
+                <target>无法统计</target>
+            </segment>
+        </unit>
+        <unit id="step4.exclude">
+            <segment state="final">
+                <source>Leave out the contacts of these lists</source>
+                <target>排除这些列表的联系人</target>
+            </segment>
+        </unit>
+        <unit id="step4.exclude.help">
+            <segment state="final">
+                <source>For example a list of people who asked for fewer mails.</source>
+                <target>例如，要求减少邮件的人员列表。</target>
+            </segment>
+        </unit>
+        <unit id="step4.total">
+            <segment state="final">
+                <source>{count, plural, =0 {No recipients.} one {About 1 recipient.} other {About # recipients.}}</source>
+                <target>{count, plural, =0 {没有收件人。} other {约 # 位收件人。}}</target>
+            </segment>
+        </unit>
+        <unit id="step4.total.note">
+            <segment state="final">
+                <source>Lists can overlap. Brevo removes duplicates and unsubscribed contacts.</source>
+                <target>列表可能重叠。Brevo 会去除重复项和已退订的联系人。</target>
+            </segment>
+        </unit>
+        <unit id="step4.total.uncounted">
+            <segment state="final">
+                <source>{count, plural, one {One chosen segment is not counted yet.} other {# chosen segments are not counted yet.}}</source>
+                <target>{count, plural, other {所选细分中有 # 个尚未统计。}}</target>
+            </segment>
+        </unit>
+        <unit id="step4.from">
+            <segment state="final">
+                <source>Sender</source>
+                <target>发件人</target>
+            </segment>
+        </unit>
+        <unit id="step4.sender">
+            <segment state="final">
+                <source>Sent from</source>
+                <target>发送自</target>
+            </segment>
+        </unit>
+        <unit id="step4.sender.choose">
+            <segment state="final">
+                <source>Choose a sender</source>
+                <target>选择发件人</target>
+            </segment>
+        </unit>
+        <unit id="step4.sender.help">
+            <segment state="final">
+                <source>Senders are set up and verified in Brevo.</source>
+                <target>发件人在 Brevo 中设置和验证。</target>
+            </segment>
+        </unit>
+        <unit id="step4.sender.inactive">
+            <segment state="final">
+                <source>not active</source>
+                <target>未启用</target>
+            </segment>
+        </unit>
+        <unit id="step4.replyTo">
+            <segment state="final">
+                <source>Replies go to</source>
+                <target>回复发送至</target>
+            </segment>
+        </unit>
+        <unit id="step4.replyTo.help">
+            <segment state="final">
+                <source>A mailbox somebody reads. Requests to stop the newsletter arrive here too.</source>
+                <target>有人阅读的邮箱。停止接收新闻通讯的请求也会送达此处。</target>
+            </segment>
+        </unit>
+        <unit id="step4.consent">
+            <segment state="final">
+                <source>Consent</source>
+                <target>同意</target>
+            </segment>
+        </unit>
+        <unit id="step4.consent.text">
+            <segment state="final">
+                <source>Every contact in this selection has confirmed the subscription by double opt-in, or their consent is documented elsewhere. Membership of a list alone is no proof.</source>
+                <target>此选择中的每位联系人都已通过双重确认确认订阅，或其同意已在其他地方留有记录。仅仅属于某个列表不构成证明。</target>
+            </segment>
+        </unit>
+        <unit id="step4.consent.help">
+            <segment state="final">
+                <source>Your confirmation is stored with your name and the time.</source>
+                <target>您的确认会连同您的姓名和时间一起存储。</target>
+            </segment>
+        </unit>
+        <unit id="step4.consent.at">
+            <segment state="final">
+                <source>Confirmed on {time}.</source>
+                <target>确认于 {time}。</target>
+            </segment>
+        </unit>
+        <unit id="step4.error.noRecipients">
+            <segment state="final">
+                <source>Choose at least one list or one segment.</source>
+                <target>请至少选择一个列表或一个细分。</target>
+            </segment>
+        </unit>
+        <unit id="step4.error.excludedChosen">
+            <segment state="final">
+                <source>A list is both chosen and left out. Remove one of the two ticks.</source>
+                <target>某个列表既被选中又被排除。请取消其中一个勾选。</target>
+            </segment>
+        </unit>
+        <unit id="step4.error.sender">
+            <segment state="final">
+                <source>Choose a sender.</source>
+                <target>请选择发件人。</target>
+            </segment>
+        </unit>
+        <unit id="step4.error.senderInactive">
+            <segment state="final">
+                <source>This sender is not active in Brevo. Choose another one, or activate it in Brevo.</source>
+                <target>此发件人在 Brevo 中未启用。请选择其他发件人，或在 Brevo 中启用。</target>
+            </segment>
+        </unit>
+        <unit id="step4.error.replyToEmpty">
+            <segment state="final">
+                <source>Enter the address replies go to.</source>
+                <target>请输入接收回复的地址。</target>
+            </segment>
+        </unit>
+        <unit id="step4.error.replyTo">
+            <segment state="final">
+                <source>This is not an e-mail address. Enter one like name@example.org.</source>
+                <target>这不是电子邮件地址。请按 name@example.org 的形式输入。</target>
+            </segment>
+        </unit>
+        <unit id="step4.error.consent">
+            <segment state="final">
+                <source>Confirm the statement on consent. Without it the issue cannot be handed over.</source>
+                <target>请确认同意声明。否则无法移交本期。</target>
+            </segment>
+        </unit>
+        <unit id="step5.lead">
+            <segment state="final">
+                <source>The mail wears a theme of the site. Choose one and look at the result.</source>
+                <target>邮件采用站点的主题样式。请选择一个并查看效果。</target>
+            </segment>
+        </unit>
+        <unit id="step5.preset">
+            <segment state="final">
+                <source>Theme</source>
+                <target>主题样式</target>
+            </segment>
+        </unit>
+        <unit id="step5.preset.default">
+            <segment state="final">
+                <source>theme of the site</source>
+                <target>站点的主题样式</target>
+            </segment>
+        </unit>
+        <unit id="step5.apply">
+            <segment state="final">
+                <source>Show the preview with this theme</source>
+                <target>用此主题样式显示预览</target>
+            </segment>
+        </unit>
+        <unit id="step5.preview">
+            <segment state="final">
+                <source>Preview</source>
+                <target>预览</target>
+            </segment>
+        </unit>
+        <unit id="step5.size">
+            <segment state="final">
+                <source>Size of the mail</source>
+                <target>邮件大小</target>
+            </segment>
+        </unit>
+        <unit id="step5.size.value">
+            <segment state="final">
+                <source>{size} KB of {max} KB</source>
+                <target>{size} KB / {max} KB</target>
+            </segment>
+        </unit>
+        <unit id="step5.size.passed">
+            <segment state="final">
+                <source>Fine</source>
+                <target>正常</target>
+            </segment>
+        </unit>
+        <unit id="step5.size.warning">
+            <segment state="final">
+                <source>Getting large</source>
+                <target>偏大</target>
+            </segment>
+        </unit>
+        <unit id="step5.size.blocking">
+            <segment state="final">
+                <source>Too large</source>
+                <target>过大</target>
+            </segment>
+        </unit>
+        <unit id="step5.size.help">
+            <segment state="final">
+                <source>Gmail cuts mails above about 102 KB. The cut part is the footer with the link to unsubscribe.</source>
+                <target>Gmail 会截断超过约 102 KB 的邮件。被截断的是包含退订链接的页脚。</target>
+            </segment>
+        </unit>
+        <unit id="step5.tabs">
+            <segment state="final">
+                <source>Views of the mail</source>
+                <target>邮件视图</target>
+            </segment>
+        </unit>
+        <unit id="step5.tab.html">
+            <segment state="final">
+                <source>Mail</source>
+                <target>邮件</target>
+            </segment>
+        </unit>
+        <unit id="step5.tab.text">
+            <segment state="final">
+                <source>Plain text</source>
+                <target>纯文本</target>
+            </segment>
+        </unit>
+        <unit id="step5.tab.source">
+            <segment state="final">
+                <source>Source</source>
+                <target>源代码</target>
+            </segment>
+        </unit>
+        <unit id="step5.width">
+            <segment state="final">
+                <source>Width</source>
+                <target>宽度</target>
+            </segment>
+        </unit>
+        <unit id="step5.width.600">
+            <segment state="final">
+                <source>Desktop, 600 px</source>
+                <target>桌面，600 px</target>
+            </segment>
+        </unit>
+        <unit id="step5.width.360">
+            <segment state="final">
+                <source>Phone, 360 px</source>
+                <target>手机，360 px</target>
+            </segment>
+        </unit>
+        <unit id="step5.scheme">
+            <segment state="final">
+                <source>Colour scheme</source>
+                <target>配色方案</target>
+            </segment>
+        </unit>
+        <unit id="step5.scheme.light">
+            <segment state="final">
+                <source>Light</source>
+                <target>浅色</target>
+            </segment>
+        </unit>
+        <unit id="step5.scheme.dark">
+            <segment state="final">
+                <source>Dark</source>
+                <target>深色</target>
+            </segment>
+        </unit>
+        <unit id="step5.scheme.lightOnly">
+            <segment state="final">
+                <source>The master data set this site to light only.</source>
+                <target>主数据将此站点设为仅浅色。</target>
+            </segment>
+        </unit>
+        <unit id="step5.frame.title">
+            <segment state="final">
+                <source>Preview of the mail, {width} pixels wide</source>
+                <target>邮件预览，宽 {width} 像素</target>
+            </segment>
+        </unit>
+        <unit id="step5.frame.help">
+            <segment state="final">
+                <source>Links are switched off in the preview. Mail programs differ: the client tests show real ones.</source>
+                <target>预览中的链接已停用。各邮件程序有所不同：客户端测试会显示真实效果。</target>
+            </segment>
+        </unit>
+        <unit id="step5.frame.noLogo">
+            <segment state="final">
+                <source>The master data hold no logo, so the header shows the name of the site.</source>
+                <target>主数据中没有徽标，因此页眉显示站点名称。</target>
+            </segment>
+        </unit>
+        <unit id="step5.text.help">
+            <segment state="final">
+                <source>What a mail program without HTML shows.</source>
+                <target>不支持 HTML 的邮件程序显示的内容。</target>
+            </segment>
+        </unit>
+        <unit id="step5.source.help">
+            <segment state="final">
+                <source>The HTML that is handed to Brevo.</source>
+                <target>移交给 Brevo 的 HTML。</target>
+            </segment>
+        </unit>
+        <unit id="step5.failure.title">
+            <segment state="final">
+                <source>The preview could not be built</source>
+                <target>无法生成预览</target>
+            </segment>
+        </unit>
+        <unit id="step5.failure.text">
+            <segment state="final">
+                <source>The issue is not lost. Please pass this message to the person who looks after the website:</source>
+                <target>本期内容没有丢失。请将此消息转告网站维护人员：</target>
+            </segment>
+        </unit>
+        <unit id="step5.error.preset">
+            <segment state="final">
+                <source>Choose one of the themes in the list.</source>
+                <target>请从列表中选择一个主题样式。</target>
+            </segment>
+        </unit>
+        <unit id="step5.error.size">
+            <segment state="final">
+                <source>The mail has {size} KB. Above {max} KB it cannot be handed over. Remove items or images in step 3.</source>
+                <target>邮件大小为 {size} KB。超过 {max} KB 则无法移交。请在第 3 步中移除条目或图片。</target>
+            </segment>
+        </unit>
+        <unit id="step5.preset.b0">
+            <segment state="final">
+                <source>Default neutral</source>
+                <target>默认中性</target>
+            </segment>
+        </unit>
+        <unit id="step5.preset.b4hb38Fyj">
+            <segment state="final">
+                <source>Olive product system</source>
+                <target>橄榄色产品系统</target>
+            </segment>
+        </unit>
+        <unit id="step5.preset.b3IWPgRwnI">
+            <segment state="final">
+                <source>Mist dashboard</source>
+                <target>雾灰仪表板</target>
+            </segment>
+        </unit>
+        <unit id="step5.preset.b6G5977cw">
+            <segment state="final">
+                <source>Lyra mono olive</source>
+                <target>Lyra 等宽，橄榄色</target>
+            </segment>
+        </unit>
+        <unit id="step5.preset.b27GcrRo">
+            <segment state="final">
+                <source>Rhea modern neutral</source>
+                <target>Rhea 现代中性</target>
+            </segment>
+        </unit>
+        <unit id="step5.preset.aurora">
+            <segment state="final">
+                <source>Aurora, violet</source>
+                <target>Aurora，紫色</target>
+            </segment>
+        </unit>
+        <unit id="step5.preset.marine">
+            <segment state="final">
+                <source>Marine, blue</source>
+                <target>Marine，蓝色</target>
+            </segment>
+        </unit>
+        <unit id="step5.preset.forest">
+            <segment state="final">
+                <source>Forest, emerald</source>
+                <target>Forest，翠绿色</target>
+            </segment>
+        </unit>
+        <unit id="step5.preset.ember">
+            <segment state="final">
+                <source>Ember, orange</source>
+                <target>Ember，橙色</target>
+            </segment>
+        </unit>
+        <unit id="step5.preset.bloom">
+            <segment state="final">
+                <source>Bloom, rose</source>
+                <target>Bloom，玫瑰色</target>
+            </segment>
+        </unit>
+        <unit id="step5.preset.lagoon">
+            <segment state="final">
+                <source>Lagoon, teal</source>
+                <target>Lagoon，青绿色</target>
+            </segment>
+        </unit>
+        <unit id="step5.preset.gold">
+            <segment state="final">
+                <source>Gold, amber</source>
+                <target>Gold，琥珀色</target>
+            </segment>
+        </unit>
+        <unit id="step5.preset.midnight">
+            <segment state="final">
+                <source>Midnight, indigo</source>
+                <target>Midnight，靛蓝色</target>
+            </segment>
+        </unit>
+        <unit id="step5.preset.blossom">
+            <segment state="final">
+                <source>Blossom, pink</source>
+                <target>Blossom，粉色</target>
+            </segment>
+        </unit>
+        <unit id="step5.preset.citrus">
+            <segment state="final">
+                <source>Citrus, lime mono</source>
+                <target>Citrus，青柠色等宽</target>
+            </segment>
+        </unit>
+        <unit id="step5.preset.custom">
+            <segment state="final">
+                <source>Custom</source>
+                <target>自定义</target>
+            </segment>
+        </unit>
+        <unit id="step6.lead">
+            <segment state="final">
+                <source>The checks find what would stop the hand-over. A test mail shows the issue in a real inbox.</source>
+                <target>检查会找出妨碍移交的问题。测试邮件可在真实的收件箱中显示本期。</target>
+            </segment>
+        </unit>
+        <unit id="step6.checks">
+            <segment state="final">
+                <source>Checks</source>
+                <target>检查</target>
+            </segment>
+        </unit>
+        <unit id="step6.summary">
+            <segment state="final">
+                <source>{blocking, plural, =0 {Nothing blocks the hand-over.} one {One check blocks the hand-over.} other {# checks block the hand-over.}} {warnings, plural, =0 {No warnings.} one {One warning.} other {# warnings.}} {passed, plural, one {One check passed.} other {# checks passed.}}</source>
+                <target>{blocking, plural, =0 {没有任何问题阻止移交。} other {# 项检查阻止移交。}}{warnings, plural, =0 {没有警告。} other {# 项警告。}}{passed, plural, other {# 项检查通过。}}</target>
+            </segment>
+        </unit>
+        <unit id="step6.checkedAt">
+            <segment state="final">
+                <source>Checked on {time}.</source>
+                <target>检查于 {time}。</target>
+            </segment>
+        </unit>
+        <unit id="step6.group.blocking">
+            <segment state="final">
+                <source>{count, plural, one {Blocks the hand-over (#)} other {Block the hand-over (#)}}</source>
+                <target>{count, plural, other {阻止移交（#）}}</target>
+            </segment>
+        </unit>
+        <unit id="step6.group.warning">
+            <segment state="final">
+                <source>{count, plural, one {Warning (#)} other {Warnings (#)}}</source>
+                <target>{count, plural, other {警告（#）}}</target>
+            </segment>
+        </unit>
+        <unit id="step6.group.passed">
+            <segment state="final">
+                <source>{count, plural, one {One check passed} other {# checks passed}}</source>
+                <target>{count, plural, other {# 项检查通过}}</target>
+            </segment>
+        </unit>
+        <unit id="step6.recheck">
+            <segment state="final">
+                <source>Run checks again</source>
+                <target>重新运行检查</target>
+            </segment>
+        </unit>
+        <unit id="step6.rechecked">
+            <segment state="final">
+                <source>The checks ran again.</source>
+                <target>检查已重新运行。</target>
+            </segment>
+        </unit>
+        <unit id="step6.fix.step">
+            <segment state="final">
+                <source>Fix it in step {step}: {name}</source>
+                <target>在第 {step} 步中修复：{name}</target>
+            </segment>
+        </unit>
+        <unit id="step6.fix.masterdata">
+            <segment state="final">
+                <source>Fix it in the master data</source>
+                <target>在主数据中修复</target>
+            </segment>
+        </unit>
+        <unit id="step6.fix.site">
+            <segment state="final">
+                <source>Fix it in the site configuration</source>
+                <target>在站点配置中修复</target>
+            </segment>
+        </unit>
+        <unit id="step6.failed.title">
+            <segment state="final">
+                <source>The checks could not run</source>
+                <target>无法运行检查</target>
+            </segment>
+        </unit>
+        <unit id="step6.failed.text">
+            <segment state="final">
+                <source>Please pass this message to the person who looks after the website:</source>
+                <target>请将此消息转告网站维护人员：</target>
+            </segment>
+        </unit>
+        <unit id="step6.test">
+            <segment state="final">
+                <source>Test mail</source>
+                <target>测试邮件</target>
+            </segment>
+        </unit>
+        <unit id="step6.test.dryRun.recorded">
+            <segment state="final">
+                <source>Dry run: the test mail is recorded, not sent.</source>
+                <target>试运行：测试邮件只会被记录，不会发送。</target>
+            </segment>
+        </unit>
+        <unit id="step6.test.dryRun.caught">
+            <segment state="final">
+                <source>Dry run: the test mail goes to the mail catcher of this development system only, not to Brevo.</source>
+                <target>试运行：测试邮件只会进入此开发系统的邮件捕获器，不会发送给 Brevo。</target>
+            </segment>
+        </unit>
+        <unit id="step6.addresses">
+            <segment state="final">
+                <source>Send the test to</source>
+                <target>测试发送至</target>
+            </segment>
+        </unit>
+        <unit id="step6.addresses.help">
+            <segment state="final">
+                <source>At most {max} addresses, separated by commas.</source>
+                <target>最多 {max} 个地址，以逗号分隔。</target>
+            </segment>
+        </unit>
+        <unit id="step6.addresses.locked">
+            <segment state="final">
+                <source>In this demo the address is fixed.</source>
+                <target>在此演示中，地址是固定的。</target>
+            </segment>
+        </unit>
+        <unit id="step6.addresses.limits">
+            <segment state="final">
+                <source>Brevo sends test mails only to addresses that exist as contacts, and at most 50 a day.</source>
+                <target>Brevo 只向已是联系人的地址发送测试邮件，每天最多 50 封。</target>
+            </segment>
+        </unit>
+        <unit id="step6.test.send">
+            <segment state="final">
+                <source>Send test mail</source>
+                <target>发送测试邮件</target>
+            </segment>
+        </unit>
+        <unit id="step6.test.at">
+            <segment state="final">
+                <source>Last test mail: {time}. Nothing changed since.</source>
+                <target>最近一封测试邮件：{time}。此后没有更改。</target>
+            </segment>
+        </unit>
+        <unit id="step6.test.result.sent">
+            <segment state="final">
+                <source>The test mail is on its way</source>
+                <target>测试邮件已发出</target>
+            </segment>
+        </unit>
+        <unit id="step6.test.result.partly">
+            <segment state="final">
+                <source>Brevo did not send to every address</source>
+                <target>Brevo 未向所有地址发送</target>
+            </segment>
+        </unit>
+        <unit id="step6.test.result.dryRun">
+            <segment state="final">
+                <source>Dry run: recorded, not sent</source>
+                <target>试运行：已记录，未发送</target>
+            </segment>
+        </unit>
+        <unit id="step6.test.sent">
+            <segment state="final">
+                <source>sent</source>
+                <target>已发送</target>
+            </segment>
+        </unit>
+        <unit id="step6.test.recorded">
+            <segment state="final">
+                <source>recorded, not sent</source>
+                <target>已记录，未发送</target>
+            </segment>
+        </unit>
+        <unit id="step6.test.caught">
+            <segment state="final">
+                <source>in the mail catcher of this system, not sent</source>
+                <target>在此系统的邮件捕获器中，未发送</target>
+            </segment>
+        </unit>
+        <unit id="step6.test.result.caught">
+            <segment state="final">
+                <source>Dry run: the test mail is in the local mail catcher</source>
+                <target>试运行：测试邮件在本地邮件捕获器中</target>
+            </segment>
+        </unit>
+        <unit id="step6.test.blocked">
+            <segment state="final">
+                <source>blocked in Brevo, nothing was sent</source>
+                <target>在 Brevo 中已被屏蔽，未发送任何内容</target>
+            </segment>
+        </unit>
+        <unit id="step6.test.unknown">
+            <segment state="final">
+                <source>not a contact in Brevo. Add the address as a contact first</source>
+                <target>不是 Brevo 中的联系人。请先将该地址添加为联系人</target>
+            </segment>
+        </unit>
+        <unit id="step6.test.withoutList">
+            <segment state="final">
+                <source>a contact, but in no list. Add it to a list in Brevo first</source>
+                <target>是联系人，但不在任何列表中。请先在 Brevo 中将其添加到列表</target>
+            </segment>
+        </unit>
+        <unit id="step7.lead">
+            <segment state="final">
+                <source>Look over the issue once more. Then approve it and hand it over.</source>
+                <target>请再次查看本期，然后批准并移交。</target>
+            </segment>
+        </unit>
+        <unit id="step7.summary">
+            <segment state="final">
+                <source>Summary</source>
+                <target>概要</target>
+            </segment>
+        </unit>
+        <unit id="step7.summary.change">
+            <segment state="final">
+                <source>Change</source>
+                <target>更改</target>
+            </segment>
+        </unit>
+        <unit id="step7.summary.missing">
+            <segment state="final">
+                <source>missing</source>
+                <target>缺失</target>
+            </segment>
+        </unit>
+        <unit id="step7.summary.none">
+            <segment state="final">
+                <source>none</source>
+                <target>无</target>
+            </segment>
+        </unit>
+        <unit id="step7.summary.name">
+            <segment state="final">
+                <source>Name</source>
+                <target>名称</target>
+            </segment>
+        </unit>
+        <unit id="step7.summary.subject">
+            <segment state="final">
+                <source>Subject</source>
+                <target>邮件主题</target>
+            </segment>
+        </unit>
+        <unit id="step7.summary.preheader">
+            <segment state="final">
+                <source>Preview text</source>
+                <target>预览文本</target>
+            </segment>
+        </unit>
+        <unit id="step7.summary.preheaderAuto">
+            <segment state="final">
+                <source>the first words of the introduction</source>
+                <target>引言开头的文字</target>
+            </segment>
+        </unit>
+        <unit id="step7.summary.items">
+            <segment state="final">
+                <source>Items</source>
+                <target>条目</target>
+            </segment>
+        </unit>
+        <unit id="step7.summary.itemCount">
+            <segment state="final">
+                <source>{count, plural, one {1 item} other {# items}}</source>
+                <target>{count, plural, other {# 个条目}}</target>
+            </segment>
+        </unit>
+        <unit id="step7.summary.recipients">
+            <segment state="final">
+                <source>Recipients</source>
+                <target>收件人</target>
+            </segment>
+        </unit>
+        <unit id="step7.summary.excluded">
+            <segment state="final">
+                <source>Left out</source>
+                <target>已排除</target>
+            </segment>
+        </unit>
+        <unit id="step7.summary.sender">
+            <segment state="final">
+                <source>Sender</source>
+                <target>发件人</target>
+            </segment>
+        </unit>
+        <unit id="step7.summary.replyTo">
+            <segment state="final">
+                <source>Replies go to</source>
+                <target>回复发送至</target>
+            </segment>
+        </unit>
+        <unit id="step7.summary.preset">
+            <segment state="final">
+                <source>Theme</source>
+                <target>主题样式</target>
+            </segment>
+        </unit>
+        <unit id="step7.summary.size">
+            <segment state="final">
+                <source>Size</source>
+                <target>大小</target>
+            </segment>
+        </unit>
+        <unit id="step7.summary.sizeValue">
+            <segment state="final">
+                <source>{size} KB</source>
+                <target>{size} KB</target>
+            </segment>
+        </unit>
+        <unit id="step7.summary.sizeLater">
+            <segment state="final">
+                <source>measured at the approval</source>
+                <target>批准时测量</target>
+            </segment>
+        </unit>
+        <unit id="step7.summary.transport">
+            <segment state="final">
+                <source>Goes to</source>
+                <target>发往</target>
+            </segment>
+        </unit>
+        <unit id="step7.sendDate">
+            <segment state="final">
+                <source>Sending</source>
+                <target>发送</target>
+            </segment>
+        </unit>
+        <unit id="step7.sendDate.label">
+            <segment state="final">
+                <source>Date and time of sending</source>
+                <target>发送日期和时间</target>
+            </segment>
+        </unit>
+        <unit id="step7.sendDate.help">
+            <segment state="final">
+                <source>Time zone: {zone}. The earliest time is {minutes} minutes from now. There is no “send now”, so there is always a moment to cancel.</source>
+                <target>时区：{zone}。最早时间为 {minutes} 分钟之后。没有“立即发送”，以便始终留有取消的时间。</target>
+            </segment>
+        </unit>
+        <unit id="step7.sendDate.save">
+            <segment state="final">
+                <source>Save the time of sending</source>
+                <target>保存发送时间</target>
+            </segment>
+        </unit>
+        <unit id="step7.sendDate.saved">
+            <segment state="final">
+                <source>The time of sending is saved.</source>
+                <target>发送时间已保存。</target>
+            </segment>
+        </unit>
+        <unit id="step7.handover">
+            <segment state="final">
+                <source>Approve and hand over</source>
+                <target>批准并移交</target>
+            </segment>
+        </unit>
+        <unit id="step7.stage.approve">
+            <segment state="final">
+                <source>1. Approve</source>
+                <target>1. 批准</target>
+            </segment>
+        </unit>
+        <unit id="step7.stage.handover.brevo">
+            <segment state="final">
+                <source>2. Hand over to Brevo</source>
+                <target>2. 移交给 Brevo</target>
+            </segment>
+        </unit>
+        <unit id="step7.stage.handover.dryRun">
+            <segment state="final">
+                <source>2. Hand over (dry run)</source>
+                <target>2. 移交（试运行）</target>
+            </segment>
+        </unit>
+        <unit id="step7.stage.waiting">
+            <segment state="final">
+                <source>Opens after the approval.</source>
+                <target>批准后开放。</target>
+            </segment>
+        </unit>
+        <unit id="step7.approve">
+            <segment state="final">
+                <source>Approve this issue</source>
+                <target>批准本期</target>
+            </segment>
+        </unit>
+        <unit id="step7.approve.help">
+            <segment state="final">
+                <source>The approval stores the mail as it is now, with your name and the time. Any later change withdraws it.</source>
+                <target>批准会存储邮件的当前状态以及您的姓名和时间。之后的任何更改都会撤销批准。</target>
+            </segment>
+        </unit>
+        <unit id="step7.approve.done">
+            <segment state="final">
+                <source>The issue is approved. You can hand it over now.</source>
+                <target>本期已批准。您现在可以移交。</target>
+            </segment>
+        </unit>
+        <unit id="step7.approve.denied">
+            <segment state="final">
+                <source>You do not have the permission to approve issues.</source>
+                <target>您没有批准期次的权限。</target>
+            </segment>
+        </unit>
+        <unit id="step7.approve.groups">
+            <segment state="final">
+                <source>It is held by: {groups}.</source>
+                <target>拥有此权限的用户组：{groups}。</target>
+            </segment>
+        </unit>
+        <unit id="step7.approve.noGroups">
+            <segment state="final">
+                <source>No user group holds it yet. Please ask an administrator.</source>
+                <target>尚无用户组拥有此权限。请联系管理员。</target>
+            </segment>
+        </unit>
+        <unit id="step7.approved.badge">
+            <segment state="final">
+                <source>Approved</source>
+                <target>已批准</target>
+            </segment>
+        </unit>
+        <unit id="step7.approved.by">
+            <segment state="final">
+                <source>by {name} on {time}</source>
+                <target>{name}，{time}</target>
+            </segment>
+        </unit>
+        <unit id="step7.blocked.title">
+            <segment state="final">
+                <source>{count, plural, one {One check blocks the approval} other {# checks block the approval}}</source>
+                <target>{count, plural, other {# 项检查阻止批准}}</target>
+            </segment>
+        </unit>
+        <unit id="step7.blocked.text">
+            <segment state="final">
+                <source>Each line says where it is fixed.</source>
+                <target>每一行都说明在哪里修复。</target>
+            </segment>
+        </unit>
+        <unit id="step7.blocked.toChecks">
+            <segment state="final">
+                <source>Open all checks</source>
+                <target>打开所有检查</target>
+            </segment>
+        </unit>
+        <unit id="step7.failed">
+            <segment state="final">
+                <source>Brevo refused this issue.</source>
+                <target>Brevo 拒绝了本期。</target>
+            </segment>
+        </unit>
+        <unit id="step7.reopen">
+            <segment state="final">
+                <source>Take the issue back to a draft</source>
+                <target>将本期退回为草稿</target>
+            </segment>
+        </unit>
+        <unit id="step7.reopen.done">
+            <segment state="final">
+                <source>The issue is a draft again.</source>
+                <target>本期已恢复为草稿。</target>
+            </segment>
+        </unit>
+        <unit id="step7.handover.dryRun">
+            <segment state="final">
+                <source>Dry run: the hand-over is recorded in this installation. Nothing goes to Brevo and nobody receives a mail.</source>
+                <target>试运行：移交只记录在此系统中。任何内容都不会发送给 Brevo，也没有人会收到邮件。</target>
+            </segment>
+        </unit>
+        <unit id="step7.handover.isDraft">
+            <segment state="final">
+                <source>The issue is a draft in Brevo. It is not sent before it is scheduled.</source>
+                <target>本期是 Brevo 中的草稿。在排期之前不会发送。</target>
+            </segment>
+        </unit>
+        <unit id="step7.handover.draft.brevo">
+            <segment state="final">
+                <source>Create as a draft in Brevo only</source>
+                <target>仅在 Brevo 中创建为草稿</target>
+            </segment>
+        </unit>
+        <unit id="step7.handover.draft.dryRun">
+            <segment state="final">
+                <source>Record as a draft only</source>
+                <target>仅记录为草稿</target>
+            </segment>
+        </unit>
+        <unit id="step7.handover.denied">
+            <segment state="final">
+                <source>You do not have the permission to hand issues over.</source>
+                <target>您没有移交期次的权限。</target>
+            </segment>
+        </unit>
+        <unit id="step7.handover.done">
+            <segment state="final">
+                <source>{dryRun, select, yes {Dry run: the hand-over is recorded. Nothing went to Brevo.} other {The issue is a draft in Brevo now.}}</source>
+                <target>{dryRun, select, yes {试运行：移交已记录。未向 Brevo 发送任何内容。} other {本期现在是 Brevo 中的草稿。}}</target>
+            </segment>
+        </unit>
+        <unit id="step7.schedule">
+            <segment state="final">
+                <source>Hand over and schedule for {time}</source>
+                <target>移交并排期于 {time}</target>
+            </segment>
+        </unit>
+        <unit id="step7.schedule.none">
+            <segment state="final">
+                <source>Hand over and schedule</source>
+                <target>移交并排期</target>
+            </segment>
+        </unit>
+        <unit id="step7.schedule.help">
+            <segment state="final">
+                <source>Until the sending starts, the schedule can be cancelled from the list of issues.</source>
+                <target>在发送开始之前，可以从期次列表中取消排期。</target>
+            </segment>
+        </unit>
+        <unit id="step7.schedule.reason">
+            <segment state="final">
+                <source>Uses the time of sending entered above. It must be at least {minutes} minutes from now.</source>
+                <target>使用上方输入的发送时间。它必须至少在 {minutes} 分钟之后。</target>
+            </segment>
+        </unit>
+        <unit id="step7.schedule.done">
+            <segment state="final">
+                <source>{dryRun, select, yes {Dry run: the issue is scheduled for {time}. Nothing went to Brevo and nobody receives a mail.} other {The issue is scheduled. Brevo sends it on {time}.}}</source>
+                <target>{dryRun, select, yes {试运行：本期排期于 {time}。未向 Brevo 发送任何内容，也没有人会收到邮件。} other {本期已排期。Brevo 将于 {time} 发送。}}</target>
+            </segment>
+        </unit>
+        <unit id="step7.error.noSendDate">
+            <segment state="final">
+                <source>Set the date and time of sending first.</source>
+                <target>请先设置发送日期和时间。</target>
+            </segment>
+        </unit>
+        <unit id="step7.error.sendDatePast">
+            <segment state="final">
+                <source>The time of sending must be at least {minutes} minutes from now. Choose a later time.</source>
+                <target>发送时间必须至少在 {minutes} 分钟之后。请选择更晚的时间。</target>
+            </segment>
+        </unit>
+    </file>
+</xliff>

@@ -1,0 +1,665 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<xliff version="2.0" xmlns="urn:oasis:names:tc:xliff:document:2.0" srcLang="en" trgLang="zh">
+    <file id="webcon_newsletter.clienttests">
+        <unit id="heading">
+            <segment state="final">
+                <source>Client tests of {site}</source>
+                <target>{site} 的客户端测试</target>
+            </segment>
+        </unit>
+        <unit id="intro">
+            <segment state="final">
+                <source>People read a newsletter in many mail programs, and each draws it a little differently. Here you check an issue before it goes out: first with checks that run on this server, then in real mail programs through a testing service.</source>
+                <target>新闻通讯会在许多不同的邮件程序中阅读，每个程序的显示都略有不同。您可以在此于发送前检查一期内容：先进行在本服务器上运行的检查，再通过测试服务在真实的邮件程序中查看。</target>
+            </segment>
+        </unit>
+        <unit id="site">
+            <segment state="final">
+                <source>Site</source>
+                <target>站点</target>
+            </segment>
+        </unit>
+        <unit id="denied.title">
+            <segment state="final">
+                <source>You may not use the client tests</source>
+                <target>您无权使用客户端测试</target>
+            </segment>
+        </unit>
+        <unit id="denied.text">
+            <segment state="final">
+                <source>Ask an administrator for the permission “Use the client tests” in your backend group.</source>
+                <target>请联系管理员，为您的后台用户组申请“使用客户端测试”权限。</target>
+            </segment>
+        </unit>
+        <unit id="noSite.title">
+            <segment state="final">
+                <source>No site uses the newsletter yet</source>
+                <target>尚无站点使用新闻通讯</target>
+            </segment>
+        </unit>
+        <unit id="noSite.text">
+            <segment state="final">
+                <source>Add the set “Newsletter” to a site (Site Management → Sites → Sets). The site then appears here.</source>
+                <target>请将集合“新闻通讯”添加到站点（站点管理 → 站点 → 集合）。之后该站点会显示在此处。</target>
+            </segment>
+        </unit>
+        <unit id="issues.title">
+            <segment state="final">
+                <source>1. Choose an issue</source>
+                <target>1. 选择期次</target>
+            </segment>
+        </unit>
+        <unit id="issues.column.title">
+            <segment state="final">
+                <source>Issue</source>
+                <target>期次</target>
+            </segment>
+        </unit>
+        <unit id="issues.column.date">
+            <segment state="final">
+                <source>Date</source>
+                <target>日期</target>
+            </segment>
+        </unit>
+        <unit id="issues.column.state">
+            <segment state="final">
+                <source>State</source>
+                <target>状态</target>
+            </segment>
+        </unit>
+        <unit id="issues.chosen">
+            <segment state="final">
+                <source>Chosen</source>
+                <target>已选择</target>
+            </segment>
+        </unit>
+        <unit id="issues.choose">
+            <segment state="final">
+                <source>Check this issue</source>
+                <target>检查本期</target>
+            </segment>
+        </unit>
+        <unit id="issues.choose.for">
+            <segment state="final">
+                <source>Check the issue “{title}”</source>
+                <target>检查期次“{title}”</target>
+            </segment>
+        </unit>
+        <unit id="issues.more">
+            <segment state="final">
+                <source>{count, plural, one {# older issue is not listed.} other {# older issues are not listed.}}</source>
+                <target>{count, plural, other {有 # 个较早的期次未列出。}}</target>
+            </segment>
+        </unit>
+        <unit id="issues.none.title">
+            <segment state="final">
+                <source>There is no issue yet</source>
+                <target>尚无期次</target>
+            </segment>
+        </unit>
+        <unit id="issues.none.text">
+            <segment state="final">
+                <source>Create an issue in the module “Issues”. It then appears here and can be checked.</source>
+                <target>请在“期次”模块中创建一期。之后它会显示在此处并可供检查。</target>
+            </segment>
+        </unit>
+        <unit id="checks.title">
+            <segment state="final">
+                <source>2. Built-in checks for “{title}”</source>
+                <target>2. 对“{title}”的内置检查</target>
+            </segment>
+        </unit>
+        <unit id="checks.intro">
+            <segment state="final">
+                <source>They run on this server, cost nothing and send nothing anywhere.</source>
+                <target>这些检查在本服务器上运行，不产生费用，也不会向外发送任何内容。</target>
+            </segment>
+        </unit>
+        <unit id="checks.limit">
+            <segment state="final">
+                <source>These checks read the mail's code. They cannot see how a mail program draws it; the testing service below shows that.</source>
+                <target>这些检查读取邮件的代码，无法看到邮件程序如何显示邮件。下方的测试服务可以显示实际效果。</target>
+            </segment>
+        </unit>
+        <unit id="checks.failed.title">
+            <segment state="final">
+                <source>The issue could not be built</source>
+                <target>无法生成本期内容</target>
+            </segment>
+        </unit>
+        <unit id="checks.failed.todo">
+            <segment state="final">
+                <source>Open the issue in the module “Issues” and look at its preview. The message there says what is missing.</source>
+                <target>请在“期次”模块中打开本期并查看预览。那里的消息会说明缺少什么。</target>
+            </segment>
+        </unit>
+        <unit id="checks.failed.unknown">
+            <segment state="final">
+                <source>Building the mail stopped with an error.</source>
+                <target>生成邮件时出错并中止。</target>
+            </segment>
+        </unit>
+        <unit id="summary.passed">
+            <segment state="final">
+                <source>{count, plural, one {The check found nothing.} other {All # checks found nothing.}}</source>
+                <target>{count, plural, other {# 项检查均未发现问题。}}</target>
+            </segment>
+        </unit>
+        <unit id="summary.warnings">
+            <segment state="final">
+                <source>{count, plural, one {# check asks you to take a look.} other {# checks ask you to take a look.}}</source>
+                <target>{count, plural, other {# 项检查请您查看。}}</target>
+            </segment>
+        </unit>
+        <unit id="summary.blocking">
+            <segment state="final">
+                <source>{count, plural, one {# check found something that must be fixed before sending.} other {# checks found something that must be fixed before sending.}}</source>
+                <target>{count, plural, other {# 项检查发现了发送前必须修复的问题。}}</target>
+            </segment>
+        </unit>
+        <unit id="state.passed">
+            <segment state="final">
+                <source>Fine</source>
+                <target>正常</target>
+            </segment>
+        </unit>
+        <unit id="state.warning">
+            <segment state="final">
+                <source>Take a look</source>
+                <target>请查看</target>
+            </segment>
+        </unit>
+        <unit id="state.blocking">
+            <segment state="final">
+                <source>Must be fixed</source>
+                <target>必须修复</target>
+            </segment>
+        </unit>
+        <unit id="check.size.title">
+            <segment state="final">
+                <source>Size</source>
+                <target>大小</target>
+            </segment>
+        </unit>
+        <unit id="check.size.passed">
+            <segment state="final">
+                <source>{kilobytes} KB. Gmail cuts messages above about 102 KB; this one is well below.</source>
+                <target>{kilobytes} KB。Gmail 会截断超过约 102 KB 的邮件；本邮件远低于此限制。</target>
+            </segment>
+        </unit>
+        <unit id="check.size.warning">
+            <segment state="final">
+                <source>{kilobytes} KB. Gmail cuts messages above about 102 KB, and the part that is cut holds the unsubscribe link. Take out an article or shorten texts.</source>
+                <target>{kilobytes} KB。Gmail 会截断超过约 102 KB 的邮件，而退订链接就在被截断的部分。请移除一个条目或缩短文本。</target>
+            </segment>
+        </unit>
+        <unit id="check.size.blocking">
+            <segment state="final">
+                <source>{kilobytes} KB. Gmail cuts messages above about 102 KB, and the part that is cut holds the unsubscribe link. Take out articles until the issue is below 100 KB.</source>
+                <target>{kilobytes} KB。Gmail 会截断超过约 102 KB 的邮件，而退订链接就在被截断的部分。请移除条目，直到本期低于 100 KB。</target>
+            </segment>
+        </unit>
+        <unit id="check.links.title">
+            <segment state="final">
+                <source>Links</source>
+                <target>链接</target>
+            </segment>
+        </unit>
+        <unit id="check.links.passed">
+            <segment state="final">
+                <source>{count, plural, =0 {The mail has no links.} one {# link, with a full secure address and words to click on.} other {All # links have a full secure address and words to click on.}}</source>
+                <target>{count, plural, =0 {邮件中没有链接。} other {# 个链接均有完整的安全地址和可点击的文字。}}</target>
+            </segment>
+        </unit>
+        <unit id="check.links.blocking">
+            <segment state="final">
+                <source>{count, plural, one {# link will not work in a mail program.} other {# links will not work in a mail program.}} A link in a mail needs a full address that starts with https:// and words to click on. Correct them in the content they come from:</source>
+                <target>{count, plural, other {有 # 个链接在邮件程序中无法使用。}}邮件中的链接需要以 https:// 开头的完整地址和可点击的文字。请在其来源内容中更正：</target>
+            </segment>
+        </unit>
+        <unit id="check.images.title">
+            <segment state="final">
+                <source>Pictures</source>
+                <target>图片</target>
+            </segment>
+        </unit>
+        <unit id="check.images.passed">
+            <segment state="final">
+                <source>{count, plural, =0 {The mail has no pictures.} one {# picture, with a secure address, a width and an alternative text.} other {All # pictures have a secure address, a width and an alternative text.}}</source>
+                <target>{count, plural, =0 {邮件中没有图片。} other {# 张图片均有安全地址、宽度和替代文本。}}</target>
+            </segment>
+        </unit>
+        <unit id="check.images.blocking">
+            <segment state="final">
+                <source>{count, plural, one {# picture is incomplete.} other {# pictures are incomplete.}} A picture needs a full address that starts with https://, a width, and an alternative text for people who do not see it. Many programs hide pictures at first. Affected:</source>
+                <target>{count, plural, other {有 # 张图片不完整。}}图片需要以 https:// 开头的完整地址、宽度，以及为看不到图片的人准备的替代文本。许多程序起初会隐藏图片。受影响的有：</target>
+            </segment>
+        </unit>
+        <unit id="check.contrastLight.title">
+            <segment state="final">
+                <source>Contrast, light colours</source>
+                <target>对比度，浅色</target>
+            </segment>
+        </unit>
+        <unit id="check.contrastLight.passed">
+            <segment state="final">
+                <source>The weakest pair of text and background reaches {ratio, number, ::.0}:1. At least 4.5:1 is needed to read text easily.</source>
+                <target>最弱的文本与背景组合达到 {ratio, number, ::.0}:1。要便于阅读，至少需要 4.5:1。</target>
+            </segment>
+        </unit>
+        <unit id="check.contrastLight.blocking">
+            <segment state="final">
+                <source>Text is too pale on its background; the weakest pair reaches {ratio, number, ::.0}:1 and 4.5:1 is needed. Choose another design preset in the master data. Pairs below the limit:</source>
+                <target>文本与背景的对比过弱；最弱的组合为 {ratio, number, ::.0}:1，而需要 4.5:1。请在主数据中选择其他设计预设。低于限值的组合：</target>
+            </segment>
+        </unit>
+        <unit id="check.contrastDark.title">
+            <segment state="final">
+                <source>Contrast, dark colours</source>
+                <target>对比度，深色</target>
+            </segment>
+        </unit>
+        <unit id="check.contrastDark.passed">
+            <segment state="final">
+                <source>The weakest pair of text and background reaches {ratio, number, ::.0}:1. At least 4.5:1 is needed to read text easily.</source>
+                <target>最弱的文本与背景组合达到 {ratio, number, ::.0}:1。要便于阅读，至少需要 4.5:1。</target>
+            </segment>
+        </unit>
+        <unit id="check.contrastDark.blocking">
+            <segment state="final">
+                <source>Text is too pale on its background in dark mode; the weakest pair reaches {ratio, number, ::.0}:1 and 4.5:1 is needed. Choose another design preset in the master data, or send in light colours only. Pairs below the limit:</source>
+                <target>深色模式下文本与背景的对比过弱；最弱的组合为 {ratio, number, ::.0}:1，而需要 4.5:1。请在主数据中选择其他设计预设，或仅以浅色发送。低于限值的组合：</target>
+            </segment>
+        </unit>
+        <unit id="check.headings.title">
+            <segment state="final">
+                <source>Headings</source>
+                <target>标题</target>
+            </segment>
+        </unit>
+        <unit id="check.headings.passed">
+            <segment state="final">
+                <source>{count, plural, one {# heading.} other {# headings, in order.}} Screen readers use them to move through the mail.</source>
+                <target>{count, plural, other {# 个标题，顺序正确。}}屏幕阅读器借助标题在邮件中导航。</target>
+            </segment>
+        </unit>
+        <unit id="check.headings.warning">
+            <segment state="final">
+                <source>The headings are out of order. A mail needs exactly one main heading and no skipped level, because screen readers use headings to move through the mail. Found:</source>
+                <target>标题顺序不正确。邮件需要恰好一个主标题，且不能跳过级别，因为屏幕阅读器借助标题在邮件中导航。发现：</target>
+            </segment>
+        </unit>
+        <unit id="check.language.title">
+            <segment state="final">
+                <source>Language</source>
+                <target>语言</target>
+            </segment>
+        </unit>
+        <unit id="check.language.passed">
+            <segment state="final">
+                <source>The mail names its language ({language}), so a screen reader reads it in the right voice.</source>
+                <target>邮件标明了其语言（{language}），因此屏幕阅读器会使用正确的语音朗读。</target>
+            </segment>
+        </unit>
+        <unit id="check.language.blocking">
+            <segment state="final">
+                <source>The mail does not name its language. A screen reader would guess the voice. Check the language of the issue and of the site.</source>
+                <target>邮件未标明其语言。屏幕阅读器只能猜测语音。请检查本期和站点的语言。</target>
+            </segment>
+        </unit>
+        <unit id="check.text.title">
+            <segment state="final">
+                <source>Text part</source>
+                <target>纯文本部分</target>
+            </segment>
+        </unit>
+        <unit id="check.text.passed">
+            <segment state="final">
+                <source>A text version with {lines} lines and the unsubscribe link goes along. Programs that show no HTML use it, and spam filters expect it.</source>
+                <target>邮件附带包含退订链接的纯文本版本，共 {lines} 行。不显示 HTML 的程序会使用它，垃圾邮件过滤器也期望它存在。</target>
+            </segment>
+        </unit>
+        <unit id="check.text.blocking">
+            <segment state="final">
+                <source>The text version has no unsubscribe link. Every version of the mail must offer a way to unsubscribe.</source>
+                <target>纯文本版本没有退订链接。邮件的每个版本都必须提供退订方式。</target>
+            </segment>
+        </unit>
+        <unit id="check.textMissing.blocking">
+            <segment state="final">
+                <source>The mail has no text version. Programs that show no HTML would show nothing, and spam filters rate such mails lower.</source>
+                <target>邮件没有纯文本版本。不显示 HTML 的程序将不显示任何内容，垃圾邮件过滤器也会降低此类邮件的评分。</target>
+            </segment>
+        </unit>
+        <unit id="programs.title">
+            <segment state="final">
+                <source>3. Real mail programs</source>
+                <target>3. 真实的邮件程序</target>
+            </segment>
+        </unit>
+        <unit id="programs.intro">
+            <segment state="final">
+                <source>A testing service opens the mail in Outlook, Gmail, Apple Mail and many more, and shows a picture of each.</source>
+                <target>测试服务会在 Outlook、Gmail、Apple Mail 等许多程序中打开邮件，并显示每个程序的截图。</target>
+            </segment>
+        </unit>
+        <unit id="dryrun.title">
+            <segment state="final">
+                <source>Dry run</source>
+                <target>试运行</target>
+            </segment>
+        </unit>
+        <unit id="dryrun.text">
+            <segment state="final">
+                <source>This site is in dry run, so nothing leaves this server. The button shows an example report instead. Its pictures are drawings and do not show your issue.</source>
+                <target>本站点处于试运行状态，因此任何内容都不会离开此服务器。按钮会改为显示示例报告。其中的图片是绘图，并不显示您的期次。</target>
+            </segment>
+        </unit>
+        <unit id="ready.text">
+            <segment state="final">
+                <source>The issue goes as a test mail through Brevo to the testing inbox {address}. The service receives the mail exactly as Brevo builds it. The pictures appear at the provider a few minutes later.</source>
+                <target>本期将作为测试邮件通过 Brevo 发送到测试收件箱 {address}。该服务收到的邮件与 Brevo 生成的完全一致。几分钟后图片会出现在服务商处。</target>
+            </segment>
+        </unit>
+        <unit id="incomplete.title">
+            <segment state="final">
+                <source>The testing inbox is missing</source>
+                <target>缺少测试收件箱</target>
+            </segment>
+        </unit>
+        <unit id="incomplete.text">
+            <segment state="final">
+                <source>A testing service is chosen in the master data, but the address of its testing inbox is empty or not an e-mail address. Without it, nothing can be sent to the service.</source>
+                <target>主数据中已选择测试服务，但其测试收件箱的地址为空或不是电子邮件地址。没有该地址，就无法向该服务发送任何内容。</target>
+            </segment>
+        </unit>
+        <unit id="none.title">
+            <segment state="final">
+                <source>No testing service is set up for this site</source>
+                <target>本站点未设置测试服务</target>
+            </segment>
+        </unit>
+        <unit id="none.text">
+            <segment state="final">
+                <source>It takes four steps, and works with every provider that gives you an address to send tests to:</source>
+                <target>只需四步，适用于任何为您提供测试地址的服务商：</target>
+            </segment>
+        </unit>
+        <unit id="none.step.1">
+            <segment state="final">
+                <source>Open an account at a provider (see below). You pay there; TYPO3 never sees a card number.</source>
+                <target>在服务商处开设账户（见下文）。您在那里付款；TYPO3 不会看到卡号。</target>
+            </segment>
+        </unit>
+        <unit id="none.step.2">
+            <segment state="final">
+                <source>The provider gives your account a personal address for tests. Add it once as a contact in Brevo, because Brevo sends tests only to contacts it knows.</source>
+                <target>服务商会为您的账户提供一个专用测试地址。请在 Brevo 中将其添加为联系人一次，因为 Brevo 只向已知联系人发送测试邮件。</target>
+            </segment>
+        </unit>
+        <unit id="none.step.3">
+            <segment state="final">
+                <source>Enter that address in the master data under “Testing service”, and the page where the provider shows its reports.</source>
+                <target>在主数据的“测试服务”下输入该地址，以及服务商显示报告的页面。</target>
+            </segment>
+        </unit>
+        <unit id="none.step.4">
+            <segment state="final">
+                <source>Come back here and send an issue to the testing inbox. Then open the report at the provider.</source>
+                <target>返回此处，将一期内容发送到测试收件箱。然后在服务商处打开报告。</target>
+            </segment>
+        </unit>
+        <unit id="masterdata.link">
+            <segment state="final">
+                <source>Set up the testing service in the master data</source>
+                <target>在主数据中设置测试服务</target>
+            </segment>
+        </unit>
+        <unit id="masterdata.ask">
+            <segment state="final">
+                <source>The master data are edited by somebody with the permission “Edit the master data”. Ask that person to enter the testing inbox.</source>
+                <target>主数据由拥有“编辑主数据”权限的人员编辑。请联系该人员填写测试收件箱。</target>
+            </segment>
+        </unit>
+        <unit id="send">
+            <segment state="final">
+                <source>Send to the testing inbox</source>
+                <target>发送到测试收件箱</target>
+            </segment>
+        </unit>
+        <unit id="send.dryrun">
+            <segment state="final">
+                <source>Show an example report</source>
+                <target>显示示例报告</target>
+            </segment>
+        </unit>
+        <unit id="send.issue">
+            <segment state="final">
+                <source>Issue: “{title}”.</source>
+                <target>期次：“{title}”。</target>
+            </segment>
+        </unit>
+        <unit id="send.noIssue">
+            <segment state="final">
+                <source>Choose an issue above first.</source>
+                <target>请先在上方选择一期。</target>
+            </segment>
+        </unit>
+        <unit id="report.open">
+            <segment state="final">
+                <source>Open report (new tab)</source>
+                <target>打开报告（新标签页）</target>
+            </segment>
+        </unit>
+        <unit id="report.title">
+            <segment state="final">
+                <source>Report</source>
+                <target>报告</target>
+            </segment>
+        </unit>
+        <unit id="report.example.title">
+            <segment state="final">
+                <source>Example report</source>
+                <target>示例报告</target>
+            </segment>
+        </unit>
+        <unit id="report.example.text">
+            <segment state="final">
+                <source>This is what a report of a testing service looks like. The pictures are drawings and do not show your issue.</source>
+                <target>测试服务的报告就是这个样子。图片是绘图，并不显示您的期次。</target>
+            </segment>
+        </unit>
+        <unit id="report.example.badge">
+            <segment state="final">
+                <source>Example</source>
+                <target>示例</target>
+            </segment>
+        </unit>
+        <unit id="report.alt">
+            <segment state="final">
+                <source>Picture of the mail in {client}</source>
+                <target>邮件在 {client} 中的图片</target>
+            </segment>
+        </unit>
+        <unit id="report.passed">
+            <segment state="final">
+                <source>Looks as designed.</source>
+                <target>与设计一致。</target>
+            </segment>
+        </unit>
+        <unit id="report.look">
+            <segment state="final">
+                <source>Differs from the design: take a look.</source>
+                <target>与设计不同：请查看。</target>
+            </segment>
+        </unit>
+        <unit id="providers.title">
+            <segment state="final">
+                <source>Get an account at a provider</source>
+                <target>在服务商处开设账户</target>
+            </segment>
+        </unit>
+        <unit id="providers.intro">
+            <segment state="final">
+                <source>Two services that have tested mail programs for many years. You book and pay on the provider's own site.</source>
+                <target>两家多年来一直测试邮件程序的服务。您在服务商自己的网站上订购和付款。</target>
+            </segment>
+        </unit>
+        <unit id="providers.note">
+            <segment state="final">
+                <source>Prices are list prices in US dollars from the providers' own pages, read on the day given. They can change; the provider's page counts.</source>
+                <target>价格为服务商网站上的美元标价，读取于所示日期。价格可能变动，以服务商的页面为准。</target>
+            </segment>
+        </unit>
+        <unit id="provider.recommended">
+            <segment state="final">
+                <source>Recommended</source>
+                <target>推荐</target>
+            </segment>
+        </unit>
+        <unit id="provider.since">
+            <segment state="final">
+                <source>On the market since {year}.</source>
+                <target>自 {year} 年起上市。</target>
+            </segment>
+        </unit>
+        <unit id="provider.price">
+            <segment state="final">
+                <source>{price} a month in the plan “{plan}”. Read on {date}.</source>
+                <target>套餐“{plan}”每月 {price}。读取于 {date}。</target>
+            </segment>
+        </unit>
+        <unit id="provider.price.none">
+            <segment state="final">
+                <source>No public price. Checked on {date}.</source>
+                <target>没有公开价格。核查于 {date}。</target>
+            </segment>
+        </unit>
+        <unit id="provider.price.undated">
+            <segment state="final">
+                <source>For the price, see the provider's page.</source>
+                <target>价格请见服务商的页面。</target>
+            </segment>
+        </unit>
+        <unit id="provider.link">
+            <segment state="final">
+                <source>Prices and account at {name} (new tab)</source>
+                <target>{name} 的价格和账户（新标签页）</target>
+            </segment>
+        </unit>
+        <unit id="provider.inspect.facts">
+            <segment state="final">
+                <source>The plan covers 1,000 previews a month in more than 100 mail programs and devices.</source>
+                <target>该套餐包含每月 1,000 次预览，涵盖 100 多种邮件程序和设备。</target>
+            </segment>
+        </unit>
+        <unit id="provider.inspect.payment">
+            <segment state="final">
+                <source>Easy to pay: booked on the provider's site month by month, without a sales call. A free trial is offered.</source>
+                <target>付款方便：在服务商网站上按月订购，无需销售洽谈。提供免费试用。</target>
+            </segment>
+        </unit>
+        <unit id="provider.litmus.facts">
+            <segment state="final">
+                <source>Part of Validity since April 2025.</source>
+                <target>自 2025 年 4 月起隶属于 Validity。</target>
+            </segment>
+        </unit>
+        <unit id="provider.litmus.payment">
+            <segment state="final">
+                <source>Harder to book: the pricing page leads to a contact form, so you need a quote from the provider's sales team first.</source>
+                <target>订购较难：价格页面指向联系表单，因此您需要先从服务商的销售团队获取报价。</target>
+            </segment>
+        </unit>
+        <unit id="service.inbox">
+            <segment state="final">
+                <source>Testing inbox of a provider (works with any service)</source>
+                <target>服务商的测试收件箱（适用于任何服务）</target>
+            </segment>
+        </unit>
+        <unit id="service.fixture">
+            <segment state="final">
+                <source>Example report (dry run)</source>
+                <target>示例报告（试运行）</target>
+            </segment>
+        </unit>
+        <unit id="flash.token">
+            <segment state="final">
+                <source>The form had expired. Nothing was sent. Please try again.</source>
+                <target>表单已过期。未发送任何内容。请重试。</target>
+            </segment>
+        </unit>
+        <unit id="flash.noIssue">
+            <segment state="final">
+                <source>This issue does not belong to the site. Choose an issue from the list.</source>
+                <target>该期次不属于此站点。请从列表中选择一期。</target>
+            </segment>
+        </unit>
+        <unit id="flash.noService">
+            <segment state="final">
+                <source>No testing service is set up, so nothing was sent.</source>
+                <target>未设置测试服务，因此未发送任何内容。</target>
+            </segment>
+        </unit>
+        <unit id="flash.failed">
+            <segment state="final">
+                <source>The test was not sent</source>
+                <target>测试未发送</target>
+            </segment>
+        </unit>
+        <unit id="flash.dryrun.title">
+            <segment state="final">
+                <source>Dry run: nothing was sent</source>
+                <target>试运行：未发送任何内容</target>
+            </segment>
+        </unit>
+        <unit id="flash.dryrun">
+            <segment state="final">
+                <source>Below is an example report. Its pictures are drawings.</source>
+                <target>下方是示例报告。其中的图片是绘图。</target>
+            </segment>
+        </unit>
+        <unit id="flash.sent.title">
+            <segment state="final">
+                <source>Brevo accepted the test</source>
+                <target>Brevo 已接受测试</target>
+            </segment>
+        </unit>
+        <unit id="flash.refused.title">
+            <segment state="final">
+                <source>Brevo did not send the test</source>
+                <target>Brevo 未发送测试</target>
+            </segment>
+        </unit>
+        <unit id="flash.sent">
+            <segment state="final">
+                <source>Sent to {addresses}. The pictures appear at the provider a few minutes later.</source>
+                <target>已发送至 {addresses}。几分钟后图片会出现在服务商处。</target>
+            </segment>
+        </unit>
+        <unit id="flash.blocked">
+            <segment state="final">
+                <source>Not sent to {addresses}: the address is on Brevo's blocklist. Remove it from the blocklist in Brevo, or ask the provider for a new testing address.</source>
+                <target>未发送至 {addresses}：该地址在 Brevo 的屏蔽列表中。请在 Brevo 中将其移出屏蔽列表，或向服务商索取新的测试地址。</target>
+            </segment>
+        </unit>
+        <unit id="flash.unknown">
+            <segment state="final">
+                <source>Not sent to {addresses}: Brevo does not know this address. Add it as a contact in Brevo first.</source>
+                <target>未发送至 {addresses}：Brevo 不认识该地址。请先在 Brevo 中将其添加为联系人。</target>
+            </segment>
+        </unit>
+        <unit id="flash.withoutList">
+            <segment state="final">
+                <source>Not sent to {addresses}: the contact is in none of the issue's lists. Add the testing address to one of them in Brevo.</source>
+                <target>未发送至 {addresses}：该联系人不在本期的任何列表中。请在 Brevo 中将测试地址添加到其中一个列表。</target>
+            </segment>
+        </unit>
+        <unit id="flash.nothing">
+            <segment state="final">
+                <source>Brevo named no address in its answer. Check in Brevo whether the test arrived.</source>
+                <target>Brevo 的响应中没有给出地址。请在 Brevo 中检查测试是否已送达。</target>
+            </segment>
+        </unit>
+    </file>
+</xliff>

@@ -1,0 +1,1763 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<xliff version="2.0" xmlns="urn:oasis:names:tc:xliff:document:2.0" srcLang="en" trgLang="zh">
+    <file id="webcon_newsletter.masterdata">
+        <unit id="heading">
+            <segment state="final">
+                <source>Master data of {site}</source>
+                <target>{site} 的主数据</target>
+            </segment>
+        </unit>
+        <unit id="intro">
+            <segment state="final">
+                <source>Everything an issue of this site needs before it can go out: the connection to Brevo, the sender, the company data for the footer, the sign-up, the design and the standard texts. All groups are saved together.</source>
+                <target>本站点的期次在发送前所需的一切：与 Brevo 的连接、发件人、页脚的公司数据、订阅、设计和标准文本。所有组一起保存。</target>
+            </segment>
+        </unit>
+        <unit id="site">
+            <segment state="final">
+                <source>Site</source>
+                <target>站点</target>
+            </segment>
+        </unit>
+        <unit id="denied.title">
+            <segment state="final">
+                <source>You may not edit the master data</source>
+                <target>您无权编辑主数据</target>
+            </segment>
+        </unit>
+        <unit id="denied.text">
+            <segment state="final">
+                <source>This screen holds the sender, the company data and the API key. Ask an administrator for the permission “Edit the master data” in your backend group.</source>
+                <target>此界面包含发件人、公司数据和 API 密钥。请联系管理员，为您的后台用户组申请“编辑主数据”权限。</target>
+            </segment>
+        </unit>
+        <unit id="noSite.title">
+            <segment state="final">
+                <source>No site uses the newsletter yet</source>
+                <target>尚无站点使用新闻通讯</target>
+            </segment>
+        </unit>
+        <unit id="noSite.text">
+            <segment state="final">
+                <source>Add the set “Newsletter” to a site (Site Management → Sites → Sets). The site then appears here.</source>
+                <target>请将集合“新闻通讯”添加到站点（站点管理 → 站点 → 集合）。之后该站点会显示在此处。</target>
+            </segment>
+        </unit>
+        <unit id="errors.title">
+            <segment state="final">
+                <source>{count, plural, one {# field needs your attention} other {# fields need your attention}}</source>
+                <target>{count, plural, other {有 # 个字段需要您注意}}</target>
+            </segment>
+        </unit>
+        <unit id="errors.text">
+            <segment state="final">
+                <source>Nothing was saved. Correct the fields below and save again.</source>
+                <target>未保存任何内容。请更正下方的字段并重新保存。</target>
+            </segment>
+        </unit>
+        <unit id="readonly.title">
+            <segment state="final">
+                <source>The settings file cannot be written here</source>
+                <target>此处无法写入设置文件</target>
+            </segment>
+        </unit>
+        <unit id="readonly.text">
+            <segment state="final">
+                <source>On this installation the configuration is part of the deployment. You can fill in the form; instead of saving, it shows the lines to put into {file}.</source>
+                <target>在此系统中，配置是部署的一部分。您可以填写表单；它不会保存，而是显示需要写入 {file} 的行。</target>
+            </segment>
+        </unit>
+        <unit id="readonly.copy.title">
+            <segment state="final">
+                <source>Lines to copy</source>
+                <target>要复制的行</target>
+            </segment>
+        </unit>
+        <unit id="readonly.copy.text">
+            <segment state="final">
+                <source>Nothing was saved. Put these lines into {file} and deploy the file. The API key is not part of them: set it in the environment.</source>
+                <target>未保存任何内容。请将这些行写入 {file} 并部署该文件。其中不包含 API 密钥：请在环境中设置。</target>
+            </segment>
+        </unit>
+        <unit id="transport.live.title">
+            <segment state="final">
+                <source>Brevo is connected</source>
+                <target>已连接 Brevo</target>
+            </segment>
+        </unit>
+        <unit id="transport.dryrun.title">
+            <segment state="final">
+                <source>Dry run</source>
+                <target>试运行</target>
+            </segment>
+        </unit>
+        <unit id="transport.dryrun.text">
+            <segment state="final">
+                <source>Lists, senders and counts on this screen are fictional examples. You can fill in everything and try every button.</source>
+                <target>此界面上的列表、发件人和数字均为虚构示例。您可以填写所有内容并尝试每个按钮。</target>
+            </segment>
+        </unit>
+        <unit id="health.title">
+            <segment state="final">
+                <source>The sign-up does not work at the moment</source>
+                <target>订阅目前无法使用</target>
+            </segment>
+        </unit>
+        <unit id="complete.title">
+            <segment state="final">
+                <source>What is still missing</source>
+                <target>尚缺的内容</target>
+            </segment>
+        </unit>
+        <unit id="complete.missing">
+            <segment state="final">
+                <source>{count, plural, one {# entry is missing. Until it is filled in, no issue can be handed over.} other {# entries are missing. Until they are filled in, no issue can be handed over.}}</source>
+                <target>{count, plural, other {缺少 # 项。在填写之前，无法移交任何期次。}}</target>
+            </segment>
+        </unit>
+        <unit id="complete.done">
+            <segment state="final">
+                <source>Nothing is missing. Issues of this site can be handed over.</source>
+                <target>没有缺失。本站点的期次可以移交。</target>
+            </segment>
+        </unit>
+        <unit id="complete.later.title">
+            <segment state="final">
+                <source>{count, plural, one {Needed before Brevo really sends: # entry} other {Needed before Brevo really sends: # entries}}</source>
+                <target>{count, plural, other {在 Brevo 真正发送之前需要：# 项}}</target>
+            </segment>
+        </unit>
+        <unit id="complete.later.text">
+            <segment state="final">
+                <source>The dry run works without these. They block the hand-over as soon as the transport is Brevo.</source>
+                <target>试运行不需要这些内容。一旦发送通道为 Brevo，它们就会阻止移交。</target>
+            </segment>
+        </unit>
+        <unit id="complete.disclaimer">
+            <segment state="final">
+                <source>The list follows the law profiles chosen under “Legal”. It is a working aid and no legal advice.</source>
+                <target>此列表依据“法律”下所选的法律配置。它是工作辅助，不构成法律建议。</target>
+            </segment>
+        </unit>
+        <unit id="nav.label">
+            <segment state="final">
+                <source>Groups of the master data</source>
+                <target>主数据的各组</target>
+            </segment>
+        </unit>
+        <unit id="state.missing">
+            <segment state="final">
+                <source>{count, plural, one {# missing} other {# missing}}</source>
+                <target>{count, plural, other {缺少 # 项}}</target>
+            </segment>
+        </unit>
+        <unit id="state.later">
+            <segment state="final">
+                <source>{count, plural, one {# for Brevo} other {# for Brevo}}</source>
+                <target>{count, plural, other {Brevo 需要 # 项}}</target>
+            </segment>
+        </unit>
+        <unit id="state.complete">
+            <segment state="final">
+                <source>Complete</source>
+                <target>完整</target>
+            </segment>
+        </unit>
+        <unit id="badge.missing">
+            <segment state="final">
+                <source>Missing</source>
+                <target>缺失</target>
+            </segment>
+        </unit>
+        <unit id="badge.live">
+            <segment state="final">
+                <source>Needed for Brevo</source>
+                <target>Brevo 需要</target>
+            </segment>
+        </unit>
+        <unit id="save">
+            <segment state="final">
+                <source>Save master data</source>
+                <target>保存主数据</target>
+            </segment>
+        </unit>
+        <unit id="save.readonly">
+            <segment state="final">
+                <source>Show the lines to copy</source>
+                <target>显示要复制的行</target>
+            </segment>
+        </unit>
+        <unit id="unsaved">
+            <segment state="final">
+                <source>You have unsaved changes.</source>
+                <target>您有未保存的更改。</target>
+            </segment>
+        </unit>
+        <unit id="logo.preview">
+            <segment state="final">
+                <source>Preview: {label}</source>
+                <target>预览：{label}</target>
+            </segment>
+        </unit>
+        <unit id="group.brevo">
+            <segment state="final">
+                <source>Brevo</source>
+                <target>Brevo</target>
+            </segment>
+        </unit>
+        <unit id="group.brevo.intro">
+            <segment state="final">
+                <source>Where issues go, and which lists they go to unless an issue says otherwise.</source>
+                <target>期次发往何处，以及在期次未另行指定时发往哪些列表。</target>
+            </segment>
+        </unit>
+        <unit id="group.sender">
+            <segment state="final">
+                <source>Sender</source>
+                <target>发件人</target>
+            </segment>
+        </unit>
+        <unit id="group.sender.intro">
+            <segment state="final">
+                <source>Who the mail comes from and where answers arrive.</source>
+                <target>邮件由谁发出，回复送达何处。</target>
+            </segment>
+        </unit>
+        <unit id="group.company">
+            <segment state="final">
+                <source>Company</source>
+                <target>公司</target>
+            </segment>
+        </unit>
+        <unit id="group.company.intro">
+            <segment state="final">
+                <source>Printed in the footer of every mail. The law asks for these data; which ones depends on the law profiles under “Legal”.</source>
+                <target>显示在每封邮件的页脚中。法律要求提供这些数据；具体需要哪些取决于“法律”下的法律配置。</target>
+            </segment>
+        </unit>
+        <unit id="group.signup">
+            <segment state="final">
+                <source>Sign-up</source>
+                <target>订阅</target>
+            </segment>
+        </unit>
+        <unit id="group.signup.intro">
+            <segment state="final">
+                <source>How a visitor becomes a subscriber: the list, the confirmation mail, the consent text and the pages a sign-up ends on.</source>
+                <target>访客如何成为订阅者：列表、确认邮件、同意文本以及订阅结束时显示的页面。</target>
+            </segment>
+        </unit>
+        <unit id="group.legal">
+            <segment state="final">
+                <source>Legal</source>
+                <target>法律</target>
+            </segment>
+        </unit>
+        <unit id="group.legal.intro">
+            <segment state="final">
+                <source>Which countries’ rules the footer follows, the legal pages it links to, and what has been checked with Brevo.</source>
+                <target>页脚遵循哪些国家的规定、链接到哪些法律页面，以及已与 Brevo 核实的内容。</target>
+            </segment>
+        </unit>
+        <unit id="group.design">
+            <segment state="final">
+                <source>Design</source>
+                <target>设计</target>
+            </segment>
+        </unit>
+        <unit id="group.design.intro">
+            <segment state="final">
+                <source>Logo, theme and colour scheme of the mail.</source>
+                <target>邮件的徽标、主题样式和配色方案。</target>
+            </segment>
+        </unit>
+        <unit id="group.texts">
+            <segment state="final">
+                <source>Standard texts</source>
+                <target>标准文本</target>
+            </segment>
+        </unit>
+        <unit id="group.texts.intro">
+            <segment state="final">
+                <source>Used in every issue that has no text of its own. You may use {siteName}, {companyName}, {occasion} and {issueDate}.</source>
+                <target>用于没有自己文本的每一期。可以使用 {siteName}、{companyName}、{occasion} 和 {issueDate}。</target>
+            </segment>
+        </unit>
+        <unit id="sub.testing">
+            <segment state="final">
+                <source>Testing service</source>
+                <target>测试服务</target>
+            </segment>
+        </unit>
+        <unit id="sub.testing.intro">
+            <segment state="final">
+                <source>A service that shows an issue in real mail programs. The module “Client tests” sends to it and explains how to get an account.</source>
+                <target>在真实邮件程序中显示期次的服务。“客户端测试”模块会向其发送，并说明如何获得账户。</target>
+            </segment>
+        </unit>
+        <unit id="sub.register">
+            <segment state="final">
+                <source>Register and tax</source>
+                <target>登记和税务</target>
+            </segment>
+        </unit>
+        <unit id="sub.media">
+            <segment state="final">
+                <source>Austria: media law</source>
+                <target>奥地利：媒体法</target>
+            </segment>
+        </unit>
+        <unit id="sub.contact">
+            <segment state="final">
+                <source>Contact</source>
+                <target>联系方式</target>
+            </segment>
+        </unit>
+        <unit id="sub.templates">
+            <segment state="final">
+                <source>Confirmation mail</source>
+                <target>确认邮件</target>
+            </segment>
+        </unit>
+        <unit id="sub.templates.intro">
+            <segment state="final">
+                <source>Brevo sends the mail that asks a new subscriber to confirm. It is a template in Brevo, one per language. Enter the number Brevo shows for it.</source>
+                <target>Brevo 会发送邮件，请新订阅者确认。它是 Brevo 中的模板，每种语言一个。请输入 Brevo 为其显示的编号。</target>
+            </segment>
+        </unit>
+        <unit id="sub.consent">
+            <segment state="final">
+                <source>Consent</source>
+                <target>同意</target>
+            </segment>
+        </unit>
+        <unit id="sub.consent.intro">
+            <segment state="final">
+                <source>What a visitor agrees to. The text is stored with every sign-up as proof, so change it with care.</source>
+                <target>访客所同意的内容。该文本会作为证明随每次订阅一起存储，因此请谨慎更改。</target>
+            </segment>
+        </unit>
+        <unit id="sub.pages">
+            <segment state="final">
+                <source>Status pages</source>
+                <target>状态页面</target>
+            </segment>
+        </unit>
+        <unit id="sub.pages.intro">
+            <segment state="final">
+                <source>The pages a visitor lands on. An empty field uses the page with the usual address below /newsletter, or a built-in plain answer.</source>
+                <target>访客最终到达的页面。留空则使用 /newsletter 下具有常用地址的页面，或内置的简单回复。</target>
+            </segment>
+        </unit>
+        <unit id="sub.privacy">
+            <segment state="final">
+                <source>Privacy</source>
+                <target>隐私</target>
+            </segment>
+        </unit>
+        <unit id="sub.legalPages">
+            <segment state="final">
+                <source>Legal pages</source>
+                <target>法律页面</target>
+            </segment>
+        </unit>
+        <unit id="sub.proof">
+            <segment state="final">
+                <source>Checked with Brevo</source>
+                <target>已与 Brevo 核实</target>
+            </segment>
+        </unit>
+        <unit id="field.transport.label">
+            <segment state="final">
+                <source>Transport</source>
+                <target>发送通道</target>
+            </segment>
+        </unit>
+        <unit id="field.transport.help">
+            <segment state="final">
+                <source>Start with the dry run. Switch to Brevo when nothing is missing any more.</source>
+                <target>请从试运行开始。没有任何缺失后再切换到 Brevo。</target>
+            </segment>
+        </unit>
+        <unit id="option.transport.dryrun">
+            <segment state="final">
+                <source>Dry run</source>
+                <target>试运行</target>
+            </segment>
+        </unit>
+        <unit id="option.transport.dryrun.help">
+            <segment state="final">
+                <source>Nothing leaves this installation. Everything else works as it will later.</source>
+                <target>任何内容都不会离开此系统。其他一切与以后的运行方式相同。</target>
+            </segment>
+        </unit>
+        <unit id="option.transport.brevo">
+            <segment state="final">
+                <source>Brevo</source>
+                <target>Brevo</target>
+            </segment>
+        </unit>
+        <unit id="option.transport.brevo.help">
+            <segment state="final">
+                <source>Issues are created as campaigns in your Brevo account. Needs an API key.</source>
+                <target>期次会在您的 Brevo 账户中创建为营销活动。需要 API 密钥。</target>
+            </segment>
+        </unit>
+        <unit id="field.brevo.defaultListIds.label">
+            <segment state="final">
+                <source>Default lists</source>
+                <target>默认列表</target>
+            </segment>
+        </unit>
+        <unit id="field.brevo.defaultListIds.help">
+            <segment state="final">
+                <source>Preselected as recipients in a new issue. The editor can change them per issue.</source>
+                <target>在新一期中预先选为收件人。编辑人员可以在每一期中更改。</target>
+            </segment>
+        </unit>
+        <unit id="field.brevo.exclusionListIds.label">
+            <segment state="final">
+                <source>Lists that never receive an issue</source>
+                <target>永不接收期次的列表</target>
+            </segment>
+        </unit>
+        <unit id="field.brevo.exclusionListIds.help">
+            <segment state="final">
+                <source>For example a list of people who must not be written to. Preselected in every issue.</source>
+                <target>例如，不得向其发送邮件的人员列表。在每一期中预先选中。</target>
+            </segment>
+        </unit>
+        <unit id="field.brevo.updateFormId.label">
+            <segment state="final">
+                <source>Brevo form for preferences</source>
+                <target>Brevo 偏好表单</target>
+            </segment>
+        </unit>
+        <unit id="field.brevo.updateFormId.help">
+            <segment state="final">
+                <source>The 24 characters in the address bar while you edit the “update profile” form in Brevo. With it, every newsletter shows “Manage preferences” below the unsubscribe link. Leave it empty to show no such link.</source>
+                <target>在 Brevo 中编辑“更新个人资料”表单时地址栏中的 24 个字符。填写后，每期新闻通讯都会在退订链接下方显示“管理偏好”。留空则不显示该链接。</target>
+            </segment>
+        </unit>
+        <unit id="field.brevo.testAddresses.label">
+            <segment state="final">
+                <source>Test addresses</source>
+                <target>测试地址</target>
+            </segment>
+        </unit>
+        <unit id="field.brevo.testAddresses.help">
+            <segment state="final">
+                <source>One address per line, at most five. Test mails go here. Brevo sends test mails only to addresses that exist as contacts.</source>
+                <target>每行一个地址，最多五个。测试邮件发送至此。Brevo 只向已是联系人的地址发送测试邮件。</target>
+            </segment>
+        </unit>
+        <unit id="field.clientTest.service.label">
+            <segment state="final">
+                <source>Service</source>
+                <target>服务</target>
+            </segment>
+        </unit>
+        <unit id="field.clientTest.service.help">
+            <segment state="final">
+                <source>“Testing inbox” works with every provider that gives you an address to send to.</source>
+                <target>“测试收件箱”适用于任何为您提供发送地址的服务商。</target>
+            </segment>
+        </unit>
+        <unit id="field.clientTest.inboxAddress.label">
+            <segment state="final">
+                <source>Address of the testing inbox</source>
+                <target>测试收件箱的地址</target>
+            </segment>
+        </unit>
+        <unit id="field.clientTest.inboxAddress.help">
+            <segment state="final">
+                <source>The personal address the service gave your account. Add it once as a contact in Brevo, otherwise Brevo will not send to it.</source>
+                <target>该服务为您的账户提供的专用地址。请在 Brevo 中将其添加为联系人一次，否则 Brevo 不会向其发送。</target>
+            </segment>
+        </unit>
+        <unit id="field.clientTest.reportUrl.label">
+            <segment state="final">
+                <source>Where the reports are</source>
+                <target>报告所在位置</target>
+            </segment>
+        </unit>
+        <unit id="field.clientTest.reportUrl.help">
+            <segment state="final">
+                <source>The page of the service that shows your tests, starting with https://. “Open report” leads there.</source>
+                <target>该服务显示您的测试的页面，以 https:// 开头。“打开报告”会转到该页面。</target>
+            </segment>
+        </unit>
+        <unit id="field.brevo.senderId.label">
+            <segment state="final">
+                <source>Sender</source>
+                <target>发件人</target>
+            </segment>
+        </unit>
+        <unit id="field.brevo.senderId.help">
+            <segment state="final">
+                <source>Senders are created and confirmed in Brevo. Only an active sender can be used.</source>
+                <target>发件人在 Brevo 中创建和确认。只能使用已启用的发件人。</target>
+            </segment>
+        </unit>
+        <unit id="field.brevo.replyTo.label">
+            <segment state="final">
+                <source>Reply-to address</source>
+                <target>回复地址</target>
+            </segment>
+        </unit>
+        <unit id="field.brevo.replyTo.help">
+            <segment state="final">
+                <source>A mailbox that somebody reads. Requests to stop arrive here too.</source>
+                <target>有人阅读的邮箱。停止接收的请求也会送达此处。</target>
+            </segment>
+        </unit>
+        <unit id="field.company.name.label">
+            <segment state="final">
+                <source>Company name with legal form</source>
+                <target>公司名称（含法律形式）</target>
+            </segment>
+        </unit>
+        <unit id="field.company.name.help">
+            <segment state="final">
+                <source>As registered, for example “Example GmbH”.</source>
+                <target>与登记一致，例如“Example GmbH”。</target>
+            </segment>
+        </unit>
+        <unit id="field.company.street.label">
+            <segment state="final">
+                <source>Street and number</source>
+                <target>街道和门牌号</target>
+            </segment>
+        </unit>
+        <unit id="field.company.postcode.label">
+            <segment state="final">
+                <source>Postcode</source>
+                <target>邮政编码</target>
+            </segment>
+        </unit>
+        <unit id="field.company.city.label">
+            <segment state="final">
+                <source>City</source>
+                <target>城市</target>
+            </segment>
+        </unit>
+        <unit id="field.company.country.label">
+            <segment state="final">
+                <source>Country</source>
+                <target>国家</target>
+            </segment>
+        </unit>
+        <unit id="field.company.registerCourt.label">
+            <segment state="final">
+                <source>Register court</source>
+                <target>登记法院</target>
+            </segment>
+        </unit>
+        <unit id="field.company.registerCourt.help">
+            <segment state="final">
+                <source>Only for a registered company, for example “Handelsgericht Wien”.</source>
+                <target>仅适用于已登记的公司，例如“Handelsgericht Wien”。</target>
+            </segment>
+        </unit>
+        <unit id="field.company.registerNumber.label">
+            <segment state="final">
+                <source>Register number</source>
+                <target>登记号</target>
+            </segment>
+        </unit>
+        <unit id="field.company.registerNumber.help">
+            <segment state="final">
+                <source>For example “FN 123456a” or “HRB 12345”.</source>
+                <target>例如“FN 123456a”或“HRB 12345”。</target>
+            </segment>
+        </unit>
+        <unit id="field.company.vatId.label">
+            <segment state="final">
+                <source>VAT id</source>
+                <target>增值税号</target>
+            </segment>
+        </unit>
+        <unit id="field.company.representatives.label">
+            <segment state="final">
+                <source>Managing directors or owner</source>
+                <target>总经理或业主</target>
+            </segment>
+        </unit>
+        <unit id="field.company.representatives.help">
+            <segment state="final">
+                <source>All of them, each with surname and first name. Germany asks for this in the footer.</source>
+                <target>全部列出，每人写明姓和名。德国要求在页脚中提供。</target>
+            </segment>
+        </unit>
+        <unit id="field.company.authority.label">
+            <segment state="final">
+                <source>Supervisory authority</source>
+                <target>监管机构</target>
+            </segment>
+        </unit>
+        <unit id="field.company.authority.help">
+            <segment state="final">
+                <source>Only if your trade needs a licence.</source>
+                <target>仅当您的行业需要许可时填写。</target>
+            </segment>
+        </unit>
+        <unit id="field.company.chamber.label">
+            <segment state="final">
+                <source>Chamber</source>
+                <target>商会</target>
+            </segment>
+        </unit>
+        <unit id="field.company.mediaOwner.label">
+            <segment state="final">
+                <source>Media owner</source>
+                <target>媒体所有者</target>
+            </segment>
+        </unit>
+        <unit id="field.company.mediaOwner.help">
+            <segment state="final">
+                <source>Usually the company itself. Austria asks for it in every issue.</source>
+                <target>通常是公司本身。奥地利要求在每一期中提供。</target>
+            </segment>
+        </unit>
+        <unit id="field.company.publisher.label">
+            <segment state="final">
+                <source>Publisher</source>
+                <target>发行人</target>
+            </segment>
+        </unit>
+        <unit id="field.company.publisher.help">
+            <segment state="final">
+                <source>Usually the same as the media owner.</source>
+                <target>通常与媒体所有者相同。</target>
+            </segment>
+        </unit>
+        <unit id="field.company.phone.label">
+            <segment state="final">
+                <source>Phone</source>
+                <target>电话</target>
+            </segment>
+        </unit>
+        <unit id="field.company.email.label">
+            <segment state="final">
+                <source>E-mail</source>
+                <target>电子邮件</target>
+            </segment>
+        </unit>
+        <unit id="field.company.email.help">
+            <segment state="final">
+                <source>A contact address for readers. It is printed in the footer.</source>
+                <target>供读者使用的联系地址。显示在页脚中。</target>
+            </segment>
+        </unit>
+        <unit id="field.signup.listIds.label">
+            <segment state="final">
+                <source>List for new subscribers</source>
+                <target>新订阅者的列表</target>
+            </segment>
+        </unit>
+        <unit id="field.signup.listIds.help">
+            <segment state="final">
+                <source>After the confirming click Brevo puts the contact into this list. A form can name another one.</source>
+                <target>点击确认后，Brevo 会将联系人加入此列表。表单可以指定其他列表。</target>
+            </segment>
+        </unit>
+        <unit id="field.signup.femanagerListIds.label">
+            <segment state="final">
+                <source>List for the checkbox in the member registration</source>
+                <target>会员注册中复选框所用的列表</target>
+            </segment>
+        </unit>
+        <unit id="field.signup.femanagerListIds.help">
+            <segment state="final">
+                <source>Leave empty to use the list for new subscribers.</source>
+                <target>留空则使用新订阅者的列表。</target>
+            </segment>
+        </unit>
+        <unit id="field.signup.topicListIds.label">
+            <segment state="final">
+                <source>Topics subscribers may choose between</source>
+                <target>订阅者可选择的主题</target>
+            </segment>
+        </unit>
+        <unit id="field.signup.topicListIds.help">
+            <segment state="final">
+                <source>Each ticked list becomes a checkbox in the member profile. Leave empty if there is one newsletter only.</source>
+                <target>每个勾选的列表都会成为会员个人资料中的一个复选框。如果只有一份新闻通讯，请留空。</target>
+            </segment>
+        </unit>
+        <unit id="field.signup.doiTemplateId.label">
+            <segment state="final">
+                <source>Template number ({language})</source>
+                <target>模板编号（{language}）</target>
+            </segment>
+        </unit>
+        <unit id="field.signup.doiTemplateId.help">
+            <segment state="final">
+                <source>0 means: none. Without a template no sign-up in this language can reach Brevo.</source>
+                <target>0 表示：无。没有模板，该语言的订阅就无法到达 Brevo。</target>
+            </segment>
+        </unit>
+        <unit id="field.texts.consent.label">
+            <segment state="final">
+                <source>Consent text ({language})</source>
+                <target>同意文本（{language}）</target>
+            </segment>
+        </unit>
+        <unit id="field.texts.consent.help">
+            <segment state="final">
+                <source>Shown at the checkbox. It must say that unsubscribing is possible at any time.</source>
+                <target>显示在复选框旁。必须说明可以随时退订。</target>
+            </segment>
+        </unit>
+        <unit id="field.texts.purpose.label">
+            <segment state="final">
+                <source>Purpose line ({language})</source>
+                <target>用途说明（{language}）</target>
+            </segment>
+        </unit>
+        <unit id="field.texts.purpose.help">
+            <segment state="final">
+                <source>One sentence: what is sent, how often, by whom.</source>
+                <target>一句话：发送什么、多久一次、由谁发送。</target>
+            </segment>
+        </unit>
+        <unit id="field.texts.topics.label">
+            <segment state="final">
+                <source>Names of the topics ({language})</source>
+                <target>主题名称（{language}）</target>
+            </segment>
+        </unit>
+        <unit id="field.texts.topics.help">
+            <segment state="final">
+                <source>One per line: the number of the list, a colon, the name. Example: “12: Product news”.</source>
+                <target>每行一个：列表编号、半角冒号、名称。示例：“12: 产品新闻”。</target>
+            </segment>
+        </unit>
+        <unit id="field.signup.pages.pending.label">
+            <segment state="final">
+                <source>Check your inbox</source>
+                <target>请查看收件箱</target>
+            </segment>
+        </unit>
+        <unit id="field.signup.pages.pending.help">
+            <segment state="final">
+                <source>Shown after every form, whoever signs up.</source>
+                <target>无论谁订阅，每个表单之后都会显示。</target>
+            </segment>
+        </unit>
+        <unit id="field.signup.pages.confirmed.label">
+            <segment state="final">
+                <source>Subscription confirmed</source>
+                <target>订阅已确认</target>
+            </segment>
+        </unit>
+        <unit id="field.signup.pages.already.label">
+            <segment state="final">
+                <source>Already subscribed</source>
+                <target>已经订阅</target>
+            </segment>
+        </unit>
+        <unit id="field.signup.pages.expired.label">
+            <segment state="final">
+                <source>Link expired</source>
+                <target>链接已过期</target>
+            </segment>
+        </unit>
+        <unit id="field.signup.pages.unsubscribed.label">
+            <segment state="final">
+                <source>Unsubscribed</source>
+                <target>已退订</target>
+            </segment>
+        </unit>
+        <unit id="field.signup.pages.preferences.label">
+            <segment state="final">
+                <source>Preferences</source>
+                <target>偏好</target>
+            </segment>
+        </unit>
+        <unit id="field.signup.pages.error.label">
+            <segment state="final">
+                <source>Something went wrong</source>
+                <target>出现了问题</target>
+            </segment>
+        </unit>
+        <unit id="field.signup.askTrackingConsent.label">
+            <segment state="final">
+                <source>Ask for consent to measuring opens and clicks</source>
+                <target>征求对统计打开和点击的同意</target>
+            </segment>
+        </unit>
+        <unit id="field.signup.askTrackingConsent.help">
+            <segment state="final">
+                <source>A second checkbox in the forms. Only useful when tracking under “Legal” is set to “With consent”.</source>
+                <target>表单中的第二个复选框。仅当“法律”下的跟踪设为“取得同意后”时才有用。</target>
+            </segment>
+        </unit>
+        <unit id="field.signup.storeIp.label">
+            <segment state="final">
+                <source>Store the IP address with every sign-up</source>
+                <target>每次订阅时存储 IP 地址</target>
+            </segment>
+        </unit>
+        <unit id="field.signup.storeIp.help">
+            <segment state="final">
+                <source>Off unless your lawyer asks for it.</source>
+                <target>除非您的律师要求，否则请保持关闭。</target>
+            </segment>
+        </unit>
+        <unit id="field.signup.requestLifetimeDays.label">
+            <segment state="final">
+                <source>Days until an unconfirmed sign-up is forgotten</source>
+                <target>未确认的订阅在多少天后清除</target>
+            </segment>
+        </unit>
+        <unit id="field.signup.requestLifetimeDays.help">
+            <segment state="final">
+                <source>After that the address is removed from the record.</source>
+                <target>此后地址会从记录中移除。</target>
+            </segment>
+        </unit>
+        <unit id="field.legal.profiles.label">
+            <segment state="final">
+                <source>Law profiles</source>
+                <target>法律配置</target>
+            </segment>
+        </unit>
+        <unit id="field.legal.profiles.help">
+            <segment state="final">
+                <source>The countries whose rules the footer follows. Tick every country you are established in or write to.</source>
+                <target>页脚遵循其规定的国家。请勾选您设有机构或向其发送邮件的每个国家。</target>
+            </segment>
+        </unit>
+        <unit id="field.legal.imprintPid.label">
+            <segment state="final">
+                <source>Imprint page</source>
+                <target>版本说明页面</target>
+            </segment>
+        </unit>
+        <unit id="field.legal.imprintPid.help">
+            <segment state="final">
+                <source>Linked in the footer of every mail.</source>
+                <target>在每封邮件的页脚中链接。</target>
+            </segment>
+        </unit>
+        <unit id="field.legal.privacyPid.label">
+            <segment state="final">
+                <source>Privacy page</source>
+                <target>隐私声明页面</target>
+            </segment>
+        </unit>
+        <unit id="field.legal.privacyPid.help">
+            <segment state="final">
+                <source>Linked in the footer and at every sign-up form.</source>
+                <target>在页脚和每个订阅表单处链接。</target>
+            </segment>
+        </unit>
+        <unit id="field.legal.disclosurePid.label">
+            <segment state="final">
+                <source>Disclosure page (Austria)</source>
+                <target>信息披露页面（奥地利）</target>
+            </segment>
+        </unit>
+        <unit id="field.legal.disclosurePid.help">
+            <segment state="final">
+                <source>Leave empty when the disclosure is part of the imprint.</source>
+                <target>如果信息披露包含在版本说明中，请留空。</target>
+            </segment>
+        </unit>
+        <unit id="field.legal.processingAgreementDate.label">
+            <segment state="final">
+                <source>Processing agreement with Brevo concluded on</source>
+                <target>与 Brevo 签订数据处理协议的日期</target>
+            </segment>
+        </unit>
+        <unit id="field.legal.processingAgreementDate.help">
+            <segment state="final">
+                <source>You conclude it in your Brevo account. Enter the date it was accepted.</source>
+                <target>您在 Brevo 账户中签订该协议。请输入接受协议的日期。</target>
+            </segment>
+        </unit>
+        <unit id="field.legal.listUnsubscribeSeenDate.label">
+            <segment state="final">
+                <source>Unsubscribe headers seen in a received test mail on</source>
+                <target>在收到的测试邮件中看到退订标头的日期</target>
+            </segment>
+        </unit>
+        <unit id="field.legal.listUnsubscribeSeenDate.help">
+            <segment state="final">
+                <source>Send a test mail, open its source and look for “List-Unsubscribe” and “List-Unsubscribe-Post”. Enter the date you saw both.</source>
+                <target>发送一封测试邮件，打开其源代码，查找“List-Unsubscribe”和“List-Unsubscribe-Post”。请输入您看到两者的日期。</target>
+            </segment>
+        </unit>
+        <unit id="field.legal.tracking.label">
+            <segment state="final">
+                <source>Measuring opens and clicks</source>
+                <target>统计打开和点击</target>
+            </segment>
+        </unit>
+        <unit id="field.legal.tracking.help">
+            <segment state="final">
+                <source>Brevo measures both unless it is switched off for your account.</source>
+                <target>除非已为您的账户关闭，否则 Brevo 会统计两者。</target>
+            </segment>
+        </unit>
+        <unit id="option.tracking.undecided">
+            <segment state="final">
+                <source>Not decided yet</source>
+                <target>尚未决定</target>
+            </segment>
+        </unit>
+        <unit id="option.tracking.undecided.help">
+            <segment state="final">
+                <source>No issue can be handed over until this is decided.</source>
+                <target>在作出决定之前，无法移交任何期次。</target>
+            </segment>
+        </unit>
+        <unit id="option.tracking.off">
+            <segment state="final">
+                <source>Off</source>
+                <target>关闭</target>
+            </segment>
+        </unit>
+        <unit id="option.tracking.off.help">
+            <segment state="final">
+                <source>Brevo’s support has switched tracking off for the account. Statistics show no opens and clicks.</source>
+                <target>Brevo 的支持团队已为该账户关闭跟踪。统计中不显示打开和点击。</target>
+            </segment>
+        </unit>
+        <unit id="option.tracking.consent">
+            <segment state="final">
+                <source>With consent</source>
+                <target>取得同意后</target>
+            </segment>
+        </unit>
+        <unit id="option.tracking.consent.help">
+            <segment state="final">
+                <source>Only for subscribers who agreed at sign-up. The privacy page must describe it.</source>
+                <target>仅适用于在订阅时表示同意的订阅者。隐私声明页面必须对此加以说明。</target>
+            </segment>
+        </unit>
+        <unit id="field.legal.trackingVerifiedDate.label">
+            <segment state="final">
+                <source>Tracking seen to be off on</source>
+                <target>看到跟踪已关闭的日期</target>
+            </segment>
+        </unit>
+        <unit id="field.legal.trackingVerifiedDate.help">
+            <segment state="final">
+                <source>Only for “Off”: the date somebody checked a received mail for tracking links and the pixel.</source>
+                <target>仅适用于“关闭”：有人检查收到的邮件中是否有跟踪链接和像素的日期。</target>
+            </segment>
+        </unit>
+        <unit id="field.design.logo.label">
+            <segment state="final">
+                <source>Logo for light background</source>
+                <target>浅色背景的徽标</target>
+            </segment>
+        </unit>
+        <unit id="field.design.logo.help">
+            <segment state="final">
+                <source>A PNG or JPEG from the file list, written as “1:/folder/logo.png”. Without a logo the header shows the company name.</source>
+                <target>文件列表中的 PNG 或 JPEG，写作“1:/folder/logo.png”。没有徽标时，页眉显示公司名称。</target>
+            </segment>
+        </unit>
+        <unit id="field.design.logoDark.label">
+            <segment state="final">
+                <source>Logo for dark background</source>
+                <target>深色背景的徽标</target>
+            </segment>
+        </unit>
+        <unit id="field.design.logoDark.help">
+            <segment state="final">
+                <source>Shown where a mail program uses the dark colours. Leave empty to use the first logo.</source>
+                <target>在邮件程序使用深色时显示。留空则使用第一个徽标。</target>
+            </segment>
+        </unit>
+        <unit id="field.design.preset.label">
+            <segment state="final">
+                <source>Theme</source>
+                <target>主题样式</target>
+            </segment>
+        </unit>
+        <unit id="field.design.preset.help">
+            <segment state="final">
+                <source>The colours and fonts of the mail.</source>
+                <target>邮件的颜色和字体。</target>
+            </segment>
+        </unit>
+        <unit id="field.design.colorScheme.label">
+            <segment state="final">
+                <source>Colour scheme</source>
+                <target>配色方案</target>
+            </segment>
+        </unit>
+        <unit id="option.colorScheme.light-dark">
+            <segment state="final">
+                <source>Light and dark</source>
+                <target>浅色和深色</target>
+            </segment>
+        </unit>
+        <unit id="option.colorScheme.light-dark.help">
+            <segment state="final">
+                <source>The mail follows the reader’s setting.</source>
+                <target>邮件遵循读者的设置。</target>
+            </segment>
+        </unit>
+        <unit id="option.colorScheme.light-only">
+            <segment state="final">
+                <source>Light only</source>
+                <target>仅浅色</target>
+            </segment>
+        </unit>
+        <unit id="option.colorScheme.light-only.help">
+            <segment state="final">
+                <source>The mail asks every mail program to keep the light colours.</source>
+                <target>邮件要求每个邮件程序保持浅色。</target>
+            </segment>
+        </unit>
+        <unit id="field.design.footerNote.label">
+            <segment state="final">
+                <source>Footer note</source>
+                <target>页脚备注</target>
+            </segment>
+        </unit>
+        <unit id="field.design.footerNote.help">
+            <segment state="final">
+                <source>An optional last line in the footer.</source>
+                <target>页脚中可选的最后一行。</target>
+            </segment>
+        </unit>
+        <unit id="field.texts.intro.label">
+            <segment state="final">
+                <source>Introduction ({language})</source>
+                <target>引言（{language}）</target>
+            </segment>
+        </unit>
+        <unit id="field.texts.intro.help">
+            <segment state="final">
+                <source>Used when an issue has no introduction of its own.</source>
+                <target>当一期没有自己的引言时使用。</target>
+            </segment>
+        </unit>
+        <unit id="field.texts.reason.label">
+            <segment state="final">
+                <source>Why the reader gets this mail ({language})</source>
+                <target>读者收到此邮件的原因（{language}）</target>
+            </segment>
+        </unit>
+        <unit id="field.texts.reason.help">
+            <segment state="final">
+                <source>First line of the footer. It tells the reader that they subscribed.</source>
+                <target>页脚的第一行。告诉读者他们已订阅。</target>
+            </segment>
+        </unit>
+        <unit id="field.texts.closing.label">
+            <segment state="final">
+                <source>Closing line ({language})</source>
+                <target>结束语（{language}）</target>
+            </segment>
+        </unit>
+        <unit id="field.texts.closing.help">
+            <segment state="final">
+                <source>Optional, shown below the last item.</source>
+                <target>可选，显示在最后一个条目下方。</target>
+            </segment>
+        </unit>
+        <unit id="choice.list">
+            <segment state="final">
+                <source>{name} · {count, plural, one {# contact} other {# contacts}}</source>
+                <target>{name} · {count, plural, other {# 个联系人}}</target>
+            </segment>
+        </unit>
+        <unit id="choice.list.unknown">
+            <segment state="final">
+                <source>List {id} (Brevo does not name it any more)</source>
+                <target>列表 {id}（Brevo 已不再列出）</target>
+            </segment>
+        </unit>
+        <unit id="choice.none">
+            <segment state="final">
+                <source>Please choose</source>
+                <target>请选择</target>
+            </segment>
+        </unit>
+        <unit id="choice.sender">
+            <segment state="final">
+                <source>{name} &lt;{email}&gt;</source>
+                <target>{name} &lt;{email}&gt;</target>
+            </segment>
+        </unit>
+        <unit id="choice.sender.inactive">
+            <segment state="final">
+                <source>{name} &lt;{email}&gt; (not active)</source>
+                <target>{name} &lt;{email}&gt;（未启用）</target>
+            </segment>
+        </unit>
+        <unit id="choice.sender.unknown">
+            <segment state="final">
+                <source>Sender {id} (Brevo does not name it any more)</source>
+                <target>发件人 {id}（Brevo 已不再列出）</target>
+            </segment>
+        </unit>
+        <unit id="choice.preset.site">
+            <segment state="final">
+                <source>The site’s theme ({preset})</source>
+                <target>站点的主题样式（{preset}）</target>
+            </segment>
+        </unit>
+        <unit id="choice.service.none">
+            <segment state="final">
+                <source>None</source>
+                <target>无</target>
+            </segment>
+        </unit>
+        <unit id="choice.page.none">
+            <segment state="final">
+                <source>No page chosen</source>
+                <target>未选择页面</target>
+            </segment>
+        </unit>
+        <unit id="choice.page.unknown">
+            <segment state="final">
+                <source>Page {id} (not found)</source>
+                <target>页面 {id}（未找到）</target>
+            </segment>
+        </unit>
+        <unit id="choice.empty">
+            <segment state="final">
+                <source>Brevo names no lists. Create one below under “Sign-up”, or in Brevo.</source>
+                <target>Brevo 没有列出任何列表。请在下方的“订阅”中或在 Brevo 中创建一个。</target>
+            </segment>
+        </unit>
+        <unit id="error.tooLong">
+            <segment state="final">
+                <source>This is longer than {max} characters. Shorten it.</source>
+                <target>超过了 {max} 个字符。请缩短。</target>
+            </segment>
+        </unit>
+        <unit id="error.tooMany">
+            <segment state="final">
+                <source>At most {max} lines are allowed here. Remove some.</source>
+                <target>此处最多允许 {max} 行。请移除一些。</target>
+            </segment>
+        </unit>
+        <unit id="error.choice">
+            <segment state="final">
+                <source>This choice is not available any more. Choose again.</source>
+                <target>此选项已不可用。请重新选择。</target>
+            </segment>
+        </unit>
+        <unit id="error.email">
+            <segment state="final">
+                <source>This is not an e-mail address. Write it like name@example.org.</source>
+                <target>这不是电子邮件地址。请按 name@example.org 的形式填写。</target>
+            </segment>
+        </unit>
+        <unit id="error.topic">
+            <segment state="final">
+                <source>Write every line as number, colon, name, for example “12: Product news”.</source>
+                <target>请将每行写为编号、半角冒号、名称，例如“12: 产品新闻”。</target>
+            </segment>
+        </unit>
+        <unit id="error.formId">
+            <segment state="final">
+                <source>The id of a Brevo form has exactly 24 letters and digits. Copy it from the address bar while you edit the form.</source>
+                <target>Brevo 表单的 ID 恰好有 24 个字母和数字。请在编辑表单时从地址栏复制。</target>
+            </segment>
+        </unit>
+        <unit id="error.url">
+            <segment state="final">
+                <source>Enter a complete address that starts with https://.</source>
+                <target>请输入以 https:// 开头的完整地址。</target>
+            </segment>
+        </unit>
+        <unit id="error.date">
+            <segment state="final">
+                <source>Enter the date as year-month-day, for example 2027-01-31.</source>
+                <target>请按年-月-日的形式输入日期，例如 2027-01-31。</target>
+            </segment>
+        </unit>
+        <unit id="error.page">
+            <segment state="final">
+                <source>This page does not belong to this site. Choose one from the list.</source>
+                <target>此页面不属于本站点。请从列表中选择。</target>
+            </segment>
+        </unit>
+        <unit id="error.file">
+            <segment state="final">
+                <source>This file was not found. Copy its path from the file list, for example “1:/folder/logo.png”.</source>
+                <target>未找到此文件。请从文件列表复制其路径，例如“1:/folder/logo.png”。</target>
+            </segment>
+        </unit>
+        <unit id="error.fileType">
+            <segment state="final">
+                <source>The logo must be a PNG or JPEG file. Mail programs do not show other formats reliably.</source>
+                <target>徽标必须是 PNG 或 JPEG 文件。邮件程序无法可靠地显示其他格式。</target>
+            </segment>
+        </unit>
+        <unit id="why.apiKey">
+            <segment state="final">
+                <source>Brevo is chosen as transport, but without a key TYPO3 cannot reach your account. Everything stays in the dry run.</source>
+                <target>已选择 Brevo 作为发送通道，但没有密钥 TYPO3 就无法访问您的账户。一切都停留在试运行中。</target>
+            </segment>
+        </unit>
+        <unit id="why.defaultList">
+            <segment state="final">
+                <source>A new issue needs recipients. Without a default list every editor has to pick them anew, and may pick the wrong one.</source>
+                <target>新一期需要收件人。没有默认列表时，每位编辑人员都必须重新选择，并可能选错。</target>
+            </segment>
+        </unit>
+        <unit id="why.sender">
+            <segment state="final">
+                <source>Every mail needs a sender that Brevo has confirmed. Without one Brevo refuses the campaign.</source>
+                <target>每封邮件都需要经 Brevo 确认的发件人。否则 Brevo 会拒绝该营销活动。</target>
+            </segment>
+        </unit>
+        <unit id="why.replyTo">
+            <segment state="final">
+                <source>Readers answer newsletters, also to ask you to stop. The law wants such a request to reach somebody.</source>
+                <target>读者会回复新闻通讯，包括要求停止发送。法律要求此类请求能送达相关人员。</target>
+            </segment>
+        </unit>
+        <unit id="why.identity">
+            <segment state="final">
+                <source>Every commercial mail must say who sends it and how to reach them. The footer prints this.</source>
+                <target>每封商业邮件都必须说明发送者及其联系方式。页脚会显示这些内容。</target>
+            </segment>
+        </unit>
+        <unit id="why.representatives">
+            <segment state="final">
+                <source>German law (§ 35a GmbHG) asks for all managing directors by name in business mail.</source>
+                <target>德国法律（§ 35a GmbHG）要求在商务邮件中列出所有总经理的姓名。</target>
+            </segment>
+        </unit>
+        <unit id="why.media">
+            <segment state="final">
+                <source>Austrian media law (§ 24 MedienG) asks every issue to name media owner and publisher.</source>
+                <target>奥地利媒体法（§ 24 MedienG）要求每一期都写明媒体所有者和发行人。</target>
+            </segment>
+        </unit>
+        <unit id="why.register">
+            <segment state="final">
+                <source>A registered company names its register court and number (§ 35a GmbHG, § 14 UGB).</source>
+                <target>已登记的公司应写明登记法院和登记号（§ 35a GmbHG、§ 14 UGB）。</target>
+            </segment>
+        </unit>
+        <unit id="why.signupList">
+            <segment state="final">
+                <source>Without a list Brevo does not know where to put a new subscriber, and no sign-up is sent to it.</source>
+                <target>没有列表，Brevo 就不知道将新订阅者放在哪里，也不会向其发送任何订阅。</target>
+            </segment>
+        </unit>
+        <unit id="why.template">
+            <segment state="final">
+                <source>Brevo needs a template for the mail that asks a new subscriber to confirm. Without it nobody can sign up in this language.</source>
+                <target>Brevo 需要一个模板来发送请新订阅者确认的邮件。没有它，任何人都无法以该语言订阅。</target>
+            </segment>
+        </unit>
+        <unit id="why.consent">
+            <segment state="final">
+                <source>The consent text is the proof of what a subscriber agreed to. A sign-up without it is refused.</source>
+                <target>同意文本是订阅者所同意内容的证明。没有该文本的订阅会被拒绝。</target>
+            </segment>
+        </unit>
+        <unit id="why.profiles">
+            <segment state="final">
+                <source>Without a law profile the footer is not checked against any country’s rules.</source>
+                <target>没有法律配置，就不会按任何国家的规定检查页脚。</target>
+            </segment>
+        </unit>
+        <unit id="why.legalPages">
+            <segment state="final">
+                <source>The footer links to the imprint and the privacy page. Both are required reading for a recipient, and no issue is handed over without them.</source>
+                <target>页脚链接到版本说明页面和隐私声明页面。两者都是必须向收件人提供的信息，缺少它们就无法移交任何期次。</target>
+            </segment>
+        </unit>
+        <unit id="why.tracking">
+            <segment state="final">
+                <source>Brevo measures opens and clicks unless told otherwise, and that needs the reader’s consent. Decide, so the sign-up and the privacy page say what really happens.</source>
+                <target>除非另行设置，否则 Brevo 会统计打开和点击，而这需要读者同意。请作出决定，以便订阅表单和隐私声明页面如实说明情况。</target>
+            </segment>
+        </unit>
+        <unit id="why.trackingVerified">
+            <segment state="final">
+                <source>“Off” is a setting in Brevo that TYPO3 cannot see. The date records that somebody checked a real mail.</source>
+                <target>“关闭”是 Brevo 中的设置，TYPO3 无法看到。该日期记录有人检查过真实的邮件。</target>
+            </segment>
+        </unit>
+        <unit id="why.agreement">
+            <segment state="final">
+                <source>Brevo processes your subscribers’ addresses on your behalf. The GDPR (Art. 28) asks for a contract before the first real mail.</source>
+                <target>Brevo 代表您处理订阅者的地址。GDPR（第 28 条）要求在发送第一封真实邮件之前签订合同。</target>
+            </segment>
+        </unit>
+        <unit id="why.unsubscribeHeaders">
+            <segment state="final">
+                <source>Mail programs show their own “Unsubscribe” button only with these headers, and large providers demand them. Brevo adds them; TYPO3 cannot check it, so somebody must have seen them.</source>
+                <target>只有带有这些标头，邮件程序才会显示自己的“退订”按钮，大型邮件服务商也要求提供。Brevo 会添加它们；TYPO3 无法检查，因此必须有人亲眼看到过。</target>
+            </segment>
+        </unit>
+        <unit id="why.reason">
+            <segment state="final">
+                <source>The first line of the footer tells the reader why they get the mail. Without it the mail looks unsolicited.</source>
+                <target>页脚的第一行告诉读者为何收到此邮件。没有它，邮件看起来就像是未经请求的。</target>
+            </segment>
+        </unit>
+        <unit id="key.label">
+            <segment state="final">
+                <source>API key</source>
+                <target>API 密钥</target>
+            </segment>
+        </unit>
+        <unit id="key.storedAt">
+            <segment state="final">
+                <source>Stored on {date}.</source>
+                <target>存储于 {date}。</target>
+            </segment>
+        </unit>
+        <unit id="key.problem">
+            <segment state="final">
+                <source>The vault holds a key but did not give it out ({reason}). Enter it again.</source>
+                <target>保险库中有密钥，但未能提供（{reason}）。请重新输入。</target>
+            </segment>
+        </unit>
+        <unit id="key.replace">
+            <segment state="final">
+                <source>Replace the key</source>
+                <target>替换密钥</target>
+            </segment>
+        </unit>
+        <unit id="key.enter">
+            <segment state="final">
+                <source>Enter the key</source>
+                <target>输入密钥</target>
+            </segment>
+        </unit>
+        <unit id="key.help">
+            <segment state="final">
+                <source>Create the key in Brevo under “SMTP &amp; API”. It is stored encrypted in the vault and never shown again, not even here.</source>
+                <target>请在 Brevo 的“SMTP &amp; API”下创建密钥。它会加密存储在保险库中，之后不再显示，在此处也不会。</target>
+            </segment>
+        </unit>
+        <unit id="key.environment">
+            <segment state="final">
+                <source>The vault extension (nr-vault) is not installed, so the key cannot be stored here. Ask your administrator to set the environment variable {name} on the server.</source>
+                <target>未安装保险库扩展（nr-vault），因此无法在此存储密钥。请联系管理员在服务器上设置环境变量 {name}。</target>
+            </segment>
+        </unit>
+        <unit id="key.test">
+            <segment state="final">
+                <source>Test connection</source>
+                <target>测试连接</target>
+            </segment>
+        </unit>
+        <unit id="lists.error">
+            <segment state="final">
+                <source>The lists could not be read from Brevo. You see what was read last.</source>
+                <target>无法从 Brevo 读取列表。您看到的是上次读取的内容。</target>
+            </segment>
+        </unit>
+        <unit id="lists.readAt">
+            <segment state="final">
+                <source>Lists read from Brevo at {time}.</source>
+                <target>列表于 {time} 从 Brevo 读取。</target>
+            </segment>
+        </unit>
+        <unit id="lists.reload">
+            <segment state="final">
+                <source>Read again</source>
+                <target>重新读取</target>
+            </segment>
+        </unit>
+        <unit id="list.create">
+            <segment state="final">
+                <source>Create a list in Brevo</source>
+                <target>在 Brevo 中创建列表</target>
+            </segment>
+        </unit>
+        <unit id="list.create.help">
+            <segment state="final">
+                <source>Creates one empty list in your Brevo account. Afterwards tick it above and save.</source>
+                <target>在您的 Brevo 账户中创建一个空列表。之后请在上方勾选并保存。</target>
+            </segment>
+        </unit>
+        <unit id="list.name">
+            <segment state="final">
+                <source>Name of the list</source>
+                <target>列表名称</target>
+            </segment>
+        </unit>
+        <unit id="list.folder">
+            <segment state="final">
+                <source>Folder in Brevo</source>
+                <target>Brevo 中的文件夹</target>
+            </segment>
+        </unit>
+        <unit id="list.noFolders">
+            <segment state="final">
+                <source>Brevo names no folder. Create one in Brevo first.</source>
+                <target>Brevo 没有列出文件夹。请先在 Brevo 中创建一个。</target>
+            </segment>
+        </unit>
+        <unit id="list.create.submit">
+            <segment state="final">
+                <source>Create list</source>
+                <target>创建列表</target>
+            </segment>
+        </unit>
+        <unit id="sender.domain.title">
+            <segment state="final">
+                <source>What Brevo says about the sender</source>
+                <target>Brevo 对发件人的说明</target>
+            </segment>
+        </unit>
+        <unit id="sender.active">
+            <segment state="final">
+                <source>active</source>
+                <target>已启用</target>
+            </segment>
+        </unit>
+        <unit id="sender.inactive">
+            <segment state="final">
+                <source>not active: confirm the sender in Brevo</source>
+                <target>未启用：请在 Brevo 中确认该发件人</target>
+            </segment>
+        </unit>
+        <unit id="sender.domain">
+            <segment state="final">
+                <source>Sending domain {domain}</source>
+                <target>发送域名 {domain}</target>
+            </segment>
+        </unit>
+        <unit id="sender.authenticated">
+            <segment state="final">
+                <source>authenticated</source>
+                <target>已通过身份验证</target>
+            </segment>
+        </unit>
+        <unit id="sender.notAuthenticated">
+            <segment state="final">
+                <source>not authenticated</source>
+                <target>未通过身份验证</target>
+            </segment>
+        </unit>
+        <unit id="sender.verified">
+            <segment state="final">
+                <source>verified</source>
+                <target>已验证</target>
+            </segment>
+        </unit>
+        <unit id="sender.notVerified">
+            <segment state="final">
+                <source>not verified</source>
+                <target>未验证</target>
+            </segment>
+        </unit>
+        <unit id="sender.domain.unknown">
+            <segment state="final">
+                <source>Brevo does not list the domain {domain}. Add and authenticate it in Brevo, otherwise mails may land in spam.</source>
+                <target>Brevo 未列出域名 {domain}。请在 Brevo 中添加并进行身份验证，否则邮件可能进入垃圾邮件文件夹。</target>
+            </segment>
+        </unit>
+        <unit id="sender.none">
+            <segment state="final">
+                <source>Choose a sender and save. Its state appears here.</source>
+                <target>请选择发件人并保存。其状态会显示在此处。</target>
+            </segment>
+        </unit>
+        <unit id="sender.domain.help">
+            <segment state="final">
+                <source>A domain is authenticated when its DNS entries (DKIM, DMARC) are set. Mail providers reject mail from domains that are not.</source>
+                <target>设置了 DNS 条目（DKIM、DMARC）后，域名即通过身份验证。邮件服务商会拒绝来自未通过身份验证的域名的邮件。</target>
+            </segment>
+        </unit>
+        <unit id="sender.domain.link">
+            <segment state="final">
+                <source>Open the domains in Brevo (new tab)</source>
+                <target>在 Brevo 中打开域名（新标签页）</target>
+            </segment>
+        </unit>
+        <unit id="signup.doubleOptIn.yes">
+            <segment state="final">
+                <source>Sign-up uses double opt-in: yes. Nobody is added to a list before they clicked the link in Brevo’s confirmation mail.</source>
+                <target>订阅使用双重确认：是。在点击 Brevo 确认邮件中的链接之前，不会将任何人加入列表。</target>
+            </segment>
+        </unit>
+        <unit id="signup.doubleOptIn.no">
+            <segment state="final">
+                <source>Sign-up uses double opt-in: no template is set, so no sign-up reaches Brevo.</source>
+                <target>订阅使用双重确认：未设置模板，因此订阅不会到达 Brevo。</target>
+            </segment>
+        </unit>
+        <unit id="versions.title">
+            <segment state="final">
+                <source>Version of the consent text</source>
+                <target>同意文本的版本</target>
+            </segment>
+        </unit>
+        <unit id="versions.text">
+            <segment state="final">
+                <source>Every sign-up stores the text the visitor saw and its version. Changing the text starts a new version for new sign-ups; older records keep theirs.</source>
+                <target>每次订阅都会存储访客看到的文本及其版本。更改文本会为新的订阅开始一个新版本；较早的记录保留其原有版本。</target>
+            </segment>
+        </unit>
+        <unit id="versions.language">
+            <segment state="final">
+                <source>Language</source>
+                <target>语言</target>
+            </segment>
+        </unit>
+        <unit id="versions.hash">
+            <segment state="final">
+                <source>Version</source>
+                <target>版本</target>
+            </segment>
+        </unit>
+        <unit id="versions.since">
+            <segment state="final">
+                <source>In use since</source>
+                <target>开始使用时间</target>
+            </segment>
+        </unit>
+        <unit id="versions.unused">
+            <segment state="final">
+                <source>Not used yet</source>
+                <target>尚未使用</target>
+            </segment>
+        </unit>
+        <unit id="forms.title">
+            <segment state="final">
+                <source>Forms that sign up for the newsletter</source>
+                <target>用于订阅新闻通讯的表单</target>
+            </segment>
+        </unit>
+        <unit id="forms.form">
+            <segment state="final">
+                <source>Form</source>
+                <target>表单</target>
+            </segment>
+        </unit>
+        <unit id="forms.where">
+            <segment state="final">
+                <source>Where</source>
+                <target>位置</target>
+            </segment>
+        </unit>
+        <unit id="forms.list">
+            <segment state="final">
+                <source>List</source>
+                <target>列表</target>
+            </segment>
+        </unit>
+        <unit id="forms.state">
+            <segment state="final">
+                <source>State</source>
+                <target>状态</target>
+            </segment>
+        </unit>
+        <unit id="forms.none">
+            <segment state="final">
+                <source>No form on this site uses the sign-up yet.</source>
+                <target>本站点尚无使用订阅功能的表单。</target>
+            </segment>
+        </unit>
+        <unit id="forms.page">
+            <segment state="final">
+                <source>Page {id}</source>
+                <target>页面 {id}</target>
+            </segment>
+        </unit>
+        <unit id="forms.defaultList">
+            <segment state="final">
+                <source>List for new subscribers</source>
+                <target>新订阅者的列表</target>
+            </segment>
+        </unit>
+        <unit id="forms.state.ready">
+            <segment state="final">
+                <source>Ready</source>
+                <target>就绪</target>
+            </segment>
+        </unit>
+        <unit id="forms.state.twice">
+            <segment state="final">
+                <source>Configured twice: the form also sends a confirmation of its own. Switch that off.</source>
+                <target>重复配置：表单还会发送自己的确认邮件。请将其关闭。</target>
+            </segment>
+        </unit>
+        <unit id="forms.state.listMissing">
+            <segment state="final">
+                <source>List missing</source>
+                <target>缺少列表</target>
+            </segment>
+        </unit>
+        <unit id="forms.state.noTemplate">
+            <segment state="final">
+                <source>No template</source>
+                <target>没有模板</target>
+            </segment>
+        </unit>
+        <unit id="forms.kind.form">
+            <segment state="final">
+                <source>Form</source>
+                <target>表单</target>
+            </segment>
+        </unit>
+        <unit id="forms.kind.femanager">
+            <segment state="final">
+                <source>Member registration and profile</source>
+                <target>会员注册和个人资料</target>
+            </segment>
+        </unit>
+        <unit id="forms.kind.powermail">
+            <segment state="final">
+                <source>Powermail</source>
+                <target>Powermail</target>
+            </segment>
+        </unit>
+        <unit id="requests.title">
+            <segment state="final">
+                <source>Sign-ups that did not go through</source>
+                <target>未能完成的订阅</target>
+            </segment>
+        </unit>
+        <unit id="requests.text">
+            <segment state="final">
+                <source>Waiting, failed and suppressed requests. “Send again” asks Brevo once more, after you have fixed the cause.</source>
+                <target>等待中、失败和被抑制的请求。排除原因后，“重新发送”会再次请求 Brevo。</target>
+            </segment>
+        </unit>
+        <unit id="requests.address">
+            <segment state="final">
+                <source>Address</source>
+                <target>地址</target>
+            </segment>
+        </unit>
+        <unit id="requests.requested">
+            <segment state="final">
+                <source>Requested</source>
+                <target>请求时间</target>
+            </segment>
+        </unit>
+        <unit id="requests.state">
+            <segment state="final">
+                <source>What happened</source>
+                <target>发生了什么</target>
+            </segment>
+        </unit>
+        <unit id="requests.action">
+            <segment state="final">
+                <source>Action</source>
+                <target>操作</target>
+            </segment>
+        </unit>
+        <unit id="requests.again">
+            <segment state="final">
+                <source>Send again</source>
+                <target>重新发送</target>
+            </segment>
+        </unit>
+        <unit id="requests.again.for">
+            <segment state="final">
+                <source>Send again for {address}</source>
+                <target>重新发送：{address}</target>
+            </segment>
+        </unit>
+        <unit id="requests.none">
+            <segment state="final">
+                <source>None. Every sign-up reached Brevo.</source>
+                <target>无。每次订阅都已到达 Brevo。</target>
+            </segment>
+        </unit>
+        <unit id="flash.token">
+            <segment state="final">
+                <source>The form had expired. Nothing was changed. Please try again.</source>
+                <target>表单已过期。未做任何更改。请重试。</target>
+            </segment>
+        </unit>
+        <unit id="flash.keyStored">
+            <segment state="final">
+                <source>The API key is stored in the vault.</source>
+                <target>API 密钥已存储在保险库中。</target>
+            </segment>
+        </unit>
+        <unit id="flash.unchanged">
+            <segment state="final">
+                <source>Nothing was changed, so nothing was saved.</source>
+                <target>没有更改，因此未保存任何内容。</target>
+            </segment>
+        </unit>
+        <unit id="flash.saved">
+            <segment state="final">
+                <source>{count, plural, one {Saved. # setting changed.} other {Saved. # settings changed.}}</source>
+                <target>{count, plural, other {已保存。更改了 # 项设置。}}</target>
+            </segment>
+        </unit>
+        <unit id="flash.test.failed">
+            <segment state="final">
+                <source>The connection test failed</source>
+                <target>连接测试失败</target>
+            </segment>
+        </unit>
+        <unit id="flash.test.dryrun">
+            <segment state="final">
+                <source>Dry run: the fictional account “{name}” answered. No request went to Brevo.</source>
+                <target>试运行：虚构账户“{name}”已响应。未向 Brevo 发送请求。</target>
+            </segment>
+        </unit>
+        <unit id="flash.test.live">
+            <segment state="final">
+                <source>Brevo answered: account “{name}”, plan {plan}, {credits, plural, one {# credit} other {# credits}} left.</source>
+                <target>Brevo 已响应：账户“{name}”，套餐 {plan}，{credits, plural, other {剩余 # 点额度。}}</target>
+            </segment>
+        </unit>
+        <unit id="flash.test.live.noCredits">
+            <segment state="final">
+                <source>Brevo answered: account “{name}”, plan {plan}.</source>
+                <target>Brevo 已响应：账户“{name}”，套餐 {plan}。</target>
+            </segment>
+        </unit>
+        <unit id="flash.reloaded">
+            <segment state="final">
+                <source>The lists were read again.</source>
+                <target>已重新读取列表。</target>
+            </segment>
+        </unit>
+        <unit id="flash.list.invalid">
+            <segment state="final">
+                <source>The list was not created: it needs a name of at most 100 characters and a folder.</source>
+                <target>未创建列表：需要不超过 100 个字符的名称和一个文件夹。</target>
+            </segment>
+        </unit>
+        <unit id="flash.list.failed">
+            <segment state="final">
+                <source>The list was not created</source>
+                <target>未创建列表</target>
+            </segment>
+        </unit>
+        <unit id="flash.list.created">
+            <segment state="final">
+                <source>List “{name}” (number {id}) was created. Tick it and save.</source>
+                <target>已创建列表“{name}”（编号 {id}）。请勾选并保存。</target>
+            </segment>
+        </unit>
+        <unit id="flash.sentAgain">
+            <segment state="final">
+                <source>The request was sent again. The list below shows what came of it.</source>
+                <target>请求已重新发送。下方列表显示结果。</target>
+            </segment>
+        </unit>
+        <unit id="flash.notSentAgain">
+            <segment state="final">
+                <source>There was nothing to send for this entry.</source>
+                <target>此条目没有可发送的内容。</target>
+            </segment>
+        </unit>
+        <unit id="flash.noAnswer">
+            <segment state="final">
+                <source>Brevo did not answer.</source>
+                <target>Brevo 没有响应。</target>
+            </segment>
+        </unit>
+    </file>
+</xliff>

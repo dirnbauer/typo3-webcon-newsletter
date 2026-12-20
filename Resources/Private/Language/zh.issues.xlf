@@ -1,0 +1,599 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<xliff version="2.0" xmlns="urn:oasis:names:tc:xliff:document:2.0" srcLang="en" trgLang="zh">
+    <file id="webcon_newsletter.issues">
+        <unit id="heading">
+            <segment state="final">
+                <source>Issues of {site}</source>
+                <target>{site} 的期次</target>
+            </segment>
+        </unit>
+        <unit id="caption">
+            <segment state="final">
+                <source>Newsletter issues of {site}, newest first</source>
+                <target>{site} 的新闻通讯期次，最新的在前</target>
+            </segment>
+        </unit>
+        <unit id="site">
+            <segment state="final">
+                <source>Site</source>
+                <target>站点</target>
+            </segment>
+        </unit>
+        <unit id="new">
+            <segment state="final">
+                <source>New issue</source>
+                <target>新建期次</target>
+            </segment>
+        </unit>
+        <unit id="noSite.title">
+            <segment state="final">
+                <source>No site uses the newsletter yet</source>
+                <target>尚无站点使用新闻通讯</target>
+            </segment>
+        </unit>
+        <unit id="noSite.text">
+            <segment state="final">
+                <source>Add the set “Newsletter” to a site in the site configuration. If a site has it and you do not see it, the site is outside your page mounts.</source>
+                <target>请在站点配置中将集合“新闻通讯”添加到站点。如果某个站点已有该集合而您看不到它，则该站点不在您的页面挂载范围内。</target>
+            </segment>
+        </unit>
+        <unit id="workspace.title">
+            <segment state="final">
+                <source>You are in a workspace</source>
+                <target>您正处于工作区中</target>
+            </segment>
+        </unit>
+        <unit id="workspace.text">
+            <segment state="final">
+                <source>Issues exist in the live workspace only: an issue leaves TYPO3 for Brevo, and Brevo knows no workspaces. Switch to the live workspace to work on issues.</source>
+                <target>期次仅存在于 Live 工作区中：期次会离开 TYPO3 进入 Brevo，而 Brevo 没有工作区的概念。请切换到 Live 工作区来处理期次。</target>
+            </segment>
+        </unit>
+        <unit id="transport.brevo">
+            <segment state="final">
+                <source>Brevo: account {name}, plan {plan}</source>
+                <target>Brevo：账户 {name}，套餐 {plan}</target>
+            </segment>
+        </unit>
+        <unit id="transport.brevoNoAccount">
+            <segment state="final">
+                <source>Brevo: connected. The account could not be read just now.</source>
+                <target>Brevo：已连接。目前无法读取账户。</target>
+            </segment>
+        </unit>
+        <unit id="filter">
+            <segment state="final">
+                <source>Show</source>
+                <target>显示</target>
+            </segment>
+        </unit>
+        <unit id="filter.all">
+            <segment state="final">
+                <source>All states</source>
+                <target>所有状态</target>
+            </segment>
+        </unit>
+        <unit id="filter.apply">
+            <segment state="final">
+                <source>Apply</source>
+                <target>应用</target>
+            </segment>
+        </unit>
+        <unit id="filter.reset">
+            <segment state="final">
+                <source>Show all issues</source>
+                <target>显示所有期次</target>
+            </segment>
+        </unit>
+        <unit id="filter.empty.title">
+            <segment state="final">
+                <source>No issue is in this state</source>
+                <target>没有处于此状态的期次</target>
+            </segment>
+        </unit>
+        <unit id="filter.empty.text">
+            <segment state="final">
+                <source>Other issues of this site exist.</source>
+                <target>本站点还有其他期次。</target>
+            </segment>
+        </unit>
+        <unit id="count">
+            <segment state="final">
+                <source>{count, plural, one {One issue} other {# issues}} of {total}</source>
+                <target>{count, plural, other {# 期}}，共 {total} 期</target>
+            </segment>
+        </unit>
+        <unit id="column.name">
+            <segment state="final">
+                <source>Name</source>
+                <target>名称</target>
+            </segment>
+        </unit>
+        <unit id="column.issueDate">
+            <segment state="final">
+                <source>Date of the issue</source>
+                <target>期次日期</target>
+            </segment>
+        </unit>
+        <unit id="column.language">
+            <segment state="final">
+                <source>Language</source>
+                <target>语言</target>
+            </segment>
+        </unit>
+        <unit id="column.state">
+            <segment state="final">
+                <source>State</source>
+                <target>状态</target>
+            </segment>
+        </unit>
+        <unit id="column.sendDate">
+            <segment state="final">
+                <source>Sending</source>
+                <target>发送</target>
+            </segment>
+        </unit>
+        <unit id="column.recipients">
+            <segment state="final">
+                <source>Recipients</source>
+                <target>收件人</target>
+            </segment>
+        </unit>
+        <unit id="column.changed">
+            <segment state="final">
+                <source>Last change</source>
+                <target>最近更改</target>
+            </segment>
+        </unit>
+        <unit id="column.actions">
+            <segment state="final">
+                <source>Actions</source>
+                <target>操作</target>
+            </segment>
+        </unit>
+        <unit id="sendDate.open">
+            <segment state="final">
+                <source>not set yet</source>
+                <target>尚未设置</target>
+            </segment>
+        </unit>
+        <unit id="recipients.none">
+            <segment state="final">
+                <source>not chosen yet</source>
+                <target>尚未选择</target>
+            </segment>
+        </unit>
+        <unit id="action.continue">
+            <segment state="final">
+                <source>Continue</source>
+                <target>继续</target>
+            </segment>
+        </unit>
+        <unit id="action.continue.label">
+            <segment state="final">
+                <source>Continue “{name}”</source>
+                <target>继续“{name}”</target>
+            </segment>
+        </unit>
+        <unit id="action.details">
+            <segment state="final">
+                <source>Details</source>
+                <target>详情</target>
+            </segment>
+        </unit>
+        <unit id="action.details.label">
+            <segment state="final">
+                <source>Details of “{name}”</source>
+                <target>详情：“{name}”</target>
+            </segment>
+        </unit>
+        <unit id="action.statistics">
+            <segment state="final">
+                <source>Statistics</source>
+                <target>统计</target>
+            </segment>
+        </unit>
+        <unit id="action.statistics.label">
+            <segment state="final">
+                <source>Statistics of “{name}”</source>
+                <target>统计：“{name}”</target>
+            </segment>
+        </unit>
+        <unit id="action.preview">
+            <segment state="final">
+                <source>Preview</source>
+                <target>预览</target>
+            </segment>
+        </unit>
+        <unit id="action.preview.label">
+            <segment state="final">
+                <source>Preview of “{name}” (opens in a new tab)</source>
+                <target>预览“{name}”（在新标签页中打开）</target>
+            </segment>
+        </unit>
+        <unit id="action.brevo">
+            <segment state="final">
+                <source>Open Brevo</source>
+                <target>打开 Brevo</target>
+            </segment>
+        </unit>
+        <unit id="action.brevo.label">
+            <segment state="final">
+                <source>Open Brevo for “{name}” (opens in a new tab)</source>
+                <target>打开 Brevo 查看“{name}”（在新标签页中打开）</target>
+            </segment>
+        </unit>
+        <unit id="action.cancel">
+            <segment state="final">
+                <source>Cancel schedule</source>
+                <target>取消排期</target>
+            </segment>
+        </unit>
+        <unit id="action.cancel.label">
+            <segment state="final">
+                <source>Cancel schedule of “{name}”</source>
+                <target>取消排期：“{name}”</target>
+            </segment>
+        </unit>
+        <unit id="action.duplicate">
+            <segment state="final">
+                <source>Duplicate</source>
+                <target>复制</target>
+            </segment>
+        </unit>
+        <unit id="action.duplicate.label">
+            <segment state="final">
+                <source>Duplicate “{name}”</source>
+                <target>复制“{name}”</target>
+            </segment>
+        </unit>
+        <unit id="action.delete">
+            <segment state="final">
+                <source>Delete</source>
+                <target>删除</target>
+            </segment>
+        </unit>
+        <unit id="action.delete.label">
+            <segment state="final">
+                <source>Delete “{name}”</source>
+                <target>删除“{name}”</target>
+            </segment>
+        </unit>
+        <unit id="action.lookUp">
+            <segment state="final">
+                <source>Look in Brevo</source>
+                <target>在 Brevo 中查找</target>
+            </segment>
+        </unit>
+        <unit id="delete.confirm">
+            <segment state="final">
+                <source>Delete the draft “{name}”? Its items and texts go with it.</source>
+                <target>删除草稿“{name}”？其条目和文本也会一并删除。</target>
+            </segment>
+        </unit>
+        <unit id="cancel.confirm">
+            <segment state="final">
+                <source>Cancel the schedule of “{name}”? The issue stays a draft in Brevo and is not sent.</source>
+                <target>取消“{name}”的排期？本期会作为草稿保留在 Brevo 中，不会发送。</target>
+            </segment>
+        </unit>
+        <unit id="deleted">
+            <segment state="final">
+                <source>“{name}” is deleted.</source>
+                <target>“{name}”已删除。</target>
+            </segment>
+        </unit>
+        <unit id="duplicated">
+            <segment state="final">
+                <source>This is a copy of “{name}”. Give it a name of its own, then collect the content again in step 2.</source>
+                <target>这是“{name}”的副本。请为其起一个自己的名称，然后在第 2 步中重新收集内容。</target>
+            </segment>
+        </unit>
+        <unit id="copyOf">
+            <segment state="final">
+                <source>{number, plural, one {Copy of {name}} other {Copy # of {name}}}</source>
+                <target>{number, plural, =1 {{name} 的副本} other {{name} 的副本 #}}</target>
+            </segment>
+        </unit>
+        <unit id="cancelled">
+            <segment state="final">
+                <source>The schedule of “{name}” is cancelled. The issue is not sent.</source>
+                <target>“{name}”的排期已取消。本期不会发送。</target>
+            </segment>
+        </unit>
+        <unit id="lookedUp.found">
+            <segment state="final">
+                <source>Brevo has “{name}”. It is a draft there.</source>
+                <target>Brevo 中有“{name}”。它在那里是草稿。</target>
+            </segment>
+        </unit>
+        <unit id="lookedUp.notFound">
+            <segment state="final">
+                <source>Brevo does not have “{name}”. It is approved and can be handed over again.</source>
+                <target>Brevo 中没有“{name}”。它已获批准，可以重新移交。</target>
+            </segment>
+        </unit>
+        <unit id="error.denied">
+            <segment state="final">
+                <source>This was not possible: the issue is gone, the page was open for too long, or you lack the permission.</source>
+                <target>无法执行此操作：该期次已不存在、页面打开时间过长，或您缺少权限。</target>
+            </segment>
+        </unit>
+        <unit id="empty.title">
+            <segment state="final">
+                <source>No issues yet</source>
+                <target>尚无期次</target>
+            </segment>
+        </unit>
+        <unit id="empty.text">
+            <segment state="final">
+                <source>An issue is one newsletter: a wizard puts it together from pages and news of the site, in seven steps, and hands it to Brevo.</source>
+                <target>一期就是一份新闻通讯：向导分七步用站点的页面和新闻将其编排好，并移交给 Brevo。</target>
+            </segment>
+        </unit>
+        <unit id="empty.denied">
+            <segment state="final">
+                <source>You may read issues, but not create them. Please ask an administrator for write access.</source>
+                <target>您可以阅读期次，但不能创建。请向管理员申请写入权限。</target>
+            </segment>
+        </unit>
+        <unit id="gaps.title">
+            <segment state="final">
+                <source>The master data are not complete</source>
+                <target>主数据不完整</target>
+            </segment>
+        </unit>
+        <unit id="gaps.text">
+            <segment state="final">
+                <source>You can prepare an issue now. It can be handed over once these are filled in:</source>
+                <target>您现在就可以准备一期内容。填写以下各项后即可移交：</target>
+            </segment>
+        </unit>
+        <unit id="gaps.link">
+            <segment state="final">
+                <source>Open the master data</source>
+                <target>打开主数据</target>
+            </segment>
+        </unit>
+        <unit id="gaps.ask">
+            <segment state="final">
+                <source>Please ask somebody who may edit the master data.</source>
+                <target>请联系有权编辑主数据的人员。</target>
+            </segment>
+        </unit>
+        <unit id="gap.imprint">
+            <segment state="final">
+                <source>Imprint page</source>
+                <target>版本说明页面</target>
+            </segment>
+        </unit>
+        <unit id="gap.privacy">
+            <segment state="final">
+                <source>Privacy page</source>
+                <target>隐私声明页面</target>
+            </segment>
+        </unit>
+        <unit id="gap.tracking">
+            <segment state="final">
+                <source>Decision on tracking</source>
+                <target>关于跟踪的决定</target>
+            </segment>
+        </unit>
+        <unit id="detail.facts">
+            <segment state="final">
+                <source>The issue</source>
+                <target>本期概况</target>
+            </segment>
+        </unit>
+        <unit id="detail.subject">
+            <segment state="final">
+                <source>Subject</source>
+                <target>邮件主题</target>
+            </segment>
+        </unit>
+        <unit id="detail.campaign">
+            <segment state="final">
+                <source>Campaign number in Brevo</source>
+                <target>Brevo 中的营销活动编号</target>
+            </segment>
+        </unit>
+        <unit id="detail.campaignDryRun">
+            <segment state="final">
+                <source>Campaign number (dry run, fictional)</source>
+                <target>营销活动编号（试运行，虚构）</target>
+            </segment>
+        </unit>
+        <unit id="detail.approved">
+            <segment state="final">
+                <source>Approved by</source>
+                <target>批准人</target>
+            </segment>
+        </unit>
+        <unit id="detail.sent">
+            <segment state="final">
+                <source>Sent on</source>
+                <target>发送时间</target>
+            </segment>
+        </unit>
+        <unit id="detail.error">
+            <segment state="final">
+                <source>The last call to Brevo failed</source>
+                <target>最近一次调用 Brevo 失败</target>
+            </segment>
+        </unit>
+        <unit id="state.draft.help">
+            <segment state="final">
+                <source>This issue is a draft.</source>
+                <target>本期是草稿。</target>
+            </segment>
+        </unit>
+        <unit id="state.approved.help">
+            <segment state="final">
+                <source>This issue is approved and waits for the hand-over.</source>
+                <target>本期已批准，等待移交。</target>
+            </segment>
+        </unit>
+        <unit id="state.handing_over.help">
+            <segment state="final">
+                <source>The hand-over is running. If this does not change within a minute, choose “Look in Brevo”.</source>
+                <target>正在移交。如果一分钟内没有变化，请选择“在 Brevo 中查找”。</target>
+            </segment>
+        </unit>
+        <unit id="state.unknown.help">
+            <segment state="final">
+                <source>Brevo did not answer in time, so it is unclear whether the campaign exists there. “Look in Brevo” finds out. Nothing is created twice.</source>
+                <target>Brevo 未及时响应，因此不清楚营销活动是否已在那里。“在 Brevo 中查找”可以查明。不会重复创建任何内容。</target>
+            </segment>
+        </unit>
+        <unit id="state.handed_over.help">
+            <segment state="final">
+                <source>This issue is a draft in Brevo. It is not sent before it is scheduled.</source>
+                <target>本期是 Brevo 中的草稿。在排期之前不会发送。</target>
+            </segment>
+        </unit>
+        <unit id="state.scheduled.help">
+            <segment state="final">
+                <source>This issue is scheduled for {time}. Until the sending starts, the schedule can be cancelled.</source>
+                <target>本期排期于 {time} 发送。在发送开始之前，可以取消排期。</target>
+            </segment>
+        </unit>
+        <unit id="state.sent.help">
+            <segment state="final">
+                <source>This issue was sent. It cannot be changed any more.</source>
+                <target>本期已发送，无法再更改。</target>
+            </segment>
+        </unit>
+        <unit id="state.failed.help">
+            <segment state="final">
+                <source>Brevo refused this issue. Continue it to correct it.</source>
+                <target>Brevo 拒绝了本期。请继续编辑以更正。</target>
+            </segment>
+        </unit>
+        <unit id="statistics">
+            <segment state="final">
+                <source>Statistics</source>
+                <target>统计</target>
+            </segment>
+        </unit>
+        <unit id="statistics.delivered">
+            <segment state="final">
+                <source>Delivered</source>
+                <target>已送达</target>
+            </segment>
+        </unit>
+        <unit id="statistics.hardBounces">
+            <segment state="final">
+                <source>Hard bounces</source>
+                <target>硬退信</target>
+            </segment>
+        </unit>
+        <unit id="statistics.softBounces">
+            <segment state="final">
+                <source>Soft bounces</source>
+                <target>软退信</target>
+            </segment>
+        </unit>
+        <unit id="statistics.unsubscriptions">
+            <segment state="final">
+                <source>Unsubscribes</source>
+                <target>退订</target>
+            </segment>
+        </unit>
+        <unit id="statistics.complaints">
+            <segment state="final">
+                <source>Complaints</source>
+                <target>投诉</target>
+            </segment>
+        </unit>
+        <unit id="statistics.uniqueViews">
+            <segment state="final">
+                <source>Opens</source>
+                <target>打开</target>
+            </segment>
+        </unit>
+        <unit id="statistics.uniqueClicks">
+            <segment state="final">
+                <source>Clicks</source>
+                <target>点击</target>
+            </segment>
+        </unit>
+        <unit id="statistics.readAt">
+            <segment state="final">
+                <source>Read from Brevo on {time}.</source>
+                <target>于 {time} 从 Brevo 读取。</target>
+            </segment>
+        </unit>
+        <unit id="statistics.noTracking">
+            <segment state="final">
+                <source>Opens and clicks are not counted: tracking is off for this site.</source>
+                <target>不统计打开和点击：本站点的跟踪已关闭。</target>
+            </segment>
+        </unit>
+        <unit id="statistics.tracking">
+            <segment state="final">
+                <source>Apple Mail opens every mail in advance, so the number of opens is too high.</source>
+                <target>Apple Mail 会预先打开每封邮件，因此打开次数偏高。</target>
+            </segment>
+        </unit>
+        <unit id="timeline">
+            <segment state="final">
+                <source>What happened</source>
+                <target>经过</target>
+            </segment>
+        </unit>
+        <unit id="log.system">
+            <segment state="final">
+                <source>System</source>
+                <target>系统</target>
+            </segment>
+        </unit>
+        <unit id="log.fromTo">
+            <segment state="final">
+                <source>from “{from}” to “{to}”</source>
+                <target>从“{from}”到“{to}”</target>
+            </segment>
+        </unit>
+        <unit id="log.collected">
+            <segment state="final">
+                <source>{included} included, {excluded} left out</source>
+                <target>纳入 {included} 条，排除 {excluded} 条</target>
+            </segment>
+        </unit>
+        <unit id="log.testSent">
+            <segment state="final">
+                <source>{count, plural, =0 {to no address} one {to one address} other {to # addresses}}</source>
+                <target>{count, plural, =0 {未发送至任何地址} other {发送至 # 个地址}}</target>
+            </segment>
+        </unit>
+        <unit id="log.dryRun">
+            <segment state="final">
+                <source>recorded instead of the call “{call}”</source>
+                <target>已记录，代替调用“{call}”</target>
+            </segment>
+        </unit>
+        <unit id="snapshot">
+            <segment state="final">
+                <source>The mail</source>
+                <target>邮件</target>
+            </segment>
+        </unit>
+        <unit id="snapshot.title">
+            <segment state="final">
+                <source>The mail as it was approved</source>
+                <target>批准时的邮件</target>
+            </segment>
+        </unit>
+        <unit id="snapshot.help">
+            <segment state="final">
+                <source>The mail exactly as it was approved.</source>
+                <target>与批准时完全一致的邮件。</target>
+            </segment>
+        </unit>
+        <unit id="snapshot.live">
+            <segment state="final">
+                <source>The mail as it would be built now. It was not approved yet.</source>
+                <target>按当前内容生成的邮件。尚未批准。</target>
+            </segment>
+        </unit>
+    </file>
+</xliff>

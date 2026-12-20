@@ -1,0 +1,539 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<xliff version="2.0" xmlns="urn:oasis:names:tc:xliff:document:2.0" srcLang="en" trgLang="hu">
+    <file id="webcon_newsletter.db">
+        <unit id="tx_webconnewsletter_issue">
+            <segment state="final">
+                <source>Newsletter issue</source>
+                <target>Hírlevél-lapszám</target>
+            </segment>
+        </unit>
+        <unit id="tx_webconnewsletter_issue.site_identifier">
+            <segment state="final">
+                <source>Site identifier</source>
+                <target>Webhely azonosítója</target>
+            </segment>
+        </unit>
+        <unit id="tx_webconnewsletter_issue.title">
+            <segment state="final">
+                <source>Title</source>
+                <target>Cím</target>
+            </segment>
+        </unit>
+        <unit id="tx_webconnewsletter_issue.occasion">
+            <segment state="final">
+                <source>Occasion</source>
+                <target>Alkalom</target>
+            </segment>
+        </unit>
+        <unit id="tx_webconnewsletter_issue.sys_language_uid">
+            <segment state="final">
+                <source>Language</source>
+                <target>Nyelv</target>
+            </segment>
+        </unit>
+        <unit id="tx_webconnewsletter_issue.issue_date">
+            <segment state="final">
+                <source>Issue date</source>
+                <target>Lapszám dátuma</target>
+            </segment>
+        </unit>
+        <unit id="tx_webconnewsletter_issue.send_at">
+            <segment state="final">
+                <source>Send at</source>
+                <target>Küldés ideje</target>
+            </segment>
+        </unit>
+        <unit id="tx_webconnewsletter_issue.subject">
+            <segment state="final">
+                <source>Subject</source>
+                <target>Tárgy</target>
+            </segment>
+        </unit>
+        <unit id="tx_webconnewsletter_issue.preheader">
+            <segment state="final">
+                <source>Preheader</source>
+                <target>Előnézeti szöveg</target>
+            </segment>
+        </unit>
+        <unit id="tx_webconnewsletter_issue.intro">
+            <segment state="final">
+                <source>Introduction</source>
+                <target>Bevezető</target>
+            </segment>
+        </unit>
+        <unit id="tx_webconnewsletter_issue.sources">
+            <segment state="final">
+                <source>Sources</source>
+                <target>Források</target>
+            </segment>
+        </unit>
+        <unit id="tx_webconnewsletter_issue.list_ids">
+            <segment state="final">
+                <source>Lists</source>
+                <target>Listák</target>
+            </segment>
+        </unit>
+        <unit id="tx_webconnewsletter_issue.segment_ids">
+            <segment state="final">
+                <source>Segments</source>
+                <target>Szegmensek</target>
+            </segment>
+        </unit>
+        <unit id="tx_webconnewsletter_issue.exclusion_list_ids">
+            <segment state="final">
+                <source>Excluded lists</source>
+                <target>Kizárt listák</target>
+            </segment>
+        </unit>
+        <unit id="tx_webconnewsletter_issue.sender_id">
+            <segment state="final">
+                <source>Sender</source>
+                <target>Feladó</target>
+            </segment>
+        </unit>
+        <unit id="tx_webconnewsletter_issue.reply_to">
+            <segment state="final">
+                <source>Reply to</source>
+                <target>Válaszcím</target>
+            </segment>
+        </unit>
+        <unit id="tx_webconnewsletter_issue.consent_confirmed_by">
+            <segment state="final">
+                <source>Consent confirmed by</source>
+                <target>Hozzájárulást megerősítette</target>
+            </segment>
+        </unit>
+        <unit id="tx_webconnewsletter_issue.consent_confirmed_at">
+            <segment state="final">
+                <source>Consent confirmed at</source>
+                <target>Hozzájárulás megerősítésének ideje</target>
+            </segment>
+        </unit>
+        <unit id="tx_webconnewsletter_issue.preset">
+            <segment state="final">
+                <source>Preset</source>
+                <target>Előbeállítás</target>
+            </segment>
+        </unit>
+        <unit id="tx_webconnewsletter_issue.state">
+            <segment state="final">
+                <source>State</source>
+                <target>Állapot</target>
+            </segment>
+        </unit>
+        <unit id="tx_webconnewsletter_issue.transport">
+            <segment state="final">
+                <source>Transport</source>
+                <target>Küldési mód</target>
+            </segment>
+        </unit>
+        <unit id="tx_webconnewsletter_issue.handover_uuid">
+            <segment state="final">
+                <source>Hand-over id</source>
+                <target>Átadás azonosítója</target>
+            </segment>
+        </unit>
+        <unit id="tx_webconnewsletter_issue.brevo_campaign_id">
+            <segment state="final">
+                <source>Brevo campaign id</source>
+                <target>Brevo-kampány azonosítója</target>
+            </segment>
+        </unit>
+        <unit id="tx_webconnewsletter_issue.html_snapshot">
+            <segment state="final">
+                <source>HTML snapshot</source>
+                <target>HTML-pillanatkép</target>
+            </segment>
+        </unit>
+        <unit id="tx_webconnewsletter_issue.text_snapshot">
+            <segment state="final">
+                <source>Text snapshot</source>
+                <target>Szöveges pillanatkép</target>
+            </segment>
+        </unit>
+        <unit id="tx_webconnewsletter_issue.content_hash">
+            <segment state="final">
+                <source>Content hash</source>
+                <target>Tartalom hash-értéke</target>
+            </segment>
+        </unit>
+        <unit id="tx_webconnewsletter_issue.html_bytes">
+            <segment state="final">
+                <source>HTML size in bytes</source>
+                <target>HTML mérete bájtban</target>
+            </segment>
+        </unit>
+        <unit id="tx_webconnewsletter_issue.approved_by">
+            <segment state="final">
+                <source>Approved by</source>
+                <target>Jóváhagyta</target>
+            </segment>
+        </unit>
+        <unit id="tx_webconnewsletter_issue.approved_at">
+            <segment state="final">
+                <source>Approved at</source>
+                <target>Jóváhagyás ideje</target>
+            </segment>
+        </unit>
+        <unit id="tx_webconnewsletter_issue.edited_by">
+            <segment state="final">
+                <source>Edited by</source>
+                <target>Szerkesztette</target>
+            </segment>
+        </unit>
+        <unit id="tx_webconnewsletter_issue.edited_at">
+            <segment state="final">
+                <source>Edited at</source>
+                <target>Szerkesztés ideje</target>
+            </segment>
+        </unit>
+        <unit id="tx_webconnewsletter_issue.test_sent_at">
+            <segment state="final">
+                <source>Test sent at</source>
+                <target>Tesztlevél küldésének ideje</target>
+            </segment>
+        </unit>
+        <unit id="tx_webconnewsletter_issue.handed_over_at">
+            <segment state="final">
+                <source>Handed over at</source>
+                <target>Átadás ideje</target>
+            </segment>
+        </unit>
+        <unit id="tx_webconnewsletter_issue.sent_at">
+            <segment state="final">
+                <source>Sent at</source>
+                <target>Elküldés ideje</target>
+            </segment>
+        </unit>
+        <unit id="tx_webconnewsletter_issue.last_error">
+            <segment state="final">
+                <source>Last error</source>
+                <target>Utolsó hiba</target>
+            </segment>
+        </unit>
+        <unit id="tx_webconnewsletter_issue.statistics">
+            <segment state="final">
+                <source>Statistics</source>
+                <target>Statisztika</target>
+            </segment>
+        </unit>
+        <unit id="tx_webconnewsletter_issue.statistics_read_at">
+            <segment state="final">
+                <source>Statistics read at</source>
+                <target>Statisztika lekérésének ideje</target>
+            </segment>
+        </unit>
+        <unit id="tx_webconnewsletter_issue.cruser_id">
+            <segment state="final">
+                <source>Created by</source>
+                <target>Létrehozta</target>
+            </segment>
+        </unit>
+        <unit id="tx_webconnewsletter_item">
+            <segment state="final">
+                <source>Newsletter item</source>
+                <target>Hírlevélelem</target>
+            </segment>
+        </unit>
+        <unit id="tx_webconnewsletter_item.issue">
+            <segment state="final">
+                <source>Issue</source>
+                <target>Lapszám</target>
+            </segment>
+        </unit>
+        <unit id="tx_webconnewsletter_item.sorting">
+            <segment state="final">
+                <source>Sorting</source>
+                <target>Sorrend</target>
+            </segment>
+        </unit>
+        <unit id="tx_webconnewsletter_item.source">
+            <segment state="final">
+                <source>Source</source>
+                <target>Forrás</target>
+            </segment>
+        </unit>
+        <unit id="tx_webconnewsletter_item.record_table">
+            <segment state="final">
+                <source>Record table</source>
+                <target>Rekord táblája</target>
+            </segment>
+        </unit>
+        <unit id="tx_webconnewsletter_item.record_uid">
+            <segment state="final">
+                <source>Record uid</source>
+                <target>Rekord UID-je</target>
+            </segment>
+        </unit>
+        <unit id="tx_webconnewsletter_item.origin">
+            <segment state="final">
+                <source>Origin</source>
+                <target>Eredet</target>
+            </segment>
+        </unit>
+        <unit id="tx_webconnewsletter_item.title">
+            <segment state="final">
+                <source>Title</source>
+                <target>Cím</target>
+            </segment>
+        </unit>
+        <unit id="tx_webconnewsletter_item.text">
+            <segment state="final">
+                <source>Text</source>
+                <target>Szöveg</target>
+            </segment>
+        </unit>
+        <unit id="tx_webconnewsletter_item.text_source">
+            <segment state="final">
+                <source>Text source</source>
+                <target>Szöveg forrása</target>
+            </segment>
+        </unit>
+        <unit id="tx_webconnewsletter_item.ai_draft">
+            <segment state="final">
+                <source>AI draft</source>
+                <target>MI-piszkozat</target>
+            </segment>
+        </unit>
+        <unit id="tx_webconnewsletter_item.ai_state">
+            <segment state="final">
+                <source>AI state</source>
+                <target>MI-állapot</target>
+            </segment>
+        </unit>
+        <unit id="tx_webconnewsletter_item.ai_model">
+            <segment state="final">
+                <source>AI model</source>
+                <target>MI-modell</target>
+            </segment>
+        </unit>
+        <unit id="tx_webconnewsletter_item.ai_generated_at">
+            <segment state="final">
+                <source>AI draft made at</source>
+                <target>MI-piszkozat készítésének ideje</target>
+            </segment>
+        </unit>
+        <unit id="tx_webconnewsletter_item.ai_accepted_by">
+            <segment state="final">
+                <source>AI draft accepted by</source>
+                <target>MI-piszkozatot elfogadta</target>
+            </segment>
+        </unit>
+        <unit id="tx_webconnewsletter_item.ai_accepted_at">
+            <segment state="final">
+                <source>AI draft accepted at</source>
+                <target>MI-piszkozat elfogadásának ideje</target>
+            </segment>
+        </unit>
+        <unit id="tx_webconnewsletter_item.show_image">
+            <segment state="final">
+                <source>Show image</source>
+                <target>Kép megjelenítése</target>
+            </segment>
+        </unit>
+        <unit id="tx_webconnewsletter_item.image_file">
+            <segment state="final">
+                <source>Image</source>
+                <target>Kép</target>
+            </segment>
+        </unit>
+        <unit id="tx_webconnewsletter_item.url">
+            <segment state="final">
+                <source>URL</source>
+                <target>URL</target>
+            </segment>
+        </unit>
+        <unit id="tx_webconnewsletter_item.record_date">
+            <segment state="final">
+                <source>Record date</source>
+                <target>Rekord dátuma</target>
+            </segment>
+        </unit>
+        <unit id="tx_webconnewsletter_item.excluded">
+            <segment state="final">
+                <source>Excluded</source>
+                <target>Kihagyva</target>
+            </segment>
+        </unit>
+        <unit id="tx_webconnewsletter_log">
+            <segment state="final">
+                <source>Newsletter log entry</source>
+                <target>Hírlevél-naplóbejegyzés</target>
+            </segment>
+        </unit>
+        <unit id="tx_webconnewsletter_log.issue">
+            <segment state="final">
+                <source>Issue</source>
+                <target>Lapszám</target>
+            </segment>
+        </unit>
+        <unit id="tx_webconnewsletter_log.be_user">
+            <segment state="final">
+                <source>Backend user</source>
+                <target>Backend-felhasználó</target>
+            </segment>
+        </unit>
+        <unit id="tx_webconnewsletter_log.action">
+            <segment state="final">
+                <source>Action</source>
+                <target>Művelet</target>
+            </segment>
+        </unit>
+        <unit id="tx_webconnewsletter_log.detail">
+            <segment state="final">
+                <source>Detail</source>
+                <target>Részletek</target>
+            </segment>
+        </unit>
+        <unit id="tx_webconnewsletter_consent">
+            <segment state="final">
+                <source>Newsletter consent record</source>
+                <target>Hírlevél-hozzájárulás bejegyzése</target>
+            </segment>
+        </unit>
+        <unit id="tx_webconnewsletter_consent.site_identifier">
+            <segment state="final">
+                <source>Site identifier</source>
+                <target>Webhely azonosítója</target>
+            </segment>
+        </unit>
+        <unit id="tx_webconnewsletter_consent.email">
+            <segment state="final">
+                <source>E-mail</source>
+                <target>E-mail</target>
+            </segment>
+        </unit>
+        <unit id="tx_webconnewsletter_consent.list_ids">
+            <segment state="final">
+                <source>Lists</source>
+                <target>Listák</target>
+            </segment>
+        </unit>
+        <unit id="tx_webconnewsletter_consent.source">
+            <segment state="final">
+                <source>Source</source>
+                <target>Forrás</target>
+            </segment>
+        </unit>
+        <unit id="tx_webconnewsletter_consent.source_reference">
+            <segment state="final">
+                <source>Source reference</source>
+                <target>Hivatkozás a forrásra</target>
+            </segment>
+        </unit>
+        <unit id="tx_webconnewsletter_consent.page_uid">
+            <segment state="final">
+                <source>Page</source>
+                <target>Oldal</target>
+            </segment>
+        </unit>
+        <unit id="tx_webconnewsletter_consent.sys_language_uid">
+            <segment state="final">
+                <source>Language</source>
+                <target>Nyelv</target>
+            </segment>
+        </unit>
+        <unit id="tx_webconnewsletter_consent.fe_user">
+            <segment state="final">
+                <source>Frontend user</source>
+                <target>Frontend-felhasználó</target>
+            </segment>
+        </unit>
+        <unit id="tx_webconnewsletter_consent.consent_text">
+            <segment state="final">
+                <source>Consent text</source>
+                <target>Hozzájárulás szövege</target>
+            </segment>
+        </unit>
+        <unit id="tx_webconnewsletter_consent.consent_text_hash">
+            <segment state="final">
+                <source>Consent text hash</source>
+                <target>Hozzájárulás szövegének hash-értéke</target>
+            </segment>
+        </unit>
+        <unit id="tx_webconnewsletter_consent.attributes">
+            <segment state="final">
+                <source>Contact attributes, until Brevo has them</source>
+                <target>Kapcsolat jellemzői, amíg a Brevo meg nem kapja</target>
+            </segment>
+        </unit>
+        <unit id="tx_webconnewsletter_consent.tracking_consent">
+            <segment state="final">
+                <source>Tracking consent</source>
+                <target>Hozzájárulás a követéshez</target>
+            </segment>
+        </unit>
+        <unit id="tx_webconnewsletter_consent.ip_address">
+            <segment state="final">
+                <source>IP address</source>
+                <target>IP-cím</target>
+            </segment>
+        </unit>
+        <unit id="tx_webconnewsletter_consent.requested_at">
+            <segment state="final">
+                <source>Requested at</source>
+                <target>Kérés ideje</target>
+            </segment>
+        </unit>
+        <unit id="tx_webconnewsletter_consent.confirm_token_hash">
+            <segment state="final">
+                <source>Confirm token hash</source>
+                <target>Megerősítő token hash-értéke</target>
+            </segment>
+        </unit>
+        <unit id="tx_webconnewsletter_consent.confirmed_at">
+            <segment state="final">
+                <source>Confirmed at</source>
+                <target>Megerősítés ideje</target>
+            </segment>
+        </unit>
+        <unit id="tx_webconnewsletter_consent.verified_at">
+            <segment state="final">
+                <source>Verified at</source>
+                <target>Ellenőrzés ideje</target>
+            </segment>
+        </unit>
+        <unit id="tx_webconnewsletter_consent.withdrawn_at">
+            <segment state="final">
+                <source>Withdrawn at</source>
+                <target>Visszavonás ideje</target>
+            </segment>
+        </unit>
+        <unit id="tx_webconnewsletter_consent.withdrawal_source">
+            <segment state="final">
+                <source>Withdrawal source</source>
+                <target>Visszavonás forrása</target>
+            </segment>
+        </unit>
+        <unit id="tx_webconnewsletter_consent.state">
+            <segment state="final">
+                <source>State</source>
+                <target>Állapot</target>
+            </segment>
+        </unit>
+        <unit id="tx_webconnewsletter_consent.delivery">
+            <segment state="final">
+                <source>Delivery</source>
+                <target>Továbbítás</target>
+            </segment>
+        </unit>
+        <unit id="tx_webconnewsletter_consent.attempts">
+            <segment state="final">
+                <source>Attempts</source>
+                <target>Próbálkozások</target>
+            </segment>
+        </unit>
+        <unit id="tx_webconnewsletter_consent.next_attempt_at">
+            <segment state="final">
+                <source>Next attempt at</source>
+                <target>Következő próbálkozás ideje</target>
+            </segment>
+        </unit>
+        <unit id="tx_webconnewsletter_consent.error_code">
+            <segment state="final">
+                <source>Error code</source>
+                <target>Hibakód</target>
+            </segment>
+        </unit>
+    </file>
+</xliff>

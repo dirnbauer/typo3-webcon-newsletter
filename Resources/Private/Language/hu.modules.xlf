@@ -1,0 +1,137 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<xliff version="2.0" xmlns="urn:oasis:names:tc:xliff:document:2.0" srcLang="en" trgLang="hu">
+    <file id="webcon_newsletter.modules">
+        <unit id="newsletter.title">
+            <segment state="final">
+                <source>Newsletter</source>
+                <target>Hírlevél</target>
+            </segment>
+        </unit>
+        <unit id="newsletter.short_description">
+            <segment state="final">
+                <source>Put issues together and hand them to Brevo</source>
+                <target>Lapszámok összeállítása és átadása a Brevónak</target>
+            </segment>
+        </unit>
+        <unit id="newsletter.description">
+            <segment state="final">
+                <source>Newsletter: put an issue together from pages and news, check it, approve it and hand it to Brevo.</source>
+                <target>Hírlevél: lapszám összeállítása oldalakból és hírekből, ellenőrzése, jóváhagyása és átadása a Brevónak.</target>
+            </segment>
+        </unit>
+        <unit id="issues.title">
+            <segment state="final">
+                <source>Issues</source>
+                <target>Lapszámok</target>
+            </segment>
+        </unit>
+        <unit id="issues.short_description">
+            <segment state="final">
+                <source>Write, check and hand over issues</source>
+                <target>Lapszámok írása, ellenőrzése és átadása</target>
+            </segment>
+        </unit>
+        <unit id="issues.description">
+            <segment state="final">
+                <source>The issues of a site: write a new one in seven steps, check it, approve it and hand it to Brevo.</source>
+                <target>Egy webhely lapszámai: új lapszám írása hét lépésben, ellenőrzése, jóváhagyása és átadása a Brevónak.</target>
+            </segment>
+        </unit>
+        <unit id="masterdata.title">
+            <segment state="final">
+                <source>Master data</source>
+                <target>Törzsadatok</target>
+            </segment>
+        </unit>
+        <unit id="masterdata.short_description">
+            <segment state="final">
+                <source>Sender, company data, sign-up and standard texts</source>
+                <target>Feladó, cégadatok, feliratkozás és standard szövegek</target>
+            </segment>
+        </unit>
+        <unit id="masterdata.description">
+            <segment state="final">
+                <source>What every issue of a site needs: the connection to Brevo, the sender, the company data for the footer, the sign-up, the design and the standard texts.</source>
+                <target>Amire egy webhely minden lapszámának szüksége van: kapcsolat a Brevóval, feladó, cégadatok a lábléchez, feliratkozás, megjelenés és standard szövegek.</target>
+            </segment>
+        </unit>
+        <unit id="clienttests.title">
+            <segment state="final">
+                <source>Client tests</source>
+                <target>Levelezőprogram-tesztek</target>
+            </segment>
+        </unit>
+        <unit id="clienttests.short_description">
+            <segment state="final">
+                <source>See an issue in real mail programs</source>
+                <target>Lapszám megtekintése valódi levelezőprogramokban</target>
+            </segment>
+        </unit>
+        <unit id="clienttests.description">
+            <segment state="final">
+                <source>Built-in checks of an issue, and the way to a testing service that shows it in real mail programs.</source>
+                <target>Egy lapszám beépített ellenőrzései, és az út egy tesztszolgáltatáshoz, amely valódi levelezőprogramokban mutatja meg.</target>
+            </segment>
+        </unit>
+        <unit id="permissions.header">
+            <segment state="final">
+                <source>Newsletter</source>
+                <target>Hírlevél</target>
+            </segment>
+        </unit>
+        <unit id="permissions.approve">
+            <segment state="final">
+                <source>Approve issues</source>
+                <target>Lapszámok jóváhagyása</target>
+            </segment>
+        </unit>
+        <unit id="permissions.approve.description">
+            <segment state="final">
+                <source>Without it an editor can prepare an issue and send test mails.</source>
+                <target>Enélkül a szerkesztő előkészíthet egy lapszámot, és tesztleveleket küldhet.</target>
+            </segment>
+        </unit>
+        <unit id="permissions.handover">
+            <segment state="final">
+                <source>Hand issues over to Brevo</source>
+                <target>Lapszámok átadása a Brevónak</target>
+            </segment>
+        </unit>
+        <unit id="permissions.handover.description">
+            <segment state="final">
+                <source>Create the campaign, schedule it and cancel the schedule.</source>
+                <target>Kampány létrehozása, ütemezése és az ütemezés visszavonása.</target>
+            </segment>
+        </unit>
+        <unit id="permissions.masterdata">
+            <segment state="final">
+                <source>Edit the master data</source>
+                <target>Törzsadatok szerkesztése</target>
+            </segment>
+        </unit>
+        <unit id="permissions.masterdata.description">
+            <segment state="final">
+                <source>Sender, company data, sign-up, design, standard texts and the API key.</source>
+                <target>Feladó, cégadatok, feliratkozás, megjelenés, standard szövegek és az API-kulcs.</target>
+            </segment>
+        </unit>
+        <unit id="permissions.clienttests">
+            <segment state="final">
+                <source>Use the client tests</source>
+                <target>Levelezőprogram-tesztek használata</target>
+            </segment>
+        </unit>
+        <unit id="permissions.clienttests.description">
+            <segment state="final">
+                <source>Send an issue to the testing inbox.</source>
+                <target>Lapszám küldése a tesztpostafiókba.</target>
+            </segment>
+        </unit>
+        <unit id="placeholder.notBuilt">
+            <segment state="final">
+                <source>This screen is not built yet.</source>
+                <target>Ez a képernyő még nem készült el.</target>
+            </segment>
+        </unit>
+    </file>
+</xliff>

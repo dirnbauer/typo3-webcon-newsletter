@@ -1,0 +1,71 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<xliff version="2.0" xmlns="urn:oasis:names:tc:xliff:document:2.0" srcLang="en" trgLang="de">
+    <file id="webcon_newsletter.femanager">
+        <unit id="state.subscribed">
+            <segment state="final">
+                <source>Subscribed</source>
+                <target>Angemeldet</target>
+            </segment>
+        </unit>
+        <unit id="state.pending">
+            <segment state="final">
+                <source>Confirmation pending: check your inbox</source>
+                <target>Bestätigung ausständig: Bitte prüfen Sie Ihr Postfach</target>
+            </segment>
+        </unit>
+        <unit id="state.not_subscribed">
+            <segment state="final">
+                <source>Not subscribed</source>
+                <target>Nicht angemeldet</target>
+            </segment>
+        </unit>
+        <unit id="state.unknown">
+            <segment state="final">
+                <source>The state cannot be read right now. Your choice is kept.</source>
+                <target>Der Status kann gerade nicht gelesen werden. Ihre Auswahl bleibt erhalten.</target>
+            </segment>
+        </unit>
+        <unit id="field.legend">
+            <segment state="final">
+                <source>Newsletter</source>
+                <target>Newsletter</target>
+            </segment>
+        </unit>
+        <unit id="field.state">
+            <segment state="final">
+                <source>Your subscription:</source>
+                <target>Ihr Abonnement:</target>
+            </segment>
+        </unit>
+        <unit id="notice.pending">
+            <segment state="final">
+                <source>Newsletter: if this address is not subscribed yet, an e-mail with a link arrives within a few minutes. The subscription begins when you open that link.</source>
+                <target>Newsletter: Wenn diese Adresse noch nicht angemeldet ist, kommt in wenigen Minuten eine E-Mail mit einem Link. Das Abonnement beginnt, wenn Sie diesen Link öffnen.</target>
+            </segment>
+        </unit>
+        <unit id="notice.unsubscribed">
+            <segment state="final">
+                <source>Your account no longer asks for the newsletter. If one still arrives, use the link at its end.</source>
+                <target>Ihr Konto fordert den Newsletter nicht mehr an. Falls noch einer ankommt, nutzen Sie den Link an seinem Ende.</target>
+            </segment>
+        </unit>
+        <unit id="notice.error">
+            <segment state="final">
+                <source>Your newsletter subscription could not be changed. Please try again later.</source>
+                <target>Ihr Newsletter-Abonnement konnte nicht geändert werden. Bitte versuchen Sie es später noch einmal.</target>
+            </segment>
+        </unit>
+        <unit id="db.subscribe">
+            <segment state="final">
+                <source>Wants the newsletter</source>
+                <target>Möchte den Newsletter</target>
+            </segment>
+        </unit>
+        <unit id="db.subscribe.description">
+            <segment state="final">
+                <source>What the member chose in the form. Brevo holds who is really subscribed.</source>
+                <target>Die Auswahl im Formular. Wer tatsächlich angemeldet ist, steht in Brevo.</target>
+            </segment>
+        </unit>
+    </file>
+</xliff>

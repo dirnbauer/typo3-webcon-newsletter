@@ -1,0 +1,137 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<xliff version="2.0" xmlns="urn:oasis:names:tc:xliff:document:2.0" srcLang="en" trgLang="de">
+    <file id="webcon_newsletter.modules">
+        <unit id="newsletter.title">
+            <segment state="final">
+                <source>Newsletter</source>
+                <target>Newsletter</target>
+            </segment>
+        </unit>
+        <unit id="newsletter.short_description">
+            <segment state="final">
+                <source>Put issues together and hand them to Brevo</source>
+                <target>Ausgaben zusammenstellen und an Brevo übergeben</target>
+            </segment>
+        </unit>
+        <unit id="newsletter.description">
+            <segment state="final">
+                <source>Newsletter: put an issue together from pages and news, check it, approve it and hand it to Brevo.</source>
+                <target>Newsletter: eine Ausgabe aus Seiten und News zusammenstellen, prüfen, freigeben und an Brevo übergeben.</target>
+            </segment>
+        </unit>
+        <unit id="issues.title">
+            <segment state="final">
+                <source>Issues</source>
+                <target>Ausgaben</target>
+            </segment>
+        </unit>
+        <unit id="issues.short_description">
+            <segment state="final">
+                <source>Write, check and hand over issues</source>
+                <target>Ausgaben schreiben, prüfen und übergeben</target>
+            </segment>
+        </unit>
+        <unit id="issues.description">
+            <segment state="final">
+                <source>The issues of a site: write a new one in seven steps, check it, approve it and hand it to Brevo.</source>
+                <target>Die Ausgaben einer Website: in sieben Schritten eine neue schreiben, prüfen, freigeben und an Brevo übergeben.</target>
+            </segment>
+        </unit>
+        <unit id="masterdata.title">
+            <segment state="final">
+                <source>Master data</source>
+                <target>Stammdaten</target>
+            </segment>
+        </unit>
+        <unit id="masterdata.short_description">
+            <segment state="final">
+                <source>Sender, company data, sign-up and standard texts</source>
+                <target>Absender, Firmendaten, Anmeldung und Standardtexte</target>
+            </segment>
+        </unit>
+        <unit id="masterdata.description">
+            <segment state="final">
+                <source>What every issue of a site needs: the connection to Brevo, the sender, the company data for the footer, the sign-up, the design and the standard texts.</source>
+                <target>Was jede Ausgabe einer Website braucht: die Verbindung zu Brevo, den Absender, die Firmendaten für die Fußzeile, die Anmeldung, die Gestaltung und die Standardtexte.</target>
+            </segment>
+        </unit>
+        <unit id="clienttests.title">
+            <segment state="final">
+                <source>Client tests</source>
+                <target>Mailprogramm-Tests</target>
+            </segment>
+        </unit>
+        <unit id="clienttests.short_description">
+            <segment state="final">
+                <source>See an issue in real mail programs</source>
+                <target>Eine Ausgabe in echten Mailprogrammen ansehen</target>
+            </segment>
+        </unit>
+        <unit id="clienttests.description">
+            <segment state="final">
+                <source>Built-in checks of an issue, and the way to a testing service that shows it in real mail programs.</source>
+                <target>Eingebaute Prüfungen einer Ausgabe und der Weg zu einem Testdienst, der sie in echten Mailprogrammen zeigt.</target>
+            </segment>
+        </unit>
+        <unit id="permissions.header">
+            <segment state="final">
+                <source>Newsletter</source>
+                <target>Newsletter</target>
+            </segment>
+        </unit>
+        <unit id="permissions.approve">
+            <segment state="final">
+                <source>Approve issues</source>
+                <target>Ausgaben freigeben</target>
+            </segment>
+        </unit>
+        <unit id="permissions.approve.description">
+            <segment state="final">
+                <source>Without it an editor can prepare an issue and send test mails.</source>
+                <target>Ohne diese Berechtigung kann die Redaktion eine Ausgabe vorbereiten und Testmails senden.</target>
+            </segment>
+        </unit>
+        <unit id="permissions.handover">
+            <segment state="final">
+                <source>Hand issues over to Brevo</source>
+                <target>Ausgaben an Brevo übergeben</target>
+            </segment>
+        </unit>
+        <unit id="permissions.handover.description">
+            <segment state="final">
+                <source>Create the campaign, schedule it and cancel the schedule.</source>
+                <target>Die Kampagne anlegen, den Versand planen und die Planung aufheben.</target>
+            </segment>
+        </unit>
+        <unit id="permissions.masterdata">
+            <segment state="final">
+                <source>Edit the master data</source>
+                <target>Stammdaten bearbeiten</target>
+            </segment>
+        </unit>
+        <unit id="permissions.masterdata.description">
+            <segment state="final">
+                <source>Sender, company data, sign-up, design, standard texts and the API key.</source>
+                <target>Absender, Firmendaten, Anmeldung, Gestaltung, Standardtexte und API-Schlüssel.</target>
+            </segment>
+        </unit>
+        <unit id="permissions.clienttests">
+            <segment state="final">
+                <source>Use the client tests</source>
+                <target>Mailprogramm-Tests verwenden</target>
+            </segment>
+        </unit>
+        <unit id="permissions.clienttests.description">
+            <segment state="final">
+                <source>Send an issue to the testing inbox.</source>
+                <target>Eine Ausgabe an das Testpostfach senden.</target>
+            </segment>
+        </unit>
+        <unit id="placeholder.notBuilt">
+            <segment state="final">
+                <source>This screen is not built yet.</source>
+                <target>Diese Ansicht ist noch nicht gebaut.</target>
+            </segment>
+        </unit>
+    </file>
+</xliff>

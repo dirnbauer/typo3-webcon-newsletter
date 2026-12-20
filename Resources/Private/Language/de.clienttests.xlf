@@ -1,0 +1,665 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<xliff version="2.0" xmlns="urn:oasis:names:tc:xliff:document:2.0" srcLang="en" trgLang="de">
+    <file id="webcon_newsletter.clienttests">
+        <unit id="heading">
+            <segment state="final">
+                <source>Client tests of {site}</source>
+                <target>Mailprogramm-Tests von {site}</target>
+            </segment>
+        </unit>
+        <unit id="intro">
+            <segment state="final">
+                <source>People read a newsletter in many mail programs, and each draws it a little differently. Here you check an issue before it goes out: first with checks that run on this server, then in real mail programs through a testing service.</source>
+                <target>Ein Newsletter wird in vielen Mailprogrammen gelesen, und jedes stellt ihn ein wenig anders dar. Hier prüfen Sie eine Ausgabe vor dem Versand: zuerst mit Prüfungen, die auf diesem Server laufen, dann über einen Testdienst in echten Mailprogrammen.</target>
+            </segment>
+        </unit>
+        <unit id="site">
+            <segment state="final">
+                <source>Site</source>
+                <target>Website</target>
+            </segment>
+        </unit>
+        <unit id="denied.title">
+            <segment state="final">
+                <source>You may not use the client tests</source>
+                <target>Sie dürfen die Mailprogramm-Tests nicht verwenden</target>
+            </segment>
+        </unit>
+        <unit id="denied.text">
+            <segment state="final">
+                <source>Ask an administrator for the permission “Use the client tests” in your backend group.</source>
+                <target>Bitten Sie die Administration um die Berechtigung „Mailprogramm-Tests verwenden“ in Ihrer Backend-Gruppe.</target>
+            </segment>
+        </unit>
+        <unit id="noSite.title">
+            <segment state="final">
+                <source>No site uses the newsletter yet</source>
+                <target>Noch keine Website verwendet den Newsletter</target>
+            </segment>
+        </unit>
+        <unit id="noSite.text">
+            <segment state="final">
+                <source>Add the set “Newsletter” to a site (Site Management → Sites → Sets). The site then appears here.</source>
+                <target>Fügen Sie einer Website das Set „Newsletter“ hinzu (Websiteverwaltung → Websites → Sets). Danach erscheint die Website hier.</target>
+            </segment>
+        </unit>
+        <unit id="issues.title">
+            <segment state="final">
+                <source>1. Choose an issue</source>
+                <target>1. Ausgabe wählen</target>
+            </segment>
+        </unit>
+        <unit id="issues.column.title">
+            <segment state="final">
+                <source>Issue</source>
+                <target>Ausgabe</target>
+            </segment>
+        </unit>
+        <unit id="issues.column.date">
+            <segment state="final">
+                <source>Date</source>
+                <target>Datum</target>
+            </segment>
+        </unit>
+        <unit id="issues.column.state">
+            <segment state="final">
+                <source>State</source>
+                <target>Status</target>
+            </segment>
+        </unit>
+        <unit id="issues.chosen">
+            <segment state="final">
+                <source>Chosen</source>
+                <target>Gewählt</target>
+            </segment>
+        </unit>
+        <unit id="issues.choose">
+            <segment state="final">
+                <source>Check this issue</source>
+                <target>Diese Ausgabe prüfen</target>
+            </segment>
+        </unit>
+        <unit id="issues.choose.for">
+            <segment state="final">
+                <source>Check the issue “{title}”</source>
+                <target>Ausgabe „{title}“ prüfen</target>
+            </segment>
+        </unit>
+        <unit id="issues.more">
+            <segment state="final">
+                <source>{count, plural, one {# older issue is not listed.} other {# older issues are not listed.}}</source>
+                <target>{count, plural, one {# ältere Ausgabe ist nicht aufgeführt.} other {# ältere Ausgaben sind nicht aufgeführt.}}</target>
+            </segment>
+        </unit>
+        <unit id="issues.none.title">
+            <segment state="final">
+                <source>There is no issue yet</source>
+                <target>Es gibt noch keine Ausgabe</target>
+            </segment>
+        </unit>
+        <unit id="issues.none.text">
+            <segment state="final">
+                <source>Create an issue in the module “Issues”. It then appears here and can be checked.</source>
+                <target>Legen Sie im Modul „Ausgaben“ eine Ausgabe an. Danach erscheint sie hier und kann geprüft werden.</target>
+            </segment>
+        </unit>
+        <unit id="checks.title">
+            <segment state="final">
+                <source>2. Built-in checks for “{title}”</source>
+                <target>2. Eingebaute Prüfungen für „{title}“</target>
+            </segment>
+        </unit>
+        <unit id="checks.intro">
+            <segment state="final">
+                <source>They run on this server, cost nothing and send nothing anywhere.</source>
+                <target>Sie laufen auf diesem Server, kosten nichts und senden nichts nach außen.</target>
+            </segment>
+        </unit>
+        <unit id="checks.limit">
+            <segment state="final">
+                <source>These checks read the mail's code. They cannot see how a mail program draws it; the testing service below shows that.</source>
+                <target>Diese Prüfungen lesen den Code der Mail. Wie ein Mailprogramm sie darstellt, sehen sie nicht. Das zeigt der Testdienst weiter unten.</target>
+            </segment>
+        </unit>
+        <unit id="checks.failed.title">
+            <segment state="final">
+                <source>The issue could not be built</source>
+                <target>Die Ausgabe konnte nicht gebaut werden</target>
+            </segment>
+        </unit>
+        <unit id="checks.failed.todo">
+            <segment state="final">
+                <source>Open the issue in the module “Issues” and look at its preview. The message there says what is missing.</source>
+                <target>Öffnen Sie die Ausgabe im Modul „Ausgaben“ und sehen Sie sich die Vorschau an. Die Meldung dort sagt, was fehlt.</target>
+            </segment>
+        </unit>
+        <unit id="checks.failed.unknown">
+            <segment state="final">
+                <source>Building the mail stopped with an error.</source>
+                <target>Beim Bauen der Mail ist ein Fehler aufgetreten.</target>
+            </segment>
+        </unit>
+        <unit id="summary.passed">
+            <segment state="final">
+                <source>{count, plural, one {The check found nothing.} other {All # checks found nothing.}}</source>
+                <target>{count, plural, one {Die Prüfung hat nichts gefunden.} other {Alle # Prüfungen haben nichts gefunden.}}</target>
+            </segment>
+        </unit>
+        <unit id="summary.warnings">
+            <segment state="final">
+                <source>{count, plural, one {# check asks you to take a look.} other {# checks ask you to take a look.}}</source>
+                <target>{count, plural, one {# Prüfung bittet Sie, etwas anzusehen.} other {# Prüfungen bitten Sie, etwas anzusehen.}}</target>
+            </segment>
+        </unit>
+        <unit id="summary.blocking">
+            <segment state="final">
+                <source>{count, plural, one {# check found something that must be fixed before sending.} other {# checks found something that must be fixed before sending.}}</source>
+                <target>{count, plural, one {# Prüfung hat etwas gefunden, das vor dem Versand behoben werden muss.} other {# Prüfungen haben etwas gefunden, das vor dem Versand behoben werden muss.}}</target>
+            </segment>
+        </unit>
+        <unit id="state.passed">
+            <segment state="final">
+                <source>Fine</source>
+                <target>In Ordnung</target>
+            </segment>
+        </unit>
+        <unit id="state.warning">
+            <segment state="final">
+                <source>Take a look</source>
+                <target>Bitte ansehen</target>
+            </segment>
+        </unit>
+        <unit id="state.blocking">
+            <segment state="final">
+                <source>Must be fixed</source>
+                <target>Muss behoben werden</target>
+            </segment>
+        </unit>
+        <unit id="check.size.title">
+            <segment state="final">
+                <source>Size</source>
+                <target>Größe</target>
+            </segment>
+        </unit>
+        <unit id="check.size.passed">
+            <segment state="final">
+                <source>{kilobytes} KB. Gmail cuts messages above about 102 KB; this one is well below.</source>
+                <target>{kilobytes} KB. Gmail schneidet Nachrichten über etwa 102 KB ab; diese liegt deutlich darunter.</target>
+            </segment>
+        </unit>
+        <unit id="check.size.warning">
+            <segment state="final">
+                <source>{kilobytes} KB. Gmail cuts messages above about 102 KB, and the part that is cut holds the unsubscribe link. Take out an article or shorten texts.</source>
+                <target>{kilobytes} KB. Gmail schneidet Nachrichten über etwa 102 KB ab, und im abgeschnittenen Teil steht der Abmeldelink. Nehmen Sie einen Beitrag heraus oder kürzen Sie Texte.</target>
+            </segment>
+        </unit>
+        <unit id="check.size.blocking">
+            <segment state="final">
+                <source>{kilobytes} KB. Gmail cuts messages above about 102 KB, and the part that is cut holds the unsubscribe link. Take out articles until the issue is below 100 KB.</source>
+                <target>{kilobytes} KB. Gmail schneidet Nachrichten über etwa 102 KB ab, und im abgeschnittenen Teil steht der Abmeldelink. Nehmen Sie Beiträge heraus, bis die Ausgabe unter 100 KB liegt.</target>
+            </segment>
+        </unit>
+        <unit id="check.links.title">
+            <segment state="final">
+                <source>Links</source>
+                <target>Links</target>
+            </segment>
+        </unit>
+        <unit id="check.links.passed">
+            <segment state="final">
+                <source>{count, plural, =0 {The mail has no links.} one {# link, with a full secure address and words to click on.} other {All # links have a full secure address and words to click on.}}</source>
+                <target>{count, plural, =0 {Die Mail hat keine Links.} one {# Link, mit vollständiger sicherer Adresse und anklickbarem Text.} other {Alle # Links haben eine vollständige sichere Adresse und anklickbaren Text.}}</target>
+            </segment>
+        </unit>
+        <unit id="check.links.blocking">
+            <segment state="final">
+                <source>{count, plural, one {# link will not work in a mail program.} other {# links will not work in a mail program.}} A link in a mail needs a full address that starts with https:// and words to click on. Correct them in the content they come from:</source>
+                <target>{count, plural, one {# Link funktioniert in einem Mailprogramm nicht.} other {# Links funktionieren in einem Mailprogramm nicht.}} Ein Link in einer Mail braucht eine vollständige Adresse, die mit https:// beginnt, und anklickbaren Text. Korrigieren Sie die Links in dem Inhalt, aus dem sie stammen:</target>
+            </segment>
+        </unit>
+        <unit id="check.images.title">
+            <segment state="final">
+                <source>Pictures</source>
+                <target>Bilder</target>
+            </segment>
+        </unit>
+        <unit id="check.images.passed">
+            <segment state="final">
+                <source>{count, plural, =0 {The mail has no pictures.} one {# picture, with a secure address, a width and an alternative text.} other {All # pictures have a secure address, a width and an alternative text.}}</source>
+                <target>{count, plural, =0 {Die Mail hat keine Bilder.} one {# Bild, mit sicherer Adresse, Breite und Alternativtext.} other {Alle # Bilder haben eine sichere Adresse, eine Breite und einen Alternativtext.}}</target>
+            </segment>
+        </unit>
+        <unit id="check.images.blocking">
+            <segment state="final">
+                <source>{count, plural, one {# picture is incomplete.} other {# pictures are incomplete.}} A picture needs a full address that starts with https://, a width, and an alternative text for people who do not see it. Many programs hide pictures at first. Affected:</source>
+                <target>{count, plural, one {# Bild ist unvollständig.} other {# Bilder sind unvollständig.}} Ein Bild braucht eine vollständige Adresse, die mit https:// beginnt, eine Breite und einen Alternativtext für Menschen, die es nicht sehen. Viele Programme blenden Bilder zuerst aus. Betroffen:</target>
+            </segment>
+        </unit>
+        <unit id="check.contrastLight.title">
+            <segment state="final">
+                <source>Contrast, light colours</source>
+                <target>Kontrast, helle Farben</target>
+            </segment>
+        </unit>
+        <unit id="check.contrastLight.passed">
+            <segment state="final">
+                <source>The weakest pair of text and background reaches {ratio, number, ::.0}:1. At least 4.5:1 is needed to read text easily.</source>
+                <target>Das schwächste Paar aus Text und Hintergrund erreicht {ratio, number, ::.0}:1. Für gut lesbaren Text sind mindestens 4,5:1 nötig.</target>
+            </segment>
+        </unit>
+        <unit id="check.contrastLight.blocking">
+            <segment state="final">
+                <source>Text is too pale on its background; the weakest pair reaches {ratio, number, ::.0}:1 and 4.5:1 is needed. Choose another design preset in the master data. Pairs below the limit:</source>
+                <target>Text hebt sich zu wenig vom Hintergrund ab; das schwächste Paar erreicht {ratio, number, ::.0}:1, nötig sind 4,5:1. Wählen Sie in den Stammdaten ein anderes Preset. Paare unter der Grenze:</target>
+            </segment>
+        </unit>
+        <unit id="check.contrastDark.title">
+            <segment state="final">
+                <source>Contrast, dark colours</source>
+                <target>Kontrast, dunkle Farben</target>
+            </segment>
+        </unit>
+        <unit id="check.contrastDark.passed">
+            <segment state="final">
+                <source>The weakest pair of text and background reaches {ratio, number, ::.0}:1. At least 4.5:1 is needed to read text easily.</source>
+                <target>Das schwächste Paar aus Text und Hintergrund erreicht {ratio, number, ::.0}:1. Für gut lesbaren Text sind mindestens 4,5:1 nötig.</target>
+            </segment>
+        </unit>
+        <unit id="check.contrastDark.blocking">
+            <segment state="final">
+                <source>Text is too pale on its background in dark mode; the weakest pair reaches {ratio, number, ::.0}:1 and 4.5:1 is needed. Choose another design preset in the master data, or send in light colours only. Pairs below the limit:</source>
+                <target>Text hebt sich im Dunkelmodus zu wenig vom Hintergrund ab; das schwächste Paar erreicht {ratio, number, ::.0}:1, nötig sind 4,5:1. Wählen Sie in den Stammdaten ein anderes Preset oder versenden Sie nur in hellen Farben. Paare unter der Grenze:</target>
+            </segment>
+        </unit>
+        <unit id="check.headings.title">
+            <segment state="final">
+                <source>Headings</source>
+                <target>Überschriften</target>
+            </segment>
+        </unit>
+        <unit id="check.headings.passed">
+            <segment state="final">
+                <source>{count, plural, one {# heading.} other {# headings, in order.}} Screen readers use them to move through the mail.</source>
+                <target>{count, plural, one {# Überschrift.} other {# Überschriften, in richtiger Reihenfolge.}} Screenreader bewegen sich damit durch die Mail.</target>
+            </segment>
+        </unit>
+        <unit id="check.headings.warning">
+            <segment state="final">
+                <source>The headings are out of order. A mail needs exactly one main heading and no skipped level, because screen readers use headings to move through the mail. Found:</source>
+                <target>Die Überschriften sind nicht in der richtigen Reihenfolge. Eine Mail braucht genau eine Hauptüberschrift und keine übersprungene Ebene, weil Screenreader sich mit Überschriften durch die Mail bewegen. Gefunden:</target>
+            </segment>
+        </unit>
+        <unit id="check.language.title">
+            <segment state="final">
+                <source>Language</source>
+                <target>Sprache</target>
+            </segment>
+        </unit>
+        <unit id="check.language.passed">
+            <segment state="final">
+                <source>The mail names its language ({language}), so a screen reader reads it in the right voice.</source>
+                <target>Die Mail nennt ihre Sprache ({language}). So liest ein Screenreader sie mit der richtigen Stimme vor.</target>
+            </segment>
+        </unit>
+        <unit id="check.language.blocking">
+            <segment state="final">
+                <source>The mail does not name its language. A screen reader would guess the voice. Check the language of the issue and of the site.</source>
+                <target>Die Mail nennt ihre Sprache nicht. Ein Screenreader müsste die Stimme raten. Prüfen Sie die Sprache der Ausgabe und der Website.</target>
+            </segment>
+        </unit>
+        <unit id="check.text.title">
+            <segment state="final">
+                <source>Text part</source>
+                <target>Textteil</target>
+            </segment>
+        </unit>
+        <unit id="check.text.passed">
+            <segment state="final">
+                <source>A text version with {lines} lines and the unsubscribe link goes along. Programs that show no HTML use it, and spam filters expect it.</source>
+                <target>Eine Textfassung mit {lines} Zeilen und dem Abmeldelink wird mitgeschickt. Programme ohne HTML-Anzeige verwenden sie, und Spamfilter erwarten sie.</target>
+            </segment>
+        </unit>
+        <unit id="check.text.blocking">
+            <segment state="final">
+                <source>The text version has no unsubscribe link. Every version of the mail must offer a way to unsubscribe.</source>
+                <target>Die Textfassung hat keinen Abmeldelink. Jede Fassung der Mail muss eine Möglichkeit zum Abmelden bieten.</target>
+            </segment>
+        </unit>
+        <unit id="check.textMissing.blocking">
+            <segment state="final">
+                <source>The mail has no text version. Programs that show no HTML would show nothing, and spam filters rate such mails lower.</source>
+                <target>Die Mail hat keine Textfassung. Programme ohne HTML-Anzeige würden nichts zeigen, und Spamfilter bewerten solche Mails schlechter.</target>
+            </segment>
+        </unit>
+        <unit id="programs.title">
+            <segment state="final">
+                <source>3. Real mail programs</source>
+                <target>3. Echte Mailprogramme</target>
+            </segment>
+        </unit>
+        <unit id="programs.intro">
+            <segment state="final">
+                <source>A testing service opens the mail in Outlook, Gmail, Apple Mail and many more, and shows a picture of each.</source>
+                <target>Ein Testdienst öffnet die Mail in Outlook, Gmail, Apple Mail und vielen anderen und zeigt von jedem ein Bild.</target>
+            </segment>
+        </unit>
+        <unit id="dryrun.title">
+            <segment state="final">
+                <source>Dry run</source>
+                <target>Probelauf</target>
+            </segment>
+        </unit>
+        <unit id="dryrun.text">
+            <segment state="final">
+                <source>This site is in dry run, so nothing leaves this server. The button shows an example report instead. Its pictures are drawings and do not show your issue.</source>
+                <target>Diese Website läuft im Probelauf, deshalb verlässt nichts diesen Server. Die Schaltfläche zeigt stattdessen einen Beispielbericht. Seine Bilder sind Zeichnungen und zeigen nicht Ihre Ausgabe.</target>
+            </segment>
+        </unit>
+        <unit id="ready.text">
+            <segment state="final">
+                <source>The issue goes as a test mail through Brevo to the testing inbox {address}. The service receives the mail exactly as Brevo builds it. The pictures appear at the provider a few minutes later.</source>
+                <target>Die Ausgabe geht als Testmail über Brevo an das Testpostfach {address}. Der Dienst erhält die Mail genau so, wie Brevo sie baut. Die Bilder erscheinen einige Minuten später beim Anbieter.</target>
+            </segment>
+        </unit>
+        <unit id="incomplete.title">
+            <segment state="final">
+                <source>The testing inbox is missing</source>
+                <target>Das Testpostfach fehlt</target>
+            </segment>
+        </unit>
+        <unit id="incomplete.text">
+            <segment state="final">
+                <source>A testing service is chosen in the master data, but the address of its testing inbox is empty or not an e-mail address. Without it, nothing can be sent to the service.</source>
+                <target>In den Stammdaten ist ein Testdienst gewählt, aber die Adresse seines Testpostfachs ist leer oder keine E-Mail-Adresse. Ohne sie kann nichts an den Dienst gesendet werden.</target>
+            </segment>
+        </unit>
+        <unit id="none.title">
+            <segment state="final">
+                <source>No testing service is set up for this site</source>
+                <target>Für diese Website ist kein Testdienst eingerichtet</target>
+            </segment>
+        </unit>
+        <unit id="none.text">
+            <segment state="final">
+                <source>It takes four steps, and works with every provider that gives you an address to send tests to:</source>
+                <target>Es sind vier Schritte, und sie funktionieren mit jedem Anbieter, der Ihnen eine Adresse für Tests gibt:</target>
+            </segment>
+        </unit>
+        <unit id="none.step.1">
+            <segment state="final">
+                <source>Open an account at a provider (see below). You pay there; TYPO3 never sees a card number.</source>
+                <target>Eröffnen Sie ein Konto bei einem Anbieter (siehe unten). Sie bezahlen dort; TYPO3 sieht nie eine Kartennummer.</target>
+            </segment>
+        </unit>
+        <unit id="none.step.2">
+            <segment state="final">
+                <source>The provider gives your account a personal address for tests. Add it once as a contact in Brevo, because Brevo sends tests only to contacts it knows.</source>
+                <target>Der Anbieter gibt Ihrem Konto eine eigene Adresse für Tests. Fügen Sie sie einmal in Brevo als Kontakt hinzu, denn Brevo sendet Tests nur an bekannte Kontakte.</target>
+            </segment>
+        </unit>
+        <unit id="none.step.3">
+            <segment state="final">
+                <source>Enter that address in the master data under “Testing service”, and the page where the provider shows its reports.</source>
+                <target>Geben Sie in den Stammdaten unter „Testdienst“ diese Adresse ein und dazu die Seite, auf der der Anbieter seine Berichte zeigt.</target>
+            </segment>
+        </unit>
+        <unit id="none.step.4">
+            <segment state="final">
+                <source>Come back here and send an issue to the testing inbox. Then open the report at the provider.</source>
+                <target>Kommen Sie hierher zurück und senden Sie eine Ausgabe an das Testpostfach. Öffnen Sie dann den Bericht beim Anbieter.</target>
+            </segment>
+        </unit>
+        <unit id="masterdata.link">
+            <segment state="final">
+                <source>Set up the testing service in the master data</source>
+                <target>Testdienst in den Stammdaten einrichten</target>
+            </segment>
+        </unit>
+        <unit id="masterdata.ask">
+            <segment state="final">
+                <source>The master data are edited by somebody with the permission “Edit the master data”. Ask that person to enter the testing inbox.</source>
+                <target>Die Stammdaten bearbeitet, wer die Berechtigung „Stammdaten bearbeiten“ hat. Bitten Sie diese Person, das Testpostfach einzutragen.</target>
+            </segment>
+        </unit>
+        <unit id="send">
+            <segment state="final">
+                <source>Send to the testing inbox</source>
+                <target>An das Testpostfach senden</target>
+            </segment>
+        </unit>
+        <unit id="send.dryrun">
+            <segment state="final">
+                <source>Show an example report</source>
+                <target>Beispielbericht anzeigen</target>
+            </segment>
+        </unit>
+        <unit id="send.issue">
+            <segment state="final">
+                <source>Issue: “{title}”.</source>
+                <target>Ausgabe: „{title}“.</target>
+            </segment>
+        </unit>
+        <unit id="send.noIssue">
+            <segment state="final">
+                <source>Choose an issue above first.</source>
+                <target>Wählen Sie zuerst oben eine Ausgabe.</target>
+            </segment>
+        </unit>
+        <unit id="report.open">
+            <segment state="final">
+                <source>Open report (new tab)</source>
+                <target>Bericht öffnen (neuer Tab)</target>
+            </segment>
+        </unit>
+        <unit id="report.title">
+            <segment state="final">
+                <source>Report</source>
+                <target>Bericht</target>
+            </segment>
+        </unit>
+        <unit id="report.example.title">
+            <segment state="final">
+                <source>Example report</source>
+                <target>Beispielbericht</target>
+            </segment>
+        </unit>
+        <unit id="report.example.text">
+            <segment state="final">
+                <source>This is what a report of a testing service looks like. The pictures are drawings and do not show your issue.</source>
+                <target>So sieht der Bericht eines Testdienstes aus. Die Bilder sind Zeichnungen und zeigen nicht Ihre Ausgabe.</target>
+            </segment>
+        </unit>
+        <unit id="report.example.badge">
+            <segment state="final">
+                <source>Example</source>
+                <target>Beispiel</target>
+            </segment>
+        </unit>
+        <unit id="report.alt">
+            <segment state="final">
+                <source>Picture of the mail in {client}</source>
+                <target>Bild der Mail in {client}</target>
+            </segment>
+        </unit>
+        <unit id="report.passed">
+            <segment state="final">
+                <source>Looks as designed.</source>
+                <target>Sieht aus wie gestaltet.</target>
+            </segment>
+        </unit>
+        <unit id="report.look">
+            <segment state="final">
+                <source>Differs from the design: take a look.</source>
+                <target>Weicht von der Gestaltung ab: bitte ansehen.</target>
+            </segment>
+        </unit>
+        <unit id="providers.title">
+            <segment state="final">
+                <source>Get an account at a provider</source>
+                <target>Konto bei einem Anbieter eröffnen</target>
+            </segment>
+        </unit>
+        <unit id="providers.intro">
+            <segment state="final">
+                <source>Two services that have tested mail programs for many years. You book and pay on the provider's own site.</source>
+                <target>Zwei Dienste, die seit vielen Jahren Mailprogramme testen. Sie buchen und bezahlen auf der Website des Anbieters.</target>
+            </segment>
+        </unit>
+        <unit id="providers.note">
+            <segment state="final">
+                <source>Prices are list prices in US dollars from the providers' own pages, read on the day given. They can change; the provider's page counts.</source>
+                <target>Die Preise sind Listenpreise in US-Dollar von den Seiten der Anbieter, gelesen am angegebenen Tag. Sie können sich ändern; es gilt die Seite des Anbieters.</target>
+            </segment>
+        </unit>
+        <unit id="provider.recommended">
+            <segment state="final">
+                <source>Recommended</source>
+                <target>Empfohlen</target>
+            </segment>
+        </unit>
+        <unit id="provider.since">
+            <segment state="final">
+                <source>On the market since {year}.</source>
+                <target>Seit {year} auf dem Markt.</target>
+            </segment>
+        </unit>
+        <unit id="provider.price">
+            <segment state="final">
+                <source>{price} a month in the plan “{plan}”. Read on {date}.</source>
+                <target>{price} im Monat im Tarif „{plan}“. Gelesen am {date}.</target>
+            </segment>
+        </unit>
+        <unit id="provider.price.none">
+            <segment state="final">
+                <source>No public price. Checked on {date}.</source>
+                <target>Kein öffentlicher Preis. Geprüft am {date}.</target>
+            </segment>
+        </unit>
+        <unit id="provider.price.undated">
+            <segment state="final">
+                <source>For the price, see the provider's page.</source>
+                <target>Den Preis finden Sie auf der Seite des Anbieters.</target>
+            </segment>
+        </unit>
+        <unit id="provider.link">
+            <segment state="final">
+                <source>Prices and account at {name} (new tab)</source>
+                <target>Preise und Konto bei {name} (neuer Tab)</target>
+            </segment>
+        </unit>
+        <unit id="provider.inspect.facts">
+            <segment state="final">
+                <source>The plan covers 1,000 previews a month in more than 100 mail programs and devices.</source>
+                <target>Der Tarif umfasst 1.000 Vorschauen im Monat in mehr als 100 Mailprogrammen und Geräten.</target>
+            </segment>
+        </unit>
+        <unit id="provider.inspect.payment">
+            <segment state="final">
+                <source>Easy to pay: booked on the provider's site month by month, without a sales call. A free trial is offered.</source>
+                <target>Einfach zu bezahlen: auf der Website des Anbieters monatlich gebucht, ohne Verkaufsgespräch. Es gibt eine kostenlose Testphase.</target>
+            </segment>
+        </unit>
+        <unit id="provider.litmus.facts">
+            <segment state="final">
+                <source>Part of Validity since April 2025.</source>
+                <target>Seit April 2025 Teil von Validity.</target>
+            </segment>
+        </unit>
+        <unit id="provider.litmus.payment">
+            <segment state="final">
+                <source>Harder to book: the pricing page leads to a contact form, so you need a quote from the provider's sales team first.</source>
+                <target>Schwerer zu buchen: Die Preisseite führt zu einem Kontaktformular, Sie brauchen also zuerst ein Angebot des Vertriebs.</target>
+            </segment>
+        </unit>
+        <unit id="service.inbox">
+            <segment state="final">
+                <source>Testing inbox of a provider (works with any service)</source>
+                <target>Testpostfach eines Anbieters (funktioniert mit jedem Dienst)</target>
+            </segment>
+        </unit>
+        <unit id="service.fixture">
+            <segment state="final">
+                <source>Example report (dry run)</source>
+                <target>Beispielbericht (Probelauf)</target>
+            </segment>
+        </unit>
+        <unit id="flash.token">
+            <segment state="final">
+                <source>The form had expired. Nothing was sent. Please try again.</source>
+                <target>Das Formular war abgelaufen. Es wurde nichts gesendet. Bitte versuchen Sie es noch einmal.</target>
+            </segment>
+        </unit>
+        <unit id="flash.noIssue">
+            <segment state="final">
+                <source>This issue does not belong to the site. Choose an issue from the list.</source>
+                <target>Diese Ausgabe gehört nicht zur Website. Wählen Sie eine Ausgabe aus der Liste.</target>
+            </segment>
+        </unit>
+        <unit id="flash.noService">
+            <segment state="final">
+                <source>No testing service is set up, so nothing was sent.</source>
+                <target>Es ist kein Testdienst eingerichtet, deshalb wurde nichts gesendet.</target>
+            </segment>
+        </unit>
+        <unit id="flash.failed">
+            <segment state="final">
+                <source>The test was not sent</source>
+                <target>Der Test wurde nicht gesendet</target>
+            </segment>
+        </unit>
+        <unit id="flash.dryrun.title">
+            <segment state="final">
+                <source>Dry run: nothing was sent</source>
+                <target>Probelauf: Es wurde nichts gesendet</target>
+            </segment>
+        </unit>
+        <unit id="flash.dryrun">
+            <segment state="final">
+                <source>Below is an example report. Its pictures are drawings.</source>
+                <target>Unten sehen Sie einen Beispielbericht. Seine Bilder sind Zeichnungen.</target>
+            </segment>
+        </unit>
+        <unit id="flash.sent.title">
+            <segment state="final">
+                <source>Brevo accepted the test</source>
+                <target>Brevo hat den Test angenommen</target>
+            </segment>
+        </unit>
+        <unit id="flash.refused.title">
+            <segment state="final">
+                <source>Brevo did not send the test</source>
+                <target>Brevo hat den Test nicht gesendet</target>
+            </segment>
+        </unit>
+        <unit id="flash.sent">
+            <segment state="final">
+                <source>Sent to {addresses}. The pictures appear at the provider a few minutes later.</source>
+                <target>Gesendet an {addresses}. Die Bilder erscheinen einige Minuten später beim Anbieter.</target>
+            </segment>
+        </unit>
+        <unit id="flash.blocked">
+            <segment state="final">
+                <source>Not sent to {addresses}: the address is on Brevo's blocklist. Remove it from the blocklist in Brevo, or ask the provider for a new testing address.</source>
+                <target>Nicht gesendet an {addresses}: Die Adresse steht auf der Sperrliste von Brevo. Entfernen Sie sie dort oder bitten Sie den Anbieter um eine neue Testadresse.</target>
+            </segment>
+        </unit>
+        <unit id="flash.unknown">
+            <segment state="final">
+                <source>Not sent to {addresses}: Brevo does not know this address. Add it as a contact in Brevo first.</source>
+                <target>Nicht gesendet an {addresses}: Brevo kennt diese Adresse nicht. Fügen Sie sie zuerst in Brevo als Kontakt hinzu.</target>
+            </segment>
+        </unit>
+        <unit id="flash.withoutList">
+            <segment state="final">
+                <source>Not sent to {addresses}: the contact is in none of the issue's lists. Add the testing address to one of them in Brevo.</source>
+                <target>Nicht gesendet an {addresses}: Der Kontakt ist in keiner Liste der Ausgabe. Fügen Sie die Testadresse in Brevo einer dieser Listen hinzu.</target>
+            </segment>
+        </unit>
+        <unit id="flash.nothing">
+            <segment state="final">
+                <source>Brevo named no address in its answer. Check in Brevo whether the test arrived.</source>
+                <target>Brevo hat in der Antwort keine Adresse genannt. Prüfen Sie in Brevo, ob der Test angekommen ist.</target>
+            </segment>
+        </unit>
+    </file>
+</xliff>

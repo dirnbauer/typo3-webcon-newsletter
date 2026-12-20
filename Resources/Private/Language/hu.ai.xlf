@@ -1,0 +1,71 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<xliff version="2.0" xmlns="urn:oasis:names:tc:xliff:document:2.0" srcLang="en" trgLang="hu">
+    <file id="ai">
+        <unit id="error.noProvider">
+            <segment state="final">
+                <source>No AI provider is available. Ask an administrator to set one up in the AI settings.</source>
+                <target>Nincs elérhető MI-szolgáltató. Kérje meg a rendszergazdát, hogy állítson be egyet az MI beállításaiban.</target>
+            </segment>
+        </unit>
+        <unit id="error.notPublic">
+            <segment state="final">
+                <source>This record is not public at the moment, so its text is not sent to the AI.</source>
+                <target>Ez a rekord jelenleg nem nyilvános, ezért a szövegét nem küldjük el az MI-nek.</target>
+            </segment>
+        </unit>
+        <unit id="error.noSourceText">
+            <segment state="final">
+                <source>This record has no text the AI could summarise. Write the text yourself.</source>
+                <target>Ennek a rekordnak nincs olyan szövege, amelyet az MI összefoglalhatna. Írja meg a szöveget saját maga.</target>
+            </segment>
+        </unit>
+        <unit id="error.budget">
+            <segment state="final">
+                <source>The AI budget is used up. The text has not changed. Try again later or ask an administrator.</source>
+                <target>Az MI-keret elfogyott. A szöveg nem változott. Próbálja meg később, vagy forduljon a rendszergazdához.</target>
+            </segment>
+        </unit>
+        <unit id="error.provider">
+            <segment state="final">
+                <source>The AI provider did not answer. The text has not changed. Try again in a moment.</source>
+                <target>Az MI-szolgáltató nem válaszolt. A szöveg nem változott. Próbálja meg újra egy pillanat múlva.</target>
+            </segment>
+        </unit>
+        <unit id="error.unusable">
+            <segment state="final">
+                <source>The AI gave no usable answer. The text has not changed. Try again or write the text yourself.</source>
+                <target>Az MI nem adott használható választ. A szöveg nem változott. Próbálja újra, vagy írja meg a szöveget saját maga.</target>
+            </segment>
+        </unit>
+        <unit id="error.tooLong">
+            <segment state="final">
+                <source>The AI wrote {length, number} characters, {limit, number} are allowed. The text has not changed. Try again or write the text yourself.</source>
+                <target>Az MI {length, number} karaktert írt, a megengedett {limit, number}. A szöveg nem változott. Próbálja újra, vagy írja meg a szöveget saját maga.</target>
+            </segment>
+        </unit>
+        <unit id="error.failed">
+            <segment state="final">
+                <source>The summary could not be made. The text has not changed. The log has the details.</source>
+                <target>Az összefoglaló nem készült el. A szöveg nem változott. A részletek a naplóban vannak.</target>
+            </segment>
+        </unit>
+        <unit id="error.noDraft">
+            <segment state="final">
+                <source>This draft is not open any more. Reload the page to see the current text.</source>
+                <target>Ez a piszkozat már nincs nyitva. Töltse újra az oldalt az aktuális szöveg megtekintéséhez.</target>
+            </segment>
+        </unit>
+        <unit id="error.emptyText">
+            <segment state="final">
+                <source>The text is empty. Write a text, or discard the draft.</source>
+                <target>A szöveg üres. Írjon szöveget, vagy vesse el a piszkozatot.</target>
+            </segment>
+        </unit>
+        <unit id="error.gone">
+            <segment state="final">
+                <source>This entry is not part of the issue any more. Reload the page.</source>
+                <target>Ez az elem már nem része a lapszámnak. Töltse újra az oldalt.</target>
+            </segment>
+        </unit>
+    </file>
+</xliff>

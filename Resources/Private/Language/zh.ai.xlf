@@ -1,0 +1,71 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<xliff version="2.0" xmlns="urn:oasis:names:tc:xliff:document:2.0" srcLang="en" trgLang="zh">
+    <file id="ai">
+        <unit id="error.noProvider">
+            <segment state="final">
+                <source>No AI provider is available. Ask an administrator to set one up in the AI settings.</source>
+                <target>没有可用的 AI 服务商。请联系管理员在 AI 设置中进行配置。</target>
+            </segment>
+        </unit>
+        <unit id="error.notPublic">
+            <segment state="final">
+                <source>This record is not public at the moment, so its text is not sent to the AI.</source>
+                <target>该记录目前未公开，因此其文本不会发送给 AI。</target>
+            </segment>
+        </unit>
+        <unit id="error.noSourceText">
+            <segment state="final">
+                <source>This record has no text the AI could summarise. Write the text yourself.</source>
+                <target>该记录没有可供 AI 概括的文本。请自行撰写文本。</target>
+            </segment>
+        </unit>
+        <unit id="error.budget">
+            <segment state="final">
+                <source>The AI budget is used up. The text has not changed. Try again later or ask an administrator.</source>
+                <target>AI 预算已用完。文本未更改。请稍后再试，或联系管理员。</target>
+            </segment>
+        </unit>
+        <unit id="error.provider">
+            <segment state="final">
+                <source>The AI provider did not answer. The text has not changed. Try again in a moment.</source>
+                <target>AI 服务商没有响应。文本未更改。请稍后再试。</target>
+            </segment>
+        </unit>
+        <unit id="error.unusable">
+            <segment state="final">
+                <source>The AI gave no usable answer. The text has not changed. Try again or write the text yourself.</source>
+                <target>AI 没有给出可用的结果。文本未更改。请重试，或自行撰写文本。</target>
+            </segment>
+        </unit>
+        <unit id="error.tooLong">
+            <segment state="final">
+                <source>The AI wrote {length, number} characters, {limit, number} are allowed. The text has not changed. Try again or write the text yourself.</source>
+                <target>AI 写了 {length, number} 个字符，最多允许 {limit, number} 个。文本未更改。请重试，或自行撰写文本。</target>
+            </segment>
+        </unit>
+        <unit id="error.failed">
+            <segment state="final">
+                <source>The summary could not be made. The text has not changed. The log has the details.</source>
+                <target>无法生成摘要。文本未更改。详情请查看日志。</target>
+            </segment>
+        </unit>
+        <unit id="error.noDraft">
+            <segment state="final">
+                <source>This draft is not open any more. Reload the page to see the current text.</source>
+                <target>该草稿已不再可用。请重新加载页面以查看当前文本。</target>
+            </segment>
+        </unit>
+        <unit id="error.emptyText">
+            <segment state="final">
+                <source>The text is empty. Write a text, or discard the draft.</source>
+                <target>文本为空。请撰写文本，或放弃草稿。</target>
+            </segment>
+        </unit>
+        <unit id="error.gone">
+            <segment state="final">
+                <source>This entry is not part of the issue any more. Reload the page.</source>
+                <target>该条目已不属于本期。请重新加载页面。</target>
+            </segment>
+        </unit>
+    </file>
+</xliff>

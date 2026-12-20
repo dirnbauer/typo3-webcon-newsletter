@@ -151,9 +151,9 @@ final class EmailRendererTest extends TestCase
             '{{ unsubscribe }}',
             'Northstar Advisory Group GmbH</strong>',
             'Beispielgasse 12/3, 1010 Wien, Österreich',
-            'Firmenbuch: Handelsgericht Wien, FN 000000 x',
+            'Registereintrag: Handelsgericht Wien, FN 000000 x',
             'UID: ATU00000000',
-            'Geschäftsführung: Mara Beispiel, Jonas Muster',
+            'Vertreten durch: Mara Beispiel, Jonas Muster',
             'Medieninhaber und Herausgeber: Northstar Advisory Group GmbH, Wien',
             'E-Mail: office@example.org',
             'Impressum und Offenlegung</a>',
@@ -289,7 +289,7 @@ final class EmailRendererTest extends TestCase
         self::assertStringContainsString('https://newsletter.example/de/beitraege/farbwelten?utm_source=newsletter&utm_medium=email', $text);
         self::assertStringContainsString("im Archiv\n(https://newsletter.example/de/archiv?utm_source=newsletter", $text);
         self::assertStringContainsString("Bis zum nächsten Mal,\nIhr Team vom Desiderio Lab", $text);
-        self::assertStringContainsString('Firmenbuch: Handelsgericht Wien, FN 000000 x', $text);
+        self::assertStringContainsString('Registereintrag: Handelsgericht Wien, FN 000000 x', $text);
         self::assertStringContainsString('Impressum und Offenlegung: https://newsletter.example/de/impressum?utm_source', $text);
         self::assertStringNotContainsString('<', $text);
     }

@@ -1,0 +1,95 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<xliff version="2.0" xmlns="urn:oasis:names:tc:xliff:document:2.0" srcLang="en" trgLang="zh">
+    <file id="webcon_newsletter.handover">
+        <unit id="refused.checks">
+            <segment state="final">
+                <source>{count, plural, one {# check blocks} other {# checks block}} this step. Open the checks to see why.</source>
+                <target>{count, plural, other {# 项检查阻止了此步骤。}}请打开检查以查看原因。</target>
+            </segment>
+        </unit>
+        <unit id="refused.notDraft">
+            <segment state="final">
+                <source>Only a draft can be approved.</source>
+                <target>只有草稿可以批准。</target>
+            </segment>
+        </unit>
+        <unit id="refused.fourEyes">
+            <segment state="final">
+                <source>You changed this issue last. Another person has to approve it.</source>
+                <target>您是最后更改本期的人。必须由另一个人批准。</target>
+            </segment>
+        </unit>
+        <unit id="refused.state">
+            <segment state="final">
+                <source>The issue is in a state in which this is not possible.</source>
+                <target>本期当前的状态不允许此操作。</target>
+            </segment>
+        </unit>
+        <unit id="refused.testAddresses">
+            <segment state="final">
+                <source>Enter one to five valid e-mail addresses.</source>
+                <target>请输入一到五个有效的电子邮件地址。</target>
+            </segment>
+        </unit>
+        <unit id="refused.testIncomplete">
+            <segment state="final">
+                <source>A test mail needs a subject and a sender.</source>
+                <target>测试邮件需要主题和发件人。</target>
+            </segment>
+        </unit>
+        <unit id="refused.keyMissing">
+            <segment state="final">
+                <source>Brevo is chosen as transport, but no API key was found. Enter the key in the master data.</source>
+                <target>已选择 Brevo 作为发送通道，但未找到 API 密钥。请在主数据中输入密钥。</target>
+            </segment>
+        </unit>
+        <unit id="refused.notApproved">
+            <segment state="final">
+                <source>Only an approved issue can be handed over.</source>
+                <target>只有已批准的期次可以移交。</target>
+            </segment>
+        </unit>
+        <unit id="refused.notHandedOver">
+            <segment state="final">
+                <source>Only an issue that Brevo already has can be scheduled.</source>
+                <target>只有已在 Brevo 中的期次可以排期。</target>
+            </segment>
+        </unit>
+        <unit id="refused.noSendDate">
+            <segment state="final">
+                <source>The issue has no send date.</source>
+                <target>本期没有发送日期。</target>
+            </segment>
+        </unit>
+        <unit id="refused.tooSoon">
+            <segment state="final">
+                <source>The send date must be at least {minutes} minutes ahead.</source>
+                <target>发送日期必须至少在 {minutes} 分钟之后。</target>
+            </segment>
+        </unit>
+        <unit id="refused.transportChanged">
+            <segment state="final">
+                <source>The transport was changed after the hand-over. Hand the issue over again.</source>
+                <target>移交后发送通道已更改。请重新移交本期。</target>
+            </segment>
+        </unit>
+        <unit id="refused.transportGone">
+            <segment state="final">
+                <source>This issue is in Brevo, but Brevo is no longer connected. Check the transport and the API key in the master data.</source>
+                <target>本期在 Brevo 中，但 Brevo 已断开连接。请在主数据中检查发送通道和 API 密钥。</target>
+            </segment>
+        </unit>
+        <unit id="refused.notScheduled">
+            <segment state="final">
+                <source>This issue is not scheduled.</source>
+                <target>本期没有排期。</target>
+            </segment>
+        </unit>
+        <unit id="refused.stillRunning">
+            <segment state="final">
+                <source>Another request for this issue is still running. Try again in a moment.</source>
+                <target>本期的另一个请求仍在进行中。请稍后再试。</target>
+            </segment>
+        </unit>
+    </file>
+</xliff>

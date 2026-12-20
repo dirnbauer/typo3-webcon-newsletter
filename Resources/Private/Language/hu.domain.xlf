@@ -1,0 +1,431 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<xliff version="2.0" xmlns="urn:oasis:names:tc:xliff:document:2.0" srcLang="en" trgLang="hu">
+    <file id="webcon_newsletter.domain">
+        <unit id="state.draft">
+            <segment state="final">
+                <source>Draft</source>
+                <target>Piszkozat</target>
+            </segment>
+        </unit>
+        <unit id="state.approved">
+            <segment state="final">
+                <source>Approved</source>
+                <target>Jóváhagyva</target>
+            </segment>
+        </unit>
+        <unit id="state.handing_over">
+            <segment state="final">
+                <source>Being handed over</source>
+                <target>Átadás folyamatban</target>
+            </segment>
+        </unit>
+        <unit id="state.unknown">
+            <segment state="final">
+                <source>Unclear: Brevo did not answer</source>
+                <target>Tisztázatlan: a Brevo nem válaszolt</target>
+            </segment>
+        </unit>
+        <unit id="state.handed_over">
+            <segment state="final">
+                <source>Draft in Brevo</source>
+                <target>Piszkozat a Brevóban</target>
+            </segment>
+        </unit>
+        <unit id="state.scheduled">
+            <segment state="final">
+                <source>Scheduled</source>
+                <target>Ütemezve</target>
+            </segment>
+        </unit>
+        <unit id="state.sent">
+            <segment state="final">
+                <source>Sent</source>
+                <target>Elküldve</target>
+            </segment>
+        </unit>
+        <unit id="state.failed">
+            <segment state="final">
+                <source>Failed</source>
+                <target>Sikertelen</target>
+            </segment>
+        </unit>
+        <unit id="transport.dryrun">
+            <segment state="final">
+                <source>Dry run</source>
+                <target>Próbafutás</target>
+            </segment>
+        </unit>
+        <unit id="transport.brevo">
+            <segment state="final">
+                <source>Brevo</source>
+                <target>Brevo</target>
+            </segment>
+        </unit>
+        <unit id="transportReason.live">
+            <segment state="final">
+                <source>Connected to Brevo.</source>
+                <target>Kapcsolódva a Brevóhoz.</target>
+            </segment>
+        </unit>
+        <unit id="transportReason.configured">
+            <segment state="final">
+                <source>Dry run: nothing leaves this installation.</source>
+                <target>Próbafutás: semmi sem hagyja el ezt a telepítést.</target>
+            </segment>
+        </unit>
+        <unit id="transportReason.locked">
+            <segment state="final">
+                <source>Dry run: this installation is locked to it. Nothing leaves it, whatever the settings say.</source>
+                <target>Próbafutás: ez a telepítés erre van rögzítve. A beállításoktól függetlenül semmi sem hagyja el.</target>
+            </segment>
+        </unit>
+        <unit id="transportReason.key_missing">
+            <segment state="final">
+                <source>Dry run: Brevo is chosen, but no API key was found. Nothing can be handed over.</source>
+                <target>Próbafutás: a Brevo van kiválasztva, de nem található API-kulcs. Semmi sem adható át.</target>
+            </segment>
+        </unit>
+        <unit id="textSource.none">
+            <segment state="final">
+                <source>No text</source>
+                <target>Nincs szöveg</target>
+            </segment>
+        </unit>
+        <unit id="textSource.abstract">
+            <segment state="final">
+                <source>Abstract</source>
+                <target>Kivonat</target>
+            </segment>
+        </unit>
+        <unit id="textSource.description">
+            <segment state="final">
+                <source>Description</source>
+                <target>Leírás</target>
+            </segment>
+        </unit>
+        <unit id="textSource.teaser">
+            <segment state="final">
+                <source>Teaser</source>
+                <target>Felvezető</target>
+            </segment>
+        </unit>
+        <unit id="textSource.excerpt">
+            <segment state="final">
+                <source>Text excerpt</source>
+                <target>Szövegrészlet</target>
+            </segment>
+        </unit>
+        <unit id="textSource.ai">
+            <segment state="final">
+                <source>AI (accepted)</source>
+                <target>MI (elfogadva)</target>
+            </segment>
+        </unit>
+        <unit id="textSource.manual">
+            <segment state="final">
+                <source>Manual</source>
+                <target>Kézi</target>
+            </segment>
+        </unit>
+        <unit id="leftOut.hidden">
+            <segment state="final">
+                <source>Hidden or deleted</source>
+                <target>Rejtett vagy törölt</target>
+            </segment>
+        </unit>
+        <unit id="leftOut.not_published">
+            <segment state="final">
+                <source>Not published at the send date</source>
+                <target>A küldés napján nincs közzétéve</target>
+            </segment>
+        </unit>
+        <unit id="leftOut.access_restricted">
+            <segment state="final">
+                <source>Access restricted</source>
+                <target>Korlátozott hozzáférés</target>
+            </segment>
+        </unit>
+        <unit id="leftOut.no_translation">
+            <segment state="final">
+                <source>No translation in the language of the issue</source>
+                <target>Nincs fordítás a lapszám nyelvén</target>
+            </segment>
+        </unit>
+        <unit id="leftOut.not_a_content_page">
+            <segment state="final">
+                <source>Not a content page</source>
+                <target>Nem tartalmi oldal</target>
+            </segment>
+        </unit>
+        <unit id="leftOut.no_public_url">
+            <segment state="final">
+                <source>No public URL</source>
+                <target>Nincs nyilvános URL</target>
+            </segment>
+        </unit>
+        <unit id="leftOut.no_detail_page">
+            <segment state="final">
+                <source>No detail page for news is set</source>
+                <target>Nincs beállítva részletes oldal a hírekhez</target>
+            </segment>
+        </unit>
+        <unit id="leftOut.duplicate">
+            <segment state="final">
+                <source>Already in the list above</source>
+                <target>Már szerepel a fenti listában</target>
+            </segment>
+        </unit>
+        <unit id="check.passed">
+            <segment state="final">
+                <source>Passed</source>
+                <target>Megfelelt</target>
+            </segment>
+        </unit>
+        <unit id="check.warning">
+            <segment state="final">
+                <source>Warning</source>
+                <target>Figyelmeztetés</target>
+            </segment>
+        </unit>
+        <unit id="check.blocking">
+            <segment state="final">
+                <source>Blocking</source>
+                <target>Akadályozza</target>
+            </segment>
+        </unit>
+        <unit id="secret.vault">
+            <segment state="final">
+                <source>Stored in the vault</source>
+                <target>A széfben tárolva</target>
+            </segment>
+        </unit>
+        <unit id="secret.environment">
+            <segment state="final">
+                <source>Found in the environment</source>
+                <target>A környezetben megtalálva</target>
+            </segment>
+        </unit>
+        <unit id="secret.none">
+            <segment state="final">
+                <source>Not found</source>
+                <target>Nem található</target>
+            </segment>
+        </unit>
+        <unit id="law.de">
+            <segment state="final">
+                <source>Germany</source>
+                <target>Németország</target>
+            </segment>
+        </unit>
+        <unit id="law.at">
+            <segment state="final">
+                <source>Austria</source>
+                <target>Ausztria</target>
+            </segment>
+        </unit>
+        <unit id="law.ch">
+            <segment state="final">
+                <source>Switzerland</source>
+                <target>Svájc</target>
+            </segment>
+        </unit>
+        <unit id="log.created">
+            <segment state="final">
+                <source>Created</source>
+                <target>Létrehozva</target>
+            </segment>
+        </unit>
+        <unit id="log.collected">
+            <segment state="final">
+                <source>Content collected</source>
+                <target>Tartalom összegyűjtve</target>
+            </segment>
+        </unit>
+        <unit id="log.ai_suggested">
+            <segment state="final">
+                <source>AI suggested a summary</source>
+                <target>Az MI összefoglalót javasolt</target>
+            </segment>
+        </unit>
+        <unit id="log.ai_accepted">
+            <segment state="final">
+                <source>AI summary accepted</source>
+                <target>MI-összefoglaló elfogadva</target>
+            </segment>
+        </unit>
+        <unit id="log.consent_confirmed">
+            <segment state="final">
+                <source>Consent statement confirmed</source>
+                <target>Hozzájárulási nyilatkozat megerősítve</target>
+            </segment>
+        </unit>
+        <unit id="log.approved">
+            <segment state="final">
+                <source>Approved</source>
+                <target>Jóváhagyva</target>
+            </segment>
+        </unit>
+        <unit id="log.approval_withdrawn">
+            <segment state="final">
+                <source>Approval withdrawn</source>
+                <target>Jóváhagyás visszavonva</target>
+            </segment>
+        </unit>
+        <unit id="log.test_sent">
+            <segment state="final">
+                <source>Test mail sent</source>
+                <target>Tesztlevél elküldve</target>
+            </segment>
+        </unit>
+        <unit id="log.handed_over">
+            <segment state="final">
+                <source>Handed over</source>
+                <target>Átadva</target>
+            </segment>
+        </unit>
+        <unit id="log.scheduled">
+            <segment state="final">
+                <source>Scheduled</source>
+                <target>Ütemezve</target>
+            </segment>
+        </unit>
+        <unit id="log.cancelled">
+            <segment state="final">
+                <source>Schedule cancelled</source>
+                <target>Ütemezés visszavonva</target>
+            </segment>
+        </unit>
+        <unit id="log.sent">
+            <segment state="final">
+                <source>Sent</source>
+                <target>Elküldve</target>
+            </segment>
+        </unit>
+        <unit id="log.error">
+            <segment state="final">
+                <source>Error</source>
+                <target>Hiba</target>
+            </segment>
+        </unit>
+        <unit id="log.dry_run">
+            <segment state="final">
+                <source>Dry run</source>
+                <target>Próbafutás</target>
+            </segment>
+        </unit>
+        <unit id="log.state_changed">
+            <segment state="final">
+                <source>State changed</source>
+                <target>Állapot megváltozott</target>
+            </segment>
+        </unit>
+        <unit id="transportError.invalid_request">
+            <segment state="final">
+                <source>Brevo did not accept the request: {message}</source>
+                <target>A Brevo nem fogadta el a kérést: {message}</target>
+            </segment>
+        </unit>
+        <unit id="transportError.key_refused">
+            <segment state="final">
+                <source>The API key is not accepted.</source>
+                <target>Az API-kulcsot nem fogadja el a rendszer.</target>
+            </segment>
+        </unit>
+        <unit id="transportError.forbidden">
+            <segment state="final">
+                <source>The API key may not do this: {message}</source>
+                <target>Az API-kulccsal ez nem engedélyezett: {message}</target>
+            </segment>
+        </unit>
+        <unit id="transportError.no_credits">
+            <segment state="final">
+                <source>Not enough credits in the Brevo plan.</source>
+                <target>Nincs elég kredit a Brevo-csomagban.</target>
+            </segment>
+        </unit>
+        <unit id="transportError.not_found">
+            <segment state="final">
+                <source>This no longer exists in Brevo.</source>
+                <target>Ez már nem létezik a Brevóban.</target>
+            </segment>
+        </unit>
+        <unit id="transportError.not_in_plan">
+            <segment state="final">
+                <source>Your Brevo plan does not include this function.</source>
+                <target>Az Ön Brevo-csomagja nem tartalmazza ezt a funkciót.</target>
+            </segment>
+        </unit>
+        <unit id="transportError.rate_limited">
+            <segment state="final">
+                <source>Brevo allows no more requests for {seconds, plural, one {# second} other {# seconds}}.</source>
+                <target>A Brevo {seconds, plural, one {# másodpercig} other {# másodpercig}} nem fogad több kérést.</target>
+            </segment>
+        </unit>
+        <unit id="transportError.server_error">
+            <segment state="final">
+                <source>Brevo did not answer. Nothing was changed.</source>
+                <target>A Brevo nem válaszolt. Semmi sem változott.</target>
+            </segment>
+        </unit>
+        <unit id="transportError.timeout">
+            <segment state="final">
+                <source>Brevo did not answer. Nothing was changed.</source>
+                <target>A Brevo nem válaszolt. Semmi sem változott.</target>
+            </segment>
+        </unit>
+        <unit id="transportError.unreachable">
+            <segment state="final">
+                <source>Brevo cannot be reached. Nothing was changed.</source>
+                <target>A Brevo nem érhető el. Semmi sem változott.</target>
+            </segment>
+        </unit>
+        <unit id="transportError.unexpected_answer">
+            <segment state="final">
+                <source>Brevo gave an answer that cannot be read.</source>
+                <target>A Brevo olyan választ adott, amely nem olvasható.</target>
+            </segment>
+        </unit>
+        <unit id="error.invalidTransition">
+            <segment state="final">
+                <source>The issue is in a state in which this is not possible.</source>
+                <target>A lapszám jelenlegi állapotában ez nem lehetséges.</target>
+            </segment>
+        </unit>
+        <unit id="error.concurrentChange">
+            <segment state="final">
+                <source>Somebody else changed this issue in the meantime. Load it again.</source>
+                <target>Időközben valaki más módosította ezt a lapszámot. Töltse be újra.</target>
+            </segment>
+        </unit>
+        <unit id="error.notEditable">
+            <segment state="final">
+                <source>This issue is on its way to Brevo, scheduled or sent. Cancel the schedule to change it.</source>
+                <target>Ez a lapszám úton van a Brevóhoz, ütemezve van vagy el lett küldve. A módosításhoz vonja vissza az ütemezést.</target>
+            </segment>
+        </unit>
+        <unit id="error.settingsFile">
+            <segment state="final">
+                <source>The settings file of the site cannot be written: {file}</source>
+                <target>A webhely beállításfájlja nem írható: {file}</target>
+            </segment>
+        </unit>
+        <unit id="error.placeholder">
+            <segment state="final">
+                <source>Text between two percent signs is not allowed, because TYPO3 reads it as a placeholder: {setting}</source>
+                <target>Két százalékjel között nem lehet szöveg, mert a TYPO3 helyőrzőként olvassa: {setting}</target>
+            </segment>
+        </unit>
+        <unit id="error.vault">
+            <segment state="final">
+                <source>The vault did not store the key.</source>
+                <target>A széf nem tárolta el a kulcsot.</target>
+            </segment>
+        </unit>
+        <unit id="error.vaultMissing">
+            <segment state="final">
+                <source>The vault extension is not installed.</source>
+                <target>A széf bővítmény nincs telepítve.</target>
+            </segment>
+        </unit>
+    </file>
+</xliff>

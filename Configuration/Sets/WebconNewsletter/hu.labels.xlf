@@ -1,0 +1,947 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<xliff version="2.0" xmlns="urn:oasis:names:tc:xliff:document:2.0" srcLang="en" trgLang="hu">
+    <file id="webcon_newsletter.set">
+        <unit id="label">
+            <segment state="final">
+                <source>Newsletter</source>
+                <target>Hírlevél</target>
+            </segment>
+        </unit>
+        <unit id="description">
+            <segment state="final">
+                <source>Newsletter issues for Brevo: transport, sender, company data, legal decisions, design, sources, sign-up and standard texts.</source>
+                <target>Hírlevél-lapszámok a Brevóhoz: küldési mód, feladó, cégadatok, jogi döntések, megjelenés, források, feliratkozás és standard szövegek.</target>
+            </segment>
+        </unit>
+        <unit id="categories.newsletter">
+            <segment state="final">
+                <source>Newsletter</source>
+                <target>Hírlevél</target>
+            </segment>
+        </unit>
+        <unit id="categories.newsletter.general">
+            <segment state="final">
+                <source>General</source>
+                <target>Általános</target>
+            </segment>
+        </unit>
+        <unit id="categories.newsletter.brevo">
+            <segment state="final">
+                <source>Brevo and sender</source>
+                <target>Brevo és feladó</target>
+            </segment>
+        </unit>
+        <unit id="categories.newsletter.company">
+            <segment state="final">
+                <source>Company</source>
+                <target>Cég</target>
+            </segment>
+        </unit>
+        <unit id="categories.newsletter.legal">
+            <segment state="final">
+                <source>Legal</source>
+                <target>Jog</target>
+            </segment>
+        </unit>
+        <unit id="categories.newsletter.design">
+            <segment state="final">
+                <source>Design</source>
+                <target>Megjelenés</target>
+            </segment>
+        </unit>
+        <unit id="categories.newsletter.sources">
+            <segment state="final">
+                <source>Content sources</source>
+                <target>Tartalomforrások</target>
+            </segment>
+        </unit>
+        <unit id="categories.newsletter.signup">
+            <segment state="final">
+                <source>Sign-up</source>
+                <target>Feliratkozás</target>
+            </segment>
+        </unit>
+        <unit id="categories.newsletter.clientTest">
+            <segment state="final">
+                <source>Client tests</source>
+                <target>Levelezőprogram-tesztek</target>
+            </segment>
+        </unit>
+        <unit id="categories.newsletter.texts">
+            <segment state="final">
+                <source>Standard texts</source>
+                <target>Standard szövegek</target>
+            </segment>
+        </unit>
+        <unit id="settings.newsletter.transport">
+            <segment state="final">
+                <source>Transport</source>
+                <target>Küldési mód</target>
+            </segment>
+        </unit>
+        <unit id="settings.description.newsletter.transport">
+            <segment state="final">
+                <source>Dry run sends nothing to Brevo. The environment variable WEBCON_NEWSLETTER_FORCE_DRYRUN=1 overrules this setting.</source>
+                <target>A próbafutás semmit sem küld a Brevónak. A WEBCON_NEWSLETTER_FORCE_DRYRUN=1 környezeti változó felülírja ezt a beállítást.</target>
+            </segment>
+        </unit>
+        <unit id="settings.newsletter.storagePid">
+            <segment state="final">
+                <source>Folder for issues</source>
+                <target>Lapszámok mappája</target>
+            </segment>
+        </unit>
+        <unit id="settings.description.newsletter.storagePid">
+            <segment state="final">
+                <source>The folder that holds the issues and the consent records of this site.</source>
+                <target>Az a mappa, amely a webhely lapszámait és hozzájárulási bejegyzéseit tartalmazza.</target>
+            </segment>
+        </unit>
+        <unit id="settings.newsletter.approval.fourEyes">
+            <segment state="final">
+                <source>Four eyes</source>
+                <target>Négy szem elve</target>
+            </segment>
+        </unit>
+        <unit id="settings.description.newsletter.approval.fourEyes">
+            <segment state="final">
+                <source>The person who approves must not be the person who edited last.</source>
+                <target>A jóváhagyó nem lehet az, aki utoljára szerkesztett.</target>
+            </segment>
+        </unit>
+        <unit id="settings.newsletter.utm.enabled">
+            <segment state="final">
+                <source>UTM parameters</source>
+                <target>UTM-paraméterek</target>
+            </segment>
+        </unit>
+        <unit id="settings.description.newsletter.utm.enabled">
+            <segment state="final">
+                <source>Adds utm_source, utm_medium and utm_campaign to links to the pages of this site. The same for every recipient.</source>
+                <target>A webhely oldalaira mutató hivatkozásokhoz hozzáadja az utm_source, utm_medium és utm_campaign paramétert. Minden címzettnél azonos.</target>
+            </segment>
+        </unit>
+        <unit id="settings.newsletter.utm.source">
+            <segment state="final">
+                <source>UTM source</source>
+                <target>UTM-forrás</target>
+            </segment>
+        </unit>
+        <unit id="settings.newsletter.utm.medium">
+            <segment state="final">
+                <source>UTM medium</source>
+                <target>UTM-médium</target>
+            </segment>
+        </unit>
+        <unit id="settings.newsletter.brevo.apiKeyIdentifier">
+            <segment state="final">
+                <source>API key: identifier in the vault</source>
+                <target>API-kulcs: azonosító a széfben</target>
+            </segment>
+        </unit>
+        <unit id="settings.description.newsletter.brevo.apiKeyIdentifier">
+            <segment state="final">
+                <source>The name of the secret in nr-vault, never the key itself. The master data module fills it. Empty means: the environment variable BREVO_API_KEY.</source>
+                <target>A titok neve az nr-vaultban, sosem maga a kulcs. A „Törzsadatok” modul tölti ki. Üresen: a BREVO_API_KEY környezeti változó.</target>
+            </segment>
+        </unit>
+        <unit id="settings.newsletter.brevo.apiKeyOwner">
+            <segment state="final">
+                <source>API key: owner in the vault</source>
+                <target>API-kulcs: tulajdonos a széfben</target>
+            </segment>
+        </unit>
+        <unit id="settings.description.newsletter.brevo.apiKeyOwner">
+            <segment state="final">
+                <source>The backend user who stored the key. The key is read in the name of this user.</source>
+                <target>Az a backend-felhasználó, aki a kulcsot tárolta. A kulcsot az ő nevében olvassuk ki.</target>
+            </segment>
+        </unit>
+        <unit id="settings.newsletter.brevo.defaultListIds">
+            <segment state="final">
+                <source>Default lists</source>
+                <target>Alapértelmezett listák</target>
+            </segment>
+        </unit>
+        <unit id="settings.description.newsletter.brevo.defaultListIds">
+            <segment state="final">
+                <source>Ids of the lists a new issue goes to. Empty means: desiderio.forms.brevo.listIds.</source>
+                <target>Azoknak a listáknak az azonosítói, amelyekhez egy új lapszám kerül. Üresen: desiderio.forms.brevo.listIds.</target>
+            </segment>
+        </unit>
+        <unit id="settings.newsletter.brevo.exclusionListIds">
+            <segment state="final">
+                <source>Default excluded lists</source>
+                <target>Alapértelmezetten kizárt listák</target>
+            </segment>
+        </unit>
+        <unit id="settings.newsletter.brevo.senderId">
+            <segment state="final">
+                <source>Sender</source>
+                <target>Feladó</target>
+            </segment>
+        </unit>
+        <unit id="settings.description.newsletter.brevo.senderId">
+            <segment state="final">
+                <source>Id of the sender in Brevo.</source>
+                <target>A feladó azonosítója a Brevóban.</target>
+            </segment>
+        </unit>
+        <unit id="settings.newsletter.brevo.replyTo">
+            <segment state="final">
+                <source>Reply-to</source>
+                <target>Válaszcím</target>
+            </segment>
+        </unit>
+        <unit id="settings.description.newsletter.brevo.replyTo">
+            <segment state="final">
+                <source>A mailbox somebody reads. Stop requests arrive here too.</source>
+                <target>Olyan postafiók, amelyet valaki olvas. A leállításra vonatkozó kérések is ide érkeznek.</target>
+            </segment>
+        </unit>
+        <unit id="settings.newsletter.brevo.testAddresses">
+            <segment state="final">
+                <source>Test addresses</source>
+                <target>Tesztcímek</target>
+            </segment>
+        </unit>
+        <unit id="settings.description.newsletter.brevo.testAddresses">
+            <segment state="final">
+                <source>At most five. Brevo sends test mails only to existing contacts.</source>
+                <target>Legfeljebb öt. A Brevo csak meglévő kapcsolatoknak küld tesztleveleket.</target>
+            </segment>
+        </unit>
+        <unit id="settings.newsletter.brevo.updateFormId">
+            <segment state="final">
+                <source>Brevo form for preferences</source>
+                <target>Brevo-űrlap a beállításokhoz</target>
+            </segment>
+        </unit>
+        <unit id="settings.description.newsletter.brevo.updateFormId">
+            <segment state="final">
+                <source>The 24 characters of Brevo’s “update profile” form. Empty: no “Manage preferences” link in the mail.</source>
+                <target>A Brevo „profil frissítése” űrlapjának 24 karaktere. Üresen: nincs „Beállítások kezelése” hivatkozás a levélben.</target>
+            </segment>
+        </unit>
+        <unit id="settings.newsletter.company.name">
+            <segment state="final">
+                <source>Company name with legal form</source>
+                <target>Cégnév cégformával</target>
+            </segment>
+        </unit>
+        <unit id="settings.newsletter.company.street">
+            <segment state="final">
+                <source>Street</source>
+                <target>Utca</target>
+            </segment>
+        </unit>
+        <unit id="settings.newsletter.company.postcode">
+            <segment state="final">
+                <source>Postcode</source>
+                <target>Irányítószám</target>
+            </segment>
+        </unit>
+        <unit id="settings.newsletter.company.city">
+            <segment state="final">
+                <source>City</source>
+                <target>Város</target>
+            </segment>
+        </unit>
+        <unit id="settings.newsletter.company.country">
+            <segment state="final">
+                <source>Country</source>
+                <target>Ország</target>
+            </segment>
+        </unit>
+        <unit id="settings.newsletter.company.registerCourt">
+            <segment state="final">
+                <source>Register court</source>
+                <target>Cégbíróság</target>
+            </segment>
+        </unit>
+        <unit id="settings.newsletter.company.registerNumber">
+            <segment state="final">
+                <source>Register number</source>
+                <target>Cégjegyzékszám</target>
+            </segment>
+        </unit>
+        <unit id="settings.newsletter.company.vatId">
+            <segment state="final">
+                <source>VAT id</source>
+                <target>Közösségi adószám</target>
+            </segment>
+        </unit>
+        <unit id="settings.newsletter.company.representatives">
+            <segment state="final">
+                <source>Managing directors or owner</source>
+                <target>Ügyvezetők vagy tulajdonos</target>
+            </segment>
+        </unit>
+        <unit id="settings.description.newsletter.company.representatives">
+            <segment state="final">
+                <source>Surname and at least one first name of each.</source>
+                <target>Mindegyiküknél a vezetéknév és legalább egy keresztnév.</target>
+            </segment>
+        </unit>
+        <unit id="settings.newsletter.company.authority">
+            <segment state="final">
+                <source>Supervisory authority</source>
+                <target>Felügyeleti hatóság</target>
+            </segment>
+        </unit>
+        <unit id="settings.newsletter.company.chamber">
+            <segment state="final">
+                <source>Chamber</source>
+                <target>Kamara</target>
+            </segment>
+        </unit>
+        <unit id="settings.newsletter.company.mediaOwner">
+            <segment state="final">
+                <source>Media owner</source>
+                <target>Médiatulajdonos</target>
+            </segment>
+        </unit>
+        <unit id="settings.newsletter.company.publisher">
+            <segment state="final">
+                <source>Publisher</source>
+                <target>Kiadó</target>
+            </segment>
+        </unit>
+        <unit id="settings.newsletter.company.phone">
+            <segment state="final">
+                <source>Phone</source>
+                <target>Telefon</target>
+            </segment>
+        </unit>
+        <unit id="settings.newsletter.company.email">
+            <segment state="final">
+                <source>E-mail</source>
+                <target>E-mail</target>
+            </segment>
+        </unit>
+        <unit id="settings.newsletter.legal.profiles">
+            <segment state="final">
+                <source>Law profiles</source>
+                <target>Jogi profilok</target>
+            </segment>
+        </unit>
+        <unit id="settings.description.newsletter.legal.profiles">
+            <segment state="final">
+                <source>Whose rules the footer and the checks follow: de, at, ch.</source>
+                <target>Melyik ország szabályait követi a lábléc és az ellenőrzések: de, at, ch.</target>
+            </segment>
+        </unit>
+        <unit id="settings.newsletter.legal.imprintPid">
+            <segment state="final">
+                <source>Imprint page</source>
+                <target>Impresszum oldala</target>
+            </segment>
+        </unit>
+        <unit id="settings.newsletter.legal.privacyPid">
+            <segment state="final">
+                <source>Privacy page</source>
+                <target>Adatvédelmi oldal</target>
+            </segment>
+        </unit>
+        <unit id="settings.newsletter.legal.disclosurePid">
+            <segment state="final">
+                <source>Disclosure page</source>
+                <target>Közzétételi oldal</target>
+            </segment>
+        </unit>
+        <unit id="settings.description.newsletter.legal.disclosurePid">
+            <segment state="final">
+                <source>Empty means: the imprint page holds the disclosure too.</source>
+                <target>Üresen: az impresszum oldala a közzétételt is tartalmazza.</target>
+            </segment>
+        </unit>
+        <unit id="settings.newsletter.legal.processingAgreementDate">
+            <segment state="final">
+                <source>Processing agreement with Brevo concluded on</source>
+                <target>Adatfeldolgozási szerződés a Brevóval megkötve</target>
+            </segment>
+        </unit>
+        <unit id="settings.description.newsletter.legal.processingAgreementDate">
+            <segment state="final">
+                <source>A day as 2027-01-31. Without it no issue goes to Brevo.</source>
+                <target>Egy nap 2027-01-31 formában. Enélkül egyetlen lapszám sem megy a Brevóhoz.</target>
+            </segment>
+        </unit>
+        <unit id="settings.newsletter.legal.tracking">
+            <segment state="final">
+                <source>Tracking of opens and clicks</source>
+                <target>Megnyitások és kattintások követése</target>
+            </segment>
+        </unit>
+        <unit id="settings.description.newsletter.legal.tracking">
+            <segment state="final">
+                <source>Undecided blocks the hand-over.</source>
+                <target>Az „undecided” (nincs eldöntve) akadályozza az átadást.</target>
+            </segment>
+        </unit>
+        <unit id="settings.newsletter.legal.trackingVerifiedDate">
+            <segment state="final">
+                <source>Tracking seen as off on</source>
+                <target>A követés kikapcsolva látva</target>
+            </segment>
+        </unit>
+        <unit id="settings.description.newsletter.legal.trackingVerifiedDate">
+            <segment state="final">
+                <source>A day as 2027-01-31: when somebody checked in Brevo that tracking is off.</source>
+                <target>Egy nap 2027-01-31 formában: amikor valaki a Brevóban ellenőrizte, hogy a követés ki van kapcsolva.</target>
+            </segment>
+        </unit>
+        <unit id="settings.newsletter.legal.listUnsubscribeSeenDate">
+            <segment state="final">
+                <source>List-Unsubscribe headers seen on</source>
+                <target>List-Unsubscribe fejlécek látva</target>
+            </segment>
+        </unit>
+        <unit id="settings.description.newsletter.legal.listUnsubscribeSeenDate">
+            <segment state="final">
+                <source>A day as 2027-01-31: when somebody saw the headers in a received test mail.</source>
+                <target>Egy nap 2027-01-31 formában: amikor valaki látta a fejléceket egy megkapott tesztlevélben.</target>
+            </segment>
+        </unit>
+        <unit id="settings.newsletter.design.preset">
+            <segment state="final">
+                <source>Theme preset</source>
+                <target>Arculat-előbeállítás</target>
+            </segment>
+        </unit>
+        <unit id="settings.description.newsletter.design.preset">
+            <segment state="final">
+                <source>Empty means: the preset of the site (desiderio.shadcn.preset).</source>
+                <target>Üresen: a webhely előbeállítása (desiderio.shadcn.preset).</target>
+            </segment>
+        </unit>
+        <unit id="settings.newsletter.design.colorScheme">
+            <segment state="final">
+                <source>Colour scheme</source>
+                <target>Színséma</target>
+            </segment>
+        </unit>
+        <unit id="settings.newsletter.design.logo">
+            <segment state="final">
+                <source>Logo for a light background</source>
+                <target>Logó világos háttérhez</target>
+            </segment>
+        </unit>
+        <unit id="settings.description.newsletter.design.logo">
+            <segment state="final">
+                <source>File identifier such as 1:/logo.png. PNG or JPEG.</source>
+                <target>Fájlazonosító, például 1:/logo.png. PNG vagy JPEG.</target>
+            </segment>
+        </unit>
+        <unit id="settings.newsletter.design.logoDark">
+            <segment state="final">
+                <source>Logo for a dark background</source>
+                <target>Logó sötét háttérhez</target>
+            </segment>
+        </unit>
+        <unit id="settings.description.newsletter.design.logoDark">
+            <segment state="final">
+                <source>File identifier such as 1:/logo-dark.png. PNG or JPEG.</source>
+                <target>Fájlazonosító, például 1:/logo-dark.png. PNG vagy JPEG.</target>
+            </segment>
+        </unit>
+        <unit id="settings.newsletter.design.footerNote">
+            <segment state="final">
+                <source>Footer note</source>
+                <target>Lábléc megjegyzése</target>
+            </segment>
+        </unit>
+        <unit id="settings.newsletter.sources.pageDoktypes">
+            <segment state="final">
+                <source>Page types that may become items</source>
+                <target>Oldaltípusok, amelyekből elem lehet</target>
+            </segment>
+        </unit>
+        <unit id="settings.newsletter.sources.newsDetailPid">
+            <segment state="final">
+                <source>Detail page for news</source>
+                <target>Részletes oldal a hírekhez</target>
+            </segment>
+        </unit>
+        <unit id="settings.description.newsletter.sources.newsDetailPid">
+            <segment state="final">
+                <source>Where links to news lead. Without it news are left out.</source>
+                <target>Ahová a hírek hivatkozásai vezetnek. Enélkül a hírek kimaradnak.</target>
+            </segment>
+        </unit>
+        <unit id="settings.newsletter.sources.maxItems">
+            <segment state="final">
+                <source>Most items in one issue</source>
+                <target>Elemek legnagyobb száma egy lapszámban</target>
+            </segment>
+        </unit>
+        <unit id="settings.newsletter.signup.listIds">
+            <segment state="final">
+                <source>Default list for sign-ups</source>
+                <target>Alapértelmezett lista a feliratkozásokhoz</target>
+            </segment>
+        </unit>
+        <unit id="settings.description.newsletter.signup.listIds">
+            <segment state="final">
+                <source>Empty means: the default lists of an issue.</source>
+                <target>Üresen: egy lapszám alapértelmezett listái.</target>
+            </segment>
+        </unit>
+        <unit id="settings.newsletter.signup.femanagerListIds">
+            <segment state="final">
+                <source>List for the femanager checkbox</source>
+                <target>Lista a femanager jelölőnégyzetéhez</target>
+            </segment>
+        </unit>
+        <unit id="settings.description.newsletter.signup.femanagerListIds">
+            <segment state="final">
+                <source>Empty means: the default list for sign-ups.</source>
+                <target>Üresen: a feliratkozások alapértelmezett listája.</target>
+            </segment>
+        </unit>
+        <unit id="settings.newsletter.signup.topicListIds">
+            <segment state="final">
+                <source>Topics</source>
+                <target>Témák</target>
+            </segment>
+        </unit>
+        <unit id="settings.description.newsletter.signup.topicListIds">
+            <segment state="final">
+                <source>Ids of the lists a subscriber may choose between. Their names are in the standard texts of each language.</source>
+                <target>Azoknak a listáknak az azonosítói, amelyek közül a feliratkozó választhat. A nevük az egyes nyelvek standard szövegeiben van.</target>
+            </segment>
+        </unit>
+        <unit id="settings.newsletter.signup.doiTemplateId.en">
+            <segment state="final">
+                <source>Double opt-in template: English</source>
+                <target>Double opt-in sablon: angol</target>
+            </segment>
+        </unit>
+        <unit id="settings.description.newsletter.signup.doiTemplateId.en">
+            <segment state="final">
+                <source>Id of the template in Brevo. Empty means: desiderio.forms.brevo.doubleOptInTemplateId.</source>
+                <target>A sablon azonosítója a Brevóban. Üresen: desiderio.forms.brevo.doubleOptInTemplateId.</target>
+            </segment>
+        </unit>
+        <unit id="settings.newsletter.signup.doiTemplateId.de">
+            <segment state="final">
+                <source>Double opt-in template: German</source>
+                <target>Double opt-in sablon: német</target>
+            </segment>
+        </unit>
+        <unit id="settings.description.newsletter.signup.doiTemplateId.de">
+            <segment state="final">
+                <source>Id of the template in Brevo. Empty means: desiderio.forms.brevo.doubleOptInTemplateId.</source>
+                <target>A sablon azonosítója a Brevóban. Üresen: desiderio.forms.brevo.doubleOptInTemplateId.</target>
+            </segment>
+        </unit>
+        <unit id="settings.newsletter.signup.doiTemplateId.zh">
+            <segment state="final">
+                <source>Double opt-in template: Chinese</source>
+                <target>Double opt-in sablon: kínai</target>
+            </segment>
+        </unit>
+        <unit id="settings.description.newsletter.signup.doiTemplateId.zh">
+            <segment state="final">
+                <source>Id of the template in Brevo. Empty means: desiderio.forms.brevo.doubleOptInTemplateId.</source>
+                <target>A sablon azonosítója a Brevóban. Üresen: desiderio.forms.brevo.doubleOptInTemplateId.</target>
+            </segment>
+        </unit>
+        <unit id="settings.newsletter.signup.doiTemplateId.hu">
+            <segment state="final">
+                <source>Double opt-in template: Hungarian</source>
+                <target>Double opt-in sablon: magyar</target>
+            </segment>
+        </unit>
+        <unit id="settings.description.newsletter.signup.doiTemplateId.hu">
+            <segment state="final">
+                <source>Id of the template in Brevo. Empty means: desiderio.forms.brevo.doubleOptInTemplateId.</source>
+                <target>A sablon azonosítója a Brevóban. Üresen: desiderio.forms.brevo.doubleOptInTemplateId.</target>
+            </segment>
+        </unit>
+        <unit id="settings.newsletter.signup.pages.pending">
+            <segment state="final">
+                <source>Status page: Check your inbox</source>
+                <target>Állapotoldal: Nézze meg a postafiókját</target>
+            </segment>
+        </unit>
+        <unit id="settings.newsletter.signup.pages.confirmed">
+            <segment state="final">
+                <source>Status page: Subscription confirmed</source>
+                <target>Állapotoldal: Feliratkozás megerősítve</target>
+            </segment>
+        </unit>
+        <unit id="settings.newsletter.signup.pages.already">
+            <segment state="final">
+                <source>Status page: Already subscribed</source>
+                <target>Állapotoldal: Már feliratkozott</target>
+            </segment>
+        </unit>
+        <unit id="settings.newsletter.signup.pages.expired">
+            <segment state="final">
+                <source>Status page: Link expired</source>
+                <target>Állapotoldal: Lejárt hivatkozás</target>
+            </segment>
+        </unit>
+        <unit id="settings.newsletter.signup.pages.unsubscribed">
+            <segment state="final">
+                <source>Status page: Unsubscribed</source>
+                <target>Állapotoldal: Leiratkozva</target>
+            </segment>
+        </unit>
+        <unit id="settings.newsletter.signup.pages.preferences">
+            <segment state="final">
+                <source>Status page: Preferences</source>
+                <target>Állapotoldal: Beállítások</target>
+            </segment>
+        </unit>
+        <unit id="settings.newsletter.signup.pages.error">
+            <segment state="final">
+                <source>Status page: Something went wrong</source>
+                <target>Állapotoldal: Valami nem sikerült</target>
+            </segment>
+        </unit>
+        <unit id="settings.newsletter.signup.askTrackingConsent">
+            <segment state="final">
+                <source>Ask for tracking consent</source>
+                <target>Hozzájárulás kérése a követéshez</target>
+            </segment>
+        </unit>
+        <unit id="settings.description.newsletter.signup.askTrackingConsent">
+            <segment state="final">
+                <source>Only used when tracking runs with consent.</source>
+                <target>Csak akkor van szerepe, ha a követés hozzájárulással működik.</target>
+            </segment>
+        </unit>
+        <unit id="settings.newsletter.signup.storeIp">
+            <segment state="final">
+                <source>Store the IP address with a request</source>
+                <target>IP-cím tárolása a kéréssel</target>
+            </segment>
+        </unit>
+        <unit id="settings.newsletter.signup.requestLifetimeDays">
+            <segment state="final">
+                <source>Lifetime of an unconfirmed request in days</source>
+                <target>Meg nem erősített kérés élettartama napokban</target>
+            </segment>
+        </unit>
+        <unit id="settings.description.newsletter.signup.requestLifetimeDays">
+            <segment state="final">
+                <source>Then the request expires and loses the address.</source>
+                <target>Ezután a kérés lejár, és a cím törlődik belőle.</target>
+            </segment>
+        </unit>
+        <unit id="settings.newsletter.clientTest.service">
+            <segment state="final">
+                <source>Testing service</source>
+                <target>Tesztszolgáltatás</target>
+            </segment>
+        </unit>
+        <unit id="settings.description.newsletter.clientTest.service">
+            <segment state="final">
+                <source>Identifier of the service, such as "manual". Empty means: none.</source>
+                <target>A szolgáltatás azonosítója, például „manual”. Üresen: nincs.</target>
+            </segment>
+        </unit>
+        <unit id="settings.newsletter.clientTest.inboxAddress">
+            <segment state="final">
+                <source>Address of the testing inbox</source>
+                <target>A tesztpostafiók címe</target>
+            </segment>
+        </unit>
+        <unit id="settings.description.newsletter.clientTest.inboxAddress">
+            <segment state="final">
+                <source>The address the testing service gave the account. It must exist as a contact in Brevo.</source>
+                <target>A tesztszolgáltatás által a fióknak adott cím. Kapcsolatként léteznie kell a Brevóban.</target>
+            </segment>
+        </unit>
+        <unit id="settings.newsletter.clientTest.reportUrl">
+            <segment state="final">
+                <source>Report page of the testing service</source>
+                <target>A tesztszolgáltatás jelentésoldala</target>
+            </segment>
+        </unit>
+        <unit id="settings.newsletter.clientTest.apiKeyIdentifier">
+            <segment state="final">
+                <source>API key of the testing service: identifier in the vault</source>
+                <target>A tesztszolgáltatás API-kulcsa: azonosító a széfben</target>
+            </segment>
+        </unit>
+        <unit id="settings.description.newsletter.clientTest.apiKeyIdentifier">
+            <segment state="final">
+                <source>Empty means: the environment variable NEWSLETTER_CLIENTTEST_API_KEY.</source>
+                <target>Üresen: a NEWSLETTER_CLIENTTEST_API_KEY környezeti változó.</target>
+            </segment>
+        </unit>
+        <unit id="settings.newsletter.clientTest.apiKeyOwner">
+            <segment state="final">
+                <source>API key of the testing service: owner in the vault</source>
+                <target>A tesztszolgáltatás API-kulcsa: tulajdonos a széfben</target>
+            </segment>
+        </unit>
+        <unit id="settings.newsletter.texts.en.intro">
+            <segment state="final">
+                <source>Introduction: English</source>
+                <target>Bevezető: angol</target>
+            </segment>
+        </unit>
+        <unit id="settings.description.newsletter.texts.en.intro">
+            <segment state="final">
+                <source>Used when an issue has no introduction of its own. May use {siteName}, {issueDate} and {occasion}.</source>
+                <target>Akkor jelenik meg, ha a lapszámnak nincs saját bevezetője. Használható: {siteName}, {issueDate} és {occasion}.</target>
+            </segment>
+        </unit>
+        <unit id="settings.newsletter.texts.en.reason">
+            <segment state="final">
+                <source>Footer: why this mail: English</source>
+                <target>Lábléc, miért kapja ezt a levelet: angol</target>
+            </segment>
+        </unit>
+        <unit id="settings.description.newsletter.texts.en.reason">
+            <segment state="final">
+                <source>May use {siteName}.</source>
+                <target>Használható: {siteName}.</target>
+            </segment>
+        </unit>
+        <unit id="settings.newsletter.texts.en.closing">
+            <segment state="final">
+                <source>Closing line: English</source>
+                <target>Zárósor: angol</target>
+            </segment>
+        </unit>
+        <unit id="settings.newsletter.texts.en.consent">
+            <segment state="final">
+                <source>Consent text: English</source>
+                <target>Hozzájárulás szövege: angol</target>
+            </segment>
+        </unit>
+        <unit id="settings.description.newsletter.texts.en.consent">
+            <segment state="final">
+                <source>What a person agrees to. A draft: have it checked by a lawyer. May use {siteName} and {companyName}.</source>
+                <target>Amihez a feliratkozó hozzájárul. Tervezet: ellenőriztesse jogásszal. Használható: {siteName} és {companyName}.</target>
+            </segment>
+        </unit>
+        <unit id="settings.newsletter.texts.en.purpose">
+            <segment state="final">
+                <source>Purpose line: English</source>
+                <target>Cél egy sorban: angol</target>
+            </segment>
+        </unit>
+        <unit id="settings.description.newsletter.texts.en.purpose">
+            <segment state="final">
+                <source>What is sent, how often and by whom. A draft: have it checked by a lawyer. May use {siteName} and {companyName}.</source>
+                <target>Mit küldünk, milyen gyakran, és ki küldi. Tervezet: ellenőriztesse jogásszal. Használható: {siteName} és {companyName}.</target>
+            </segment>
+        </unit>
+        <unit id="settings.newsletter.texts.en.topics">
+            <segment state="final">
+                <source>Names of the topics: English</source>
+                <target>A témák nevei: angol</target>
+            </segment>
+        </unit>
+        <unit id="settings.description.newsletter.texts.en.topics">
+            <segment state="final">
+                <source>One per list, as "12: Product news".</source>
+                <target>Listánként egy sor, például „12: Termékhírek”.</target>
+            </segment>
+        </unit>
+        <unit id="settings.newsletter.texts.de.intro">
+            <segment state="final">
+                <source>Introduction: German</source>
+                <target>Bevezető: német</target>
+            </segment>
+        </unit>
+        <unit id="settings.description.newsletter.texts.de.intro">
+            <segment state="final">
+                <source>Used when an issue has no introduction of its own. May use {siteName}, {issueDate} and {occasion}.</source>
+                <target>Akkor jelenik meg, ha a lapszámnak nincs saját bevezetője. Használható: {siteName}, {issueDate} és {occasion}.</target>
+            </segment>
+        </unit>
+        <unit id="settings.newsletter.texts.de.reason">
+            <segment state="final">
+                <source>Footer: why this mail: German</source>
+                <target>Lábléc, miért kapja ezt a levelet: német</target>
+            </segment>
+        </unit>
+        <unit id="settings.description.newsletter.texts.de.reason">
+            <segment state="final">
+                <source>May use {siteName}.</source>
+                <target>Használható: {siteName}.</target>
+            </segment>
+        </unit>
+        <unit id="settings.newsletter.texts.de.closing">
+            <segment state="final">
+                <source>Closing line: German</source>
+                <target>Zárósor: német</target>
+            </segment>
+        </unit>
+        <unit id="settings.newsletter.texts.de.consent">
+            <segment state="final">
+                <source>Consent text: German</source>
+                <target>Hozzájárulás szövege: német</target>
+            </segment>
+        </unit>
+        <unit id="settings.description.newsletter.texts.de.consent">
+            <segment state="final">
+                <source>What a person agrees to. A draft: have it checked by a lawyer. May use {siteName} and {companyName}.</source>
+                <target>Amihez a feliratkozó hozzájárul. Tervezet: ellenőriztesse jogásszal. Használható: {siteName} és {companyName}.</target>
+            </segment>
+        </unit>
+        <unit id="settings.newsletter.texts.de.purpose">
+            <segment state="final">
+                <source>Purpose line: German</source>
+                <target>Cél egy sorban: német</target>
+            </segment>
+        </unit>
+        <unit id="settings.description.newsletter.texts.de.purpose">
+            <segment state="final">
+                <source>What is sent, how often and by whom. A draft: have it checked by a lawyer. May use {siteName} and {companyName}.</source>
+                <target>Mit küldünk, milyen gyakran, és ki küldi. Tervezet: ellenőriztesse jogásszal. Használható: {siteName} és {companyName}.</target>
+            </segment>
+        </unit>
+        <unit id="settings.newsletter.texts.de.topics">
+            <segment state="final">
+                <source>Names of the topics: German</source>
+                <target>A témák nevei: német</target>
+            </segment>
+        </unit>
+        <unit id="settings.description.newsletter.texts.de.topics">
+            <segment state="final">
+                <source>One per list, as "12: Product news".</source>
+                <target>Listánként egy sor, például „12: Termékhírek”.</target>
+            </segment>
+        </unit>
+        <unit id="settings.newsletter.texts.zh.intro">
+            <segment state="final">
+                <source>Introduction: Chinese</source>
+                <target>Bevezető: kínai</target>
+            </segment>
+        </unit>
+        <unit id="settings.description.newsletter.texts.zh.intro">
+            <segment state="final">
+                <source>Used when an issue has no introduction of its own. May use {siteName}, {issueDate} and {occasion}.</source>
+                <target>Akkor jelenik meg, ha a lapszámnak nincs saját bevezetője. Használható: {siteName}, {issueDate} és {occasion}.</target>
+            </segment>
+        </unit>
+        <unit id="settings.newsletter.texts.zh.reason">
+            <segment state="final">
+                <source>Footer: why this mail: Chinese</source>
+                <target>Lábléc, miért kapja ezt a levelet: kínai</target>
+            </segment>
+        </unit>
+        <unit id="settings.description.newsletter.texts.zh.reason">
+            <segment state="final">
+                <source>May use {siteName}.</source>
+                <target>Használható: {siteName}.</target>
+            </segment>
+        </unit>
+        <unit id="settings.newsletter.texts.zh.closing">
+            <segment state="final">
+                <source>Closing line: Chinese</source>
+                <target>Zárósor: kínai</target>
+            </segment>
+        </unit>
+        <unit id="settings.newsletter.texts.zh.consent">
+            <segment state="final">
+                <source>Consent text: Chinese</source>
+                <target>Hozzájárulás szövege: kínai</target>
+            </segment>
+        </unit>
+        <unit id="settings.description.newsletter.texts.zh.consent">
+            <segment state="final">
+                <source>What a person agrees to. A draft: have it checked by a lawyer. May use {siteName} and {companyName}.</source>
+                <target>Amihez a feliratkozó hozzájárul. Tervezet: ellenőriztesse jogásszal. Használható: {siteName} és {companyName}.</target>
+            </segment>
+        </unit>
+        <unit id="settings.newsletter.texts.zh.purpose">
+            <segment state="final">
+                <source>Purpose line: Chinese</source>
+                <target>Cél egy sorban: kínai</target>
+            </segment>
+        </unit>
+        <unit id="settings.description.newsletter.texts.zh.purpose">
+            <segment state="final">
+                <source>What is sent, how often and by whom. A draft: have it checked by a lawyer. May use {siteName} and {companyName}.</source>
+                <target>Mit küldünk, milyen gyakran, és ki küldi. Tervezet: ellenőriztesse jogásszal. Használható: {siteName} és {companyName}.</target>
+            </segment>
+        </unit>
+        <unit id="settings.newsletter.texts.zh.topics">
+            <segment state="final">
+                <source>Names of the topics: Chinese</source>
+                <target>A témák nevei: kínai</target>
+            </segment>
+        </unit>
+        <unit id="settings.description.newsletter.texts.zh.topics">
+            <segment state="final">
+                <source>One per list, as "12: Product news".</source>
+                <target>Listánként egy sor, például „12: Termékhírek”.</target>
+            </segment>
+        </unit>
+        <unit id="settings.newsletter.texts.hu.intro">
+            <segment state="final">
+                <source>Introduction: Hungarian</source>
+                <target>Bevezető: magyar</target>
+            </segment>
+        </unit>
+        <unit id="settings.description.newsletter.texts.hu.intro">
+            <segment state="final">
+                <source>Used when an issue has no introduction of its own. May use {siteName}, {issueDate} and {occasion}.</source>
+                <target>Akkor jelenik meg, ha a lapszámnak nincs saját bevezetője. Használható: {siteName}, {issueDate} és {occasion}.</target>
+            </segment>
+        </unit>
+        <unit id="settings.newsletter.texts.hu.reason">
+            <segment state="final">
+                <source>Footer: why this mail: Hungarian</source>
+                <target>Lábléc, miért kapja ezt a levelet: magyar</target>
+            </segment>
+        </unit>
+        <unit id="settings.description.newsletter.texts.hu.reason">
+            <segment state="final">
+                <source>May use {siteName}.</source>
+                <target>Használható: {siteName}.</target>
+            </segment>
+        </unit>
+        <unit id="settings.newsletter.texts.hu.closing">
+            <segment state="final">
+                <source>Closing line: Hungarian</source>
+                <target>Zárósor: magyar</target>
+            </segment>
+        </unit>
+        <unit id="settings.newsletter.texts.hu.consent">
+            <segment state="final">
+                <source>Consent text: Hungarian</source>
+                <target>Hozzájárulás szövege: magyar</target>
+            </segment>
+        </unit>
+        <unit id="settings.description.newsletter.texts.hu.consent">
+            <segment state="final">
+                <source>What a person agrees to. A draft: have it checked by a lawyer. May use {siteName} and {companyName}.</source>
+                <target>Amihez a feliratkozó hozzájárul. Tervezet: ellenőriztesse jogásszal. Használható: {siteName} és {companyName}.</target>
+            </segment>
+        </unit>
+        <unit id="settings.newsletter.texts.hu.purpose">
+            <segment state="final">
+                <source>Purpose line: Hungarian</source>
+                <target>Cél egy sorban: magyar</target>
+            </segment>
+        </unit>
+        <unit id="settings.description.newsletter.texts.hu.purpose">
+            <segment state="final">
+                <source>What is sent, how often and by whom. A draft: have it checked by a lawyer. May use {siteName} and {companyName}.</source>
+                <target>Mit küldünk, milyen gyakran, és ki küldi. Tervezet: ellenőriztesse jogásszal. Használható: {siteName} és {companyName}.</target>
+            </segment>
+        </unit>
+        <unit id="settings.newsletter.texts.hu.topics">
+            <segment state="final">
+                <source>Names of the topics: Hungarian</source>
+                <target>A témák nevei: magyar</target>
+            </segment>
+        </unit>
+        <unit id="settings.description.newsletter.texts.hu.topics">
+            <segment state="final">
+                <source>One per list, as "12: Product news".</source>
+                <target>Listánként egy sor, például „12: Termékhírek”.</target>
+            </segment>
+        </unit>
+    </file>
+</xliff>

@@ -1,0 +1,1763 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<xliff version="2.0" xmlns="urn:oasis:names:tc:xliff:document:2.0" srcLang="en" trgLang="hu">
+    <file id="webcon_newsletter.masterdata">
+        <unit id="heading">
+            <segment state="final">
+                <source>Master data of {site}</source>
+                <target>Törzsadatok: {site}</target>
+            </segment>
+        </unit>
+        <unit id="intro">
+            <segment state="final">
+                <source>Everything an issue of this site needs before it can go out: the connection to Brevo, the sender, the company data for the footer, the sign-up, the design and the standard texts. All groups are saved together.</source>
+                <target>Minden, amire a webhely lapszámainak küldés előtt szükségük van: kapcsolat a Brevóval, feladó, cégadatok a lábléchez, feliratkozás, megjelenés és standard szövegek. Minden csoport együtt mentődik.</target>
+            </segment>
+        </unit>
+        <unit id="site">
+            <segment state="final">
+                <source>Site</source>
+                <target>Webhely</target>
+            </segment>
+        </unit>
+        <unit id="denied.title">
+            <segment state="final">
+                <source>You may not edit the master data</source>
+                <target>Nem szerkesztheti a törzsadatokat</target>
+            </segment>
+        </unit>
+        <unit id="denied.text">
+            <segment state="final">
+                <source>This screen holds the sender, the company data and the API key. Ask an administrator for the permission “Edit the master data” in your backend group.</source>
+                <target>Ez a képernyő a feladót, a cégadatokat és az API-kulcsot tartalmazza. Kérje meg a rendszergazdát, hogy adja meg a „Törzsadatok szerkesztése” jogosultságot a backend-csoportjának.</target>
+            </segment>
+        </unit>
+        <unit id="noSite.title">
+            <segment state="final">
+                <source>No site uses the newsletter yet</source>
+                <target>Még egyetlen webhely sem használja a hírlevelet</target>
+            </segment>
+        </unit>
+        <unit id="noSite.text">
+            <segment state="final">
+                <source>Add the set “Newsletter” to a site (Site Management → Sites → Sets). The site then appears here.</source>
+                <target>Adja hozzá a „Hírlevél” készletet egy webhelyhez (Webhelykezelés → Webhelyek → Készletek). A webhely ezután itt jelenik meg.</target>
+            </segment>
+        </unit>
+        <unit id="errors.title">
+            <segment state="final">
+                <source>{count, plural, one {# field needs your attention} other {# fields need your attention}}</source>
+                <target>{count, plural, one {# mezővel foglalkoznia kell} other {# mezővel foglalkoznia kell}}</target>
+            </segment>
+        </unit>
+        <unit id="errors.text">
+            <segment state="final">
+                <source>Nothing was saved. Correct the fields below and save again.</source>
+                <target>Semmi sem lett mentve. Javítsa a lenti mezőket, és mentse újra.</target>
+            </segment>
+        </unit>
+        <unit id="readonly.title">
+            <segment state="final">
+                <source>The settings file cannot be written here</source>
+                <target>A beállításfájl itt nem írható</target>
+            </segment>
+        </unit>
+        <unit id="readonly.text">
+            <segment state="final">
+                <source>On this installation the configuration is part of the deployment. You can fill in the form; instead of saving, it shows the lines to put into {file}.</source>
+                <target>Ebben a telepítésben a konfiguráció a telepítési folyamat része. Kitöltheti az űrlapot; mentés helyett megmutatja a(z) {file} fájlba írandó sorokat.</target>
+            </segment>
+        </unit>
+        <unit id="readonly.copy.title">
+            <segment state="final">
+                <source>Lines to copy</source>
+                <target>Másolandó sorok</target>
+            </segment>
+        </unit>
+        <unit id="readonly.copy.text">
+            <segment state="final">
+                <source>Nothing was saved. Put these lines into {file} and deploy the file. The API key is not part of them: set it in the environment.</source>
+                <target>Semmi sem lett mentve. Írja ezeket a sorokat a(z) {file} fájlba, és telepítse a fájlt. Az API-kulcs nincs köztük: azt a környezetben állítsa be.</target>
+            </segment>
+        </unit>
+        <unit id="transport.live.title">
+            <segment state="final">
+                <source>Brevo is connected</source>
+                <target>A Brevo csatlakoztatva van</target>
+            </segment>
+        </unit>
+        <unit id="transport.dryrun.title">
+            <segment state="final">
+                <source>Dry run</source>
+                <target>Próbafutás</target>
+            </segment>
+        </unit>
+        <unit id="transport.dryrun.text">
+            <segment state="final">
+                <source>Lists, senders and counts on this screen are fictional examples. You can fill in everything and try every button.</source>
+                <target>Az ezen a képernyőn látható listák, feladók és számok kitalált példák. Mindent kitölthet, és minden gombot kipróbálhat.</target>
+            </segment>
+        </unit>
+        <unit id="health.title">
+            <segment state="final">
+                <source>The sign-up does not work at the moment</source>
+                <target>A feliratkozás jelenleg nem működik</target>
+            </segment>
+        </unit>
+        <unit id="complete.title">
+            <segment state="final">
+                <source>What is still missing</source>
+                <target>Ami még hiányzik</target>
+            </segment>
+        </unit>
+        <unit id="complete.missing">
+            <segment state="final">
+                <source>{count, plural, one {# entry is missing. Until it is filled in, no issue can be handed over.} other {# entries are missing. Until they are filled in, no issue can be handed over.}}</source>
+                <target>{count, plural, one {# adat hiányzik. Amíg nincs kitöltve, egyetlen lapszám sem adható át.} other {# adat hiányzik. Amíg nincsenek kitöltve, egyetlen lapszám sem adható át.}}</target>
+            </segment>
+        </unit>
+        <unit id="complete.done">
+            <segment state="final">
+                <source>Nothing is missing. Issues of this site can be handed over.</source>
+                <target>Semmi sem hiányzik. A webhely lapszámai átadhatók.</target>
+            </segment>
+        </unit>
+        <unit id="complete.later.title">
+            <segment state="final">
+                <source>{count, plural, one {Needed before Brevo really sends: # entry} other {Needed before Brevo really sends: # entries}}</source>
+                <target>{count, plural, one {Mielőtt a Brevo valóban küldene, még kell: # adat} other {Mielőtt a Brevo valóban küldene, még kell: # adat}}</target>
+            </segment>
+        </unit>
+        <unit id="complete.later.text">
+            <segment state="final">
+                <source>The dry run works without these. They block the hand-over as soon as the transport is Brevo.</source>
+                <target>A próbafutás ezek nélkül is működik. Amint a Brevo a küldési mód, akadályozzák az átadást.</target>
+            </segment>
+        </unit>
+        <unit id="complete.disclaimer">
+            <segment state="final">
+                <source>The list follows the law profiles chosen under “Legal”. It is a working aid and no legal advice.</source>
+                <target>A lista a „Jog” részben kiválasztott jogi profilokat követi. Munkasegédlet, nem jogi tanácsadás.</target>
+            </segment>
+        </unit>
+        <unit id="nav.label">
+            <segment state="final">
+                <source>Groups of the master data</source>
+                <target>A törzsadatok csoportjai</target>
+            </segment>
+        </unit>
+        <unit id="state.missing">
+            <segment state="final">
+                <source>{count, plural, one {# missing} other {# missing}}</source>
+                <target>{count, plural, one {# hiányzik} other {# hiányzik}}</target>
+            </segment>
+        </unit>
+        <unit id="state.later">
+            <segment state="final">
+                <source>{count, plural, one {# for Brevo} other {# for Brevo}}</source>
+                <target>{count, plural, one {# a Brevóhoz} other {# a Brevóhoz}}</target>
+            </segment>
+        </unit>
+        <unit id="state.complete">
+            <segment state="final">
+                <source>Complete</source>
+                <target>Teljes</target>
+            </segment>
+        </unit>
+        <unit id="badge.missing">
+            <segment state="final">
+                <source>Missing</source>
+                <target>Hiányzik</target>
+            </segment>
+        </unit>
+        <unit id="badge.live">
+            <segment state="final">
+                <source>Needed for Brevo</source>
+                <target>A Brevóhoz kell</target>
+            </segment>
+        </unit>
+        <unit id="save">
+            <segment state="final">
+                <source>Save master data</source>
+                <target>Törzsadatok mentése</target>
+            </segment>
+        </unit>
+        <unit id="save.readonly">
+            <segment state="final">
+                <source>Show the lines to copy</source>
+                <target>Másolandó sorok megjelenítése</target>
+            </segment>
+        </unit>
+        <unit id="unsaved">
+            <segment state="final">
+                <source>You have unsaved changes.</source>
+                <target>Nem mentett módosításai vannak.</target>
+            </segment>
+        </unit>
+        <unit id="logo.preview">
+            <segment state="final">
+                <source>Preview: {label}</source>
+                <target>Előnézet: {label}</target>
+            </segment>
+        </unit>
+        <unit id="group.brevo">
+            <segment state="final">
+                <source>Brevo</source>
+                <target>Brevo</target>
+            </segment>
+        </unit>
+        <unit id="group.brevo.intro">
+            <segment state="final">
+                <source>Where issues go, and which lists they go to unless an issue says otherwise.</source>
+                <target>Hová kerülnek a lapszámok, és mely listákhoz, ha egy lapszám nem ad meg mást.</target>
+            </segment>
+        </unit>
+        <unit id="group.sender">
+            <segment state="final">
+                <source>Sender</source>
+                <target>Feladó</target>
+            </segment>
+        </unit>
+        <unit id="group.sender.intro">
+            <segment state="final">
+                <source>Who the mail comes from and where answers arrive.</source>
+                <target>Kitől érkezik a levél, és hová érkeznek a válaszok.</target>
+            </segment>
+        </unit>
+        <unit id="group.company">
+            <segment state="final">
+                <source>Company</source>
+                <target>Cég</target>
+            </segment>
+        </unit>
+        <unit id="group.company.intro">
+            <segment state="final">
+                <source>Printed in the footer of every mail. The law asks for these data; which ones depends on the law profiles under “Legal”.</source>
+                <target>Minden levél láblécében megjelenik. A törvény előírja ezeket az adatokat; hogy melyeket, az a „Jog” részben lévő jogi profiloktól függ.</target>
+            </segment>
+        </unit>
+        <unit id="group.signup">
+            <segment state="final">
+                <source>Sign-up</source>
+                <target>Feliratkozás</target>
+            </segment>
+        </unit>
+        <unit id="group.signup.intro">
+            <segment state="final">
+                <source>How a visitor becomes a subscriber: the list, the confirmation mail, the consent text and the pages a sign-up ends on.</source>
+                <target>Hogyan lesz a látogatóból feliratkozó: a lista, a megerősítő levél, a hozzájárulás szövege és a feliratkozás végén megjelenő oldalak.</target>
+            </segment>
+        </unit>
+        <unit id="group.legal">
+            <segment state="final">
+                <source>Legal</source>
+                <target>Jog</target>
+            </segment>
+        </unit>
+        <unit id="group.legal.intro">
+            <segment state="final">
+                <source>Which countries’ rules the footer follows, the legal pages it links to, and what has been checked with Brevo.</source>
+                <target>Mely országok szabályait követi a lábléc, mely jogi oldalakra hivatkozik, és mit ellenőriztek a Brevóval.</target>
+            </segment>
+        </unit>
+        <unit id="group.design">
+            <segment state="final">
+                <source>Design</source>
+                <target>Megjelenés</target>
+            </segment>
+        </unit>
+        <unit id="group.design.intro">
+            <segment state="final">
+                <source>Logo, theme and colour scheme of the mail.</source>
+                <target>A levél logója, arculata és színsémája.</target>
+            </segment>
+        </unit>
+        <unit id="group.texts">
+            <segment state="final">
+                <source>Standard texts</source>
+                <target>Standard szövegek</target>
+            </segment>
+        </unit>
+        <unit id="group.texts.intro">
+            <segment state="final">
+                <source>Used in every issue that has no text of its own. You may use {siteName}, {companyName}, {occasion} and {issueDate}.</source>
+                <target>Minden olyan lapszámban megjelennek, amelynek nincs saját szövege. Használható: {siteName}, {companyName}, {occasion} és {issueDate}.</target>
+            </segment>
+        </unit>
+        <unit id="sub.testing">
+            <segment state="final">
+                <source>Testing service</source>
+                <target>Tesztszolgáltatás</target>
+            </segment>
+        </unit>
+        <unit id="sub.testing.intro">
+            <segment state="final">
+                <source>A service that shows an issue in real mail programs. The module “Client tests” sends to it and explains how to get an account.</source>
+                <target>Olyan szolgáltatás, amely valódi levelezőprogramokban mutatja meg a lapszámot. A „Levelezőprogram-tesztek” modul küld neki, és elmagyarázza, hogyan nyithat fiókot.</target>
+            </segment>
+        </unit>
+        <unit id="sub.register">
+            <segment state="final">
+                <source>Register and tax</source>
+                <target>Cégjegyzék és adó</target>
+            </segment>
+        </unit>
+        <unit id="sub.media">
+            <segment state="final">
+                <source>Austria: media law</source>
+                <target>Ausztria: médiajog</target>
+            </segment>
+        </unit>
+        <unit id="sub.contact">
+            <segment state="final">
+                <source>Contact</source>
+                <target>Elérhetőség</target>
+            </segment>
+        </unit>
+        <unit id="sub.templates">
+            <segment state="final">
+                <source>Confirmation mail</source>
+                <target>Megerősítő levél</target>
+            </segment>
+        </unit>
+        <unit id="sub.templates.intro">
+            <segment state="final">
+                <source>Brevo sends the mail that asks a new subscriber to confirm. It is a template in Brevo, one per language. Enter the number Brevo shows for it.</source>
+                <target>A Brevo küldi azt a levelet, amely megerősítést kér az új feliratkozótól. Ez egy sablon a Brevóban, nyelvenként egy. Adja meg azt a számot, amelyet a Brevo mutat hozzá.</target>
+            </segment>
+        </unit>
+        <unit id="sub.consent">
+            <segment state="final">
+                <source>Consent</source>
+                <target>Hozzájárulás</target>
+            </segment>
+        </unit>
+        <unit id="sub.consent.intro">
+            <segment state="final">
+                <source>What a visitor agrees to. The text is stored with every sign-up as proof, so change it with care.</source>
+                <target>Amihez a látogató hozzájárul. A szöveget minden feliratkozással bizonyítékként tároljuk, ezért körültekintően módosítsa.</target>
+            </segment>
+        </unit>
+        <unit id="sub.pages">
+            <segment state="final">
+                <source>Status pages</source>
+                <target>Állapotoldalak</target>
+            </segment>
+        </unit>
+        <unit id="sub.pages.intro">
+            <segment state="final">
+                <source>The pages a visitor lands on. An empty field uses the page with the usual address below /newsletter, or a built-in plain answer.</source>
+                <target>Azok az oldalak, ahová a látogató megérkezik. Az üres mező a /newsletter alatti szokásos című oldalt vagy egy beépített egyszerű választ használ.</target>
+            </segment>
+        </unit>
+        <unit id="sub.privacy">
+            <segment state="final">
+                <source>Privacy</source>
+                <target>Adatvédelem</target>
+            </segment>
+        </unit>
+        <unit id="sub.legalPages">
+            <segment state="final">
+                <source>Legal pages</source>
+                <target>Jogi oldalak</target>
+            </segment>
+        </unit>
+        <unit id="sub.proof">
+            <segment state="final">
+                <source>Checked with Brevo</source>
+                <target>A Brevóval ellenőrizve</target>
+            </segment>
+        </unit>
+        <unit id="field.transport.label">
+            <segment state="final">
+                <source>Transport</source>
+                <target>Küldési mód</target>
+            </segment>
+        </unit>
+        <unit id="field.transport.help">
+            <segment state="final">
+                <source>Start with the dry run. Switch to Brevo when nothing is missing any more.</source>
+                <target>Kezdje a próbafutással. Akkor váltson a Brevóra, ha már semmi sem hiányzik.</target>
+            </segment>
+        </unit>
+        <unit id="option.transport.dryrun">
+            <segment state="final">
+                <source>Dry run</source>
+                <target>Próbafutás</target>
+            </segment>
+        </unit>
+        <unit id="option.transport.dryrun.help">
+            <segment state="final">
+                <source>Nothing leaves this installation. Everything else works as it will later.</source>
+                <target>Semmi sem hagyja el ezt a telepítést. Minden más úgy működik, ahogy később is fog.</target>
+            </segment>
+        </unit>
+        <unit id="option.transport.brevo">
+            <segment state="final">
+                <source>Brevo</source>
+                <target>Brevo</target>
+            </segment>
+        </unit>
+        <unit id="option.transport.brevo.help">
+            <segment state="final">
+                <source>Issues are created as campaigns in your Brevo account. Needs an API key.</source>
+                <target>A lapszámok kampányként jönnek létre a Brevo-fiókjában. API-kulcs szükséges.</target>
+            </segment>
+        </unit>
+        <unit id="field.brevo.defaultListIds.label">
+            <segment state="final">
+                <source>Default lists</source>
+                <target>Alapértelmezett listák</target>
+            </segment>
+        </unit>
+        <unit id="field.brevo.defaultListIds.help">
+            <segment state="final">
+                <source>Preselected as recipients in a new issue. The editor can change them per issue.</source>
+                <target>Új lapszámban címzettként előre kiválasztva. A szerkesztő lapszámonként módosíthatja.</target>
+            </segment>
+        </unit>
+        <unit id="field.brevo.exclusionListIds.label">
+            <segment state="final">
+                <source>Lists that never receive an issue</source>
+                <target>Listák, amelyek sosem kapnak lapszámot</target>
+            </segment>
+        </unit>
+        <unit id="field.brevo.exclusionListIds.help">
+            <segment state="final">
+                <source>For example a list of people who must not be written to. Preselected in every issue.</source>
+                <target>Például azok listája, akiknek nem szabad írni. Minden lapszámban előre kiválasztva.</target>
+            </segment>
+        </unit>
+        <unit id="field.brevo.updateFormId.label">
+            <segment state="final">
+                <source>Brevo form for preferences</source>
+                <target>Brevo-űrlap a beállításokhoz</target>
+            </segment>
+        </unit>
+        <unit id="field.brevo.updateFormId.help">
+            <segment state="final">
+                <source>The 24 characters in the address bar while you edit the “update profile” form in Brevo. With it, every newsletter shows “Manage preferences” below the unsubscribe link. Leave it empty to show no such link.</source>
+                <target>Az a 24 karakter, amely a címsorban látható, miközben a Brevóban a „profil frissítése” űrlapot szerkeszti. Ezzel minden hírlevélben megjelenik a „Beállítások kezelése” a leiratkozási hivatkozás alatt. Hagyja üresen, ha nem kér ilyen hivatkozást.</target>
+            </segment>
+        </unit>
+        <unit id="field.brevo.testAddresses.label">
+            <segment state="final">
+                <source>Test addresses</source>
+                <target>Tesztcímek</target>
+            </segment>
+        </unit>
+        <unit id="field.brevo.testAddresses.help">
+            <segment state="final">
+                <source>One address per line, at most five. Test mails go here. Brevo sends test mails only to addresses that exist as contacts.</source>
+                <target>Soronként egy cím, legfeljebb öt. Ide mennek a tesztlevelek. A Brevo csak kapcsolatként létező címekre küld tesztleveleket.</target>
+            </segment>
+        </unit>
+        <unit id="field.clientTest.service.label">
+            <segment state="final">
+                <source>Service</source>
+                <target>Szolgáltatás</target>
+            </segment>
+        </unit>
+        <unit id="field.clientTest.service.help">
+            <segment state="final">
+                <source>“Testing inbox” works with every provider that gives you an address to send to.</source>
+                <target>A „tesztpostafiók” minden olyan szolgáltatóval működik, amely küldési címet ad.</target>
+            </segment>
+        </unit>
+        <unit id="field.clientTest.inboxAddress.label">
+            <segment state="final">
+                <source>Address of the testing inbox</source>
+                <target>A tesztpostafiók címe</target>
+            </segment>
+        </unit>
+        <unit id="field.clientTest.inboxAddress.help">
+            <segment state="final">
+                <source>The personal address the service gave your account. Add it once as a contact in Brevo, otherwise Brevo will not send to it.</source>
+                <target>A szolgáltatás által a fiókjának adott saját cím. Vegye fel egyszer kapcsolatként a Brevóban, különben a Brevo nem küld rá.</target>
+            </segment>
+        </unit>
+        <unit id="field.clientTest.reportUrl.label">
+            <segment state="final">
+                <source>Where the reports are</source>
+                <target>Hol vannak a jelentések</target>
+            </segment>
+        </unit>
+        <unit id="field.clientTest.reportUrl.help">
+            <segment state="final">
+                <source>The page of the service that shows your tests, starting with https://. “Open report” leads there.</source>
+                <target>A szolgáltatás oldala, amely a tesztjeit mutatja, https:// kezdettel. A „Jelentés megnyitása” ide vezet.</target>
+            </segment>
+        </unit>
+        <unit id="field.brevo.senderId.label">
+            <segment state="final">
+                <source>Sender</source>
+                <target>Feladó</target>
+            </segment>
+        </unit>
+        <unit id="field.brevo.senderId.help">
+            <segment state="final">
+                <source>Senders are created and confirmed in Brevo. Only an active sender can be used.</source>
+                <target>A feladókat a Brevóban kell létrehozni és megerősíteni. Csak aktív feladó használható.</target>
+            </segment>
+        </unit>
+        <unit id="field.brevo.replyTo.label">
+            <segment state="final">
+                <source>Reply-to address</source>
+                <target>Válaszcím</target>
+            </segment>
+        </unit>
+        <unit id="field.brevo.replyTo.help">
+            <segment state="final">
+                <source>A mailbox that somebody reads. Requests to stop arrive here too.</source>
+                <target>Olyan postafiók, amelyet valaki olvas. A leállításra vonatkozó kérések is ide érkeznek.</target>
+            </segment>
+        </unit>
+        <unit id="field.company.name.label">
+            <segment state="final">
+                <source>Company name with legal form</source>
+                <target>Cégnév cégformával</target>
+            </segment>
+        </unit>
+        <unit id="field.company.name.help">
+            <segment state="final">
+                <source>As registered, for example “Example GmbH”.</source>
+                <target>A bejegyzett formában, például „Example GmbH”.</target>
+            </segment>
+        </unit>
+        <unit id="field.company.street.label">
+            <segment state="final">
+                <source>Street and number</source>
+                <target>Utca és házszám</target>
+            </segment>
+        </unit>
+        <unit id="field.company.postcode.label">
+            <segment state="final">
+                <source>Postcode</source>
+                <target>Irányítószám</target>
+            </segment>
+        </unit>
+        <unit id="field.company.city.label">
+            <segment state="final">
+                <source>City</source>
+                <target>Város</target>
+            </segment>
+        </unit>
+        <unit id="field.company.country.label">
+            <segment state="final">
+                <source>Country</source>
+                <target>Ország</target>
+            </segment>
+        </unit>
+        <unit id="field.company.registerCourt.label">
+            <segment state="final">
+                <source>Register court</source>
+                <target>Cégbíróság</target>
+            </segment>
+        </unit>
+        <unit id="field.company.registerCourt.help">
+            <segment state="final">
+                <source>Only for a registered company, for example “Handelsgericht Wien”.</source>
+                <target>Csak bejegyzett cégnél, például „Handelsgericht Wien”.</target>
+            </segment>
+        </unit>
+        <unit id="field.company.registerNumber.label">
+            <segment state="final">
+                <source>Register number</source>
+                <target>Cégjegyzékszám</target>
+            </segment>
+        </unit>
+        <unit id="field.company.registerNumber.help">
+            <segment state="final">
+                <source>For example “FN 123456a” or “HRB 12345”.</source>
+                <target>Például „FN 123456a” vagy „HRB 12345”.</target>
+            </segment>
+        </unit>
+        <unit id="field.company.vatId.label">
+            <segment state="final">
+                <source>VAT id</source>
+                <target>Közösségi adószám</target>
+            </segment>
+        </unit>
+        <unit id="field.company.representatives.label">
+            <segment state="final">
+                <source>Managing directors or owner</source>
+                <target>Ügyvezetők vagy tulajdonos</target>
+            </segment>
+        </unit>
+        <unit id="field.company.representatives.help">
+            <segment state="final">
+                <source>All of them, each with surname and first name. Germany asks for this in the footer.</source>
+                <target>Mindenki, vezeték- és keresztnévvel. Németország ezt a láblécben kéri.</target>
+            </segment>
+        </unit>
+        <unit id="field.company.authority.label">
+            <segment state="final">
+                <source>Supervisory authority</source>
+                <target>Felügyeleti hatóság</target>
+            </segment>
+        </unit>
+        <unit id="field.company.authority.help">
+            <segment state="final">
+                <source>Only if your trade needs a licence.</source>
+                <target>Csak akkor, ha a tevékenysége engedélyhez kötött.</target>
+            </segment>
+        </unit>
+        <unit id="field.company.chamber.label">
+            <segment state="final">
+                <source>Chamber</source>
+                <target>Kamara</target>
+            </segment>
+        </unit>
+        <unit id="field.company.mediaOwner.label">
+            <segment state="final">
+                <source>Media owner</source>
+                <target>Médiatulajdonos</target>
+            </segment>
+        </unit>
+        <unit id="field.company.mediaOwner.help">
+            <segment state="final">
+                <source>Usually the company itself. Austria asks for it in every issue.</source>
+                <target>Általában maga a cég. Ausztria minden lapszámban kéri.</target>
+            </segment>
+        </unit>
+        <unit id="field.company.publisher.label">
+            <segment state="final">
+                <source>Publisher</source>
+                <target>Kiadó</target>
+            </segment>
+        </unit>
+        <unit id="field.company.publisher.help">
+            <segment state="final">
+                <source>Usually the same as the media owner.</source>
+                <target>Általában azonos a médiatulajdonossal.</target>
+            </segment>
+        </unit>
+        <unit id="field.company.phone.label">
+            <segment state="final">
+                <source>Phone</source>
+                <target>Telefon</target>
+            </segment>
+        </unit>
+        <unit id="field.company.email.label">
+            <segment state="final">
+                <source>E-mail</source>
+                <target>E-mail</target>
+            </segment>
+        </unit>
+        <unit id="field.company.email.help">
+            <segment state="final">
+                <source>A contact address for readers. It is printed in the footer.</source>
+                <target>Kapcsolati cím az olvasóknak. A láblécben jelenik meg.</target>
+            </segment>
+        </unit>
+        <unit id="field.signup.listIds.label">
+            <segment state="final">
+                <source>List for new subscribers</source>
+                <target>Lista az új feliratkozóknak</target>
+            </segment>
+        </unit>
+        <unit id="field.signup.listIds.help">
+            <segment state="final">
+                <source>After the confirming click Brevo puts the contact into this list. A form can name another one.</source>
+                <target>A megerősítő kattintás után a Brevo erre a listára teszi a kapcsolatot. Egy űrlap másikat is megadhat.</target>
+            </segment>
+        </unit>
+        <unit id="field.signup.femanagerListIds.label">
+            <segment state="final">
+                <source>List for the checkbox in the member registration</source>
+                <target>Lista a tagi regisztráció jelölőnégyzetéhez</target>
+            </segment>
+        </unit>
+        <unit id="field.signup.femanagerListIds.help">
+            <segment state="final">
+                <source>Leave empty to use the list for new subscribers.</source>
+                <target>Hagyja üresen, ha az új feliratkozók listáját használná.</target>
+            </segment>
+        </unit>
+        <unit id="field.signup.topicListIds.label">
+            <segment state="final">
+                <source>Topics subscribers may choose between</source>
+                <target>Választható témák a feliratkozóknak</target>
+            </segment>
+        </unit>
+        <unit id="field.signup.topicListIds.help">
+            <segment state="final">
+                <source>Each ticked list becomes a checkbox in the member profile. Leave empty if there is one newsletter only.</source>
+                <target>Minden bejelölt listából jelölőnégyzet lesz a tagi profilban. Hagyja üresen, ha csak egy hírlevél van.</target>
+            </segment>
+        </unit>
+        <unit id="field.signup.doiTemplateId.label">
+            <segment state="final">
+                <source>Template number ({language})</source>
+                <target>Sablon száma ({language})</target>
+            </segment>
+        </unit>
+        <unit id="field.signup.doiTemplateId.help">
+            <segment state="final">
+                <source>0 means: none. Without a template no sign-up in this language can reach Brevo.</source>
+                <target>A 0 jelentése: nincs. Sablon nélkül ezen a nyelven egyetlen feliratkozás sem jut el a Brevóhoz.</target>
+            </segment>
+        </unit>
+        <unit id="field.texts.consent.label">
+            <segment state="final">
+                <source>Consent text ({language})</source>
+                <target>Hozzájárulás szövege ({language})</target>
+            </segment>
+        </unit>
+        <unit id="field.texts.consent.help">
+            <segment state="final">
+                <source>Shown at the checkbox. It must say that unsubscribing is possible at any time.</source>
+                <target>A jelölőnégyzetnél jelenik meg. Szerepelnie kell benne, hogy bármikor le lehet iratkozni.</target>
+            </segment>
+        </unit>
+        <unit id="field.texts.purpose.label">
+            <segment state="final">
+                <source>Purpose line ({language})</source>
+                <target>Cél egy sorban ({language})</target>
+            </segment>
+        </unit>
+        <unit id="field.texts.purpose.help">
+            <segment state="final">
+                <source>One sentence: what is sent, how often, by whom.</source>
+                <target>Egy mondat: mit küldünk, milyen gyakran, ki küldi.</target>
+            </segment>
+        </unit>
+        <unit id="field.texts.topics.label">
+            <segment state="final">
+                <source>Names of the topics ({language})</source>
+                <target>A témák nevei ({language})</target>
+            </segment>
+        </unit>
+        <unit id="field.texts.topics.help">
+            <segment state="final">
+                <source>One per line: the number of the list, a colon, the name. Example: “12: Product news”.</source>
+                <target>Soronként egy: a lista száma, kettőspont, név. Példa: „12: Termékhírek”.</target>
+            </segment>
+        </unit>
+        <unit id="field.signup.pages.pending.label">
+            <segment state="final">
+                <source>Check your inbox</source>
+                <target>Nézze meg a postafiókját</target>
+            </segment>
+        </unit>
+        <unit id="field.signup.pages.pending.help">
+            <segment state="final">
+                <source>Shown after every form, whoever signs up.</source>
+                <target>Minden űrlap után megjelenik, bárki iratkozik is fel.</target>
+            </segment>
+        </unit>
+        <unit id="field.signup.pages.confirmed.label">
+            <segment state="final">
+                <source>Subscription confirmed</source>
+                <target>Feliratkozás megerősítve</target>
+            </segment>
+        </unit>
+        <unit id="field.signup.pages.already.label">
+            <segment state="final">
+                <source>Already subscribed</source>
+                <target>Már feliratkozott</target>
+            </segment>
+        </unit>
+        <unit id="field.signup.pages.expired.label">
+            <segment state="final">
+                <source>Link expired</source>
+                <target>Lejárt hivatkozás</target>
+            </segment>
+        </unit>
+        <unit id="field.signup.pages.unsubscribed.label">
+            <segment state="final">
+                <source>Unsubscribed</source>
+                <target>Leiratkozva</target>
+            </segment>
+        </unit>
+        <unit id="field.signup.pages.preferences.label">
+            <segment state="final">
+                <source>Preferences</source>
+                <target>Beállítások</target>
+            </segment>
+        </unit>
+        <unit id="field.signup.pages.error.label">
+            <segment state="final">
+                <source>Something went wrong</source>
+                <target>Valami nem sikerült</target>
+            </segment>
+        </unit>
+        <unit id="field.signup.askTrackingConsent.label">
+            <segment state="final">
+                <source>Ask for consent to measuring opens and clicks</source>
+                <target>Hozzájárulás kérése a megnyitások és kattintások méréséhez</target>
+            </segment>
+        </unit>
+        <unit id="field.signup.askTrackingConsent.help">
+            <segment state="final">
+                <source>A second checkbox in the forms. Only useful when tracking under “Legal” is set to “With consent”.</source>
+                <target>Egy második jelölőnégyzet az űrlapokon. Csak akkor hasznos, ha a „Jog” részben a követés „Hozzájárulással” állásban van.</target>
+            </segment>
+        </unit>
+        <unit id="field.signup.storeIp.label">
+            <segment state="final">
+                <source>Store the IP address with every sign-up</source>
+                <target>IP-cím tárolása minden feliratkozással</target>
+            </segment>
+        </unit>
+        <unit id="field.signup.storeIp.help">
+            <segment state="final">
+                <source>Off unless your lawyer asks for it.</source>
+                <target>Maradjon kikapcsolva, hacsak a jogásza nem kéri.</target>
+            </segment>
+        </unit>
+        <unit id="field.signup.requestLifetimeDays.label">
+            <segment state="final">
+                <source>Days until an unconfirmed sign-up is forgotten</source>
+                <target>Hány nap után felejtődik el egy meg nem erősített feliratkozás</target>
+            </segment>
+        </unit>
+        <unit id="field.signup.requestLifetimeDays.help">
+            <segment state="final">
+                <source>After that the address is removed from the record.</source>
+                <target>Ezután a cím törlődik a bejegyzésből.</target>
+            </segment>
+        </unit>
+        <unit id="field.legal.profiles.label">
+            <segment state="final">
+                <source>Law profiles</source>
+                <target>Jogi profilok</target>
+            </segment>
+        </unit>
+        <unit id="field.legal.profiles.help">
+            <segment state="final">
+                <source>The countries whose rules the footer follows. Tick every country you are established in or write to.</source>
+                <target>Azok az országok, amelyek szabályait a lábléc követi. Jelöljön be minden országot, ahol székhelye van, vagy ahová ír.</target>
+            </segment>
+        </unit>
+        <unit id="field.legal.imprintPid.label">
+            <segment state="final">
+                <source>Imprint page</source>
+                <target>Impresszum oldala</target>
+            </segment>
+        </unit>
+        <unit id="field.legal.imprintPid.help">
+            <segment state="final">
+                <source>Linked in the footer of every mail.</source>
+                <target>Minden levél lábléce hivatkozik rá.</target>
+            </segment>
+        </unit>
+        <unit id="field.legal.privacyPid.label">
+            <segment state="final">
+                <source>Privacy page</source>
+                <target>Adatvédelmi oldal</target>
+            </segment>
+        </unit>
+        <unit id="field.legal.privacyPid.help">
+            <segment state="final">
+                <source>Linked in the footer and at every sign-up form.</source>
+                <target>A lábléc és minden feliratkozási űrlap hivatkozik rá.</target>
+            </segment>
+        </unit>
+        <unit id="field.legal.disclosurePid.label">
+            <segment state="final">
+                <source>Disclosure page (Austria)</source>
+                <target>Közzétételi oldal (Ausztria)</target>
+            </segment>
+        </unit>
+        <unit id="field.legal.disclosurePid.help">
+            <segment state="final">
+                <source>Leave empty when the disclosure is part of the imprint.</source>
+                <target>Hagyja üresen, ha a közzététel az impresszum része.</target>
+            </segment>
+        </unit>
+        <unit id="field.legal.processingAgreementDate.label">
+            <segment state="final">
+                <source>Processing agreement with Brevo concluded on</source>
+                <target>Adatfeldolgozási szerződés a Brevóval megkötve</target>
+            </segment>
+        </unit>
+        <unit id="field.legal.processingAgreementDate.help">
+            <segment state="final">
+                <source>You conclude it in your Brevo account. Enter the date it was accepted.</source>
+                <target>A Brevo-fiókjában kötheti meg. Adja meg az elfogadás dátumát.</target>
+            </segment>
+        </unit>
+        <unit id="field.legal.listUnsubscribeSeenDate.label">
+            <segment state="final">
+                <source>Unsubscribe headers seen in a received test mail on</source>
+                <target>Leiratkozási fejlécek egy megkapott tesztlevélben látva</target>
+            </segment>
+        </unit>
+        <unit id="field.legal.listUnsubscribeSeenDate.help">
+            <segment state="final">
+                <source>Send a test mail, open its source and look for “List-Unsubscribe” and “List-Unsubscribe-Post”. Enter the date you saw both.</source>
+                <target>Küldjön tesztlevelet, nyissa meg a forrását, és keresse meg a „List-Unsubscribe” és a „List-Unsubscribe-Post” sort. Adja meg azt a dátumot, amikor mindkettőt látta.</target>
+            </segment>
+        </unit>
+        <unit id="field.legal.tracking.label">
+            <segment state="final">
+                <source>Measuring opens and clicks</source>
+                <target>Megnyitások és kattintások mérése</target>
+            </segment>
+        </unit>
+        <unit id="field.legal.tracking.help">
+            <segment state="final">
+                <source>Brevo measures both unless it is switched off for your account.</source>
+                <target>A Brevo mindkettőt méri, hacsak a fiókjában ki nem kapcsolták.</target>
+            </segment>
+        </unit>
+        <unit id="option.tracking.undecided">
+            <segment state="final">
+                <source>Not decided yet</source>
+                <target>Még nincs eldöntve</target>
+            </segment>
+        </unit>
+        <unit id="option.tracking.undecided.help">
+            <segment state="final">
+                <source>No issue can be handed over until this is decided.</source>
+                <target>Amíg ez nincs eldöntve, egyetlen lapszám sem adható át.</target>
+            </segment>
+        </unit>
+        <unit id="option.tracking.off">
+            <segment state="final">
+                <source>Off</source>
+                <target>Ki</target>
+            </segment>
+        </unit>
+        <unit id="option.tracking.off.help">
+            <segment state="final">
+                <source>Brevo’s support has switched tracking off for the account. Statistics show no opens and clicks.</source>
+                <target>A Brevo ügyfélszolgálata kikapcsolta a követést a fiókban. A statisztika nem mutat megnyitásokat és kattintásokat.</target>
+            </segment>
+        </unit>
+        <unit id="option.tracking.consent">
+            <segment state="final">
+                <source>With consent</source>
+                <target>Hozzájárulással</target>
+            </segment>
+        </unit>
+        <unit id="option.tracking.consent.help">
+            <segment state="final">
+                <source>Only for subscribers who agreed at sign-up. The privacy page must describe it.</source>
+                <target>Csak azoknál a feliratkozóknál, akik a feliratkozáskor hozzájárultak. Az adatvédelmi oldalnak le kell írnia.</target>
+            </segment>
+        </unit>
+        <unit id="field.legal.trackingVerifiedDate.label">
+            <segment state="final">
+                <source>Tracking seen to be off on</source>
+                <target>A követés kikapcsolva látva</target>
+            </segment>
+        </unit>
+        <unit id="field.legal.trackingVerifiedDate.help">
+            <segment state="final">
+                <source>Only for “Off”: the date somebody checked a received mail for tracking links and the pixel.</source>
+                <target>Csak „Ki” esetén: az a dátum, amikor valaki egy megkapott levélben ellenőrizte a követő hivatkozásokat és a képpontot.</target>
+            </segment>
+        </unit>
+        <unit id="field.design.logo.label">
+            <segment state="final">
+                <source>Logo for light background</source>
+                <target>Logó világos háttérhez</target>
+            </segment>
+        </unit>
+        <unit id="field.design.logo.help">
+            <segment state="final">
+                <source>A PNG or JPEG from the file list, written as “1:/folder/logo.png”. Without a logo the header shows the company name.</source>
+                <target>PNG vagy JPEG a fájllistából, így írva: „1:/mappa/logo.png”. Logó nélkül a fejléc a cégnevet mutatja.</target>
+            </segment>
+        </unit>
+        <unit id="field.design.logoDark.label">
+            <segment state="final">
+                <source>Logo for dark background</source>
+                <target>Logó sötét háttérhez</target>
+            </segment>
+        </unit>
+        <unit id="field.design.logoDark.help">
+            <segment state="final">
+                <source>Shown where a mail program uses the dark colours. Leave empty to use the first logo.</source>
+                <target>Ott jelenik meg, ahol a levelezőprogram a sötét színeket használja. Hagyja üresen, ha az első logót használná.</target>
+            </segment>
+        </unit>
+        <unit id="field.design.preset.label">
+            <segment state="final">
+                <source>Theme</source>
+                <target>Arculat</target>
+            </segment>
+        </unit>
+        <unit id="field.design.preset.help">
+            <segment state="final">
+                <source>The colours and fonts of the mail.</source>
+                <target>A levél színei és betűtípusai.</target>
+            </segment>
+        </unit>
+        <unit id="field.design.colorScheme.label">
+            <segment state="final">
+                <source>Colour scheme</source>
+                <target>Színséma</target>
+            </segment>
+        </unit>
+        <unit id="option.colorScheme.light-dark">
+            <segment state="final">
+                <source>Light and dark</source>
+                <target>Világos és sötét</target>
+            </segment>
+        </unit>
+        <unit id="option.colorScheme.light-dark.help">
+            <segment state="final">
+                <source>The mail follows the reader’s setting.</source>
+                <target>A levél az olvasó beállítását követi.</target>
+            </segment>
+        </unit>
+        <unit id="option.colorScheme.light-only">
+            <segment state="final">
+                <source>Light only</source>
+                <target>Csak világos</target>
+            </segment>
+        </unit>
+        <unit id="option.colorScheme.light-only.help">
+            <segment state="final">
+                <source>The mail asks every mail program to keep the light colours.</source>
+                <target>A levél minden levelezőprogramot arra kér, hogy tartsa meg a világos színeket.</target>
+            </segment>
+        </unit>
+        <unit id="field.design.footerNote.label">
+            <segment state="final">
+                <source>Footer note</source>
+                <target>Lábléc megjegyzése</target>
+            </segment>
+        </unit>
+        <unit id="field.design.footerNote.help">
+            <segment state="final">
+                <source>An optional last line in the footer.</source>
+                <target>Nem kötelező utolsó sor a láblécben.</target>
+            </segment>
+        </unit>
+        <unit id="field.texts.intro.label">
+            <segment state="final">
+                <source>Introduction ({language})</source>
+                <target>Bevezető ({language})</target>
+            </segment>
+        </unit>
+        <unit id="field.texts.intro.help">
+            <segment state="final">
+                <source>Used when an issue has no introduction of its own.</source>
+                <target>Akkor jelenik meg, ha a lapszámnak nincs saját bevezetője.</target>
+            </segment>
+        </unit>
+        <unit id="field.texts.reason.label">
+            <segment state="final">
+                <source>Why the reader gets this mail ({language})</source>
+                <target>Miért kapja az olvasó ezt a levelet ({language})</target>
+            </segment>
+        </unit>
+        <unit id="field.texts.reason.help">
+            <segment state="final">
+                <source>First line of the footer. It tells the reader that they subscribed.</source>
+                <target>A lábléc első sora. Elmondja az olvasónak, hogy feliratkozott.</target>
+            </segment>
+        </unit>
+        <unit id="field.texts.closing.label">
+            <segment state="final">
+                <source>Closing line ({language})</source>
+                <target>Zárósor ({language})</target>
+            </segment>
+        </unit>
+        <unit id="field.texts.closing.help">
+            <segment state="final">
+                <source>Optional, shown below the last item.</source>
+                <target>Nem kötelező, az utolsó elem alatt jelenik meg.</target>
+            </segment>
+        </unit>
+        <unit id="choice.list">
+            <segment state="final">
+                <source>{name} · {count, plural, one {# contact} other {# contacts}}</source>
+                <target>{name} · {count, plural, one {# kapcsolat} other {# kapcsolat}}</target>
+            </segment>
+        </unit>
+        <unit id="choice.list.unknown">
+            <segment state="final">
+                <source>List {id} (Brevo does not name it any more)</source>
+                <target>{id}. lista (a Brevo már nem adja meg)</target>
+            </segment>
+        </unit>
+        <unit id="choice.none">
+            <segment state="final">
+                <source>Please choose</source>
+                <target>Kérjük, válasszon</target>
+            </segment>
+        </unit>
+        <unit id="choice.sender">
+            <segment state="final">
+                <source>{name} &lt;{email}&gt;</source>
+                <target>{name} &lt;{email}&gt;</target>
+            </segment>
+        </unit>
+        <unit id="choice.sender.inactive">
+            <segment state="final">
+                <source>{name} &lt;{email}&gt; (not active)</source>
+                <target>{name} &lt;{email}&gt; (nem aktív)</target>
+            </segment>
+        </unit>
+        <unit id="choice.sender.unknown">
+            <segment state="final">
+                <source>Sender {id} (Brevo does not name it any more)</source>
+                <target>{id}. feladó (a Brevo már nem adja meg)</target>
+            </segment>
+        </unit>
+        <unit id="choice.preset.site">
+            <segment state="final">
+                <source>The site’s theme ({preset})</source>
+                <target>A webhely arculata ({preset})</target>
+            </segment>
+        </unit>
+        <unit id="choice.service.none">
+            <segment state="final">
+                <source>None</source>
+                <target>Nincs</target>
+            </segment>
+        </unit>
+        <unit id="choice.page.none">
+            <segment state="final">
+                <source>No page chosen</source>
+                <target>Nincs kiválasztva oldal</target>
+            </segment>
+        </unit>
+        <unit id="choice.page.unknown">
+            <segment state="final">
+                <source>Page {id} (not found)</source>
+                <target>{id}. oldal (nem található)</target>
+            </segment>
+        </unit>
+        <unit id="choice.empty">
+            <segment state="final">
+                <source>Brevo names no lists. Create one below under “Sign-up”, or in Brevo.</source>
+                <target>A Brevo nem ad meg listákat. Hozzon létre egyet lent, a „Feliratkozás” részben, vagy a Brevóban.</target>
+            </segment>
+        </unit>
+        <unit id="error.tooLong">
+            <segment state="final">
+                <source>This is longer than {max} characters. Shorten it.</source>
+                <target>Ez hosszabb {max} karakternél. Rövidítse le.</target>
+            </segment>
+        </unit>
+        <unit id="error.tooMany">
+            <segment state="final">
+                <source>At most {max} lines are allowed here. Remove some.</source>
+                <target>Itt legfeljebb {max} sor lehet. Távolítson el néhányat.</target>
+            </segment>
+        </unit>
+        <unit id="error.choice">
+            <segment state="final">
+                <source>This choice is not available any more. Choose again.</source>
+                <target>Ez a lehetőség már nem érhető el. Válasszon újra.</target>
+            </segment>
+        </unit>
+        <unit id="error.email">
+            <segment state="final">
+                <source>This is not an e-mail address. Write it like name@example.org.</source>
+                <target>Ez nem e-mail-cím. Ilyen formában írja: name@example.org.</target>
+            </segment>
+        </unit>
+        <unit id="error.topic">
+            <segment state="final">
+                <source>Write every line as number, colon, name, for example “12: Product news”.</source>
+                <target>Minden sort így írjon: szám, kettőspont, név, például „12: Termékhírek”.</target>
+            </segment>
+        </unit>
+        <unit id="error.formId">
+            <segment state="final">
+                <source>The id of a Brevo form has exactly 24 letters and digits. Copy it from the address bar while you edit the form.</source>
+                <target>A Brevo-űrlap azonosítója pontosan 24 betűből és számjegyből áll. Másolja ki a címsorból, miközben az űrlapot szerkeszti.</target>
+            </segment>
+        </unit>
+        <unit id="error.url">
+            <segment state="final">
+                <source>Enter a complete address that starts with https://.</source>
+                <target>Adjon meg egy https:// kezdetű teljes címet.</target>
+            </segment>
+        </unit>
+        <unit id="error.date">
+            <segment state="final">
+                <source>Enter the date as year-month-day, for example 2027-01-31.</source>
+                <target>A dátumot év-hónap-nap formában adja meg, például 2027-01-31.</target>
+            </segment>
+        </unit>
+        <unit id="error.page">
+            <segment state="final">
+                <source>This page does not belong to this site. Choose one from the list.</source>
+                <target>Ez az oldal nem ehhez a webhelyhez tartozik. Válasszon egyet a listából.</target>
+            </segment>
+        </unit>
+        <unit id="error.file">
+            <segment state="final">
+                <source>This file was not found. Copy its path from the file list, for example “1:/folder/logo.png”.</source>
+                <target>Ez a fájl nem található. Másolja ki az elérési útját a fájllistából, például „1:/mappa/logo.png”.</target>
+            </segment>
+        </unit>
+        <unit id="error.fileType">
+            <segment state="final">
+                <source>The logo must be a PNG or JPEG file. Mail programs do not show other formats reliably.</source>
+                <target>A logónak PNG- vagy JPEG-fájlnak kell lennie. Más formátumokat a levelezőprogramok nem mutatnak megbízhatóan.</target>
+            </segment>
+        </unit>
+        <unit id="why.apiKey">
+            <segment state="final">
+                <source>Brevo is chosen as transport, but without a key TYPO3 cannot reach your account. Everything stays in the dry run.</source>
+                <target>A Brevo van kiválasztva küldési módként, de kulcs nélkül a TYPO3 nem éri el a fiókját. Minden próbafutásban marad.</target>
+            </segment>
+        </unit>
+        <unit id="why.defaultList">
+            <segment state="final">
+                <source>A new issue needs recipients. Without a default list every editor has to pick them anew, and may pick the wrong one.</source>
+                <target>Egy új lapszámhoz címzettek kellenek. Alapértelmezett lista nélkül minden szerkesztőnek újra ki kell választania őket, és tévedhet.</target>
+            </segment>
+        </unit>
+        <unit id="why.sender">
+            <segment state="final">
+                <source>Every mail needs a sender that Brevo has confirmed. Without one Brevo refuses the campaign.</source>
+                <target>Minden levélhez olyan feladó kell, akit a Brevo megerősített. Enélkül a Brevo elutasítja a kampányt.</target>
+            </segment>
+        </unit>
+        <unit id="why.replyTo">
+            <segment state="final">
+                <source>Readers answer newsletters, also to ask you to stop. The law wants such a request to reach somebody.</source>
+                <target>Az olvasók válaszolnak a hírlevelekre, akár azzal, hogy ne küldjék tovább. A törvény szerint az ilyen kérésnek el kell jutnia valakihez.</target>
+            </segment>
+        </unit>
+        <unit id="why.identity">
+            <segment state="final">
+                <source>Every commercial mail must say who sends it and how to reach them. The footer prints this.</source>
+                <target>Minden kereskedelmi levélnek meg kell mondania, ki küldi, és hogyan érhető el. A lábléc ezt tartalmazza.</target>
+            </segment>
+        </unit>
+        <unit id="why.representatives">
+            <segment state="final">
+                <source>German law (§ 35a GmbHG) asks for all managing directors by name in business mail.</source>
+                <target>A német jog (§ 35a GmbHG) az üzleti levelekben minden ügyvezető nevét kéri.</target>
+            </segment>
+        </unit>
+        <unit id="why.media">
+            <segment state="final">
+                <source>Austrian media law (§ 24 MedienG) asks every issue to name media owner and publisher.</source>
+                <target>Az osztrák médiajog (§ 24 MedienG) minden lapszámban kéri a médiatulajdonost és a kiadót.</target>
+            </segment>
+        </unit>
+        <unit id="why.register">
+            <segment state="final">
+                <source>A registered company names its register court and number (§ 35a GmbHG, § 14 UGB).</source>
+                <target>A bejegyzett cég megadja a cégbíróságát és a cégjegyzékszámát (§ 35a GmbHG, § 14 UGB).</target>
+            </segment>
+        </unit>
+        <unit id="why.signupList">
+            <segment state="final">
+                <source>Without a list Brevo does not know where to put a new subscriber, and no sign-up is sent to it.</source>
+                <target>Lista nélkül a Brevo nem tudja, hová tegye az új feliratkozót, és egyetlen feliratkozás sem jut el hozzá.</target>
+            </segment>
+        </unit>
+        <unit id="why.template">
+            <segment state="final">
+                <source>Brevo needs a template for the mail that asks a new subscriber to confirm. Without it nobody can sign up in this language.</source>
+                <target>A Brevónak sablon kell ahhoz a levélhez, amely megerősítést kér az új feliratkozótól. Enélkül ezen a nyelven senki sem tud feliratkozni.</target>
+            </segment>
+        </unit>
+        <unit id="why.consent">
+            <segment state="final">
+                <source>The consent text is the proof of what a subscriber agreed to. A sign-up without it is refused.</source>
+                <target>A hozzájárulás szövege bizonyítja, mihez járult hozzá a feliratkozó. Az enélküli feliratkozást elutasítjuk.</target>
+            </segment>
+        </unit>
+        <unit id="why.profiles">
+            <segment state="final">
+                <source>Without a law profile the footer is not checked against any country’s rules.</source>
+                <target>Jogi profil nélkül a láblécet egyetlen ország szabályai szerint sem ellenőrizzük.</target>
+            </segment>
+        </unit>
+        <unit id="why.legalPages">
+            <segment state="final">
+                <source>The footer links to the imprint and the privacy page. Both are required reading for a recipient, and no issue is handed over without them.</source>
+                <target>A lábléc az impresszumra és az adatvédelmi oldalra hivatkozik. Mindkettő kötelező tájékoztatás, és nélkülük egyetlen lapszám sem adható át.</target>
+            </segment>
+        </unit>
+        <unit id="why.tracking">
+            <segment state="final">
+                <source>Brevo measures opens and clicks unless told otherwise, and that needs the reader’s consent. Decide, so the sign-up and the privacy page say what really happens.</source>
+                <target>A Brevo méri a megnyitásokat és a kattintásokat, hacsak másként nem állítják be, és ehhez az olvasó hozzájárulása kell. Döntsön, hogy a feliratkozás és az adatvédelmi oldal azt mondja, ami valóban történik.</target>
+            </segment>
+        </unit>
+        <unit id="why.trackingVerified">
+            <segment state="final">
+                <source>“Off” is a setting in Brevo that TYPO3 cannot see. The date records that somebody checked a real mail.</source>
+                <target>A „Ki” a Brevo egyik beállítása, amelyet a TYPO3 nem lát. A dátum azt rögzíti, hogy valaki ellenőrzött egy valódi levelet.</target>
+            </segment>
+        </unit>
+        <unit id="why.agreement">
+            <segment state="final">
+                <source>Brevo processes your subscribers’ addresses on your behalf. The GDPR (Art. 28) asks for a contract before the first real mail.</source>
+                <target>A Brevo az Ön megbízásából kezeli a feliratkozók címeit. A GDPR (28. cikk) az első valódi levél előtt szerződést ír elő.</target>
+            </segment>
+        </unit>
+        <unit id="why.unsubscribeHeaders">
+            <segment state="final">
+                <source>Mail programs show their own “Unsubscribe” button only with these headers, and large providers demand them. Brevo adds them; TYPO3 cannot check it, so somebody must have seen them.</source>
+                <target>A levelezőprogramok csak ezekkel a fejlécekkel mutatják a saját „Leiratkozás” gombjukat, és a nagy szolgáltatók meg is követelik őket. A Brevo hozzáadja őket; a TYPO3 nem tudja ellenőrizni, ezért valakinek látnia kellett.</target>
+            </segment>
+        </unit>
+        <unit id="why.reason">
+            <segment state="final">
+                <source>The first line of the footer tells the reader why they get the mail. Without it the mail looks unsolicited.</source>
+                <target>A lábléc első sora elmondja az olvasónak, miért kapja a levelet. Enélkül a levél kéretlennek tűnik.</target>
+            </segment>
+        </unit>
+        <unit id="key.label">
+            <segment state="final">
+                <source>API key</source>
+                <target>API-kulcs</target>
+            </segment>
+        </unit>
+        <unit id="key.storedAt">
+            <segment state="final">
+                <source>Stored on {date}.</source>
+                <target>Tárolva: {date}.</target>
+            </segment>
+        </unit>
+        <unit id="key.problem">
+            <segment state="final">
+                <source>The vault holds a key but did not give it out ({reason}). Enter it again.</source>
+                <target>A széfben van kulcs, de nem adta ki ({reason}). Adja meg újra.</target>
+            </segment>
+        </unit>
+        <unit id="key.replace">
+            <segment state="final">
+                <source>Replace the key</source>
+                <target>Kulcs cseréje</target>
+            </segment>
+        </unit>
+        <unit id="key.enter">
+            <segment state="final">
+                <source>Enter the key</source>
+                <target>Kulcs megadása</target>
+            </segment>
+        </unit>
+        <unit id="key.help">
+            <segment state="final">
+                <source>Create the key in Brevo under “SMTP &amp; API”. It is stored encrypted in the vault and never shown again, not even here.</source>
+                <target>A kulcsot a Brevóban az „SMTP &amp; API” alatt hozza létre. Titkosítva kerül a széfbe, és soha többé nem jelenik meg, még itt sem.</target>
+            </segment>
+        </unit>
+        <unit id="key.environment">
+            <segment state="final">
+                <source>The vault extension (nr-vault) is not installed, so the key cannot be stored here. Ask your administrator to set the environment variable {name} on the server.</source>
+                <target>A széf bővítmény (nr-vault) nincs telepítve, ezért a kulcs itt nem tárolható. Kérje meg a rendszergazdát, hogy állítsa be a kiszolgálón a(z) {name} környezeti változót.</target>
+            </segment>
+        </unit>
+        <unit id="key.test">
+            <segment state="final">
+                <source>Test connection</source>
+                <target>Kapcsolat tesztelése</target>
+            </segment>
+        </unit>
+        <unit id="lists.error">
+            <segment state="final">
+                <source>The lists could not be read from Brevo. You see what was read last.</source>
+                <target>A listákat nem sikerült kiolvasni a Brevóból. A legutóbb kiolvasott adatokat látja.</target>
+            </segment>
+        </unit>
+        <unit id="lists.readAt">
+            <segment state="final">
+                <source>Lists read from Brevo at {time}.</source>
+                <target>Listák a Brevóból kiolvasva: {time}.</target>
+            </segment>
+        </unit>
+        <unit id="lists.reload">
+            <segment state="final">
+                <source>Read again</source>
+                <target>Újraolvasás</target>
+            </segment>
+        </unit>
+        <unit id="list.create">
+            <segment state="final">
+                <source>Create a list in Brevo</source>
+                <target>Lista létrehozása a Brevóban</target>
+            </segment>
+        </unit>
+        <unit id="list.create.help">
+            <segment state="final">
+                <source>Creates one empty list in your Brevo account. Afterwards tick it above and save.</source>
+                <target>Egy üres listát hoz létre a Brevo-fiókjában. Ezután jelölje be fent, és mentse.</target>
+            </segment>
+        </unit>
+        <unit id="list.name">
+            <segment state="final">
+                <source>Name of the list</source>
+                <target>A lista neve</target>
+            </segment>
+        </unit>
+        <unit id="list.folder">
+            <segment state="final">
+                <source>Folder in Brevo</source>
+                <target>Mappa a Brevóban</target>
+            </segment>
+        </unit>
+        <unit id="list.noFolders">
+            <segment state="final">
+                <source>Brevo names no folder. Create one in Brevo first.</source>
+                <target>A Brevo nem ad meg mappát. Előbb hozzon létre egyet a Brevóban.</target>
+            </segment>
+        </unit>
+        <unit id="list.create.submit">
+            <segment state="final">
+                <source>Create list</source>
+                <target>Lista létrehozása</target>
+            </segment>
+        </unit>
+        <unit id="sender.domain.title">
+            <segment state="final">
+                <source>What Brevo says about the sender</source>
+                <target>Mit mond a Brevo a feladóról</target>
+            </segment>
+        </unit>
+        <unit id="sender.active">
+            <segment state="final">
+                <source>active</source>
+                <target>aktív</target>
+            </segment>
+        </unit>
+        <unit id="sender.inactive">
+            <segment state="final">
+                <source>not active: confirm the sender in Brevo</source>
+                <target>nem aktív: erősítse meg a feladót a Brevóban</target>
+            </segment>
+        </unit>
+        <unit id="sender.domain">
+            <segment state="final">
+                <source>Sending domain {domain}</source>
+                <target>Küldő tartomány: {domain}</target>
+            </segment>
+        </unit>
+        <unit id="sender.authenticated">
+            <segment state="final">
+                <source>authenticated</source>
+                <target>hitelesítve</target>
+            </segment>
+        </unit>
+        <unit id="sender.notAuthenticated">
+            <segment state="final">
+                <source>not authenticated</source>
+                <target>nincs hitelesítve</target>
+            </segment>
+        </unit>
+        <unit id="sender.verified">
+            <segment state="final">
+                <source>verified</source>
+                <target>ellenőrizve</target>
+            </segment>
+        </unit>
+        <unit id="sender.notVerified">
+            <segment state="final">
+                <source>not verified</source>
+                <target>nincs ellenőrizve</target>
+            </segment>
+        </unit>
+        <unit id="sender.domain.unknown">
+            <segment state="final">
+                <source>Brevo does not list the domain {domain}. Add and authenticate it in Brevo, otherwise mails may land in spam.</source>
+                <target>A Brevo nem listázza a(z) {domain} tartományt. Vegye fel és hitelesítse a Brevóban, különben a levelek a spambe kerülhetnek.</target>
+            </segment>
+        </unit>
+        <unit id="sender.none">
+            <segment state="final">
+                <source>Choose a sender and save. Its state appears here.</source>
+                <target>Válasszon feladót, és mentsen. Az állapota itt jelenik meg.</target>
+            </segment>
+        </unit>
+        <unit id="sender.domain.help">
+            <segment state="final">
+                <source>A domain is authenticated when its DNS entries (DKIM, DMARC) are set. Mail providers reject mail from domains that are not.</source>
+                <target>Egy tartomány akkor hitelesített, ha a DNS-bejegyzései (DKIM, DMARC) be vannak állítva. A levelezési szolgáltatók elutasítják az ilyen bejegyzés nélküli tartományok leveleit.</target>
+            </segment>
+        </unit>
+        <unit id="sender.domain.link">
+            <segment state="final">
+                <source>Open the domains in Brevo (new tab)</source>
+                <target>Tartományok megnyitása a Brevóban (új lap)</target>
+            </segment>
+        </unit>
+        <unit id="signup.doubleOptIn.yes">
+            <segment state="final">
+                <source>Sign-up uses double opt-in: yes. Nobody is added to a list before they clicked the link in Brevo’s confirmation mail.</source>
+                <target>A feliratkozás double opt-int használ: igen. Senki sem kerül listára, mielőtt a Brevo megerősítő levelében a hivatkozásra kattintana.</target>
+            </segment>
+        </unit>
+        <unit id="signup.doubleOptIn.no">
+            <segment state="final">
+                <source>Sign-up uses double opt-in: no template is set, so no sign-up reaches Brevo.</source>
+                <target>A feliratkozás double opt-int használ: nincs beállítva sablon, ezért egyetlen feliratkozás sem jut el a Brevóhoz.</target>
+            </segment>
+        </unit>
+        <unit id="versions.title">
+            <segment state="final">
+                <source>Version of the consent text</source>
+                <target>A hozzájárulás szövegének verziója</target>
+            </segment>
+        </unit>
+        <unit id="versions.text">
+            <segment state="final">
+                <source>Every sign-up stores the text the visitor saw and its version. Changing the text starts a new version for new sign-ups; older records keep theirs.</source>
+                <target>Minden feliratkozás tárolja a látogató által látott szöveget és annak verzióját. A szöveg módosítása új verziót kezd az új feliratkozásokhoz; a régebbi bejegyzések megtartják a sajátjukat.</target>
+            </segment>
+        </unit>
+        <unit id="versions.language">
+            <segment state="final">
+                <source>Language</source>
+                <target>Nyelv</target>
+            </segment>
+        </unit>
+        <unit id="versions.hash">
+            <segment state="final">
+                <source>Version</source>
+                <target>Verzió</target>
+            </segment>
+        </unit>
+        <unit id="versions.since">
+            <segment state="final">
+                <source>In use since</source>
+                <target>Használatban ettől</target>
+            </segment>
+        </unit>
+        <unit id="versions.unused">
+            <segment state="final">
+                <source>Not used yet</source>
+                <target>Még nem használt</target>
+            </segment>
+        </unit>
+        <unit id="forms.title">
+            <segment state="final">
+                <source>Forms that sign up for the newsletter</source>
+                <target>Hírlevélre feliratkoztató űrlapok</target>
+            </segment>
+        </unit>
+        <unit id="forms.form">
+            <segment state="final">
+                <source>Form</source>
+                <target>Űrlap</target>
+            </segment>
+        </unit>
+        <unit id="forms.where">
+            <segment state="final">
+                <source>Where</source>
+                <target>Hol</target>
+            </segment>
+        </unit>
+        <unit id="forms.list">
+            <segment state="final">
+                <source>List</source>
+                <target>Lista</target>
+            </segment>
+        </unit>
+        <unit id="forms.state">
+            <segment state="final">
+                <source>State</source>
+                <target>Állapot</target>
+            </segment>
+        </unit>
+        <unit id="forms.none">
+            <segment state="final">
+                <source>No form on this site uses the sign-up yet.</source>
+                <target>Ezen a webhelyen még egyetlen űrlap sem használja a feliratkozást.</target>
+            </segment>
+        </unit>
+        <unit id="forms.page">
+            <segment state="final">
+                <source>Page {id}</source>
+                <target>{id}. oldal</target>
+            </segment>
+        </unit>
+        <unit id="forms.defaultList">
+            <segment state="final">
+                <source>List for new subscribers</source>
+                <target>Lista az új feliratkozóknak</target>
+            </segment>
+        </unit>
+        <unit id="forms.state.ready">
+            <segment state="final">
+                <source>Ready</source>
+                <target>Kész</target>
+            </segment>
+        </unit>
+        <unit id="forms.state.twice">
+            <segment state="final">
+                <source>Configured twice: the form also sends a confirmation of its own. Switch that off.</source>
+                <target>Kétszer beállítva: az űrlap saját megerősítést is küld. Kapcsolja ki.</target>
+            </segment>
+        </unit>
+        <unit id="forms.state.listMissing">
+            <segment state="final">
+                <source>List missing</source>
+                <target>Hiányzó lista</target>
+            </segment>
+        </unit>
+        <unit id="forms.state.noTemplate">
+            <segment state="final">
+                <source>No template</source>
+                <target>Nincs sablon</target>
+            </segment>
+        </unit>
+        <unit id="forms.kind.form">
+            <segment state="final">
+                <source>Form</source>
+                <target>Űrlap</target>
+            </segment>
+        </unit>
+        <unit id="forms.kind.femanager">
+            <segment state="final">
+                <source>Member registration and profile</source>
+                <target>Tagi regisztráció és profil</target>
+            </segment>
+        </unit>
+        <unit id="forms.kind.powermail">
+            <segment state="final">
+                <source>Powermail</source>
+                <target>Powermail</target>
+            </segment>
+        </unit>
+        <unit id="requests.title">
+            <segment state="final">
+                <source>Sign-ups that did not go through</source>
+                <target>Feliratkozások, amelyek nem mentek át</target>
+            </segment>
+        </unit>
+        <unit id="requests.text">
+            <segment state="final">
+                <source>Waiting, failed and suppressed requests. “Send again” asks Brevo once more, after you have fixed the cause.</source>
+                <target>Várakozó, sikertelen és visszatartott kérések. Az „Újraküldés” az ok megszüntetése után még egyszer megkérdezi a Brevót.</target>
+            </segment>
+        </unit>
+        <unit id="requests.address">
+            <segment state="final">
+                <source>Address</source>
+                <target>Cím</target>
+            </segment>
+        </unit>
+        <unit id="requests.requested">
+            <segment state="final">
+                <source>Requested</source>
+                <target>Kérés ideje</target>
+            </segment>
+        </unit>
+        <unit id="requests.state">
+            <segment state="final">
+                <source>What happened</source>
+                <target>Mi történt</target>
+            </segment>
+        </unit>
+        <unit id="requests.action">
+            <segment state="final">
+                <source>Action</source>
+                <target>Művelet</target>
+            </segment>
+        </unit>
+        <unit id="requests.again">
+            <segment state="final">
+                <source>Send again</source>
+                <target>Újraküldés</target>
+            </segment>
+        </unit>
+        <unit id="requests.again.for">
+            <segment state="final">
+                <source>Send again for {address}</source>
+                <target>Újraküldés: {address}</target>
+            </segment>
+        </unit>
+        <unit id="requests.none">
+            <segment state="final">
+                <source>None. Every sign-up reached Brevo.</source>
+                <target>Nincs ilyen. Minden feliratkozás eljutott a Brevóhoz.</target>
+            </segment>
+        </unit>
+        <unit id="flash.token">
+            <segment state="final">
+                <source>The form had expired. Nothing was changed. Please try again.</source>
+                <target>Az űrlap lejárt. Semmi sem változott. Kérjük, próbálja újra.</target>
+            </segment>
+        </unit>
+        <unit id="flash.keyStored">
+            <segment state="final">
+                <source>The API key is stored in the vault.</source>
+                <target>Az API-kulcs a széfben van tárolva.</target>
+            </segment>
+        </unit>
+        <unit id="flash.unchanged">
+            <segment state="final">
+                <source>Nothing was changed, so nothing was saved.</source>
+                <target>Semmi sem változott, ezért semmi sem lett mentve.</target>
+            </segment>
+        </unit>
+        <unit id="flash.saved">
+            <segment state="final">
+                <source>{count, plural, one {Saved. # setting changed.} other {Saved. # settings changed.}}</source>
+                <target>{count, plural, one {Mentve. # beállítás módosult.} other {Mentve. # beállítás módosult.}}</target>
+            </segment>
+        </unit>
+        <unit id="flash.test.failed">
+            <segment state="final">
+                <source>The connection test failed</source>
+                <target>A kapcsolat tesztelése sikertelen</target>
+            </segment>
+        </unit>
+        <unit id="flash.test.dryrun">
+            <segment state="final">
+                <source>Dry run: the fictional account “{name}” answered. No request went to Brevo.</source>
+                <target>Próbafutás: a kitalált „{name}” fiók válaszolt. Nem ment kérés a Brevóhoz.</target>
+            </segment>
+        </unit>
+        <unit id="flash.test.live">
+            <segment state="final">
+                <source>Brevo answered: account “{name}”, plan {plan}, {credits, plural, one {# credit} other {# credits}} left.</source>
+                <target>A Brevo válaszolt: „{name}” fiók, {plan} csomag, {credits, plural, one {# kredit} other {# kredit}} maradt.</target>
+            </segment>
+        </unit>
+        <unit id="flash.test.live.noCredits">
+            <segment state="final">
+                <source>Brevo answered: account “{name}”, plan {plan}.</source>
+                <target>A Brevo válaszolt: „{name}” fiók, {plan} csomag.</target>
+            </segment>
+        </unit>
+        <unit id="flash.reloaded">
+            <segment state="final">
+                <source>The lists were read again.</source>
+                <target>A listákat újra kiolvastuk.</target>
+            </segment>
+        </unit>
+        <unit id="flash.list.invalid">
+            <segment state="final">
+                <source>The list was not created: it needs a name of at most 100 characters and a folder.</source>
+                <target>A lista nem jött létre: legfeljebb 100 karakteres név és egy mappa kell hozzá.</target>
+            </segment>
+        </unit>
+        <unit id="flash.list.failed">
+            <segment state="final">
+                <source>The list was not created</source>
+                <target>A lista nem jött létre</target>
+            </segment>
+        </unit>
+        <unit id="flash.list.created">
+            <segment state="final">
+                <source>List “{name}” (number {id}) was created. Tick it and save.</source>
+                <target>A(z) „{name}” lista ({id}. számú) létrejött. Jelölje be, és mentse.</target>
+            </segment>
+        </unit>
+        <unit id="flash.sentAgain">
+            <segment state="final">
+                <source>The request was sent again. The list below shows what came of it.</source>
+                <target>A kérést újra elküldtük. Az eredmény a lenti listában látható.</target>
+            </segment>
+        </unit>
+        <unit id="flash.notSentAgain">
+            <segment state="final">
+                <source>There was nothing to send for this entry.</source>
+                <target>Ehhez a bejegyzéshez nem volt mit küldeni.</target>
+            </segment>
+        </unit>
+        <unit id="flash.noAnswer">
+            <segment state="final">
+                <source>Brevo did not answer.</source>
+                <target>A Brevo nem válaszolt.</target>
+            </segment>
+        </unit>
+    </file>
+</xliff>

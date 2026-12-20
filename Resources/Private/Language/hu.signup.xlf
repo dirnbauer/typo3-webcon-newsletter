@@ -1,0 +1,269 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<xliff version="2.0" xmlns="urn:oasis:names:tc:xliff:document:2.0" srcLang="en" trgLang="hu">
+    <file id="webcon_newsletter.signup">
+        <unit id="error.NL-1001.visitor">
+            <segment state="final">
+                <source>Please check the e-mail address.</source>
+                <target>Kérjük, ellenőrizze az e-mail-címet.</target>
+            </segment>
+        </unit>
+        <unit id="error.NL-1001.editor">
+            <segment state="final">
+                <source>The e-mail address is missing or not written correctly.</source>
+                <target>Az e-mail-cím hiányzik vagy hibás.</target>
+            </segment>
+        </unit>
+        <unit id="error.NL-1002.visitor">
+            <segment state="final">
+                <source>Please check the e-mail address.</source>
+                <target>Kérjük, ellenőrizze az e-mail-címet.</target>
+            </segment>
+        </unit>
+        <unit id="error.NL-1002.editor">
+            <segment state="final">
+                <source>Brevo does not accept this e-mail address.</source>
+                <target>A Brevo nem fogadja el ezt az e-mail-címet.</target>
+            </segment>
+        </unit>
+        <unit id="error.NL-2001.visitor">
+            <segment state="final">
+                <source>Please confirm that you want to receive the newsletter.</source>
+                <target>Kérjük, erősítse meg, hogy szeretné megkapni a hírlevelet.</target>
+            </segment>
+        </unit>
+        <unit id="error.NL-2001.editor">
+            <segment state="final">
+                <source>The consent was not given.</source>
+                <target>Nem érkezett hozzájárulás.</target>
+            </segment>
+        </unit>
+        <unit id="error.NL-3001.visitor">
+            <segment state="final">
+                <source>Please check your inbox.</source>
+                <target>Kérjük, nézze meg a postafiókját.</target>
+            </segment>
+        </unit>
+        <unit id="error.NL-3001.editor">
+            <segment state="final">
+                <source>Brevo could not be reached.</source>
+                <target>A Brevo nem volt elérhető.</target>
+            </segment>
+        </unit>
+        <unit id="error.NL-3002.visitor">
+            <segment state="final">
+                <source>Please check your inbox.</source>
+                <target>Kérjük, nézze meg a postafiókját.</target>
+            </segment>
+        </unit>
+        <unit id="error.NL-3002.editor">
+            <segment state="final">
+                <source>Brevo did not answer in time.</source>
+                <target>A Brevo nem válaszolt időben.</target>
+            </segment>
+        </unit>
+        <unit id="error.NL-3003.visitor">
+            <segment state="final">
+                <source>Please check your inbox.</source>
+                <target>Kérjük, nézze meg a postafiókját.</target>
+            </segment>
+        </unit>
+        <unit id="error.NL-3003.editor">
+            <segment state="final">
+                <source>Brevo takes no more requests for the moment.</source>
+                <target>A Brevo egyelőre nem fogad több kérést.</target>
+            </segment>
+        </unit>
+        <unit id="error.NL-3004.visitor">
+            <segment state="final">
+                <source>Please check your inbox.</source>
+                <target>Kérjük, nézze meg a postafiókját.</target>
+            </segment>
+        </unit>
+        <unit id="error.NL-3004.editor">
+            <segment state="final">
+                <source>Brevo reported an error of its own.</source>
+                <target>A Brevo saját hibát jelzett.</target>
+            </segment>
+        </unit>
+        <unit id="error.NL-3005.visitor">
+            <segment state="final">
+                <source>Please check your inbox.</source>
+                <target>Kérjük, nézze meg a postafiókját.</target>
+            </segment>
+        </unit>
+        <unit id="error.NL-3005.editor">
+            <segment state="final">
+                <source>There were too many attempts from one client or for one address. Nothing was sent.</source>
+                <target>Túl sok próbálkozás érkezett egy eszközről vagy egy címhez. Nem küldtünk semmit.</target>
+            </segment>
+        </unit>
+        <unit id="error.NL-4001.visitor">
+            <segment state="final">
+                <source>Please check your inbox.</source>
+                <target>Kérjük, nézze meg a postafiókját.</target>
+            </segment>
+        </unit>
+        <unit id="error.NL-4001.editor">
+            <segment state="final">
+                <source>This address is blocked in Brevo. Nothing was sent. If the person writes to you, lift the block in Brevo. Then they can sign up again.</source>
+                <target>Ez a cím le van tiltva a Brevóban. Nem küldtünk semmit. Ha az illető ír Önnek, oldja fel a tiltást a Brevóban. Ezután újra feliratkozhat.</target>
+            </segment>
+        </unit>
+        <unit id="error.NL-4002.visitor">
+            <segment state="final">
+                <source>Please check your inbox.</source>
+                <target>Kérjük, nézze meg a postafiókját.</target>
+            </segment>
+        </unit>
+        <unit id="error.NL-4002.editor">
+            <segment state="final">
+                <source>This address left this list before. Nothing was sent. If the person writes to you, lift the unsubscribe in Brevo. Then they can sign up again.</source>
+                <target>Ez a cím korábban leiratkozott erről a listáról. Nem küldtünk semmit. Ha az illető ír Önnek, szüntesse meg a leiratkozást a Brevóban. Ezután újra feliratkozhat.</target>
+            </segment>
+        </unit>
+        <unit id="error.NL-5001.visitor">
+            <segment state="final">
+                <source>The sign-up is not available right now. Please try again later or write to us.</source>
+                <target>A feliratkozás jelenleg nem érhető el. Próbálja meg később, vagy írjon nekünk.</target>
+            </segment>
+        </unit>
+        <unit id="error.NL-5001.editor">
+            <segment state="final">
+                <source>The Brevo API key is missing or not accepted. Store a valid key in the master data.</source>
+                <target>A Brevo API-kulcsa hiányzik, vagy nem fogadják el. Tároljon érvényes kulcsot a törzsadatokban.</target>
+            </segment>
+        </unit>
+        <unit id="error.NL-5002.visitor">
+            <segment state="final">
+                <source>The sign-up is not available right now. Please try again later or write to us.</source>
+                <target>A feliratkozás jelenleg nem érhető el. Próbálja meg később, vagy írjon nekünk.</target>
+            </segment>
+        </unit>
+        <unit id="error.NL-5002.editor">
+            <segment state="final">
+                <source>There is no double opt-in template for this language, or Brevo does not know it. Set the template in the master data, group “Sign-up”.</source>
+                <target>Ehhez a nyelvhez nincs double opt-in sablon, vagy a Brevo nem ismeri. Állítsa be a sablont a törzsadatok „Feliratkozás” csoportjában.</target>
+            </segment>
+        </unit>
+        <unit id="error.NL-5003.visitor">
+            <segment state="final">
+                <source>The sign-up is not available right now. Please try again later or write to us.</source>
+                <target>A feliratkozás jelenleg nem érhető el. Próbálja meg később, vagy írjon nekünk.</target>
+            </segment>
+        </unit>
+        <unit id="error.NL-5003.editor">
+            <segment state="final">
+                <source>There is no list for the sign-up, or the list no longer exists in Brevo. Choose a list in the master data, group “Sign-up”.</source>
+                <target>Nincs lista a feliratkozáshoz, vagy a lista már nem létezik a Brevóban. Válasszon listát a törzsadatok „Feliratkozás” csoportjában.</target>
+            </segment>
+        </unit>
+        <unit id="error.NL-5004.visitor">
+            <segment state="final">
+                <source>The sign-up is not available right now. Please try again later or write to us.</source>
+                <target>A feliratkozás jelenleg nem érhető el. Próbálja meg később, vagy írjon nekünk.</target>
+            </segment>
+        </unit>
+        <unit id="error.NL-5004.editor">
+            <segment state="final">
+                <source>The Brevo account or its sender is not ready, or the API key may not do this. Check the account and the sender in Brevo.</source>
+                <target>A Brevo-fiók vagy a feladója nincs kész, vagy az API-kulccsal ez nem engedélyezett. Ellenőrizze a fiókot és a feladót a Brevóban.</target>
+            </segment>
+        </unit>
+        <unit id="error.NL-5005.visitor">
+            <segment state="final">
+                <source>The sign-up is not available right now. Please try again later or write to us.</source>
+                <target>A feliratkozás jelenleg nem érhető el. Próbálja meg később, vagy írjon nekünk.</target>
+            </segment>
+        </unit>
+        <unit id="error.NL-5005.editor">
+            <segment state="final">
+                <source>The Brevo plan does not include this function, or the credits are used up. Check the plan in Brevo.</source>
+                <target>A Brevo-csomag nem tartalmazza ezt a funkciót, vagy elfogytak a kreditek. Ellenőrizze a csomagot a Brevóban.</target>
+            </segment>
+        </unit>
+        <unit id="error.NL-5006.visitor">
+            <segment state="final">
+                <source>The sign-up is not available right now. Please try again later or write to us.</source>
+                <target>A feliratkozás jelenleg nem érhető el. Próbálja meg később, vagy írjon nekünk.</target>
+            </segment>
+        </unit>
+        <unit id="error.NL-5006.editor">
+            <segment state="final">
+                <source>Brevo refused the request. The log holds the reason Brevo gave.</source>
+                <target>A Brevo elutasította a kérést. A Brevo által megadott ok a naplóban van.</target>
+            </segment>
+        </unit>
+        <unit id="delivery.queued">
+            <segment state="final">
+                <source>Waiting: Brevo did not answer. Next attempt at {time}.</source>
+                <target>Várakozik: a Brevo nem válaszolt. Következő próbálkozás: {time}.</target>
+            </segment>
+        </unit>
+        <unit id="delivery.gaveUp">
+            <segment state="final">
+                <source>Gave up after {count, plural, one {# attempt} other {# attempts}}.</source>
+                <target>{count, plural, one {# próbálkozás} other {# próbálkozás}} után feladta.</target>
+            </segment>
+        </unit>
+        <unit id="confirmed.unverified">
+            <segment state="final">
+                <source>Confirmed, not yet seen in Brevo.</source>
+                <target>Megerősítve, a Brevóban még nem látható.</target>
+            </segment>
+        </unit>
+        <unit id="report.title">
+            <segment state="final">
+                <source>Newsletter sign-up</source>
+                <target>Hírlevél-feliratkozás</target>
+            </segment>
+        </unit>
+        <unit id="report.site">
+            <segment state="final">
+                <source>Site “{site}”</source>
+                <target>Webhely: „{site}”</target>
+            </segment>
+        </unit>
+        <unit id="report.ready">
+            <segment state="final">
+                <source>Ready</source>
+                <target>Kész</target>
+            </segment>
+        </unit>
+        <unit id="report.dryrun">
+            <segment state="final">
+                <source>Dry run: no sign-up reaches Brevo</source>
+                <target>Próbafutás: egyetlen feliratkozás sem jut el a Brevóhoz</target>
+            </segment>
+        </unit>
+        <unit id="report.broken">
+            <segment state="final">
+                <source>Sign-up is not possible</source>
+                <target>A feliratkozás nem lehetséges</target>
+            </segment>
+        </unit>
+        <unit id="report.last">
+            <segment state="final">
+                <source>Last request that Brevo accepted: {date}</source>
+                <target>A Brevo által elfogadott utolsó kérés: {date}</target>
+            </segment>
+        </unit>
+        <unit id="report.last.none">
+            <segment state="final">
+                <source>Brevo has not accepted a request yet.</source>
+                <target>A Brevo még egyetlen kérést sem fogadott el.</target>
+            </segment>
+        </unit>
+        <unit id="report.queued">
+            <segment state="final">
+                <source>{count, plural, =0 {No request is waiting.} one {# request is waiting.} other {# requests are waiting.}}</source>
+                <target>{count, plural, =0 {Nincs várakozó kérés.} one {# kérés várakozik.} other {# kérés várakozik.}}</target>
+            </segment>
+        </unit>
+        <unit id="report.failed">
+            <segment state="final">
+                <source>{count, plural, =0 {No request failed.} one {# request failed. See the sign-up list in the master data.} other {# requests failed. See the sign-up list in the master data.}}</source>
+                <target>{count, plural, =0 {Nincs sikertelen kérés.} one {# kérés sikertelen. Nézze meg a feliratkozások listáját a törzsadatokban.} other {# kérés sikertelen. Nézze meg a feliratkozások listáját a törzsadatokban.}}</target>
+            </segment>
+        </unit>
+    </file>
+</xliff>

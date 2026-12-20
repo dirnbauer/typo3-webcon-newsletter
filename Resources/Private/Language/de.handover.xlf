@@ -1,0 +1,95 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<xliff version="2.0" xmlns="urn:oasis:names:tc:xliff:document:2.0" srcLang="en" trgLang="de">
+    <file id="webcon_newsletter.handover">
+        <unit id="refused.checks">
+            <segment state="final">
+                <source>{count, plural, one {# check blocks} other {# checks block}} this step. Open the checks to see why.</source>
+                <target>{count, plural, one {# Prüfung blockiert} other {# Prüfungen blockieren}} diesen Schritt. Öffnen Sie die Prüfungen, um den Grund zu sehen.</target>
+            </segment>
+        </unit>
+        <unit id="refused.notDraft">
+            <segment state="final">
+                <source>Only a draft can be approved.</source>
+                <target>Nur ein Entwurf kann freigegeben werden.</target>
+            </segment>
+        </unit>
+        <unit id="refused.fourEyes">
+            <segment state="final">
+                <source>You changed this issue last. Another person has to approve it.</source>
+                <target>Sie haben diese Ausgabe zuletzt geändert. Eine andere Person muss sie freigeben.</target>
+            </segment>
+        </unit>
+        <unit id="refused.state">
+            <segment state="final">
+                <source>The issue is in a state in which this is not possible.</source>
+                <target>Im derzeitigen Status der Ausgabe ist das nicht möglich.</target>
+            </segment>
+        </unit>
+        <unit id="refused.testAddresses">
+            <segment state="final">
+                <source>Enter one to five valid e-mail addresses.</source>
+                <target>Geben Sie eine bis fünf gültige E-Mail-Adressen ein.</target>
+            </segment>
+        </unit>
+        <unit id="refused.testIncomplete">
+            <segment state="final">
+                <source>A test mail needs a subject and a sender.</source>
+                <target>Eine Testmail braucht einen Betreff und einen Absender.</target>
+            </segment>
+        </unit>
+        <unit id="refused.keyMissing">
+            <segment state="final">
+                <source>Brevo is chosen as transport, but no API key was found. Enter the key in the master data.</source>
+                <target>Brevo ist als Versandweg gewählt, aber es wurde kein API-Schlüssel gefunden. Geben Sie den Schlüssel in den Stammdaten ein.</target>
+            </segment>
+        </unit>
+        <unit id="refused.notApproved">
+            <segment state="final">
+                <source>Only an approved issue can be handed over.</source>
+                <target>Nur eine freigegebene Ausgabe kann übergeben werden.</target>
+            </segment>
+        </unit>
+        <unit id="refused.notHandedOver">
+            <segment state="final">
+                <source>Only an issue that Brevo already has can be scheduled.</source>
+                <target>Nur eine Ausgabe, die Brevo bereits hat, kann geplant werden.</target>
+            </segment>
+        </unit>
+        <unit id="refused.noSendDate">
+            <segment state="final">
+                <source>The issue has no send date.</source>
+                <target>Die Ausgabe hat keinen Versandtermin.</target>
+            </segment>
+        </unit>
+        <unit id="refused.tooSoon">
+            <segment state="final">
+                <source>The send date must be at least {minutes} minutes ahead.</source>
+                <target>Der Versandtermin muss mindestens {minutes} Minuten in der Zukunft liegen.</target>
+            </segment>
+        </unit>
+        <unit id="refused.transportChanged">
+            <segment state="final">
+                <source>The transport was changed after the hand-over. Hand the issue over again.</source>
+                <target>Der Versandweg wurde nach der Übergabe geändert. Übergeben Sie die Ausgabe noch einmal.</target>
+            </segment>
+        </unit>
+        <unit id="refused.transportGone">
+            <segment state="final">
+                <source>This issue is in Brevo, but Brevo is no longer connected. Check the transport and the API key in the master data.</source>
+                <target>Diese Ausgabe ist in Brevo, aber Brevo ist nicht mehr verbunden. Prüfen Sie den Versandweg und den API-Schlüssel in den Stammdaten.</target>
+            </segment>
+        </unit>
+        <unit id="refused.notScheduled">
+            <segment state="final">
+                <source>This issue is not scheduled.</source>
+                <target>Diese Ausgabe ist nicht geplant.</target>
+            </segment>
+        </unit>
+        <unit id="refused.stillRunning">
+            <segment state="final">
+                <source>Another request for this issue is still running. Try again in a moment.</source>
+                <target>Eine andere Anfrage für diese Ausgabe läuft noch. Versuchen Sie es gleich noch einmal.</target>
+            </segment>
+        </unit>
+    </file>
+</xliff>

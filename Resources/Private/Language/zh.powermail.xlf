@@ -1,0 +1,65 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<xliff version="2.0" xmlns="urn:oasis:names:tc:xliff:document:2.0" srcLang="en" trgLang="zh">
+    <file id="webcon_newsletter.powermail">
+        <unit id="plugin.newsletter">
+            <segment state="final">
+                <source>Sign up for the newsletter through Brevo</source>
+                <target>通过 Brevo 订阅新闻通讯</target>
+            </segment>
+        </unit>
+        <unit id="plugin.newsletter.description">
+            <segment state="final">
+                <source>Brevo sends the confirmation mail, and the visitor lands on the page “Please check your inbox”. Leave Powermail’s own double opt-in off: with both on, no sign-up is made.</source>
+                <target>Brevo 发送确认邮件，访客会进入“请查看您的收件箱”页面。请保持 Powermail 自带的双重确认处于关闭状态：两者同时开启时，不会产生订阅。</target>
+            </segment>
+        </unit>
+        <unit id="plugin.list">
+            <segment state="final">
+                <source>Newsletter list</source>
+                <target>新闻通讯列表</target>
+            </segment>
+        </unit>
+        <unit id="plugin.list.default">
+            <segment state="final">
+                <source>The site’s default list</source>
+                <target>站点的默认列表</target>
+            </segment>
+        </unit>
+        <unit id="plugin.list.unknown">
+            <segment state="final">
+                <source>List {id} (not found in Brevo)</source>
+                <target>列表 {id}（在 Brevo 中未找到）</target>
+            </segment>
+        </unit>
+        <unit id="plugin.email">
+            <segment state="final">
+                <source>Marker of the e-mail field</source>
+                <target>电子邮件字段的标记</target>
+            </segment>
+        </unit>
+        <unit id="plugin.consent">
+            <segment state="final">
+                <source>Marker of the consent checkbox</source>
+                <target>同意复选框的标记</target>
+            </segment>
+        </unit>
+        <unit id="plugin.consent.description">
+            <segment state="final">
+                <source>A sign-up is made only when this box is ticked. Its label is stored as the consent text. Empty: the form itself is the sign-up.</source>
+                <target>只有勾选此框才会产生订阅。其标签会作为同意文本存储。留空：表单本身即为订阅。</target>
+            </segment>
+        </unit>
+        <unit id="plugin.only">
+            <segment state="final">
+                <source>This form only collects sign-ups</source>
+                <target>此表单仅用于收集订阅</target>
+            </segment>
+        </unit>
+        <unit id="plugin.only.description">
+            <segment state="final">
+                <source>Powermail then stores no copy and sends no mails. The consent record is the one record.</source>
+                <target>此时 Powermail 不存储副本，也不发送邮件。同意记录是唯一的记录。</target>
+            </segment>
+        </unit>
+    </file>
+</xliff>

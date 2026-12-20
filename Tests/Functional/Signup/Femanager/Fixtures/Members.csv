@@ -2,6 +2,7 @@
 ,"uid","pid","doktype","title","slug","sys_language_uid","l10n_parent",,
 ,20,1,1,"Register","/register",0,0,,
 ,21,1,1,"Profile","/profile",0,0,,
+,23,1,1,"Profil","/profil",1,21,,
 ,22,1,254,"Members","/members-folder",0,0,,
 "fe_groups",,,,,,,,,
 ,"uid","pid","title",,,,,,
@@ -10,6 +11,7 @@
 ,"uid","pid","username","password","email","first_name","last_name","usergroup","crdate","tstamp"
 ,5,22,"member","Secret-Word-1!","person@example.org","Mem","Ber",3,1700000000,1700000000
 "tt_content",,,,,,,,,
-,"uid","pid","CType","header","pages","colPos","sys_language_uid","pi_flexform",
-,200,20,"femanager_registration","Register","22",0,0,"<T3FlexForms><data><sheet index=""new""><language index=""lDEF""><field index=""settings.new.fields""><value index=""vDEF"">username,email,password,firstName,lastName,terms</value></field><field index=""settings.new.confirmByUser""><value index=""vDEF"">1</value></field><field index=""settings.new.overrideUserGroup""><value index=""vDEF"">3</value></field></language></sheet></data></T3FlexForms>",
-,201,21,"femanager_edit","Profile","22",0,0,"<T3FlexForms><data><sheet index=""edit""><language index=""lDEF""><field index=""settings.edit.fields""><value index=""vDEF"">firstName,lastName,city,email,username</value></field><field index=""settings.edit.showDeleteLink""><value index=""vDEF"">1</value></field></language></sheet></data></T3FlexForms>",
+,"uid","pid","CType","header","pages","colPos","sys_language_uid","pi_flexform","l18n_parent"
+,200,20,"femanager_registration","Register","22",0,0,"<T3FlexForms><data><sheet index=""new""><language index=""lDEF""><field index=""settings.new.fields""><value index=""vDEF"">username,email,password,firstName,lastName,terms</value></field><field index=""settings.new.confirmByUser""><value index=""vDEF"">1</value></field><field index=""settings.new.overrideUserGroup""><value index=""vDEF"">3</value></field></language></sheet></data></T3FlexForms>",0
+,201,21,"femanager_edit","Profile","22",0,0,"<T3FlexForms><data><sheet index=""edit""><language index=""lDEF""><field index=""settings.edit.fields""><value index=""vDEF"">firstName,lastName,city,email,username</value></field><field index=""settings.edit.showDeleteLink""><value index=""vDEF"">1</value></field></language></sheet></data></T3FlexForms>",0
+,202,21,"femanager_edit","Profile","22",0,1,"<T3FlexForms><data><sheet index=""edit""><language index=""lDEF""><field index=""settings.edit.fields""><value index=""vDEF"">firstName,lastName,city,email,username</value></field><field index=""settings.edit.showDeleteLink""><value index=""vDEF"">1</value></field></language></sheet></data></T3FlexForms>",201

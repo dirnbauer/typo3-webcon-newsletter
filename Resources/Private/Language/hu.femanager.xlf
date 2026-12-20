@@ -1,0 +1,71 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<xliff version="2.0" xmlns="urn:oasis:names:tc:xliff:document:2.0" srcLang="en" trgLang="hu">
+    <file id="webcon_newsletter.femanager">
+        <unit id="state.subscribed">
+            <segment state="final">
+                <source>Subscribed</source>
+                <target>Feliratkozva</target>
+            </segment>
+        </unit>
+        <unit id="state.pending">
+            <segment state="final">
+                <source>Confirmation pending: check your inbox</source>
+                <target>Megerősítésre vár: nézze meg a postafiókját</target>
+            </segment>
+        </unit>
+        <unit id="state.not_subscribed">
+            <segment state="final">
+                <source>Not subscribed</source>
+                <target>Nincs feliratkozva</target>
+            </segment>
+        </unit>
+        <unit id="state.unknown">
+            <segment state="final">
+                <source>The state cannot be read right now. Your choice is kept.</source>
+                <target>Az állapot most nem olvasható. A választása megmarad.</target>
+            </segment>
+        </unit>
+        <unit id="field.legend">
+            <segment state="final">
+                <source>Newsletter</source>
+                <target>Hírlevél</target>
+            </segment>
+        </unit>
+        <unit id="field.state">
+            <segment state="final">
+                <source>Your subscription:</source>
+                <target>Az Ön feliratkozása:</target>
+            </segment>
+        </unit>
+        <unit id="notice.pending">
+            <segment state="final">
+                <source>Newsletter: if this address is not subscribed yet, an e-mail with a link arrives within a few minutes. The subscription begins when you open that link.</source>
+                <target>Hírlevél: ha ez a cím még nincs feliratkozva, néhány percen belül érkezik egy e-mail egy hivatkozással. A feliratkozás akkor kezdődik, amikor megnyitja ezt a hivatkozást.</target>
+            </segment>
+        </unit>
+        <unit id="notice.unsubscribed">
+            <segment state="final">
+                <source>Your account no longer asks for the newsletter. If one still arrives, use the link at its end.</source>
+                <target>A fiókja már nem kéri a hírlevelet. Ha mégis érkezik egy, használja a végén lévő hivatkozást.</target>
+            </segment>
+        </unit>
+        <unit id="notice.error">
+            <segment state="final">
+                <source>Your newsletter subscription could not be changed. Please try again later.</source>
+                <target>A hírlevél-feliratkozását nem sikerült módosítani. Kérjük, próbálja meg később.</target>
+            </segment>
+        </unit>
+        <unit id="db.subscribe">
+            <segment state="final">
+                <source>Wants the newsletter</source>
+                <target>Kéri a hírlevelet</target>
+            </segment>
+        </unit>
+        <unit id="db.subscribe.description">
+            <segment state="final">
+                <source>What the member chose in the form. Brevo holds who is really subscribed.</source>
+                <target>Amit a tag az űrlapon választott. Azt, hogy ki van ténylegesen feliratkozva, a Brevo tárolja.</target>
+            </segment>
+        </unit>
+    </file>
+</xliff>

@@ -1,0 +1,143 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<xliff version="2.0" xmlns="urn:oasis:names:tc:xliff:document:2.0" srcLang="en" trgLang="de">
+    <file id="webcon_newsletter.email">
+        <unit id="header.webVersion">
+            <segment state="final">
+                <source>View in browser</source>
+                <target>Im Browser ansehen</target>
+            </segment>
+        </unit>
+        <unit id="item.read">
+            <segment state="final">
+                <source>Read on</source>
+                <target>Weiterlesen</target>
+            </segment>
+        </unit>
+        <unit id="item.readTitle">
+            <segment state="final">
+                <source>Read on: %s</source>
+                <target>Weiterlesen: %s</target>
+            </segment>
+        </unit>
+        <unit id="badge.pages">
+            <segment state="final">
+                <source>Article</source>
+                <target>Artikel</target>
+            </segment>
+        </unit>
+        <unit id="badge.news">
+            <segment state="final">
+                <source>News</source>
+                <target>News</target>
+            </segment>
+        </unit>
+        <unit id="footer.unsubscribe">
+            <segment state="final">
+                <source>Unsubscribe from this newsletter</source>
+                <target>Newsletter abbestellen</target>
+            </segment>
+        </unit>
+        <unit id="footer.preferences">
+            <segment state="final">
+                <source>Manage preferences</source>
+                <target>Einstellungen verwalten</target>
+            </segment>
+        </unit>
+        <unit id="footer.register">
+            <segment state="final">
+                <source>Commercial register</source>
+                <target>Registereintrag</target>
+            </segment>
+        </unit>
+        <unit id="footer.vatId">
+            <segment state="final">
+                <source>VAT ID</source>
+                <target>USt-IdNr./UID</target>
+            </segment>
+        </unit>
+        <unit id="footer.representatives">
+            <segment state="final">
+                <source>Represented by</source>
+                <target>Vertreten durch</target>
+            </segment>
+        </unit>
+        <unit id="footer.authority">
+            <segment state="final">
+                <source>Supervisory authority</source>
+                <target>Aufsichtsbehörde</target>
+            </segment>
+        </unit>
+        <unit id="footer.chamber">
+            <segment state="final">
+                <source>Chamber</source>
+                <target>Kammer</target>
+            </segment>
+        </unit>
+        <unit id="footer.mediaOwner">
+            <segment state="final">
+                <source>Media owner</source>
+                <target>Medieninhaber</target>
+            </segment>
+        </unit>
+        <unit id="footer.publisher">
+            <segment state="final">
+                <source>Publisher</source>
+                <target>Herausgeber</target>
+            </segment>
+        </unit>
+        <unit id="footer.mediaOwnerAndPublisher">
+            <segment state="final">
+                <source>Media owner and publisher</source>
+                <target>Medieninhaber und Herausgeber</target>
+            </segment>
+        </unit>
+        <unit id="footer.email">
+            <segment state="final">
+                <source>E-mail</source>
+                <target>E-Mail</target>
+            </segment>
+        </unit>
+        <unit id="footer.phone">
+            <segment state="final">
+                <source>Phone</source>
+                <target>Telefon</target>
+            </segment>
+        </unit>
+        <unit id="footer.imprint">
+            <segment state="final">
+                <source>Imprint</source>
+                <target>Impressum</target>
+            </segment>
+        </unit>
+        <unit id="footer.imprintAndDisclosure">
+            <segment state="final">
+                <source>Imprint and disclosure</source>
+                <target>Impressum und Offenlegung</target>
+            </segment>
+        </unit>
+        <unit id="footer.disclosure">
+            <segment state="final">
+                <source>Disclosure</source>
+                <target>Offenlegung</target>
+            </segment>
+        </unit>
+        <unit id="footer.privacy">
+            <segment state="final">
+                <source>Privacy</source>
+                <target>Datenschutz</target>
+            </segment>
+        </unit>
+        <unit id="footer.webVersion">
+            <segment state="final">
+                <source>Web version</source>
+                <target>Webversion</target>
+            </segment>
+        </unit>
+        <unit id="footer.links">
+            <segment state="final">
+                <source>Legal information</source>
+                <target>Rechtliche Informationen</target>
+            </segment>
+        </unit>
+    </file>
+</xliff>

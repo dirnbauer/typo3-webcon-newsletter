@@ -2,12 +2,16 @@
  * Issues module and wizard. Colours, spacing and type come from the backend's own
  * variables, so light and dark follow the user's setting without a second set of rules.
  */
-.nl-wizard {
+.nl-wizard,
+.nl-table-wrap {
   --nl-gap: var(--typo3-spacing, 1rem);
   --nl-line: var(--typo3-component-border-color, rgba(125, 125, 125, 0.35));
   --nl-muted: var(--typo3-text-color-variant, inherit);
   --nl-soft: var(--typo3-surface-container-low, rgba(125, 125, 125, 0.08));
   --nl-measure: 46rem;
+}
+
+.nl-wizard {
   max-width: 68rem;
 }
 

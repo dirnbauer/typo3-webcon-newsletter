@@ -1,0 +1,65 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<xliff version="2.0" xmlns="urn:oasis:names:tc:xliff:document:2.0" srcLang="en" trgLang="hu">
+    <file id="webcon_newsletter.powermail">
+        <unit id="plugin.newsletter">
+            <segment state="final">
+                <source>Sign up for the newsletter through Brevo</source>
+                <target>Feliratkozás a hírlevélre a Brevón keresztül</target>
+            </segment>
+        </unit>
+        <unit id="plugin.newsletter.description">
+            <segment state="final">
+                <source>Brevo sends the confirmation mail, and the visitor lands on the page “Please check your inbox”. Leave Powermail’s own double opt-in off: with both on, no sign-up is made.</source>
+                <target>A megerősítő levelet a Brevo küldi, a látogató pedig a „Kérjük, nézze meg a postafiókját” oldalra kerül. A Powermail saját double opt-in funkcióját hagyja kikapcsolva: ha mindkettő be van kapcsolva, nem jön létre feliratkozás.</target>
+            </segment>
+        </unit>
+        <unit id="plugin.list">
+            <segment state="final">
+                <source>Newsletter list</source>
+                <target>Hírlevéllista</target>
+            </segment>
+        </unit>
+        <unit id="plugin.list.default">
+            <segment state="final">
+                <source>The site’s default list</source>
+                <target>A webhely alapértelmezett listája</target>
+            </segment>
+        </unit>
+        <unit id="plugin.list.unknown">
+            <segment state="final">
+                <source>List {id} (not found in Brevo)</source>
+                <target>{id}. lista (nem található a Brevóban)</target>
+            </segment>
+        </unit>
+        <unit id="plugin.email">
+            <segment state="final">
+                <source>Marker of the e-mail field</source>
+                <target>Az e-mail-mező markere</target>
+            </segment>
+        </unit>
+        <unit id="plugin.consent">
+            <segment state="final">
+                <source>Marker of the consent checkbox</source>
+                <target>A hozzájárulási jelölőnégyzet markere</target>
+            </segment>
+        </unit>
+        <unit id="plugin.consent.description">
+            <segment state="final">
+                <source>A sign-up is made only when this box is ticked. Its label is stored as the consent text. Empty: the form itself is the sign-up.</source>
+                <target>Feliratkozás csak akkor jön létre, ha ez a négyzet be van jelölve. A felirata lesz a hozzájárulás tárolt szövege. Üresen: maga az űrlap a feliratkozás.</target>
+            </segment>
+        </unit>
+        <unit id="plugin.only">
+            <segment state="final">
+                <source>This form only collects sign-ups</source>
+                <target>Ez az űrlap csak feliratkozásokat gyűjt</target>
+            </segment>
+        </unit>
+        <unit id="plugin.only.description">
+            <segment state="final">
+                <source>Powermail then stores no copy and sends no mails. The consent record is the one record.</source>
+                <target>A Powermail ilyenkor nem tárol másolatot, és nem küld leveleket. A hozzájárulás bejegyzése az egyetlen nyilvántartás.</target>
+            </segment>
+        </unit>
+    </file>
+</xliff>

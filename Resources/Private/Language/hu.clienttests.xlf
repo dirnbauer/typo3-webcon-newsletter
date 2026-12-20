@@ -1,0 +1,665 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<xliff version="2.0" xmlns="urn:oasis:names:tc:xliff:document:2.0" srcLang="en" trgLang="hu">
+    <file id="webcon_newsletter.clienttests">
+        <unit id="heading">
+            <segment state="final">
+                <source>Client tests of {site}</source>
+                <target>Levelezőprogram-tesztek: {site}</target>
+            </segment>
+        </unit>
+        <unit id="intro">
+            <segment state="final">
+                <source>People read a newsletter in many mail programs, and each draws it a little differently. Here you check an issue before it goes out: first with checks that run on this server, then in real mail programs through a testing service.</source>
+                <target>A hírlevelet sokféle levelezőprogramban olvassák, és mindegyik kicsit másképp jeleníti meg. Itt küldés előtt ellenőrizhet egy lapszámot: először a kiszolgálón futó ellenőrzésekkel, majd egy tesztszolgáltatás segítségével valódi levelezőprogramokban.</target>
+            </segment>
+        </unit>
+        <unit id="site">
+            <segment state="final">
+                <source>Site</source>
+                <target>Webhely</target>
+            </segment>
+        </unit>
+        <unit id="denied.title">
+            <segment state="final">
+                <source>You may not use the client tests</source>
+                <target>Nem használhatja a levelezőprogram-teszteket</target>
+            </segment>
+        </unit>
+        <unit id="denied.text">
+            <segment state="final">
+                <source>Ask an administrator for the permission “Use the client tests” in your backend group.</source>
+                <target>Kérje meg a rendszergazdát, hogy adja meg a „Levelezőprogram-tesztek használata” jogosultságot a backend-csoportjának.</target>
+            </segment>
+        </unit>
+        <unit id="noSite.title">
+            <segment state="final">
+                <source>No site uses the newsletter yet</source>
+                <target>Még egyetlen webhely sem használja a hírlevelet</target>
+            </segment>
+        </unit>
+        <unit id="noSite.text">
+            <segment state="final">
+                <source>Add the set “Newsletter” to a site (Site Management → Sites → Sets). The site then appears here.</source>
+                <target>Adja hozzá a „Hírlevél” készletet egy webhelyhez (Webhelykezelés → Webhelyek → Készletek). A webhely ezután itt jelenik meg.</target>
+            </segment>
+        </unit>
+        <unit id="issues.title">
+            <segment state="final">
+                <source>1. Choose an issue</source>
+                <target>1. Válasszon lapszámot</target>
+            </segment>
+        </unit>
+        <unit id="issues.column.title">
+            <segment state="final">
+                <source>Issue</source>
+                <target>Lapszám</target>
+            </segment>
+        </unit>
+        <unit id="issues.column.date">
+            <segment state="final">
+                <source>Date</source>
+                <target>Dátum</target>
+            </segment>
+        </unit>
+        <unit id="issues.column.state">
+            <segment state="final">
+                <source>State</source>
+                <target>Állapot</target>
+            </segment>
+        </unit>
+        <unit id="issues.chosen">
+            <segment state="final">
+                <source>Chosen</source>
+                <target>Kiválasztva</target>
+            </segment>
+        </unit>
+        <unit id="issues.choose">
+            <segment state="final">
+                <source>Check this issue</source>
+                <target>Lapszám ellenőrzése</target>
+            </segment>
+        </unit>
+        <unit id="issues.choose.for">
+            <segment state="final">
+                <source>Check the issue “{title}”</source>
+                <target>„{title}” lapszám ellenőrzése</target>
+            </segment>
+        </unit>
+        <unit id="issues.more">
+            <segment state="final">
+                <source>{count, plural, one {# older issue is not listed.} other {# older issues are not listed.}}</source>
+                <target>{count, plural, one {# régebbi lapszám nincs a listában.} other {# régebbi lapszám nincs a listában.}}</target>
+            </segment>
+        </unit>
+        <unit id="issues.none.title">
+            <segment state="final">
+                <source>There is no issue yet</source>
+                <target>Még nincs lapszám</target>
+            </segment>
+        </unit>
+        <unit id="issues.none.text">
+            <segment state="final">
+                <source>Create an issue in the module “Issues”. It then appears here and can be checked.</source>
+                <target>Hozzon létre egy lapszámot a „Lapszámok” modulban. Ezután itt megjelenik, és ellenőrizhető.</target>
+            </segment>
+        </unit>
+        <unit id="checks.title">
+            <segment state="final">
+                <source>2. Built-in checks for “{title}”</source>
+                <target>2. „{title}” beépített ellenőrzései</target>
+            </segment>
+        </unit>
+        <unit id="checks.intro">
+            <segment state="final">
+                <source>They run on this server, cost nothing and send nothing anywhere.</source>
+                <target>Ezen a kiszolgálón futnak, nem kerülnek semmibe, és sehová sem küldenek semmit.</target>
+            </segment>
+        </unit>
+        <unit id="checks.limit">
+            <segment state="final">
+                <source>These checks read the mail's code. They cannot see how a mail program draws it; the testing service below shows that.</source>
+                <target>Ezek az ellenőrzések a levél kódját olvassák. Azt nem látják, hogyan jeleníti meg egy levelezőprogram; ezt a lenti tesztszolgáltatás mutatja meg.</target>
+            </segment>
+        </unit>
+        <unit id="checks.failed.title">
+            <segment state="final">
+                <source>The issue could not be built</source>
+                <target>A lapszámot nem sikerült összeállítani</target>
+            </segment>
+        </unit>
+        <unit id="checks.failed.todo">
+            <segment state="final">
+                <source>Open the issue in the module “Issues” and look at its preview. The message there says what is missing.</source>
+                <target>Nyissa meg a lapszámot a „Lapszámok” modulban, és nézze meg az előnézetét. Az ottani üzenet megmondja, mi hiányzik.</target>
+            </segment>
+        </unit>
+        <unit id="checks.failed.unknown">
+            <segment state="final">
+                <source>Building the mail stopped with an error.</source>
+                <target>A levél összeállítása hibával leállt.</target>
+            </segment>
+        </unit>
+        <unit id="summary.passed">
+            <segment state="final">
+                <source>{count, plural, one {The check found nothing.} other {All # checks found nothing.}}</source>
+                <target>{count, plural, one {Az ellenőrzés nem talált semmit.} other {Mind a(z) # ellenőrzés rendben van.}}</target>
+            </segment>
+        </unit>
+        <unit id="summary.warnings">
+            <segment state="final">
+                <source>{count, plural, one {# check asks you to take a look.} other {# checks ask you to take a look.}}</source>
+                <target>{count, plural, one {# ellenőrzés kéri, hogy nézzen meg valamit.} other {# ellenőrzés kéri, hogy nézzen meg valamit.}}</target>
+            </segment>
+        </unit>
+        <unit id="summary.blocking">
+            <segment state="final">
+                <source>{count, plural, one {# check found something that must be fixed before sending.} other {# checks found something that must be fixed before sending.}}</source>
+                <target>{count, plural, one {# ellenőrzés talált olyat, amit küldés előtt javítani kell.} other {# ellenőrzés talált olyat, amit küldés előtt javítani kell.}}</target>
+            </segment>
+        </unit>
+        <unit id="state.passed">
+            <segment state="final">
+                <source>Fine</source>
+                <target>Rendben</target>
+            </segment>
+        </unit>
+        <unit id="state.warning">
+            <segment state="final">
+                <source>Take a look</source>
+                <target>Nézze meg</target>
+            </segment>
+        </unit>
+        <unit id="state.blocking">
+            <segment state="final">
+                <source>Must be fixed</source>
+                <target>Javítani kell</target>
+            </segment>
+        </unit>
+        <unit id="check.size.title">
+            <segment state="final">
+                <source>Size</source>
+                <target>Méret</target>
+            </segment>
+        </unit>
+        <unit id="check.size.passed">
+            <segment state="final">
+                <source>{kilobytes} KB. Gmail cuts messages above about 102 KB; this one is well below.</source>
+                <target>{kilobytes} KB. A Gmail a körülbelül 102 KB-nál nagyobb leveleket levágja; ez jóval alatta van.</target>
+            </segment>
+        </unit>
+        <unit id="check.size.warning">
+            <segment state="final">
+                <source>{kilobytes} KB. Gmail cuts messages above about 102 KB, and the part that is cut holds the unsubscribe link. Take out an article or shorten texts.</source>
+                <target>{kilobytes} KB. A Gmail a körülbelül 102 KB-nál nagyobb leveleket levágja, és a levágott részben van a leiratkozási hivatkozás. Vegyen ki egy elemet, vagy rövidítse a szövegeket.</target>
+            </segment>
+        </unit>
+        <unit id="check.size.blocking">
+            <segment state="final">
+                <source>{kilobytes} KB. Gmail cuts messages above about 102 KB, and the part that is cut holds the unsubscribe link. Take out articles until the issue is below 100 KB.</source>
+                <target>{kilobytes} KB. A Gmail a körülbelül 102 KB-nál nagyobb leveleket levágja, és a levágott részben van a leiratkozási hivatkozás. Vegyen ki elemeket, amíg a lapszám 100 KB alá nem kerül.</target>
+            </segment>
+        </unit>
+        <unit id="check.links.title">
+            <segment state="final">
+                <source>Links</source>
+                <target>Hivatkozások</target>
+            </segment>
+        </unit>
+        <unit id="check.links.passed">
+            <segment state="final">
+                <source>{count, plural, =0 {The mail has no links.} one {# link, with a full secure address and words to click on.} other {All # links have a full secure address and words to click on.}}</source>
+                <target>{count, plural, =0 {A levélben nincs hivatkozás.} one {# hivatkozás, teljes biztonságos címmel és kattintható szöveggel.} other {Mind a(z) # hivatkozásnak van teljes biztonságos címe és kattintható szövege.}}</target>
+            </segment>
+        </unit>
+        <unit id="check.links.blocking">
+            <segment state="final">
+                <source>{count, plural, one {# link will not work in a mail program.} other {# links will not work in a mail program.}} A link in a mail needs a full address that starts with https:// and words to click on. Correct them in the content they come from:</source>
+                <target>{count, plural, one {# hivatkozás nem fog működni a levelezőprogramban.} other {# hivatkozás nem fog működni a levelezőprogramban.}} A levélben lévő hivatkozáshoz https:// kezdetű teljes cím és kattintható szöveg kell. Javítsa őket abban a tartalomban, ahonnan származnak:</target>
+            </segment>
+        </unit>
+        <unit id="check.images.title">
+            <segment state="final">
+                <source>Pictures</source>
+                <target>Képek</target>
+            </segment>
+        </unit>
+        <unit id="check.images.passed">
+            <segment state="final">
+                <source>{count, plural, =0 {The mail has no pictures.} one {# picture, with a secure address, a width and an alternative text.} other {All # pictures have a secure address, a width and an alternative text.}}</source>
+                <target>{count, plural, =0 {A levélben nincs kép.} one {# kép, biztonságos címmel, szélességgel és alternatív szöveggel.} other {Mind a(z) # képnek van biztonságos címe, szélessége és alternatív szövege.}}</target>
+            </segment>
+        </unit>
+        <unit id="check.images.blocking">
+            <segment state="final">
+                <source>{count, plural, one {# picture is incomplete.} other {# pictures are incomplete.}} A picture needs a full address that starts with https://, a width, and an alternative text for people who do not see it. Many programs hide pictures at first. Affected:</source>
+                <target>{count, plural, one {# kép hiányos.} other {# kép hiányos.}} A képhez https:// kezdetű teljes cím, szélesség és alternatív szöveg kell azoknak, akik nem látják. Sok program először elrejti a képeket. Érintett:</target>
+            </segment>
+        </unit>
+        <unit id="check.contrastLight.title">
+            <segment state="final">
+                <source>Contrast, light colours</source>
+                <target>Kontraszt, világos színek</target>
+            </segment>
+        </unit>
+        <unit id="check.contrastLight.passed">
+            <segment state="final">
+                <source>The weakest pair of text and background reaches {ratio, number, ::.0}:1. At least 4.5:1 is needed to read text easily.</source>
+                <target>A leggyengébb szöveg–háttér pár {ratio, number, ::.0}:1 értéket ér el. A könnyű olvasáshoz legalább 4,5:1 szükséges.</target>
+            </segment>
+        </unit>
+        <unit id="check.contrastLight.blocking">
+            <segment state="final">
+                <source>Text is too pale on its background; the weakest pair reaches {ratio, number, ::.0}:1 and 4.5:1 is needed. Choose another design preset in the master data. Pairs below the limit:</source>
+                <target>A szöveg túl halvány a hátterén; a leggyengébb pár {ratio, number, ::.0}:1, pedig 4,5:1 szükséges. Válasszon másik előbeállítást a törzsadatokban. A határ alatti párok:</target>
+            </segment>
+        </unit>
+        <unit id="check.contrastDark.title">
+            <segment state="final">
+                <source>Contrast, dark colours</source>
+                <target>Kontraszt, sötét színek</target>
+            </segment>
+        </unit>
+        <unit id="check.contrastDark.passed">
+            <segment state="final">
+                <source>The weakest pair of text and background reaches {ratio, number, ::.0}:1. At least 4.5:1 is needed to read text easily.</source>
+                <target>A leggyengébb szöveg–háttér pár {ratio, number, ::.0}:1 értéket ér el. A könnyű olvasáshoz legalább 4,5:1 szükséges.</target>
+            </segment>
+        </unit>
+        <unit id="check.contrastDark.blocking">
+            <segment state="final">
+                <source>Text is too pale on its background in dark mode; the weakest pair reaches {ratio, number, ::.0}:1 and 4.5:1 is needed. Choose another design preset in the master data, or send in light colours only. Pairs below the limit:</source>
+                <target>Sötét módban a szöveg túl halvány a hátterén; a leggyengébb pár {ratio, number, ::.0}:1, pedig 4,5:1 szükséges. Válasszon másik előbeállítást a törzsadatokban, vagy küldje csak világos színekkel. A határ alatti párok:</target>
+            </segment>
+        </unit>
+        <unit id="check.headings.title">
+            <segment state="final">
+                <source>Headings</source>
+                <target>Címsorok</target>
+            </segment>
+        </unit>
+        <unit id="check.headings.passed">
+            <segment state="final">
+                <source>{count, plural, one {# heading.} other {# headings, in order.}} Screen readers use them to move through the mail.</source>
+                <target>{count, plural, one {# címsor.} other {# címsor, helyes sorrendben.}} A képernyőolvasók ezek segítségével lépkednek a levélben.</target>
+            </segment>
+        </unit>
+        <unit id="check.headings.warning">
+            <segment state="final">
+                <source>The headings are out of order. A mail needs exactly one main heading and no skipped level, because screen readers use headings to move through the mail. Found:</source>
+                <target>A címsorok sorrendje nem megfelelő. A levélben pontosan egy fő címsor kell, és nem maradhat ki szint, mert a képernyőolvasók a címsorok segítségével lépkednek a levélben. Talált címsorok:</target>
+            </segment>
+        </unit>
+        <unit id="check.language.title">
+            <segment state="final">
+                <source>Language</source>
+                <target>Nyelv</target>
+            </segment>
+        </unit>
+        <unit id="check.language.passed">
+            <segment state="final">
+                <source>The mail names its language ({language}), so a screen reader reads it in the right voice.</source>
+                <target>A levél megadja a nyelvét ({language}), így a képernyőolvasó a megfelelő hangon olvassa fel.</target>
+            </segment>
+        </unit>
+        <unit id="check.language.blocking">
+            <segment state="final">
+                <source>The mail does not name its language. A screen reader would guess the voice. Check the language of the issue and of the site.</source>
+                <target>A levél nem adja meg a nyelvét. A képernyőolvasónak találgatnia kellene a hangot. Ellenőrizze a lapszám és a webhely nyelvét.</target>
+            </segment>
+        </unit>
+        <unit id="check.text.title">
+            <segment state="final">
+                <source>Text part</source>
+                <target>Szöveges rész</target>
+            </segment>
+        </unit>
+        <unit id="check.text.passed">
+            <segment state="final">
+                <source>A text version with {lines} lines and the unsubscribe link goes along. Programs that show no HTML use it, and spam filters expect it.</source>
+                <target>A levélhez {lines} soros szöveges változat tartozik, benne a leiratkozási hivatkozással. A HTML-t nem mutató programok ezt használják, és a spamszűrők is elvárják.</target>
+            </segment>
+        </unit>
+        <unit id="check.text.blocking">
+            <segment state="final">
+                <source>The text version has no unsubscribe link. Every version of the mail must offer a way to unsubscribe.</source>
+                <target>A szöveges változatban nincs leiratkozási hivatkozás. A levél minden változatának lehetőséget kell adnia a leiratkozásra.</target>
+            </segment>
+        </unit>
+        <unit id="check.textMissing.blocking">
+            <segment state="final">
+                <source>The mail has no text version. Programs that show no HTML would show nothing, and spam filters rate such mails lower.</source>
+                <target>A levélnek nincs szöveges változata. A HTML-t nem mutató programok semmit sem mutatnának, a spamszűrők pedig rosszabbra értékelik az ilyen leveleket.</target>
+            </segment>
+        </unit>
+        <unit id="programs.title">
+            <segment state="final">
+                <source>3. Real mail programs</source>
+                <target>3. Valódi levelezőprogramok</target>
+            </segment>
+        </unit>
+        <unit id="programs.intro">
+            <segment state="final">
+                <source>A testing service opens the mail in Outlook, Gmail, Apple Mail and many more, and shows a picture of each.</source>
+                <target>Egy tesztszolgáltatás megnyitja a levelet Outlookban, Gmailben, Apple Mailben és sok más programban, és mindegyikről képet mutat.</target>
+            </segment>
+        </unit>
+        <unit id="dryrun.title">
+            <segment state="final">
+                <source>Dry run</source>
+                <target>Próbafutás</target>
+            </segment>
+        </unit>
+        <unit id="dryrun.text">
+            <segment state="final">
+                <source>This site is in dry run, so nothing leaves this server. The button shows an example report instead. Its pictures are drawings and do not show your issue.</source>
+                <target>Ez a webhely próbafutásban van, ezért semmi sem hagyja el ezt a kiszolgálót. A gomb helyette egy példajelentést mutat. A képei rajzok, és nem az Ön lapszámát mutatják.</target>
+            </segment>
+        </unit>
+        <unit id="ready.text">
+            <segment state="final">
+                <source>The issue goes as a test mail through Brevo to the testing inbox {address}. The service receives the mail exactly as Brevo builds it. The pictures appear at the provider a few minutes later.</source>
+                <target>A lapszám tesztlevélként a Brevón keresztül a(z) {address} tesztpostafiókba megy. A szolgáltatás pontosan úgy kapja meg a levelet, ahogy a Brevo összeállítja. A képek néhány perccel később jelennek meg a szolgáltatónál.</target>
+            </segment>
+        </unit>
+        <unit id="incomplete.title">
+            <segment state="final">
+                <source>The testing inbox is missing</source>
+                <target>Hiányzik a tesztpostafiók</target>
+            </segment>
+        </unit>
+        <unit id="incomplete.text">
+            <segment state="final">
+                <source>A testing service is chosen in the master data, but the address of its testing inbox is empty or not an e-mail address. Without it, nothing can be sent to the service.</source>
+                <target>A törzsadatokban van kiválasztott tesztszolgáltatás, de a tesztpostafiókjának címe üres, vagy nem e-mail-cím. Enélkül semmi sem küldhető a szolgáltatásnak.</target>
+            </segment>
+        </unit>
+        <unit id="none.title">
+            <segment state="final">
+                <source>No testing service is set up for this site</source>
+                <target>Ehhez a webhelyhez nincs beállítva tesztszolgáltatás</target>
+            </segment>
+        </unit>
+        <unit id="none.text">
+            <segment state="final">
+                <source>It takes four steps, and works with every provider that gives you an address to send tests to:</source>
+                <target>Négy lépés az egész, és minden olyan szolgáltatóval működik, amely címet ad a tesztek küldéséhez:</target>
+            </segment>
+        </unit>
+        <unit id="none.step.1">
+            <segment state="final">
+                <source>Open an account at a provider (see below). You pay there; TYPO3 never sees a card number.</source>
+                <target>Nyisson fiókot egy szolgáltatónál (lásd lent). Ott fizet; a TYPO3 sosem lát kártyaszámot.</target>
+            </segment>
+        </unit>
+        <unit id="none.step.2">
+            <segment state="final">
+                <source>The provider gives your account a personal address for tests. Add it once as a contact in Brevo, because Brevo sends tests only to contacts it knows.</source>
+                <target>A szolgáltató saját címet ad a fiókjának a tesztekhez. Vegye fel egyszer kapcsolatként a Brevóban, mert a Brevo csak ismert kapcsolatoknak küld tesztet.</target>
+            </segment>
+        </unit>
+        <unit id="none.step.3">
+            <segment state="final">
+                <source>Enter that address in the master data under “Testing service”, and the page where the provider shows its reports.</source>
+                <target>Adja meg ezt a címet a törzsadatok „Tesztszolgáltatás” részében, valamint azt az oldalt, ahol a szolgáltató a jelentéseit mutatja.</target>
+            </segment>
+        </unit>
+        <unit id="none.step.4">
+            <segment state="final">
+                <source>Come back here and send an issue to the testing inbox. Then open the report at the provider.</source>
+                <target>Térjen vissza ide, és küldjön egy lapszámot a tesztpostafiókba. Ezután nyissa meg a jelentést a szolgáltatónál.</target>
+            </segment>
+        </unit>
+        <unit id="masterdata.link">
+            <segment state="final">
+                <source>Set up the testing service in the master data</source>
+                <target>Tesztszolgáltatás beállítása a törzsadatokban</target>
+            </segment>
+        </unit>
+        <unit id="masterdata.ask">
+            <segment state="final">
+                <source>The master data are edited by somebody with the permission “Edit the master data”. Ask that person to enter the testing inbox.</source>
+                <target>A törzsadatokat az szerkeszti, akinek „Törzsadatok szerkesztése” jogosultsága van. Kérje meg, hogy adja meg a tesztpostafiókot.</target>
+            </segment>
+        </unit>
+        <unit id="send">
+            <segment state="final">
+                <source>Send to the testing inbox</source>
+                <target>Küldés a tesztpostafiókba</target>
+            </segment>
+        </unit>
+        <unit id="send.dryrun">
+            <segment state="final">
+                <source>Show an example report</source>
+                <target>Példajelentés megjelenítése</target>
+            </segment>
+        </unit>
+        <unit id="send.issue">
+            <segment state="final">
+                <source>Issue: “{title}”.</source>
+                <target>Lapszám: „{title}”.</target>
+            </segment>
+        </unit>
+        <unit id="send.noIssue">
+            <segment state="final">
+                <source>Choose an issue above first.</source>
+                <target>Először válasszon fent egy lapszámot.</target>
+            </segment>
+        </unit>
+        <unit id="report.open">
+            <segment state="final">
+                <source>Open report (new tab)</source>
+                <target>Jelentés megnyitása (új lap)</target>
+            </segment>
+        </unit>
+        <unit id="report.title">
+            <segment state="final">
+                <source>Report</source>
+                <target>Jelentés</target>
+            </segment>
+        </unit>
+        <unit id="report.example.title">
+            <segment state="final">
+                <source>Example report</source>
+                <target>Példajelentés</target>
+            </segment>
+        </unit>
+        <unit id="report.example.text">
+            <segment state="final">
+                <source>This is what a report of a testing service looks like. The pictures are drawings and do not show your issue.</source>
+                <target>Így néz ki egy tesztszolgáltatás jelentése. A képek rajzok, és nem az Ön lapszámát mutatják.</target>
+            </segment>
+        </unit>
+        <unit id="report.example.badge">
+            <segment state="final">
+                <source>Example</source>
+                <target>Példa</target>
+            </segment>
+        </unit>
+        <unit id="report.alt">
+            <segment state="final">
+                <source>Picture of the mail in {client}</source>
+                <target>A levél képe itt: {client}</target>
+            </segment>
+        </unit>
+        <unit id="report.passed">
+            <segment state="final">
+                <source>Looks as designed.</source>
+                <target>A tervnek megfelelően néz ki.</target>
+            </segment>
+        </unit>
+        <unit id="report.look">
+            <segment state="final">
+                <source>Differs from the design: take a look.</source>
+                <target>Eltér a tervtől: nézze meg.</target>
+            </segment>
+        </unit>
+        <unit id="providers.title">
+            <segment state="final">
+                <source>Get an account at a provider</source>
+                <target>Fiók nyitása egy szolgáltatónál</target>
+            </segment>
+        </unit>
+        <unit id="providers.intro">
+            <segment state="final">
+                <source>Two services that have tested mail programs for many years. You book and pay on the provider's own site.</source>
+                <target>Két szolgáltatás, amely sok éve tesztel levelezőprogramokat. A megrendelés és a fizetés a szolgáltató saját webhelyén történik.</target>
+            </segment>
+        </unit>
+        <unit id="providers.note">
+            <segment state="final">
+                <source>Prices are list prices in US dollars from the providers' own pages, read on the day given. They can change; the provider's page counts.</source>
+                <target>Az árak a szolgáltatók saját oldalairól származó, amerikai dollárban megadott listaárak, a megadott napon leolvasva. Változhatnak; a szolgáltató oldala az irányadó.</target>
+            </segment>
+        </unit>
+        <unit id="provider.recommended">
+            <segment state="final">
+                <source>Recommended</source>
+                <target>Ajánlott</target>
+            </segment>
+        </unit>
+        <unit id="provider.since">
+            <segment state="final">
+                <source>On the market since {year}.</source>
+                <target>{year} óta van a piacon.</target>
+            </segment>
+        </unit>
+        <unit id="provider.price">
+            <segment state="final">
+                <source>{price} a month in the plan “{plan}”. Read on {date}.</source>
+                <target>{price} havonta a(z) „{plan}” csomagban. Leolvasva: {date}</target>
+            </segment>
+        </unit>
+        <unit id="provider.price.none">
+            <segment state="final">
+                <source>No public price. Checked on {date}.</source>
+                <target>Nincs nyilvános ár. Ellenőrizve: {date}</target>
+            </segment>
+        </unit>
+        <unit id="provider.price.undated">
+            <segment state="final">
+                <source>For the price, see the provider's page.</source>
+                <target>Az árat a szolgáltató oldalán találja.</target>
+            </segment>
+        </unit>
+        <unit id="provider.link">
+            <segment state="final">
+                <source>Prices and account at {name} (new tab)</source>
+                <target>Árak és fiók itt: {name} (új lap)</target>
+            </segment>
+        </unit>
+        <unit id="provider.inspect.facts">
+            <segment state="final">
+                <source>The plan covers 1,000 previews a month in more than 100 mail programs and devices.</source>
+                <target>A csomag havi 1000 előnézetet tartalmaz, több mint 100 levelezőprogramban és eszközön.</target>
+            </segment>
+        </unit>
+        <unit id="provider.inspect.payment">
+            <segment state="final">
+                <source>Easy to pay: booked on the provider's site month by month, without a sales call. A free trial is offered.</source>
+                <target>Egyszerű fizetés: a szolgáltató webhelyén havonta rendelhető, értékesítési beszélgetés nélkül. Ingyenes próbaidőszak is van.</target>
+            </segment>
+        </unit>
+        <unit id="provider.litmus.facts">
+            <segment state="final">
+                <source>Part of Validity since April 2025.</source>
+                <target>2025 áprilisa óta a Validity része.</target>
+            </segment>
+        </unit>
+        <unit id="provider.litmus.payment">
+            <segment state="final">
+                <source>Harder to book: the pricing page leads to a contact form, so you need a quote from the provider's sales team first.</source>
+                <target>Nehezebb megrendelni: az árak oldala kapcsolatfelvételi űrlaphoz vezet, ezért először ajánlatot kell kérnie a szolgáltató értékesítőitől.</target>
+            </segment>
+        </unit>
+        <unit id="service.inbox">
+            <segment state="final">
+                <source>Testing inbox of a provider (works with any service)</source>
+                <target>Egy szolgáltató tesztpostafiókja (bármely szolgáltatással működik)</target>
+            </segment>
+        </unit>
+        <unit id="service.fixture">
+            <segment state="final">
+                <source>Example report (dry run)</source>
+                <target>Példajelentés (próbafutás)</target>
+            </segment>
+        </unit>
+        <unit id="flash.token">
+            <segment state="final">
+                <source>The form had expired. Nothing was sent. Please try again.</source>
+                <target>Az űrlap lejárt. Nem küldtünk semmit. Kérjük, próbálja újra.</target>
+            </segment>
+        </unit>
+        <unit id="flash.noIssue">
+            <segment state="final">
+                <source>This issue does not belong to the site. Choose an issue from the list.</source>
+                <target>Ez a lapszám nem ehhez a webhelyhez tartozik. Válasszon lapszámot a listából.</target>
+            </segment>
+        </unit>
+        <unit id="flash.noService">
+            <segment state="final">
+                <source>No testing service is set up, so nothing was sent.</source>
+                <target>Nincs beállítva tesztszolgáltatás, ezért nem küldtünk semmit.</target>
+            </segment>
+        </unit>
+        <unit id="flash.failed">
+            <segment state="final">
+                <source>The test was not sent</source>
+                <target>A teszt nem lett elküldve</target>
+            </segment>
+        </unit>
+        <unit id="flash.dryrun.title">
+            <segment state="final">
+                <source>Dry run: nothing was sent</source>
+                <target>Próbafutás: nem küldtünk semmit</target>
+            </segment>
+        </unit>
+        <unit id="flash.dryrun">
+            <segment state="final">
+                <source>Below is an example report. Its pictures are drawings.</source>
+                <target>Lent egy példajelentés látható. A képei rajzok.</target>
+            </segment>
+        </unit>
+        <unit id="flash.sent.title">
+            <segment state="final">
+                <source>Brevo accepted the test</source>
+                <target>A Brevo elfogadta a tesztet</target>
+            </segment>
+        </unit>
+        <unit id="flash.refused.title">
+            <segment state="final">
+                <source>Brevo did not send the test</source>
+                <target>A Brevo nem küldte el a tesztet</target>
+            </segment>
+        </unit>
+        <unit id="flash.sent">
+            <segment state="final">
+                <source>Sent to {addresses}. The pictures appear at the provider a few minutes later.</source>
+                <target>Elküldve ide: {addresses}. A képek néhány perccel később jelennek meg a szolgáltatónál.</target>
+            </segment>
+        </unit>
+        <unit id="flash.blocked">
+            <segment state="final">
+                <source>Not sent to {addresses}: the address is on Brevo's blocklist. Remove it from the blocklist in Brevo, or ask the provider for a new testing address.</source>
+                <target>Nincs elküldve ide: {addresses}. A cím a Brevo tiltólistáján van. Vegye le a tiltólistáról a Brevóban, vagy kérjen új tesztcímet a szolgáltatótól.</target>
+            </segment>
+        </unit>
+        <unit id="flash.unknown">
+            <segment state="final">
+                <source>Not sent to {addresses}: Brevo does not know this address. Add it as a contact in Brevo first.</source>
+                <target>Nincs elküldve ide: {addresses}. A Brevo nem ismeri ezt a címet. Először vegye fel kapcsolatként a Brevóban.</target>
+            </segment>
+        </unit>
+        <unit id="flash.withoutList">
+            <segment state="final">
+                <source>Not sent to {addresses}: the contact is in none of the issue's lists. Add the testing address to one of them in Brevo.</source>
+                <target>Nincs elküldve ide: {addresses}. A kapcsolat a lapszám egyik listájában sincs benne. Vegye fel a tesztcímet az egyikbe a Brevóban.</target>
+            </segment>
+        </unit>
+        <unit id="flash.nothing">
+            <segment state="final">
+                <source>Brevo named no address in its answer. Check in Brevo whether the test arrived.</source>
+                <target>A Brevo nem nevezett meg címet a válaszában. Ellenőrizze a Brevóban, hogy a teszt megérkezett-e.</target>
+            </segment>
+        </unit>
+    </file>
+</xliff>

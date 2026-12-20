@@ -1,0 +1,65 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<xliff version="2.0" xmlns="urn:oasis:names:tc:xliff:document:2.0" srcLang="en" trgLang="de">
+    <file id="webcon_newsletter.powermail">
+        <unit id="plugin.newsletter">
+            <segment state="final">
+                <source>Sign up for the newsletter through Brevo</source>
+                <target>Über Brevo zum Newsletter anmelden</target>
+            </segment>
+        </unit>
+        <unit id="plugin.newsletter.description">
+            <segment state="final">
+                <source>Brevo sends the confirmation mail, and the visitor lands on the page “Please check your inbox”. Leave Powermail’s own double opt-in off: with both on, no sign-up is made.</source>
+                <target>Brevo verschickt die Bestätigungsmail, und danach erscheint die Seite „Bitte prüfen Sie Ihr Postfach“. Lassen Sie das Double-Opt-in von Powermail ausgeschaltet: Sind beide eingeschaltet, kommt keine Anmeldung zustande.</target>
+            </segment>
+        </unit>
+        <unit id="plugin.list">
+            <segment state="final">
+                <source>Newsletter list</source>
+                <target>Newsletter-Liste</target>
+            </segment>
+        </unit>
+        <unit id="plugin.list.default">
+            <segment state="final">
+                <source>The site’s default list</source>
+                <target>Die Standardliste der Website</target>
+            </segment>
+        </unit>
+        <unit id="plugin.list.unknown">
+            <segment state="final">
+                <source>List {id} (not found in Brevo)</source>
+                <target>Liste {id} (in Brevo nicht gefunden)</target>
+            </segment>
+        </unit>
+        <unit id="plugin.email">
+            <segment state="final">
+                <source>Marker of the e-mail field</source>
+                <target>Marker des E-Mail-Felds</target>
+            </segment>
+        </unit>
+        <unit id="plugin.consent">
+            <segment state="final">
+                <source>Marker of the consent checkbox</source>
+                <target>Marker des Einwilligungs-Kontrollkästchens</target>
+            </segment>
+        </unit>
+        <unit id="plugin.consent.description">
+            <segment state="final">
+                <source>A sign-up is made only when this box is ticked. Its label is stored as the consent text. Empty: the form itself is the sign-up.</source>
+                <target>Eine Anmeldung kommt nur zustande, wenn dieses Kästchen angehakt ist. Seine Beschriftung wird als Einwilligungstext gespeichert. Leer: Das Formular selbst ist die Anmeldung.</target>
+            </segment>
+        </unit>
+        <unit id="plugin.only">
+            <segment state="final">
+                <source>This form only collects sign-ups</source>
+                <target>Dieses Formular sammelt nur Anmeldungen</target>
+            </segment>
+        </unit>
+        <unit id="plugin.only.description">
+            <segment state="final">
+                <source>Powermail then stores no copy and sends no mails. The consent record is the one record.</source>
+                <target>Powermail speichert dann keine Kopie und sendet keine Mails. Der Einwilligungsnachweis ist der einzige Nachweis.</target>
+            </segment>
+        </unit>
+    </file>
+</xliff>

@@ -1,0 +1,431 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<xliff version="2.0" xmlns="urn:oasis:names:tc:xliff:document:2.0" srcLang="en" trgLang="de">
+    <file id="webcon_newsletter.domain">
+        <unit id="state.draft">
+            <segment state="final">
+                <source>Draft</source>
+                <target>Entwurf</target>
+            </segment>
+        </unit>
+        <unit id="state.approved">
+            <segment state="final">
+                <source>Approved</source>
+                <target>Freigegeben</target>
+            </segment>
+        </unit>
+        <unit id="state.handing_over">
+            <segment state="final">
+                <source>Being handed over</source>
+                <target>Übergabe läuft</target>
+            </segment>
+        </unit>
+        <unit id="state.unknown">
+            <segment state="final">
+                <source>Unclear: Brevo did not answer</source>
+                <target>Unklar: Brevo hat nicht geantwortet</target>
+            </segment>
+        </unit>
+        <unit id="state.handed_over">
+            <segment state="final">
+                <source>Draft in Brevo</source>
+                <target>Entwurf in Brevo</target>
+            </segment>
+        </unit>
+        <unit id="state.scheduled">
+            <segment state="final">
+                <source>Scheduled</source>
+                <target>Geplant</target>
+            </segment>
+        </unit>
+        <unit id="state.sent">
+            <segment state="final">
+                <source>Sent</source>
+                <target>Versendet</target>
+            </segment>
+        </unit>
+        <unit id="state.failed">
+            <segment state="final">
+                <source>Failed</source>
+                <target>Fehlgeschlagen</target>
+            </segment>
+        </unit>
+        <unit id="transport.dryrun">
+            <segment state="final">
+                <source>Dry run</source>
+                <target>Probelauf</target>
+            </segment>
+        </unit>
+        <unit id="transport.brevo">
+            <segment state="final">
+                <source>Brevo</source>
+                <target>Brevo</target>
+            </segment>
+        </unit>
+        <unit id="transportReason.live">
+            <segment state="final">
+                <source>Connected to Brevo.</source>
+                <target>Mit Brevo verbunden.</target>
+            </segment>
+        </unit>
+        <unit id="transportReason.configured">
+            <segment state="final">
+                <source>Dry run: nothing leaves this installation.</source>
+                <target>Probelauf: Nichts verlässt diese Installation.</target>
+            </segment>
+        </unit>
+        <unit id="transportReason.locked">
+            <segment state="final">
+                <source>Dry run: this installation is locked to it. Nothing leaves it, whatever the settings say.</source>
+                <target>Probelauf: Diese Installation ist darauf festgelegt. Nichts verlässt sie, unabhängig von den Einstellungen.</target>
+            </segment>
+        </unit>
+        <unit id="transportReason.key_missing">
+            <segment state="final">
+                <source>Dry run: Brevo is chosen, but no API key was found. Nothing can be handed over.</source>
+                <target>Probelauf: Brevo ist gewählt, aber es wurde kein API-Schlüssel gefunden. Es kann nichts übergeben werden.</target>
+            </segment>
+        </unit>
+        <unit id="textSource.none">
+            <segment state="final">
+                <source>No text</source>
+                <target>Kein Text</target>
+            </segment>
+        </unit>
+        <unit id="textSource.abstract">
+            <segment state="final">
+                <source>Abstract</source>
+                <target>Inhaltsangabe</target>
+            </segment>
+        </unit>
+        <unit id="textSource.description">
+            <segment state="final">
+                <source>Description</source>
+                <target>Beschreibung</target>
+            </segment>
+        </unit>
+        <unit id="textSource.teaser">
+            <segment state="final">
+                <source>Teaser</source>
+                <target>Teaser</target>
+            </segment>
+        </unit>
+        <unit id="textSource.excerpt">
+            <segment state="final">
+                <source>Text excerpt</source>
+                <target>Textauszug</target>
+            </segment>
+        </unit>
+        <unit id="textSource.ai">
+            <segment state="final">
+                <source>AI (accepted)</source>
+                <target>KI (übernommen)</target>
+            </segment>
+        </unit>
+        <unit id="textSource.manual">
+            <segment state="final">
+                <source>Manual</source>
+                <target>Von Hand</target>
+            </segment>
+        </unit>
+        <unit id="leftOut.hidden">
+            <segment state="final">
+                <source>Hidden or deleted</source>
+                <target>Verborgen oder gelöscht</target>
+            </segment>
+        </unit>
+        <unit id="leftOut.not_published">
+            <segment state="final">
+                <source>Not published at the send date</source>
+                <target>Zum Versandtermin nicht veröffentlicht</target>
+            </segment>
+        </unit>
+        <unit id="leftOut.access_restricted">
+            <segment state="final">
+                <source>Access restricted</source>
+                <target>Zugriff beschränkt</target>
+            </segment>
+        </unit>
+        <unit id="leftOut.no_translation">
+            <segment state="final">
+                <source>No translation in the language of the issue</source>
+                <target>Keine Übersetzung in der Sprache der Ausgabe</target>
+            </segment>
+        </unit>
+        <unit id="leftOut.not_a_content_page">
+            <segment state="final">
+                <source>Not a content page</source>
+                <target>Keine Inhaltsseite</target>
+            </segment>
+        </unit>
+        <unit id="leftOut.no_public_url">
+            <segment state="final">
+                <source>No public URL</source>
+                <target>Keine öffentliche URL</target>
+            </segment>
+        </unit>
+        <unit id="leftOut.no_detail_page">
+            <segment state="final">
+                <source>No detail page for news is set</source>
+                <target>Es ist keine Detailseite für News festgelegt</target>
+            </segment>
+        </unit>
+        <unit id="leftOut.duplicate">
+            <segment state="final">
+                <source>Already in the list above</source>
+                <target>Bereits in der Liste oben</target>
+            </segment>
+        </unit>
+        <unit id="check.passed">
+            <segment state="final">
+                <source>Passed</source>
+                <target>Bestanden</target>
+            </segment>
+        </unit>
+        <unit id="check.warning">
+            <segment state="final">
+                <source>Warning</source>
+                <target>Warnung</target>
+            </segment>
+        </unit>
+        <unit id="check.blocking">
+            <segment state="final">
+                <source>Blocking</source>
+                <target>Blockiert</target>
+            </segment>
+        </unit>
+        <unit id="secret.vault">
+            <segment state="final">
+                <source>Stored in the vault</source>
+                <target>Im Tresor gespeichert</target>
+            </segment>
+        </unit>
+        <unit id="secret.environment">
+            <segment state="final">
+                <source>Found in the environment</source>
+                <target>In der Umgebung gefunden</target>
+            </segment>
+        </unit>
+        <unit id="secret.none">
+            <segment state="final">
+                <source>Not found</source>
+                <target>Nicht gefunden</target>
+            </segment>
+        </unit>
+        <unit id="law.de">
+            <segment state="final">
+                <source>Germany</source>
+                <target>Deutschland</target>
+            </segment>
+        </unit>
+        <unit id="law.at">
+            <segment state="final">
+                <source>Austria</source>
+                <target>Österreich</target>
+            </segment>
+        </unit>
+        <unit id="law.ch">
+            <segment state="final">
+                <source>Switzerland</source>
+                <target>Schweiz</target>
+            </segment>
+        </unit>
+        <unit id="log.created">
+            <segment state="final">
+                <source>Created</source>
+                <target>Angelegt</target>
+            </segment>
+        </unit>
+        <unit id="log.collected">
+            <segment state="final">
+                <source>Content collected</source>
+                <target>Inhalt gesammelt</target>
+            </segment>
+        </unit>
+        <unit id="log.ai_suggested">
+            <segment state="final">
+                <source>AI suggested a summary</source>
+                <target>KI hat eine Zusammenfassung vorgeschlagen</target>
+            </segment>
+        </unit>
+        <unit id="log.ai_accepted">
+            <segment state="final">
+                <source>AI summary accepted</source>
+                <target>KI-Zusammenfassung übernommen</target>
+            </segment>
+        </unit>
+        <unit id="log.consent_confirmed">
+            <segment state="final">
+                <source>Consent statement confirmed</source>
+                <target>Erklärung zur Einwilligung bestätigt</target>
+            </segment>
+        </unit>
+        <unit id="log.approved">
+            <segment state="final">
+                <source>Approved</source>
+                <target>Freigegeben</target>
+            </segment>
+        </unit>
+        <unit id="log.approval_withdrawn">
+            <segment state="final">
+                <source>Approval withdrawn</source>
+                <target>Freigabe zurückgezogen</target>
+            </segment>
+        </unit>
+        <unit id="log.test_sent">
+            <segment state="final">
+                <source>Test mail sent</source>
+                <target>Testmail gesendet</target>
+            </segment>
+        </unit>
+        <unit id="log.handed_over">
+            <segment state="final">
+                <source>Handed over</source>
+                <target>Übergeben</target>
+            </segment>
+        </unit>
+        <unit id="log.scheduled">
+            <segment state="final">
+                <source>Scheduled</source>
+                <target>Geplant</target>
+            </segment>
+        </unit>
+        <unit id="log.cancelled">
+            <segment state="final">
+                <source>Schedule cancelled</source>
+                <target>Planung aufgehoben</target>
+            </segment>
+        </unit>
+        <unit id="log.sent">
+            <segment state="final">
+                <source>Sent</source>
+                <target>Versendet</target>
+            </segment>
+        </unit>
+        <unit id="log.error">
+            <segment state="final">
+                <source>Error</source>
+                <target>Fehler</target>
+            </segment>
+        </unit>
+        <unit id="log.dry_run">
+            <segment state="final">
+                <source>Dry run</source>
+                <target>Probelauf</target>
+            </segment>
+        </unit>
+        <unit id="log.state_changed">
+            <segment state="final">
+                <source>State changed</source>
+                <target>Status geändert</target>
+            </segment>
+        </unit>
+        <unit id="transportError.invalid_request">
+            <segment state="final">
+                <source>Brevo did not accept the request: {message}</source>
+                <target>Brevo hat die Anfrage nicht angenommen: {message}</target>
+            </segment>
+        </unit>
+        <unit id="transportError.key_refused">
+            <segment state="final">
+                <source>The API key is not accepted.</source>
+                <target>Der API-Schlüssel wird nicht akzeptiert.</target>
+            </segment>
+        </unit>
+        <unit id="transportError.forbidden">
+            <segment state="final">
+                <source>The API key may not do this: {message}</source>
+                <target>Der API-Schlüssel hat dafür keine Berechtigung: {message}</target>
+            </segment>
+        </unit>
+        <unit id="transportError.no_credits">
+            <segment state="final">
+                <source>Not enough credits in the Brevo plan.</source>
+                <target>Das Guthaben im Brevo-Tarif reicht nicht aus.</target>
+            </segment>
+        </unit>
+        <unit id="transportError.not_found">
+            <segment state="final">
+                <source>This no longer exists in Brevo.</source>
+                <target>Das gibt es in Brevo nicht mehr.</target>
+            </segment>
+        </unit>
+        <unit id="transportError.not_in_plan">
+            <segment state="final">
+                <source>Your Brevo plan does not include this function.</source>
+                <target>Ihr Brevo-Tarif enthält diese Funktion nicht.</target>
+            </segment>
+        </unit>
+        <unit id="transportError.rate_limited">
+            <segment state="final">
+                <source>Brevo allows no more requests for {seconds, plural, one {# second} other {# seconds}}.</source>
+                <target>Brevo nimmt für {seconds, plural, one {# Sekunde} other {# Sekunden}} keine weiteren Anfragen an.</target>
+            </segment>
+        </unit>
+        <unit id="transportError.server_error">
+            <segment state="final">
+                <source>Brevo did not answer. Nothing was changed.</source>
+                <target>Brevo hat nicht geantwortet. Es wurde nichts geändert.</target>
+            </segment>
+        </unit>
+        <unit id="transportError.timeout">
+            <segment state="final">
+                <source>Brevo did not answer. Nothing was changed.</source>
+                <target>Brevo hat nicht geantwortet. Es wurde nichts geändert.</target>
+            </segment>
+        </unit>
+        <unit id="transportError.unreachable">
+            <segment state="final">
+                <source>Brevo cannot be reached. Nothing was changed.</source>
+                <target>Brevo ist nicht erreichbar. Es wurde nichts geändert.</target>
+            </segment>
+        </unit>
+        <unit id="transportError.unexpected_answer">
+            <segment state="final">
+                <source>Brevo gave an answer that cannot be read.</source>
+                <target>Die Antwort von Brevo ist nicht lesbar.</target>
+            </segment>
+        </unit>
+        <unit id="error.invalidTransition">
+            <segment state="final">
+                <source>The issue is in a state in which this is not possible.</source>
+                <target>Im derzeitigen Status der Ausgabe ist das nicht möglich.</target>
+            </segment>
+        </unit>
+        <unit id="error.concurrentChange">
+            <segment state="final">
+                <source>Somebody else changed this issue in the meantime. Load it again.</source>
+                <target>Diese Ausgabe wurde inzwischen von jemand anderem geändert. Laden Sie sie neu.</target>
+            </segment>
+        </unit>
+        <unit id="error.notEditable">
+            <segment state="final">
+                <source>This issue is on its way to Brevo, scheduled or sent. Cancel the schedule to change it.</source>
+                <target>Diese Ausgabe ist auf dem Weg zu Brevo, geplant oder versendet. Heben Sie die Planung auf, um sie zu ändern.</target>
+            </segment>
+        </unit>
+        <unit id="error.settingsFile">
+            <segment state="final">
+                <source>The settings file of the site cannot be written: {file}</source>
+                <target>Die Einstellungsdatei der Website kann nicht geschrieben werden: {file}</target>
+            </segment>
+        </unit>
+        <unit id="error.placeholder">
+            <segment state="final">
+                <source>Text between two percent signs is not allowed, because TYPO3 reads it as a placeholder: {setting}</source>
+                <target>Text zwischen zwei Prozentzeichen ist nicht erlaubt, weil TYPO3 ihn als Platzhalter liest: {setting}</target>
+            </segment>
+        </unit>
+        <unit id="error.vault">
+            <segment state="final">
+                <source>The vault did not store the key.</source>
+                <target>Der Tresor hat den Schlüssel nicht gespeichert.</target>
+            </segment>
+        </unit>
+        <unit id="error.vaultMissing">
+            <segment state="final">
+                <source>The vault extension is not installed.</source>
+                <target>Die Tresor-Erweiterung ist nicht installiert.</target>
+            </segment>
+        </unit>
+    </file>
+</xliff>

@@ -175,6 +175,7 @@ final class PowermailFormTest extends PowermailTestCase
         $provider = $this->get(PowermailForms::class);
         self::assertInstanceOf(SignupFormProviderInterface::class, $provider);
         $forms = $provider->forms($this->site());
+        self::assertCount(1, $forms, 'The translation of a plugin is no form of its own.');
         self::assertSame(['Newsletter sign-up (Brevo)', [], false], [$forms[0]['title'], $forms[0]['listIds'], $forms[0]['conflict']]);
 
         $this->changePlugin(['optin' => 1, 'newsletterList' => 12]);

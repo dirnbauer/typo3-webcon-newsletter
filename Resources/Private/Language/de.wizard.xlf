@@ -1,0 +1,2153 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<xliff version="2.0" xmlns="urn:oasis:names:tc:xliff:document:2.0" srcLang="en" trgLang="de">
+    <file id="webcon_newsletter.wizard">
+        <unit id="steps.label">
+            <segment state="final">
+                <source>Steps of the issue</source>
+                <target>Schritte der Ausgabe</target>
+            </segment>
+        </unit>
+        <unit id="steps.1">
+            <segment state="final">
+                <source>Issue</source>
+                <target>Ausgabe</target>
+            </segment>
+        </unit>
+        <unit id="steps.2">
+            <segment state="final">
+                <source>Content</source>
+                <target>Inhalt</target>
+            </segment>
+        </unit>
+        <unit id="steps.3">
+            <segment state="final">
+                <source>Texts</source>
+                <target>Texte</target>
+            </segment>
+        </unit>
+        <unit id="steps.4">
+            <segment state="final">
+                <source>Recipients</source>
+                <target>Empfängerkreis</target>
+            </segment>
+        </unit>
+        <unit id="steps.5">
+            <segment state="final">
+                <source>Design</source>
+                <target>Gestaltung</target>
+            </segment>
+        </unit>
+        <unit id="steps.6">
+            <segment state="final">
+                <source>Checks</source>
+                <target>Prüfungen</target>
+            </segment>
+        </unit>
+        <unit id="steps.7">
+            <segment state="final">
+                <source>Hand-over</source>
+                <target>Übergabe</target>
+            </segment>
+        </unit>
+        <unit id="steps.current">
+            <segment state="final">
+                <source>Step {step}, current step:</source>
+                <target>Schritt {step}, aktueller Schritt:</target>
+            </segment>
+        </unit>
+        <unit id="steps.open">
+            <segment state="final">
+                <source>Go to step {step}:</source>
+                <target>Zu Schritt {step}:</target>
+            </segment>
+        </unit>
+        <unit id="steps.done">
+            <segment state="final">
+                <source>Go to step {step}, complete:</source>
+                <target>Zu Schritt {step}, vollständig:</target>
+            </segment>
+        </unit>
+        <unit id="steps.locked">
+            <segment state="final">
+                <source>Step {step}, opens when the steps before it are complete:</source>
+                <target>Schritt {step}, öffnet sich, wenn die Schritte davor vollständig sind:</target>
+            </segment>
+        </unit>
+        <unit id="stepOf">
+            <segment state="final">
+                <source>Step {step} of {steps}: {name}</source>
+                <target>Schritt {step} von {steps}: {name}</target>
+            </segment>
+        </unit>
+        <unit id="title.new">
+            <segment state="final">
+                <source>New issue</source>
+                <target>Neue Ausgabe</target>
+            </segment>
+        </unit>
+        <unit id="dryRun.badge">
+            <segment state="final">
+                <source>Dry run</source>
+                <target>Probelauf</target>
+            </segment>
+        </unit>
+        <unit id="button.back">
+            <segment state="final">
+                <source>Back</source>
+                <target>Zurück</target>
+            </segment>
+        </unit>
+        <unit id="button.save">
+            <segment state="final">
+                <source>Save draft</source>
+                <target>Entwurf speichern</target>
+            </segment>
+        </unit>
+        <unit id="button.close">
+            <segment state="final">
+                <source>Save and close</source>
+                <target>Speichern und schließen</target>
+            </segment>
+        </unit>
+        <unit id="button.next">
+            <segment state="final">
+                <source>Next: {name}</source>
+                <target>Weiter: {name}</target>
+            </segment>
+        </unit>
+        <unit id="saved">
+            <segment state="final">
+                <source>The draft is saved.</source>
+                <target>Der Entwurf ist gespeichert.</target>
+            </segment>
+        </unit>
+        <unit id="saved.closed">
+            <segment state="final">
+                <source>“{name}” is saved. Continue it from this list at any time.</source>
+                <target>„{name}“ ist gespeichert. Sie können jederzeit aus dieser Liste weiterarbeiten.</target>
+            </segment>
+        </unit>
+        <unit id="left.incomplete">
+            <segment state="final">
+                <source>Step “{name}” is not complete yet. What could be stored is stored.</source>
+                <target>Schritt „{name}“ ist noch nicht vollständig. Was sich speichern ließ, ist gespeichert.</target>
+            </segment>
+        </unit>
+        <unit id="approval.notice">
+            <segment state="final">
+                <source>This issue is in the state “{state}”. A change to content, recipients or design withdraws the approval, and the issue has to be approved again.</source>
+                <target>Diese Ausgabe hat den Status „{state}“. Eine Änderung an Inhalt, Empfängerkreis oder Gestaltung zieht die Freigabe zurück, und die Ausgabe muss neu freigegeben werden.</target>
+            </segment>
+        </unit>
+        <unit id="approval.withdrawn">
+            <segment state="final">
+                <source>The issue changed, so its approval was withdrawn. It has to be approved again in step 7.</source>
+                <target>Die Ausgabe wurde geändert, deshalb ist ihre Freigabe zurückgezogen. Sie muss in Schritt 7 neu freigegeben werden.</target>
+            </segment>
+        </unit>
+        <unit id="errors.title">
+            <segment state="final">
+                <source>{count, plural, one {One point needs your attention} other {# points need your attention}}</source>
+                <target>{count, plural, one {Ein Punkt braucht Ihre Aufmerksamkeit} other {# Punkte brauchen Ihre Aufmerksamkeit}}</target>
+            </segment>
+        </unit>
+        <unit id="error.issueGone">
+            <segment state="final">
+                <source>This issue does not exist any more, or it belongs to another site.</source>
+                <target>Diese Ausgabe gibt es nicht mehr, oder sie gehört zu einer anderen Website.</target>
+            </segment>
+        </unit>
+        <unit id="error.notYet">
+            <segment state="final">
+                <source>Step {step} opens when the steps before it are complete. You are in step {open}: {name}.</source>
+                <target>Schritt {step} öffnet sich, wenn die Schritte davor vollständig sind. Sie sind in Schritt {open}: {name}.</target>
+            </segment>
+        </unit>
+        <unit id="error.token">
+            <segment state="final">
+                <source>The page was open for too long, so nothing was stored. Please send it again.</source>
+                <target>Die Seite war zu lange offen, deshalb wurde nichts gespeichert. Bitte senden Sie sie noch einmal ab.</target>
+            </segment>
+        </unit>
+        <unit id="field.required">
+            <segment state="final">
+                <source>(required)</source>
+                <target>(Pflichtfeld)</target>
+            </segment>
+        </unit>
+        <unit id="field.optional">
+            <segment state="final">
+                <source>(optional)</source>
+                <target>(optional)</target>
+            </segment>
+        </unit>
+        <unit id="field.error">
+            <segment state="final">
+                <source>Error:</source>
+                <target>Fehler:</target>
+            </segment>
+        </unit>
+        <unit id="field.count">
+            <segment state="final">
+                <source>{count} of {max} characters</source>
+                <target>{count} von {max} Zeichen</target>
+            </segment>
+        </unit>
+        <unit id="field.countOver">
+            <segment state="final">
+                <source>{count} of {max} characters: {over} too many</source>
+                <target>{count} von {max} Zeichen: {over} zu viel</target>
+            </segment>
+        </unit>
+        <unit id="field.countAdvice">
+            <segment state="final">
+                <source>{count} of {max} characters. Many inboxes cut a subject after {advice}.</source>
+                <target>{count} von {max} Zeichen. Viele Postfächer schneiden einen Betreff nach {advice} ab.</target>
+            </segment>
+        </unit>
+        <unit id="newTab">
+            <segment state="final">
+                <source>(opens in a new tab)</source>
+                <target>(öffnet in neuem Tab)</target>
+            </segment>
+        </unit>
+        <unit id="denied.rights.title">
+            <segment state="final">
+                <source>You may not edit issues of this site</source>
+                <target>Sie dürfen Ausgaben dieser Website nicht bearbeiten</target>
+            </segment>
+        </unit>
+        <unit id="denied.rights.text">
+            <segment state="final">
+                <source>Your user group needs write access to the three newsletter tables and to the folder the issues are stored in. Please ask an administrator.</source>
+                <target>Ihre Benutzergruppe braucht Schreibzugriff auf die drei Newsletter-Tabellen und auf den Ordner, in dem die Ausgaben liegen. Bitte wenden Sie sich an die Administration.</target>
+            </segment>
+        </unit>
+        <unit id="denied.workspace.title">
+            <segment state="final">
+                <source>Issues are edited in the live workspace</source>
+                <target>Ausgaben werden im Live-Workspace bearbeitet</target>
+            </segment>
+        </unit>
+        <unit id="denied.workspace.text">
+            <segment state="final">
+                <source>An issue leaves TYPO3 for Brevo, and Brevo knows no workspaces. Switch to the live workspace to continue.</source>
+                <target>Eine Ausgabe verlässt TYPO3 in Richtung Brevo, und Brevo kennt keine Workspaces. Wechseln Sie in den Live-Workspace, um fortzufahren.</target>
+            </segment>
+        </unit>
+        <unit id="step1.lead">
+            <segment state="final">
+                <source>Name the issue and write what readers see first in their inbox.</source>
+                <target>Benennen Sie die Ausgabe und schreiben Sie, was im Postfach zuerst zu sehen ist.</target>
+            </segment>
+        </unit>
+        <unit id="step1.group.issue">
+            <segment state="final">
+                <source>The issue</source>
+                <target>Die Ausgabe</target>
+            </segment>
+        </unit>
+        <unit id="step1.group.dates">
+            <segment state="final">
+                <source>Dates</source>
+                <target>Termine</target>
+            </segment>
+        </unit>
+        <unit id="step1.group.inbox">
+            <segment state="final">
+                <source>In the inbox</source>
+                <target>Im Postfach</target>
+            </segment>
+        </unit>
+        <unit id="step1.group.intro">
+            <segment state="final">
+                <source>Introduction</source>
+                <target>Einleitung</target>
+            </segment>
+        </unit>
+        <unit id="step1.name">
+            <segment state="final">
+                <source>Name</source>
+                <target>Name</target>
+            </segment>
+        </unit>
+        <unit id="step1.name.help">
+            <segment state="final">
+                <source>For this list and for Brevo. Readers do not see it. Each issue of a site needs a name of its own.</source>
+                <target>Für diese Liste und für Brevo, in der Mail nicht sichtbar. Jede Ausgabe einer Website braucht einen eigenen Namen.</target>
+            </segment>
+        </unit>
+        <unit id="step1.occasion">
+            <segment state="final">
+                <source>Occasion</source>
+                <target>Anlass</target>
+            </segment>
+        </unit>
+        <unit id="step1.occasion.help">
+            <segment state="final">
+                <source>For example “Spring fair” or “New opening hours”. It can appear in the subject and in the standard introduction.</source>
+                <target>Zum Beispiel „Frühlingsmesse“ oder „Neue Öffnungszeiten“. Er kann im Betreff und in der Standardeinleitung vorkommen.</target>
+            </segment>
+        </unit>
+        <unit id="step1.language">
+            <segment state="final">
+                <source>Language</source>
+                <target>Sprache</target>
+            </segment>
+        </unit>
+        <unit id="step1.language.help">
+            <segment state="final">
+                <source>One issue has one language. Only pages and news that exist in this language are collected.</source>
+                <target>Eine Ausgabe hat eine Sprache. Gesammelt werden nur Seiten und News, die es in dieser Sprache gibt.</target>
+            </segment>
+        </unit>
+        <unit id="step1.language.locked">
+            <segment state="final">
+                <source>The language is fixed because content was already collected in it. To change it, remove all items in step 3 first.</source>
+                <target>Die Sprache steht fest, weil darin schon Inhalt gesammelt wurde. Um sie zu ändern, entfernen Sie zuerst alle Beiträge in Schritt 3.</target>
+            </segment>
+        </unit>
+        <unit id="step1.issueDate">
+            <segment state="final">
+                <source>Date of the issue</source>
+                <target>Datum der Ausgabe</target>
+            </segment>
+        </unit>
+        <unit id="step1.issueDate.help">
+            <segment state="final">
+                <source>Printed in the mail. Age filters in step 2 count from this day.</source>
+                <target>Steht in der Mail. Die Altersfilter in Schritt 2 zählen von diesem Tag an.</target>
+            </segment>
+        </unit>
+        <unit id="step1.sendAt">
+            <segment state="final">
+                <source>Date and time of sending</source>
+                <target>Datum und Uhrzeit des Versands</target>
+            </segment>
+        </unit>
+        <unit id="step1.sendAt.help">
+            <segment state="final">
+                <source>Leave empty to decide in step 7. Time zone: {zone}. The earliest time is {minutes} minutes from now.</source>
+                <target>Leer lassen, um in Schritt 7 zu entscheiden. Zeitzone: {zone}. Frühestens in {minutes} Minuten.</target>
+            </segment>
+        </unit>
+        <unit id="step1.subject">
+            <segment state="final">
+                <source>Subject</source>
+                <target>Betreff</target>
+            </segment>
+        </unit>
+        <unit id="step1.subject.help">
+            <segment state="final">
+                <source>Left empty, the name and the occasion are used. The subject must not hide who sends the mail or that it is advertising.</source>
+                <target>Bleibt das Feld leer, werden Name und Anlass verwendet. Der Betreff darf nicht verschleiern, wer die Mail sendet oder dass sie Werbung ist.</target>
+            </segment>
+        </unit>
+        <unit id="step1.preheader">
+            <segment state="final">
+                <source>Preview text</source>
+                <target>Vorschautext</target>
+            </segment>
+        </unit>
+        <unit id="step1.preheader.help">
+            <segment state="final">
+                <source>The line many inboxes show after the subject. Left empty, the first 110 characters of the introduction are used.</source>
+                <target>Die Zeile, die viele Postfächer nach dem Betreff zeigen. Bleibt das Feld leer, werden die ersten 110 Zeichen der Einleitung verwendet.</target>
+            </segment>
+        </unit>
+        <unit id="step1.intro">
+            <segment state="final">
+                <source>Introduction</source>
+                <target>Einleitung</target>
+            </segment>
+        </unit>
+        <unit id="step1.intro.help">
+            <segment state="final">
+                <source>Bold, italic, links and lists are possible. At most 1,500 characters.</source>
+                <target>Fett, kursiv, Links und Listen sind möglich. Höchstens 1.500 Zeichen.</target>
+            </segment>
+        </unit>
+        <unit id="step1.intro.standard">
+            <segment state="final">
+                <source>Left empty, this standard text is used ({language}):</source>
+                <target>Bleibt das Feld leer, wird dieser Standardtext verwendet ({language}):</target>
+            </segment>
+        </unit>
+        <unit id="step1.intro.noStandard">
+            <segment state="final">
+                <source>There is no standard introduction for {language}. Write one here, or add it to the master data.</source>
+                <target>Für {language} gibt es keine Standardeinleitung. Schreiben Sie hier eine oder ergänzen Sie sie in den Stammdaten.</target>
+            </segment>
+        </unit>
+        <unit id="step1.intro.toMasterData">
+            <segment state="final">
+                <source>Open the standard texts in the master data</source>
+                <target>Standardtexte in den Stammdaten öffnen</target>
+            </segment>
+        </unit>
+        <unit id="step1.error.titleEmpty">
+            <segment state="final">
+                <source>The issue needs a name.</source>
+                <target>Die Ausgabe braucht einen Namen.</target>
+            </segment>
+        </unit>
+        <unit id="step1.error.titleTaken">
+            <segment state="final">
+                <source>Another issue of this site already has this name. Add the month or a number, for example.</source>
+                <target>Eine andere Ausgabe dieser Website hat diesen Namen schon. Ergänzen Sie zum Beispiel den Monat oder eine Zahl.</target>
+            </segment>
+        </unit>
+        <unit id="step1.error.tooLong">
+            <segment state="final">
+                <source>This text has {length} characters. At most {max} are possible.</source>
+                <target>Dieser Text hat {length} Zeichen. Höchstens {max} sind möglich.</target>
+            </segment>
+        </unit>
+        <unit id="step1.error.language">
+            <segment state="final">
+                <source>Choose one of the languages of this site.</source>
+                <target>Wählen Sie eine der Sprachen dieser Website.</target>
+            </segment>
+        </unit>
+        <unit id="step1.error.issueDate">
+            <segment state="final">
+                <source>Enter the date of the issue as day, month and year.</source>
+                <target>Geben Sie das Datum der Ausgabe mit Tag, Monat und Jahr ein.</target>
+            </segment>
+        </unit>
+        <unit id="step1.error.sendAt">
+            <segment state="final">
+                <source>Enter the date and the time of sending, or leave the field empty.</source>
+                <target>Geben Sie Datum und Uhrzeit des Versands ein oder lassen Sie das Feld leer.</target>
+            </segment>
+        </unit>
+        <unit id="step1.error.sendAtSoon">
+            <segment state="final">
+                <source>The time of sending must be at least {minutes} minutes from now, so there is always a moment to cancel.</source>
+                <target>Der Versand muss mindestens {minutes} Minuten in der Zukunft liegen, damit immer Zeit zum Abbrechen bleibt.</target>
+            </segment>
+        </unit>
+        <unit id="step1.error.subjectEmpty">
+            <segment state="final">
+                <source>The issue needs a subject.</source>
+                <target>Die Ausgabe braucht einen Betreff.</target>
+            </segment>
+        </unit>
+        <unit id="step1.error.noStandardText">
+            <segment state="final">
+                <source>The introduction is empty, and there is no standard text for {language}. Write an introduction, or add the standard text to the master data.</source>
+                <target>Die Einleitung ist leer, und für {language} gibt es keinen Standardtext. Schreiben Sie eine Einleitung oder ergänzen Sie den Standardtext in den Stammdaten.</target>
+            </segment>
+        </unit>
+        <unit id="step2.lead">
+            <segment state="final">
+                <source>Choose where the items come from. Then let the wizard collect them and check the list.</source>
+                <target>Wählen Sie, woher die Beiträge kommen. Lassen Sie sie dann vom Assistenten sammeln und prüfen Sie die Liste.</target>
+            </segment>
+        </unit>
+        <unit id="step2.pages">
+            <segment state="final">
+                <source>Pages</source>
+                <target>Seiten</target>
+            </segment>
+        </unit>
+        <unit id="step2.pages.fixed">
+            <segment state="final">
+                <source>Single pages</source>
+                <target>Einzelne Seiten</target>
+            </segment>
+        </unit>
+        <unit id="step2.pages.fixed.help">
+            <segment state="final">
+                <source>These pages are part of the issue, whatever their age.</source>
+                <target>Diese Seiten gehören zur Ausgabe, egal wie alt sie sind.</target>
+            </segment>
+        </unit>
+        <unit id="step2.pages.fixed.add">
+            <segment state="final">
+                <source>Add a page</source>
+                <target>Seite hinzufügen</target>
+            </segment>
+        </unit>
+        <unit id="step2.pages.nodes">
+            <segment state="final">
+                <source>All subpages of a page</source>
+                <target>Alle Unterseiten einer Seite</target>
+            </segment>
+        </unit>
+        <unit id="step2.pages.nodes.help">
+            <segment state="final">
+                <source>The page itself is not included, only the pages below it.</source>
+                <target>Die Seite selbst wird nicht aufgenommen, nur die Seiten darunter.</target>
+            </segment>
+        </unit>
+        <unit id="step2.pages.nodes.add">
+            <segment state="final">
+                <source>Add a page with subpages</source>
+                <target>Seite mit Unterseiten hinzufügen</target>
+            </segment>
+        </unit>
+        <unit id="step2.news">
+            <segment state="final">
+                <source>News</source>
+                <target>News</target>
+            </segment>
+        </unit>
+        <unit id="step2.news.fixed">
+            <segment state="final">
+                <source>Single news</source>
+                <target>Einzelne News</target>
+            </segment>
+        </unit>
+        <unit id="step2.news.fixed.help">
+            <segment state="final">
+                <source>These news are part of the issue, whatever their age.</source>
+                <target>Diese News gehören zur Ausgabe, egal wie alt sie sind.</target>
+            </segment>
+        </unit>
+        <unit id="step2.news.fixed.add">
+            <segment state="final">
+                <source>Add a news record</source>
+                <target>News-Datensatz hinzufügen</target>
+            </segment>
+        </unit>
+        <unit id="step2.news.folders">
+            <segment state="final">
+                <source>All news of a folder</source>
+                <target>Alle News eines Ordners</target>
+            </segment>
+        </unit>
+        <unit id="step2.news.folders.help">
+            <segment state="final">
+                <source>Choose the folder or page in which the news are stored.</source>
+                <target>Wählen Sie den Ordner oder die Seite, in der die News liegen.</target>
+            </segment>
+        </unit>
+        <unit id="step2.news.folders.add">
+            <segment state="final">
+                <source>Add a news folder</source>
+                <target>News-Ordner hinzufügen</target>
+            </segment>
+        </unit>
+        <unit id="step2.presets">
+            <segment state="final">
+                <source>Prepared selections</source>
+                <target>Vorbereitete Auswahlen</target>
+            </segment>
+        </unit>
+        <unit id="step2.presets.help">
+            <segment state="final">
+                <source>Set up for this site by an integrator.</source>
+                <target>Für diese Website von der Integration eingerichtet.</target>
+            </segment>
+        </unit>
+        <unit id="step2.presets.unavailable">
+            <segment state="final">
+                <source>Not available</source>
+                <target>Nicht verfügbar</target>
+            </segment>
+        </unit>
+        <unit id="step2.preset.fixed">
+            <segment state="final">
+                <source>{count, plural, one {One fixed record} other {# fixed records}} ({source})</source>
+                <target>{count, plural, one {Ein fester Datensatz} other {# feste Datensätze}} ({source})</target>
+            </segment>
+        </unit>
+        <unit id="step2.preset.container">
+            <segment state="final">
+                <source>{count, plural, one {Everything below one page} other {Everything below # pages}} ({source})</source>
+                <target>{count, plural, one {Alles unter einer Seite} other {Alles unter # Seiten}} ({source})</target>
+            </segment>
+        </unit>
+        <unit id="step2.preset.depth">
+            <segment state="final">
+                <source>{depth, plural, one {one level deep} other {# levels deep}}</source>
+                <target>{depth, plural, one {eine Ebene tief} other {# Ebenen tief}}</target>
+            </segment>
+        </unit>
+        <unit id="step2.preset.newer">
+            <segment state="final">
+                <source>{days, plural, one {newer than one day} other {newer than # days}}</source>
+                <target>{days, plural, one {neuer als ein Tag} other {neuer als # Tage}}</target>
+            </segment>
+        </unit>
+        <unit id="step2.preset.older">
+            <segment state="final">
+                <source>{days, plural, one {older than one day} other {older than # days}}</source>
+                <target>{days, plural, one {älter als ein Tag} other {älter als # Tage}}</target>
+            </segment>
+        </unit>
+        <unit id="step2.remove">
+            <segment state="final">
+                <source>Remove</source>
+                <target>Entfernen</target>
+            </segment>
+        </unit>
+        <unit id="step2.remove.label">
+            <segment state="final">
+                <source>Remove “{title}” from the selection</source>
+                <target>„{title}“ aus der Auswahl entfernen</target>
+            </segment>
+        </unit>
+        <unit id="step2.depth">
+            <segment state="final">
+                <source>Levels below this page</source>
+                <target>Ebenen unter dieser Seite</target>
+            </segment>
+        </unit>
+        <unit id="step2.depth.levels">
+            <segment state="final">
+                <source>{count, plural, one {1 level} other {# levels}}</source>
+                <target>{count, plural, one {1 Ebene} other {# Ebenen}}</target>
+            </segment>
+        </unit>
+        <unit id="step2.subfolders">
+            <segment state="final">
+                <source>Include subfolders</source>
+                <target>Unterordner einbeziehen</target>
+            </segment>
+        </unit>
+        <unit id="step2.age.filter">
+            <segment state="final">
+                <source>Filter by age</source>
+                <target>Nach Alter filtern</target>
+            </segment>
+        </unit>
+        <unit id="step2.age.direction">
+            <segment state="final">
+                <source>Newer or older</source>
+                <target>Neuer oder älter</target>
+            </segment>
+        </unit>
+        <unit id="step2.age.newer">
+            <segment state="final">
+                <source>newer than</source>
+                <target>neuer als</target>
+            </segment>
+        </unit>
+        <unit id="step2.age.older">
+            <segment state="final">
+                <source>older than</source>
+                <target>älter als</target>
+            </segment>
+        </unit>
+        <unit id="step2.age.number">
+            <segment state="final">
+                <source>Number of days</source>
+                <target>Anzahl der Tage</target>
+            </segment>
+        </unit>
+        <unit id="step2.age.days">
+            <segment state="final">
+                <source>days, counted from the date of the issue ({date})</source>
+                <target>Tage, gezählt vom Datum der Ausgabe ({date})</target>
+            </segment>
+        </unit>
+        <unit id="step2.collect">
+            <segment state="final">
+                <source>Collect</source>
+                <target>Sammeln</target>
+            </segment>
+        </unit>
+        <unit id="step2.collect.again">
+            <segment state="final">
+                <source>Collect again</source>
+                <target>Neu sammeln</target>
+            </segment>
+        </unit>
+        <unit id="step2.collect.help">
+            <segment state="final">
+                <source>Looks up all selections above, as of {date}. Nothing is sent.</source>
+                <target>Wertet alle Auswahlen oben aus, Stand {date}. Es wird nichts versendet.</target>
+            </segment>
+        </unit>
+        <unit id="step2.recollected">
+            <segment state="final">
+                <source>The selection changed, so the items were collected again. Check the list, then choose “Next”.</source>
+                <target>Die Auswahl hat sich geändert, deshalb wurden die Beiträge neu gesammelt. Prüfen Sie die Liste und wählen Sie dann „Weiter“.</target>
+            </segment>
+        </unit>
+        <unit id="step2.included.heading">
+            <segment state="final">
+                <source>Collected items</source>
+                <target>Gesammelte Beiträge</target>
+            </segment>
+        </unit>
+        <unit id="step2.included.help">
+            <segment state="final">
+                <source>Remove the tick to leave an item out.</source>
+                <target>Entfernen Sie das Häkchen, um einen Beitrag auszulassen.</target>
+            </segment>
+        </unit>
+        <unit id="step2.chosen">
+            <segment state="final">
+                <source>{count, plural, one {One item is included} other {# items are included}}, out of {total}.</source>
+                <target>{count, plural, one {Ein Beitrag ist aufgenommen} other {# Beiträge sind aufgenommen}}, von {total}.</target>
+            </segment>
+        </unit>
+        <unit id="step2.leftOut.heading">
+            <segment state="final">
+                <source>{count, plural, one {One record was left out, with the reason} other {# records were left out, with the reasons}}</source>
+                <target>{count, plural, one {Ein Datensatz wurde ausgelassen, mit Grund} other {# Datensätze wurden ausgelassen, mit Grund}}</target>
+            </segment>
+        </unit>
+        <unit id="step2.column.include">
+            <segment state="final">
+                <source>Include</source>
+                <target>Aufnehmen</target>
+            </segment>
+        </unit>
+        <unit id="step2.column.title">
+            <segment state="final">
+                <source>Title</source>
+                <target>Titel</target>
+            </segment>
+        </unit>
+        <unit id="step2.column.type">
+            <segment state="final">
+                <source>Type</source>
+                <target>Typ</target>
+            </segment>
+        </unit>
+        <unit id="step2.column.date">
+            <segment state="final">
+                <source>Date</source>
+                <target>Datum</target>
+            </segment>
+        </unit>
+        <unit id="step2.column.origin">
+            <segment state="final">
+                <source>Comes from</source>
+                <target>Herkunft</target>
+            </segment>
+        </unit>
+        <unit id="step2.column.reason">
+            <segment state="final">
+                <source>Reason</source>
+                <target>Grund</target>
+            </segment>
+        </unit>
+        <unit id="step2.include.label">
+            <segment state="final">
+                <source>Include “{title}”</source>
+                <target>„{title}“ aufnehmen</target>
+            </segment>
+        </unit>
+        <unit id="step2.origin.fixed">
+            <segment state="final">
+                <source>Single choice</source>
+                <target>Einzelauswahl</target>
+            </segment>
+        </unit>
+        <unit id="step2.origin.node">
+            <segment state="final">
+                <source>Subpage of “{title}”</source>
+                <target>Unterseite von „{title}“</target>
+            </segment>
+        </unit>
+        <unit id="step2.origin.folder">
+            <segment state="final">
+                <source>Folder “{title}”</source>
+                <target>Ordner „{title}“</target>
+            </segment>
+        </unit>
+        <unit id="step2.origin.preset">
+            <segment state="final">
+                <source>Prepared selection “{label}”</source>
+                <target>Vorbereitete Auswahl „{label}“</target>
+            </segment>
+        </unit>
+        <unit id="step2.earlier">
+            <segment state="final">
+                <source>Already in “{name}” of {date}. Tick it to send it again.</source>
+                <target>Schon in „{name}“ vom {date}. Haken Sie den Beitrag an, um ihn noch einmal zu senden.</target>
+            </segment>
+        </unit>
+        <unit id="step2.earlier.badge">
+            <segment state="final">
+                <source>Sent before</source>
+                <target>Schon versendet</target>
+            </segment>
+        </unit>
+        <unit id="step2.noIndex">
+            <segment state="final">
+                <source>Search engines are told not to list this page. Check that it is meant for the public.</source>
+                <target>Suchmaschinen sollen diese Seite nicht aufnehmen. Prüfen Sie, ob sie für die Öffentlichkeit gedacht ist.</target>
+            </segment>
+        </unit>
+        <unit id="step2.noIndex.badge">
+            <segment state="final">
+                <source>Check</source>
+                <target>Prüfen</target>
+            </segment>
+        </unit>
+        <unit id="step2.untitled">
+            <segment state="final">
+                <source>(no title)</source>
+                <target>(ohne Titel)</target>
+            </segment>
+        </unit>
+        <unit id="step2.gone">
+            <segment state="final">
+                <source>Record {uid} (deleted)</source>
+                <target>Datensatz {uid} (gelöscht)</target>
+            </segment>
+        </unit>
+        <unit id="step2.empty.title">
+            <segment state="final">
+                <source>Nothing was found</source>
+                <target>Es wurde nichts gefunden</target>
+            </segment>
+        </unit>
+        <unit id="step2.error.noSources">
+            <segment state="final">
+                <source>Nothing is selected yet. Add a page, a page with subpages, news or a prepared selection.</source>
+                <target>Es ist noch nichts ausgewählt. Fügen Sie eine Seite, eine Seite mit Unterseiten, News oder eine vorbereitete Auswahl hinzu.</target>
+            </segment>
+        </unit>
+        <unit id="step2.error.nothingFound">
+            <segment state="final">
+                <source>No records match. Widen the age filter or add single pages.</source>
+                <target>Keine Datensätze passen. Erweitern Sie den Altersfilter oder fügen Sie einzelne Seiten hinzu.</target>
+            </segment>
+        </unit>
+        <unit id="step2.error.noneChosen">
+            <segment state="final">
+                <source>Every collected item is left out. Tick at least one.</source>
+                <target>Alle gesammelten Beiträge sind ausgelassen. Haken Sie mindestens einen an.</target>
+            </segment>
+        </unit>
+        <unit id="step2.error.tooMany">
+            <segment state="final">
+                <source>{count} items are included. An issue holds at most {max}. Leave some out or narrow the age filter.</source>
+                <target>{count} Beiträge sind aufgenommen. Eine Ausgabe fasst höchstens {max}. Lassen Sie einige aus oder verengen Sie den Altersfilter.</target>
+            </segment>
+        </unit>
+        <unit id="step2.error.age">
+            <segment state="final">
+                <source>For “{title}”, enter the age in days as a number between 1 and {max}, or switch the age filter off.</source>
+                <target>Geben Sie für „{title}“ das Alter in Tagen als Zahl zwischen 1 und {max} ein oder schalten Sie den Altersfilter aus.</target>
+            </segment>
+        </unit>
+        <unit id="step2.error.pick">
+            <segment state="final">
+                <source>This record could not be added. It may have been deleted in the meantime.</source>
+                <target>Dieser Datensatz konnte nicht hinzugefügt werden. Vielleicht wurde er inzwischen gelöscht.</target>
+            </segment>
+        </unit>
+        <unit id="step2.warning.many">
+            <segment state="final">
+                <source>{count} items are included. Above {advised}, many readers stop scrolling. You can go on anyway.</source>
+                <target>{count} Beiträge sind aufgenommen. Bei mehr als {advised} lesen viele nicht bis zum Ende. Sie können trotzdem weitermachen.</target>
+            </segment>
+        </unit>
+        <unit id="step3.lead">
+            <segment state="final">
+                <source>Each item shows a title, a short text of at most {max} characters and a link. Check them in the order they are sent.</source>
+                <target>Jeder Beitrag zeigt einen Titel, einen kurzen Text mit höchstens {max} Zeichen und einen Link. Prüfen Sie die Beiträge in der Reihenfolge, in der sie versendet werden.</target>
+            </segment>
+        </unit>
+        <unit id="step3.item">
+            <segment state="final">
+                <source>Item {number} of {count}</source>
+                <target>Beitrag {number} von {count}</target>
+            </segment>
+        </unit>
+        <unit id="step3.source">
+            <segment state="final">
+                <source>Text taken from</source>
+                <target>Text stammt aus</target>
+            </segment>
+        </unit>
+        <unit id="step3.title">
+            <segment state="final">
+                <source>Title</source>
+                <target>Titel</target>
+            </segment>
+        </unit>
+        <unit id="step3.text">
+            <segment state="final">
+                <source>Text</source>
+                <target>Text</target>
+            </segment>
+        </unit>
+        <unit id="step3.link">
+            <segment state="final">
+                <source>Links to</source>
+                <target>Link zu</target>
+            </segment>
+        </unit>
+        <unit id="step3.image.show">
+            <segment state="final">
+                <source>Show image</source>
+                <target>Bild anzeigen</target>
+            </segment>
+        </unit>
+        <unit id="step3.image.alt">
+            <segment state="final">
+                <source>Alternative text: “{alt}”</source>
+                <target>Alternativtext: „{alt}“</target>
+            </segment>
+        </unit>
+        <unit id="step3.image.noAlt">
+            <segment state="final">
+                <source>The image has no alternative text. Add one in the file list, or switch the image off.</source>
+                <target>Das Bild hat keinen Alternativtext. Ergänzen Sie ihn in der Dateiliste oder schalten Sie das Bild aus.</target>
+            </segment>
+        </unit>
+        <unit id="step3.image.noAlt.badge">
+            <segment state="final">
+                <source>Missing</source>
+                <target>Fehlt</target>
+            </segment>
+        </unit>
+        <unit id="step3.up">
+            <segment state="final">
+                <source>Move up</source>
+                <target>Nach oben</target>
+            </segment>
+        </unit>
+        <unit id="step3.up.label">
+            <segment state="final">
+                <source>Move up: “{title}”</source>
+                <target>Nach oben: „{title}“</target>
+            </segment>
+        </unit>
+        <unit id="step3.down">
+            <segment state="final">
+                <source>Move down</source>
+                <target>Nach unten</target>
+            </segment>
+        </unit>
+        <unit id="step3.down.label">
+            <segment state="final">
+                <source>Move down: “{title}”</source>
+                <target>Nach unten: „{title}“</target>
+            </segment>
+        </unit>
+        <unit id="step3.remove">
+            <segment state="final">
+                <source>Remove</source>
+                <target>Entfernen</target>
+            </segment>
+        </unit>
+        <unit id="step3.remove.label">
+            <segment state="final">
+                <source>Remove “{title}” from the issue</source>
+                <target>„{title}“ aus der Ausgabe entfernen</target>
+            </segment>
+        </unit>
+        <unit id="step3.removed">
+            <segment state="final">
+                <source>“{title}” was removed. “Collect again” in step 2 brings it back.</source>
+                <target>„{title}“ wurde entfernt. „Neu sammeln“ in Schritt 2 holt den Beitrag zurück.</target>
+            </segment>
+        </unit>
+        <unit id="step3.gone">
+            <segment state="final">
+                <source>This page or record was hidden, deleted or restricted since it was collected. Remove the item before you go on.</source>
+                <target>Diese Seite oder dieser Datensatz wurde seit dem Sammeln verborgen, gelöscht oder im Zugriff beschränkt. Entfernen Sie den Beitrag, bevor Sie weitermachen.</target>
+            </segment>
+        </unit>
+        <unit id="step3.empty.title">
+            <segment state="final">
+                <source>No items yet</source>
+                <target>Noch keine Beiträge</target>
+            </segment>
+        </unit>
+        <unit id="step3.ai.suggestAll">
+            <segment state="final">
+                <source>{count, plural, one {Suggest a summary for the one item without text} other {Suggest summaries for # items without text}}</source>
+                <target>{count, plural, one {Zusammenfassung für den einen Beitrag ohne Text vorschlagen} other {Zusammenfassungen für # Beiträge ohne Text vorschlagen}}</target>
+            </segment>
+        </unit>
+        <unit id="step3.ai.help">
+            <segment state="final">
+                <source>AI writes a draft from the published page. Nothing is used before you accept it.</source>
+                <target>Die KI schreibt einen Entwurf aus der veröffentlichten Seite. Nichts davon wird verwendet, bevor Sie es übernehmen.</target>
+            </segment>
+        </unit>
+        <unit id="step3.ai.suggest">
+            <segment state="final">
+                <source>Suggest a summary</source>
+                <target>Zusammenfassung vorschlagen</target>
+            </segment>
+        </unit>
+        <unit id="step3.ai.progress">
+            <segment state="final">
+                <source>Writing draft {current} of {total} …</source>
+                <target>Entwurf {current} von {total} wird geschrieben …</target>
+            </segment>
+        </unit>
+        <unit id="step3.ai.done">
+            <segment state="final">
+                <source>{count, plural, one {One draft is ready} other {# drafts are ready}}. Accept or discard each one.</source>
+                <target>{count, plural, one {Ein Entwurf ist fertig} other {# Entwürfe sind fertig}}. Übernehmen oder verwerfen Sie jeden einzeln.</target>
+            </segment>
+        </unit>
+        <unit id="step3.ai.failed">
+            <segment state="final">
+                <source>{count, plural, one {One draft} other {# drafts}} could not be written. The reason is shown at the item.</source>
+                <target>{count, plural, one {Ein Entwurf konnte} other {# Entwürfe konnten}} nicht geschrieben werden. Der Grund steht beim Beitrag.</target>
+            </segment>
+        </unit>
+        <unit id="step3.ai.draft.badge">
+            <segment state="final">
+                <source>AI draft, not used yet</source>
+                <target>KI-Entwurf, noch nicht verwendet</target>
+            </segment>
+        </unit>
+        <unit id="step3.ai.draft.note">
+            <segment state="final">
+                <source>Accept it to replace the text above, or discard it.</source>
+                <target>Übernehmen Sie ihn, um den Text oben zu ersetzen, oder verwerfen Sie ihn.</target>
+            </segment>
+        </unit>
+        <unit id="step3.ai.accept">
+            <segment state="final">
+                <source>Accept</source>
+                <target>Übernehmen</target>
+            </segment>
+        </unit>
+        <unit id="step3.ai.edit">
+            <segment state="final">
+                <source>Edit and accept</source>
+                <target>Bearbeiten und übernehmen</target>
+            </segment>
+        </unit>
+        <unit id="step3.ai.edit.label">
+            <segment state="final">
+                <source>Change the draft, then accept it</source>
+                <target>Entwurf ändern und dann übernehmen</target>
+            </segment>
+        </unit>
+        <unit id="step3.ai.edit.accept">
+            <segment state="final">
+                <source>Accept the changed text</source>
+                <target>Geänderten Text übernehmen</target>
+            </segment>
+        </unit>
+        <unit id="step3.ai.discard">
+            <segment state="final">
+                <source>Discard</source>
+                <target>Verwerfen</target>
+            </segment>
+        </unit>
+        <unit id="step3.error.empty">
+            <segment state="final">
+                <source>The issue has no items. Go back to step 2 and collect some.</source>
+                <target>Die Ausgabe hat keine Beiträge. Gehen Sie zurück zu Schritt 2 und sammeln Sie welche.</target>
+            </segment>
+        </unit>
+        <unit id="step3.error.title">
+            <segment state="final">
+                <source>Item {number} needs a title.</source>
+                <target>Beitrag {number} braucht einen Titel.</target>
+            </segment>
+        </unit>
+        <unit id="step3.error.titleLong">
+            <segment state="final">
+                <source>The title of item {number} is too long. At most {max} characters are possible.</source>
+                <target>Der Titel von Beitrag {number} ist zu lang. Höchstens {max} Zeichen sind möglich.</target>
+            </segment>
+        </unit>
+        <unit id="step3.error.text">
+            <segment state="final">
+                <source>Item {number}, “{title}”, needs a text. The page has no abstract and no description.</source>
+                <target>Beitrag {number}, „{title}“, braucht einen Text. Die Seite hat weder Inhaltsangabe noch Beschreibung.</target>
+            </segment>
+        </unit>
+        <unit id="step3.error.textLong">
+            <segment state="final">
+                <source>The text of item {number} has {length} characters. At most {max} are possible.</source>
+                <target>Der Text von Beitrag {number} hat {length} Zeichen. Höchstens {max} sind möglich.</target>
+            </segment>
+        </unit>
+        <unit id="step3.error.openDraft">
+            <segment state="final">
+                <source>Item {number}, “{title}”, has an open AI draft. Accept or discard it.</source>
+                <target>Beitrag {number}, „{title}“, hat einen offenen KI-Entwurf. Übernehmen oder verwerfen Sie ihn.</target>
+            </segment>
+        </unit>
+        <unit id="step3.error.gone">
+            <segment state="final">
+                <source>Item {number}, “{title}”, is no longer public. Remove it.</source>
+                <target>Beitrag {number}, „{title}“, ist nicht mehr öffentlich. Entfernen Sie ihn.</target>
+            </segment>
+        </unit>
+        <unit id="step4.lead">
+            <segment state="final">
+                <source>Choose who receives the issue, and who it comes from.</source>
+                <target>Wählen Sie, wer die Ausgabe erhält und von wem sie kommt.</target>
+            </segment>
+        </unit>
+        <unit id="step4.dryRun">
+            <segment state="final">
+                <source>Dry run: lists, segments and the sender are fictional. No contact exists and nothing is sent.</source>
+                <target>Probelauf: Listen, Segmente und Absender sind erfunden. Es gibt keine Kontakte, und es wird nichts versendet.</target>
+            </segment>
+        </unit>
+        <unit id="step4.problem.title">
+            <segment state="final">
+                <source>Brevo could not be asked just now</source>
+                <target>Brevo konnte gerade nicht gefragt werden</target>
+            </segment>
+        </unit>
+        <unit id="step4.retry">
+            <segment state="final">
+                <source>Try again in {seconds, plural, one {one second} other {# seconds}}.</source>
+                <target>Versuchen Sie es in {seconds, plural, one {einer Sekunde} other {# Sekunden}} noch einmal.</target>
+            </segment>
+        </unit>
+        <unit id="step4.cache.age">
+            <segment state="final">
+                <source>The lists below are the ones Brevo named on {time}.</source>
+                <target>Die Listen unten sind die, die Brevo zuletzt genannt hat: {time}.</target>
+            </segment>
+        </unit>
+        <unit id="step4.cache.none">
+            <segment state="final">
+                <source>No earlier answer is stored, so no lists can be shown.</source>
+                <target>Es ist keine frühere Antwort gespeichert, deshalb können keine Listen angezeigt werden.</target>
+            </segment>
+        </unit>
+        <unit id="step4.lists">
+            <segment state="final">
+                <source>Lists</source>
+                <target>Listen</target>
+            </segment>
+        </unit>
+        <unit id="step4.contacts">
+            <segment state="final">
+                <source>{count, plural, =0 {no contacts} one {1 contact} other {# contacts}}</source>
+                <target>{count, plural, =0 {keine Kontakte} one {1 Kontakt} other {# Kontakte}}</target>
+            </segment>
+        </unit>
+        <unit id="step4.readAt">
+            <segment state="final">
+                <source>Numbers read on {time}.</source>
+                <target>Zahlen gelesen: {time}.</target>
+            </segment>
+        </unit>
+        <unit id="step4.reload">
+            <segment state="final">
+                <source>Reload from Brevo</source>
+                <target>Neu aus Brevo laden</target>
+            </segment>
+        </unit>
+        <unit id="step4.noLists.title">
+            <segment state="final">
+                <source>This Brevo account has no lists</source>
+                <target>Dieses Brevo-Konto hat keine Listen</target>
+            </segment>
+        </unit>
+        <unit id="step4.noLists.text">
+            <segment state="final">
+                <source>Create a list in Brevo, then choose “Reload from Brevo”.</source>
+                <target>Legen Sie in Brevo eine Liste an und wählen Sie dann „Neu aus Brevo laden“.</target>
+            </segment>
+        </unit>
+        <unit id="step4.noLists.link">
+            <segment state="final">
+                <source>Open the lists in Brevo</source>
+                <target>Listen in Brevo öffnen</target>
+            </segment>
+        </unit>
+        <unit id="step4.segments">
+            <segment state="final">
+                <source>Segments</source>
+                <target>Segmente</target>
+            </segment>
+        </unit>
+        <unit id="step4.segments.help">
+            <segment state="final">
+                <source>A segment is a filtered group of contacts. Brevo counts it only on request.</source>
+                <target>Ein Segment ist eine gefilterte Gruppe von Kontakten. Brevo zählt es nur auf Wunsch.</target>
+            </segment>
+        </unit>
+        <unit id="step4.count">
+            <segment state="final">
+                <source>Count</source>
+                <target>Zählen</target>
+            </segment>
+        </unit>
+        <unit id="step4.count.label">
+            <segment state="final">
+                <source>Count the contacts of the segment “{name}”</source>
+                <target>Zählen: Kontakte des Segments „{name}“</target>
+            </segment>
+        </unit>
+        <unit id="step4.count.pending">
+            <segment state="final">
+                <source>Brevo is still counting</source>
+                <target>Brevo zählt noch</target>
+            </segment>
+        </unit>
+        <unit id="step4.count.failed">
+            <segment state="final">
+                <source>could not be counted</source>
+                <target>konnte nicht gezählt werden</target>
+            </segment>
+        </unit>
+        <unit id="step4.exclude">
+            <segment state="final">
+                <source>Leave out the contacts of these lists</source>
+                <target>Kontakte dieser Listen auslassen</target>
+            </segment>
+        </unit>
+        <unit id="step4.exclude.help">
+            <segment state="final">
+                <source>For example a list of people who asked for fewer mails.</source>
+                <target>Zum Beispiel eine Liste von Personen, die weniger Mails möchten.</target>
+            </segment>
+        </unit>
+        <unit id="step4.total">
+            <segment state="final">
+                <source>{count, plural, =0 {No recipients.} one {About 1 recipient.} other {About # recipients.}}</source>
+                <target>{count, plural, =0 {Keine Kontakte.} one {Etwa 1 Kontakt.} other {Etwa # Kontakte.}}</target>
+            </segment>
+        </unit>
+        <unit id="step4.total.note">
+            <segment state="final">
+                <source>Lists can overlap. Brevo removes duplicates and unsubscribed contacts.</source>
+                <target>Listen können sich überschneiden. Brevo entfernt Dubletten und abgemeldete Kontakte.</target>
+            </segment>
+        </unit>
+        <unit id="step4.total.uncounted">
+            <segment state="final">
+                <source>{count, plural, one {One chosen segment is not counted yet.} other {# chosen segments are not counted yet.}}</source>
+                <target>{count, plural, one {Ein gewähltes Segment ist noch nicht gezählt.} other {# gewählte Segmente sind noch nicht gezählt.}}</target>
+            </segment>
+        </unit>
+        <unit id="step4.from">
+            <segment state="final">
+                <source>Sender</source>
+                <target>Absender</target>
+            </segment>
+        </unit>
+        <unit id="step4.sender">
+            <segment state="final">
+                <source>Sent from</source>
+                <target>Gesendet von</target>
+            </segment>
+        </unit>
+        <unit id="step4.sender.choose">
+            <segment state="final">
+                <source>Choose a sender</source>
+                <target>Absender wählen</target>
+            </segment>
+        </unit>
+        <unit id="step4.sender.help">
+            <segment state="final">
+                <source>Senders are set up and verified in Brevo.</source>
+                <target>Absender werden in Brevo eingerichtet und bestätigt.</target>
+            </segment>
+        </unit>
+        <unit id="step4.sender.inactive">
+            <segment state="final">
+                <source>not active</source>
+                <target>nicht aktiv</target>
+            </segment>
+        </unit>
+        <unit id="step4.replyTo">
+            <segment state="final">
+                <source>Replies go to</source>
+                <target>Antworten gehen an</target>
+            </segment>
+        </unit>
+        <unit id="step4.replyTo.help">
+            <segment state="final">
+                <source>A mailbox somebody reads. Requests to stop the newsletter arrive here too.</source>
+                <target>Ein Postfach, das jemand liest. Auch die Bitte, keinen Newsletter mehr zu senden, kommt hier an.</target>
+            </segment>
+        </unit>
+        <unit id="step4.consent">
+            <segment state="final">
+                <source>Consent</source>
+                <target>Einwilligung</target>
+            </segment>
+        </unit>
+        <unit id="step4.consent.text">
+            <segment state="final">
+                <source>Every contact in this selection has confirmed the subscription by double opt-in, or their consent is documented elsewhere. Membership of a list alone is no proof.</source>
+                <target>Jeder Kontakt in dieser Auswahl hat das Abonnement per Double-Opt-in bestätigt, oder die Einwilligung ist an anderer Stelle dokumentiert. Die Zugehörigkeit zu einer Liste allein ist kein Nachweis.</target>
+            </segment>
+        </unit>
+        <unit id="step4.consent.help">
+            <segment state="final">
+                <source>Your confirmation is stored with your name and the time.</source>
+                <target>Ihre Bestätigung wird mit Ihrem Namen und der Uhrzeit gespeichert.</target>
+            </segment>
+        </unit>
+        <unit id="step4.consent.at">
+            <segment state="final">
+                <source>Confirmed on {time}.</source>
+                <target>Bestätigt: {time}.</target>
+            </segment>
+        </unit>
+        <unit id="step4.error.noRecipients">
+            <segment state="final">
+                <source>Choose at least one list or one segment.</source>
+                <target>Wählen Sie mindestens eine Liste oder ein Segment.</target>
+            </segment>
+        </unit>
+        <unit id="step4.error.excludedChosen">
+            <segment state="final">
+                <source>A list is both chosen and left out. Remove one of the two ticks.</source>
+                <target>Eine Liste ist zugleich gewählt und ausgelassen. Entfernen Sie eines der beiden Häkchen.</target>
+            </segment>
+        </unit>
+        <unit id="step4.error.sender">
+            <segment state="final">
+                <source>Choose a sender.</source>
+                <target>Wählen Sie einen Absender.</target>
+            </segment>
+        </unit>
+        <unit id="step4.error.senderInactive">
+            <segment state="final">
+                <source>This sender is not active in Brevo. Choose another one, or activate it in Brevo.</source>
+                <target>Dieser Absender ist in Brevo nicht aktiv. Wählen Sie einen anderen oder aktivieren Sie ihn in Brevo.</target>
+            </segment>
+        </unit>
+        <unit id="step4.error.replyToEmpty">
+            <segment state="final">
+                <source>Enter the address replies go to.</source>
+                <target>Geben Sie die Adresse ein, an die Antworten gehen.</target>
+            </segment>
+        </unit>
+        <unit id="step4.error.replyTo">
+            <segment state="final">
+                <source>This is not an e-mail address. Enter one like name@example.org.</source>
+                <target>Das ist keine E-Mail-Adresse. Geben Sie sie in der Form name@example.org ein.</target>
+            </segment>
+        </unit>
+        <unit id="step4.error.consent">
+            <segment state="final">
+                <source>Confirm the statement on consent. Without it the issue cannot be handed over.</source>
+                <target>Bestätigen Sie die Erklärung zur Einwilligung. Ohne sie kann die Ausgabe nicht übergeben werden.</target>
+            </segment>
+        </unit>
+        <unit id="step5.lead">
+            <segment state="final">
+                <source>The mail wears a theme of the site. Choose one and look at the result.</source>
+                <target>Die Mail trägt ein Theme der Website. Wählen Sie eines und sehen Sie sich das Ergebnis an.</target>
+            </segment>
+        </unit>
+        <unit id="step5.preset">
+            <segment state="final">
+                <source>Theme</source>
+                <target>Theme</target>
+            </segment>
+        </unit>
+        <unit id="step5.preset.default">
+            <segment state="final">
+                <source>theme of the site</source>
+                <target>Theme der Website</target>
+            </segment>
+        </unit>
+        <unit id="step5.apply">
+            <segment state="final">
+                <source>Show the preview with this theme</source>
+                <target>Vorschau mit diesem Theme anzeigen</target>
+            </segment>
+        </unit>
+        <unit id="step5.preview">
+            <segment state="final">
+                <source>Preview</source>
+                <target>Vorschau</target>
+            </segment>
+        </unit>
+        <unit id="step5.size">
+            <segment state="final">
+                <source>Size of the mail</source>
+                <target>Größe der Mail</target>
+            </segment>
+        </unit>
+        <unit id="step5.size.value">
+            <segment state="final">
+                <source>{size} KB of {max} KB</source>
+                <target>{size} KB von {max} KB</target>
+            </segment>
+        </unit>
+        <unit id="step5.size.passed">
+            <segment state="final">
+                <source>Fine</source>
+                <target>In Ordnung</target>
+            </segment>
+        </unit>
+        <unit id="step5.size.warning">
+            <segment state="final">
+                <source>Getting large</source>
+                <target>Wird groß</target>
+            </segment>
+        </unit>
+        <unit id="step5.size.blocking">
+            <segment state="final">
+                <source>Too large</source>
+                <target>Zu groß</target>
+            </segment>
+        </unit>
+        <unit id="step5.size.help">
+            <segment state="final">
+                <source>Gmail cuts mails above about 102 KB. The cut part is the footer with the link to unsubscribe.</source>
+                <target>Gmail schneidet Mails über etwa 102 KB ab. Abgeschnitten wird die Fußzeile mit dem Link zum Abmelden.</target>
+            </segment>
+        </unit>
+        <unit id="step5.tabs">
+            <segment state="final">
+                <source>Views of the mail</source>
+                <target>Ansichten der Mail</target>
+            </segment>
+        </unit>
+        <unit id="step5.tab.html">
+            <segment state="final">
+                <source>Mail</source>
+                <target>Mail</target>
+            </segment>
+        </unit>
+        <unit id="step5.tab.text">
+            <segment state="final">
+                <source>Plain text</source>
+                <target>Nur Text</target>
+            </segment>
+        </unit>
+        <unit id="step5.tab.source">
+            <segment state="final">
+                <source>Source</source>
+                <target>Quelltext</target>
+            </segment>
+        </unit>
+        <unit id="step5.width">
+            <segment state="final">
+                <source>Width</source>
+                <target>Breite</target>
+            </segment>
+        </unit>
+        <unit id="step5.width.600">
+            <segment state="final">
+                <source>Desktop, 600 px</source>
+                <target>Desktop, 600 px</target>
+            </segment>
+        </unit>
+        <unit id="step5.width.360">
+            <segment state="final">
+                <source>Phone, 360 px</source>
+                <target>Mobiltelefon, 360 px</target>
+            </segment>
+        </unit>
+        <unit id="step5.scheme">
+            <segment state="final">
+                <source>Colour scheme</source>
+                <target>Farbschema</target>
+            </segment>
+        </unit>
+        <unit id="step5.scheme.light">
+            <segment state="final">
+                <source>Light</source>
+                <target>Hell</target>
+            </segment>
+        </unit>
+        <unit id="step5.scheme.dark">
+            <segment state="final">
+                <source>Dark</source>
+                <target>Dunkel</target>
+            </segment>
+        </unit>
+        <unit id="step5.scheme.lightOnly">
+            <segment state="final">
+                <source>The master data set this site to light only.</source>
+                <target>In den Stammdaten ist für diese Website „Nur hell“ festgelegt.</target>
+            </segment>
+        </unit>
+        <unit id="step5.frame.title">
+            <segment state="final">
+                <source>Preview of the mail, {width} pixels wide</source>
+                <target>Vorschau der Mail, {width} Pixel breit</target>
+            </segment>
+        </unit>
+        <unit id="step5.frame.help">
+            <segment state="final">
+                <source>Links are switched off in the preview. Mail programs differ: the client tests show real ones.</source>
+                <target>Links sind in der Vorschau ausgeschaltet. Mailprogramme unterscheiden sich: Echte zeigen die Mailprogramm-Tests.</target>
+            </segment>
+        </unit>
+        <unit id="step5.frame.noLogo">
+            <segment state="final">
+                <source>The master data hold no logo, so the header shows the name of the site.</source>
+                <target>In den Stammdaten ist kein Logo hinterlegt, deshalb zeigt der Kopf den Namen der Website.</target>
+            </segment>
+        </unit>
+        <unit id="step5.text.help">
+            <segment state="final">
+                <source>What a mail program without HTML shows.</source>
+                <target>Was ein Mailprogramm ohne HTML zeigt.</target>
+            </segment>
+        </unit>
+        <unit id="step5.source.help">
+            <segment state="final">
+                <source>The HTML that is handed to Brevo.</source>
+                <target>Das HTML, das an Brevo übergeben wird.</target>
+            </segment>
+        </unit>
+        <unit id="step5.failure.title">
+            <segment state="final">
+                <source>The preview could not be built</source>
+                <target>Die Vorschau konnte nicht gebaut werden</target>
+            </segment>
+        </unit>
+        <unit id="step5.failure.text">
+            <segment state="final">
+                <source>The issue is not lost. Please pass this message to the person who looks after the website:</source>
+                <target>Die Ausgabe ist nicht verloren. Bitte geben Sie diese Meldung an die Person weiter, die die Website betreut:</target>
+            </segment>
+        </unit>
+        <unit id="step5.error.preset">
+            <segment state="final">
+                <source>Choose one of the themes in the list.</source>
+                <target>Wählen Sie eines der Themes aus der Liste.</target>
+            </segment>
+        </unit>
+        <unit id="step5.error.size">
+            <segment state="final">
+                <source>The mail has {size} KB. Above {max} KB it cannot be handed over. Remove items or images in step 3.</source>
+                <target>Die Mail hat {size} KB. Über {max} KB kann sie nicht übergeben werden. Entfernen Sie Beiträge oder Bilder in Schritt 3.</target>
+            </segment>
+        </unit>
+        <unit id="step5.preset.b0">
+            <segment state="final">
+                <source>Default neutral</source>
+                <target>Standard, neutral</target>
+            </segment>
+        </unit>
+        <unit id="step5.preset.b4hb38Fyj">
+            <segment state="final">
+                <source>Olive product system</source>
+                <target>Olivfarbenes Produktsystem</target>
+            </segment>
+        </unit>
+        <unit id="step5.preset.b3IWPgRwnI">
+            <segment state="final">
+                <source>Mist dashboard</source>
+                <target>Nebelgraues Dashboard</target>
+            </segment>
+        </unit>
+        <unit id="step5.preset.b6G5977cw">
+            <segment state="final">
+                <source>Lyra mono olive</source>
+                <target>Lyra Mono, oliv</target>
+            </segment>
+        </unit>
+        <unit id="step5.preset.b27GcrRo">
+            <segment state="final">
+                <source>Rhea modern neutral</source>
+                <target>Rhea, modern neutral</target>
+            </segment>
+        </unit>
+        <unit id="step5.preset.aurora">
+            <segment state="final">
+                <source>Aurora, violet</source>
+                <target>Aurora, Violett</target>
+            </segment>
+        </unit>
+        <unit id="step5.preset.marine">
+            <segment state="final">
+                <source>Marine, blue</source>
+                <target>Marine, Blau</target>
+            </segment>
+        </unit>
+        <unit id="step5.preset.forest">
+            <segment state="final">
+                <source>Forest, emerald</source>
+                <target>Forest, Smaragdgrün</target>
+            </segment>
+        </unit>
+        <unit id="step5.preset.ember">
+            <segment state="final">
+                <source>Ember, orange</source>
+                <target>Ember, Orange</target>
+            </segment>
+        </unit>
+        <unit id="step5.preset.bloom">
+            <segment state="final">
+                <source>Bloom, rose</source>
+                <target>Bloom, Rosé</target>
+            </segment>
+        </unit>
+        <unit id="step5.preset.lagoon">
+            <segment state="final">
+                <source>Lagoon, teal</source>
+                <target>Lagoon, Petrol</target>
+            </segment>
+        </unit>
+        <unit id="step5.preset.gold">
+            <segment state="final">
+                <source>Gold, amber</source>
+                <target>Gold, Bernstein</target>
+            </segment>
+        </unit>
+        <unit id="step5.preset.midnight">
+            <segment state="final">
+                <source>Midnight, indigo</source>
+                <target>Midnight, Indigo</target>
+            </segment>
+        </unit>
+        <unit id="step5.preset.blossom">
+            <segment state="final">
+                <source>Blossom, pink</source>
+                <target>Blossom, Pink</target>
+            </segment>
+        </unit>
+        <unit id="step5.preset.citrus">
+            <segment state="final">
+                <source>Citrus, lime mono</source>
+                <target>Citrus, Limette Mono</target>
+            </segment>
+        </unit>
+        <unit id="step5.preset.custom">
+            <segment state="final">
+                <source>Custom</source>
+                <target>Eigenes</target>
+            </segment>
+        </unit>
+        <unit id="step6.lead">
+            <segment state="final">
+                <source>The checks find what would stop the hand-over. A test mail shows the issue in a real inbox.</source>
+                <target>Die Prüfungen finden, was die Übergabe verhindern würde. Eine Testmail zeigt die Ausgabe in einem echten Postfach.</target>
+            </segment>
+        </unit>
+        <unit id="step6.checks">
+            <segment state="final">
+                <source>Checks</source>
+                <target>Prüfungen</target>
+            </segment>
+        </unit>
+        <unit id="step6.summary">
+            <segment state="final">
+                <source>{blocking, plural, =0 {Nothing blocks the hand-over.} one {One check blocks the hand-over.} other {# checks block the hand-over.}} {warnings, plural, =0 {No warnings.} one {One warning.} other {# warnings.}} {passed, plural, one {One check passed.} other {# checks passed.}}</source>
+                <target>{blocking, plural, =0 {Nichts blockiert die Übergabe.} one {Eine Prüfung blockiert die Übergabe.} other {# Prüfungen blockieren die Übergabe.}} {warnings, plural, =0 {Keine Warnungen.} one {Eine Warnung.} other {# Warnungen.}} {passed, plural, one {Eine Prüfung bestanden.} other {# Prüfungen bestanden.}}</target>
+            </segment>
+        </unit>
+        <unit id="step6.checkedAt">
+            <segment state="final">
+                <source>Checked on {time}.</source>
+                <target>Geprüft: {time}.</target>
+            </segment>
+        </unit>
+        <unit id="step6.group.blocking">
+            <segment state="final">
+                <source>{count, plural, one {Blocks the hand-over (#)} other {Block the hand-over (#)}}</source>
+                <target>{count, plural, one {Blockiert die Übergabe (#)} other {Blockieren die Übergabe (#)}}</target>
+            </segment>
+        </unit>
+        <unit id="step6.group.warning">
+            <segment state="final">
+                <source>{count, plural, one {Warning (#)} other {Warnings (#)}}</source>
+                <target>{count, plural, one {Warnung (#)} other {Warnungen (#)}}</target>
+            </segment>
+        </unit>
+        <unit id="step6.group.passed">
+            <segment state="final">
+                <source>{count, plural, one {One check passed} other {# checks passed}}</source>
+                <target>{count, plural, one {Eine Prüfung bestanden} other {# Prüfungen bestanden}}</target>
+            </segment>
+        </unit>
+        <unit id="step6.recheck">
+            <segment state="final">
+                <source>Run checks again</source>
+                <target>Prüfungen wiederholen</target>
+            </segment>
+        </unit>
+        <unit id="step6.rechecked">
+            <segment state="final">
+                <source>The checks ran again.</source>
+                <target>Die Prüfungen sind noch einmal gelaufen.</target>
+            </segment>
+        </unit>
+        <unit id="step6.fix.step">
+            <segment state="final">
+                <source>Fix it in step {step}: {name}</source>
+                <target>In Schritt {step} beheben: {name}</target>
+            </segment>
+        </unit>
+        <unit id="step6.fix.masterdata">
+            <segment state="final">
+                <source>Fix it in the master data</source>
+                <target>In den Stammdaten beheben</target>
+            </segment>
+        </unit>
+        <unit id="step6.fix.site">
+            <segment state="final">
+                <source>Fix it in the site configuration</source>
+                <target>In der Websitekonfiguration beheben</target>
+            </segment>
+        </unit>
+        <unit id="step6.failed.title">
+            <segment state="final">
+                <source>The checks could not run</source>
+                <target>Die Prüfungen konnten nicht laufen</target>
+            </segment>
+        </unit>
+        <unit id="step6.failed.text">
+            <segment state="final">
+                <source>Please pass this message to the person who looks after the website:</source>
+                <target>Bitte geben Sie diese Meldung an die Person weiter, die die Website betreut:</target>
+            </segment>
+        </unit>
+        <unit id="step6.test">
+            <segment state="final">
+                <source>Test mail</source>
+                <target>Testmail</target>
+            </segment>
+        </unit>
+        <unit id="step6.test.dryRun.recorded">
+            <segment state="final">
+                <source>Dry run: the test mail is recorded, not sent.</source>
+                <target>Probelauf: Die Testmail wird aufgezeichnet, nicht gesendet.</target>
+            </segment>
+        </unit>
+        <unit id="step6.test.dryRun.caught">
+            <segment state="final">
+                <source>Dry run: the test mail goes to the mail catcher of this development system only, not to Brevo.</source>
+                <target>Probelauf: Die Testmail geht nur an den Mail-Fänger dieses Entwicklungssystems, nicht an Brevo.</target>
+            </segment>
+        </unit>
+        <unit id="step6.addresses">
+            <segment state="final">
+                <source>Send the test to</source>
+                <target>Test senden an</target>
+            </segment>
+        </unit>
+        <unit id="step6.addresses.help">
+            <segment state="final">
+                <source>At most {max} addresses, separated by commas.</source>
+                <target>Höchstens {max} Adressen, durch Kommas getrennt.</target>
+            </segment>
+        </unit>
+        <unit id="step6.addresses.locked">
+            <segment state="final">
+                <source>In this demo the address is fixed.</source>
+                <target>In dieser Demo ist die Adresse fest vorgegeben.</target>
+            </segment>
+        </unit>
+        <unit id="step6.addresses.limits">
+            <segment state="final">
+                <source>Brevo sends test mails only to addresses that exist as contacts, and at most 50 a day.</source>
+                <target>Brevo sendet Testmails nur an Adressen, die als Kontakte vorhanden sind, und höchstens 50 am Tag.</target>
+            </segment>
+        </unit>
+        <unit id="step6.test.send">
+            <segment state="final">
+                <source>Send test mail</source>
+                <target>Testmail senden</target>
+            </segment>
+        </unit>
+        <unit id="step6.test.at">
+            <segment state="final">
+                <source>Last test mail: {time}. Nothing changed since.</source>
+                <target>Letzte Testmail: {time}. Seitdem wurde nichts geändert.</target>
+            </segment>
+        </unit>
+        <unit id="step6.test.result.sent">
+            <segment state="final">
+                <source>The test mail is on its way</source>
+                <target>Die Testmail ist unterwegs</target>
+            </segment>
+        </unit>
+        <unit id="step6.test.result.partly">
+            <segment state="final">
+                <source>Brevo did not send to every address</source>
+                <target>Brevo hat nicht an alle Adressen gesendet</target>
+            </segment>
+        </unit>
+        <unit id="step6.test.result.dryRun">
+            <segment state="final">
+                <source>Dry run: recorded, not sent</source>
+                <target>Probelauf: aufgezeichnet, nicht gesendet</target>
+            </segment>
+        </unit>
+        <unit id="step6.test.sent">
+            <segment state="final">
+                <source>sent</source>
+                <target>gesendet</target>
+            </segment>
+        </unit>
+        <unit id="step6.test.recorded">
+            <segment state="final">
+                <source>recorded, not sent</source>
+                <target>aufgezeichnet, nicht gesendet</target>
+            </segment>
+        </unit>
+        <unit id="step6.test.caught">
+            <segment state="final">
+                <source>in the mail catcher of this system, not sent</source>
+                <target>im Mail-Fänger dieses Systems, nicht gesendet</target>
+            </segment>
+        </unit>
+        <unit id="step6.test.result.caught">
+            <segment state="final">
+                <source>Dry run: the test mail is in the local mail catcher</source>
+                <target>Probelauf: Die Testmail liegt im lokalen Mail-Fänger</target>
+            </segment>
+        </unit>
+        <unit id="step6.test.blocked">
+            <segment state="final">
+                <source>blocked in Brevo, nothing was sent</source>
+                <target>in Brevo gesperrt, es wurde nichts gesendet</target>
+            </segment>
+        </unit>
+        <unit id="step6.test.unknown">
+            <segment state="final">
+                <source>not a contact in Brevo. Add the address as a contact first</source>
+                <target>kein Kontakt in Brevo. Fügen Sie die Adresse zuerst als Kontakt hinzu</target>
+            </segment>
+        </unit>
+        <unit id="step6.test.withoutList">
+            <segment state="final">
+                <source>a contact, but in no list. Add it to a list in Brevo first</source>
+                <target>ein Kontakt, aber in keiner Liste. Fügen Sie ihn zuerst in Brevo einer Liste hinzu</target>
+            </segment>
+        </unit>
+        <unit id="step7.lead">
+            <segment state="final">
+                <source>Look over the issue once more. Then approve it and hand it over.</source>
+                <target>Sehen Sie die Ausgabe noch einmal durch. Geben Sie sie dann frei und übergeben Sie sie.</target>
+            </segment>
+        </unit>
+        <unit id="step7.summary">
+            <segment state="final">
+                <source>Summary</source>
+                <target>Zusammenfassung</target>
+            </segment>
+        </unit>
+        <unit id="step7.summary.change">
+            <segment state="final">
+                <source>Change</source>
+                <target>Ändern</target>
+            </segment>
+        </unit>
+        <unit id="step7.summary.missing">
+            <segment state="final">
+                <source>missing</source>
+                <target>fehlt</target>
+            </segment>
+        </unit>
+        <unit id="step7.summary.none">
+            <segment state="final">
+                <source>none</source>
+                <target>keine</target>
+            </segment>
+        </unit>
+        <unit id="step7.summary.name">
+            <segment state="final">
+                <source>Name</source>
+                <target>Name</target>
+            </segment>
+        </unit>
+        <unit id="step7.summary.subject">
+            <segment state="final">
+                <source>Subject</source>
+                <target>Betreff</target>
+            </segment>
+        </unit>
+        <unit id="step7.summary.preheader">
+            <segment state="final">
+                <source>Preview text</source>
+                <target>Vorschautext</target>
+            </segment>
+        </unit>
+        <unit id="step7.summary.preheaderAuto">
+            <segment state="final">
+                <source>the first words of the introduction</source>
+                <target>die ersten Wörter der Einleitung</target>
+            </segment>
+        </unit>
+        <unit id="step7.summary.items">
+            <segment state="final">
+                <source>Items</source>
+                <target>Beiträge</target>
+            </segment>
+        </unit>
+        <unit id="step7.summary.itemCount">
+            <segment state="final">
+                <source>{count, plural, one {1 item} other {# items}}</source>
+                <target>{count, plural, one {1 Beitrag} other {# Beiträge}}</target>
+            </segment>
+        </unit>
+        <unit id="step7.summary.recipients">
+            <segment state="final">
+                <source>Recipients</source>
+                <target>Empfängerkreis</target>
+            </segment>
+        </unit>
+        <unit id="step7.summary.excluded">
+            <segment state="final">
+                <source>Left out</source>
+                <target>Ausgelassen</target>
+            </segment>
+        </unit>
+        <unit id="step7.summary.sender">
+            <segment state="final">
+                <source>Sender</source>
+                <target>Absender</target>
+            </segment>
+        </unit>
+        <unit id="step7.summary.replyTo">
+            <segment state="final">
+                <source>Replies go to</source>
+                <target>Antworten gehen an</target>
+            </segment>
+        </unit>
+        <unit id="step7.summary.preset">
+            <segment state="final">
+                <source>Theme</source>
+                <target>Theme</target>
+            </segment>
+        </unit>
+        <unit id="step7.summary.size">
+            <segment state="final">
+                <source>Size</source>
+                <target>Größe</target>
+            </segment>
+        </unit>
+        <unit id="step7.summary.sizeValue">
+            <segment state="final">
+                <source>{size} KB</source>
+                <target>{size} KB</target>
+            </segment>
+        </unit>
+        <unit id="step7.summary.sizeLater">
+            <segment state="final">
+                <source>measured at the approval</source>
+                <target>wird bei der Freigabe gemessen</target>
+            </segment>
+        </unit>
+        <unit id="step7.summary.transport">
+            <segment state="final">
+                <source>Goes to</source>
+                <target>Geht an</target>
+            </segment>
+        </unit>
+        <unit id="step7.sendDate">
+            <segment state="final">
+                <source>Sending</source>
+                <target>Versand</target>
+            </segment>
+        </unit>
+        <unit id="step7.sendDate.label">
+            <segment state="final">
+                <source>Date and time of sending</source>
+                <target>Datum und Uhrzeit des Versands</target>
+            </segment>
+        </unit>
+        <unit id="step7.sendDate.help">
+            <segment state="final">
+                <source>Time zone: {zone}. The earliest time is {minutes} minutes from now. There is no “send now”, so there is always a moment to cancel.</source>
+                <target>Zeitzone: {zone}. Frühestens in {minutes} Minuten. Es gibt kein „Jetzt senden“, damit immer Zeit zum Abbrechen bleibt.</target>
+            </segment>
+        </unit>
+        <unit id="step7.sendDate.save">
+            <segment state="final">
+                <source>Save the time of sending</source>
+                <target>Versandtermin speichern</target>
+            </segment>
+        </unit>
+        <unit id="step7.sendDate.saved">
+            <segment state="final">
+                <source>The time of sending is saved.</source>
+                <target>Der Versandtermin ist gespeichert.</target>
+            </segment>
+        </unit>
+        <unit id="step7.handover">
+            <segment state="final">
+                <source>Approve and hand over</source>
+                <target>Freigeben und übergeben</target>
+            </segment>
+        </unit>
+        <unit id="step7.stage.approve">
+            <segment state="final">
+                <source>1. Approve</source>
+                <target>1. Freigeben</target>
+            </segment>
+        </unit>
+        <unit id="step7.stage.handover.brevo">
+            <segment state="final">
+                <source>2. Hand over to Brevo</source>
+                <target>2. An Brevo übergeben</target>
+            </segment>
+        </unit>
+        <unit id="step7.stage.handover.dryRun">
+            <segment state="final">
+                <source>2. Hand over (dry run)</source>
+                <target>2. Übergeben (Probelauf)</target>
+            </segment>
+        </unit>
+        <unit id="step7.stage.waiting">
+            <segment state="final">
+                <source>Opens after the approval.</source>
+                <target>Öffnet sich nach der Freigabe.</target>
+            </segment>
+        </unit>
+        <unit id="step7.approve">
+            <segment state="final">
+                <source>Approve this issue</source>
+                <target>Diese Ausgabe freigeben</target>
+            </segment>
+        </unit>
+        <unit id="step7.approve.help">
+            <segment state="final">
+                <source>The approval stores the mail as it is now, with your name and the time. Any later change withdraws it.</source>
+                <target>Die Freigabe speichert die Mail, wie sie jetzt ist, mit Ihrem Namen und der Uhrzeit. Jede spätere Änderung zieht sie zurück.</target>
+            </segment>
+        </unit>
+        <unit id="step7.approve.done">
+            <segment state="final">
+                <source>The issue is approved. You can hand it over now.</source>
+                <target>Die Ausgabe ist freigegeben. Sie können sie jetzt übergeben.</target>
+            </segment>
+        </unit>
+        <unit id="step7.approve.denied">
+            <segment state="final">
+                <source>You do not have the permission to approve issues.</source>
+                <target>Ihnen fehlt die Berechtigung, Ausgaben freizugeben.</target>
+            </segment>
+        </unit>
+        <unit id="step7.approve.groups">
+            <segment state="final">
+                <source>It is held by: {groups}.</source>
+                <target>Diese Berechtigung haben: {groups}.</target>
+            </segment>
+        </unit>
+        <unit id="step7.approve.noGroups">
+            <segment state="final">
+                <source>No user group holds it yet. Please ask an administrator.</source>
+                <target>Noch keine Benutzergruppe hat diese Berechtigung. Bitte wenden Sie sich an die Administration.</target>
+            </segment>
+        </unit>
+        <unit id="step7.approved.badge">
+            <segment state="final">
+                <source>Approved</source>
+                <target>Freigegeben</target>
+            </segment>
+        </unit>
+        <unit id="step7.approved.by">
+            <segment state="final">
+                <source>by {name} on {time}</source>
+                <target>von {name}, {time}</target>
+            </segment>
+        </unit>
+        <unit id="step7.blocked.title">
+            <segment state="final">
+                <source>{count, plural, one {One check blocks the approval} other {# checks block the approval}}</source>
+                <target>{count, plural, one {Eine Prüfung blockiert die Freigabe} other {# Prüfungen blockieren die Freigabe}}</target>
+            </segment>
+        </unit>
+        <unit id="step7.blocked.text">
+            <segment state="final">
+                <source>Each line says where it is fixed.</source>
+                <target>In jeder Zeile steht, wo es behoben wird.</target>
+            </segment>
+        </unit>
+        <unit id="step7.blocked.toChecks">
+            <segment state="final">
+                <source>Open all checks</source>
+                <target>Alle Prüfungen öffnen</target>
+            </segment>
+        </unit>
+        <unit id="step7.failed">
+            <segment state="final">
+                <source>Brevo refused this issue.</source>
+                <target>Brevo hat diese Ausgabe abgelehnt.</target>
+            </segment>
+        </unit>
+        <unit id="step7.reopen">
+            <segment state="final">
+                <source>Take the issue back to a draft</source>
+                <target>Ausgabe zum Entwurf zurückstellen</target>
+            </segment>
+        </unit>
+        <unit id="step7.reopen.done">
+            <segment state="final">
+                <source>The issue is a draft again.</source>
+                <target>Die Ausgabe ist wieder ein Entwurf.</target>
+            </segment>
+        </unit>
+        <unit id="step7.handover.dryRun">
+            <segment state="final">
+                <source>Dry run: the hand-over is recorded in this installation. Nothing goes to Brevo and nobody receives a mail.</source>
+                <target>Probelauf: Die Übergabe wird in dieser Installation aufgezeichnet. Nichts geht an Brevo, und niemand erhält eine Mail.</target>
+            </segment>
+        </unit>
+        <unit id="step7.handover.isDraft">
+            <segment state="final">
+                <source>The issue is a draft in Brevo. It is not sent before it is scheduled.</source>
+                <target>Die Ausgabe ist ein Entwurf in Brevo. Sie wird erst versendet, wenn ihr Versand geplant ist.</target>
+            </segment>
+        </unit>
+        <unit id="step7.handover.draft.brevo">
+            <segment state="final">
+                <source>Create as a draft in Brevo only</source>
+                <target>Nur als Entwurf in Brevo anlegen</target>
+            </segment>
+        </unit>
+        <unit id="step7.handover.draft.dryRun">
+            <segment state="final">
+                <source>Record as a draft only</source>
+                <target>Nur als Entwurf aufzeichnen</target>
+            </segment>
+        </unit>
+        <unit id="step7.handover.denied">
+            <segment state="final">
+                <source>You do not have the permission to hand issues over.</source>
+                <target>Ihnen fehlt die Berechtigung, Ausgaben zu übergeben.</target>
+            </segment>
+        </unit>
+        <unit id="step7.handover.done">
+            <segment state="final">
+                <source>{dryRun, select, yes {Dry run: the hand-over is recorded. Nothing went to Brevo.} other {The issue is a draft in Brevo now.}}</source>
+                <target>{dryRun, select, yes {Probelauf: Die Übergabe ist aufgezeichnet. Nichts ging an Brevo.} other {Die Ausgabe ist jetzt ein Entwurf in Brevo.}}</target>
+            </segment>
+        </unit>
+        <unit id="step7.schedule">
+            <segment state="final">
+                <source>Hand over and schedule for {time}</source>
+                <target>Übergeben und Versand planen: {time}</target>
+            </segment>
+        </unit>
+        <unit id="step7.schedule.none">
+            <segment state="final">
+                <source>Hand over and schedule</source>
+                <target>Übergeben und Versand planen</target>
+            </segment>
+        </unit>
+        <unit id="step7.schedule.help">
+            <segment state="final">
+                <source>Until the sending starts, the schedule can be cancelled from the list of issues.</source>
+                <target>Bis der Versand beginnt, kann die Planung in der Liste der Ausgaben aufgehoben werden.</target>
+            </segment>
+        </unit>
+        <unit id="step7.schedule.reason">
+            <segment state="final">
+                <source>Uses the time of sending entered above. It must be at least {minutes} minutes from now.</source>
+                <target>Verwendet den oben eingegebenen Versandtermin. Er muss mindestens {minutes} Minuten in der Zukunft liegen.</target>
+            </segment>
+        </unit>
+        <unit id="step7.schedule.done">
+            <segment state="final">
+                <source>{dryRun, select, yes {Dry run: the issue is scheduled for {time}. Nothing went to Brevo and nobody receives a mail.} other {The issue is scheduled. Brevo sends it on {time}.}}</source>
+                <target>{dryRun, select, yes {Probelauf: Der Versand der Ausgabe ist geplant für: {time}. Nichts ging an Brevo, und niemand erhält eine Mail.} other {Der Versand ist geplant. Brevo versendet die Ausgabe: {time}.}}</target>
+            </segment>
+        </unit>
+        <unit id="step7.error.noSendDate">
+            <segment state="final">
+                <source>Set the date and time of sending first.</source>
+                <target>Legen Sie zuerst Datum und Uhrzeit des Versands fest.</target>
+            </segment>
+        </unit>
+        <unit id="step7.error.sendDatePast">
+            <segment state="final">
+                <source>The time of sending must be at least {minutes} minutes from now. Choose a later time.</source>
+                <target>Der Versand muss mindestens {minutes} Minuten in der Zukunft liegen. Wählen Sie einen späteren Zeitpunkt.</target>
+            </segment>
+        </unit>
+    </file>
+</xliff>

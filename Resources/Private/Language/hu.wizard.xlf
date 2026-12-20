@@ -1,0 +1,2153 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<xliff version="2.0" xmlns="urn:oasis:names:tc:xliff:document:2.0" srcLang="en" trgLang="hu">
+    <file id="webcon_newsletter.wizard">
+        <unit id="steps.label">
+            <segment state="final">
+                <source>Steps of the issue</source>
+                <target>A lapszám lépései</target>
+            </segment>
+        </unit>
+        <unit id="steps.1">
+            <segment state="final">
+                <source>Issue</source>
+                <target>Lapszám</target>
+            </segment>
+        </unit>
+        <unit id="steps.2">
+            <segment state="final">
+                <source>Content</source>
+                <target>Tartalom</target>
+            </segment>
+        </unit>
+        <unit id="steps.3">
+            <segment state="final">
+                <source>Texts</source>
+                <target>Szövegek</target>
+            </segment>
+        </unit>
+        <unit id="steps.4">
+            <segment state="final">
+                <source>Recipients</source>
+                <target>Címzettek</target>
+            </segment>
+        </unit>
+        <unit id="steps.5">
+            <segment state="final">
+                <source>Design</source>
+                <target>Megjelenés</target>
+            </segment>
+        </unit>
+        <unit id="steps.6">
+            <segment state="final">
+                <source>Checks</source>
+                <target>Ellenőrzések</target>
+            </segment>
+        </unit>
+        <unit id="steps.7">
+            <segment state="final">
+                <source>Hand-over</source>
+                <target>Átadás</target>
+            </segment>
+        </unit>
+        <unit id="steps.current">
+            <segment state="final">
+                <source>Step {step}, current step:</source>
+                <target>{step}. lépés, aktuális lépés:</target>
+            </segment>
+        </unit>
+        <unit id="steps.open">
+            <segment state="final">
+                <source>Go to step {step}:</source>
+                <target>Ugrás a(z) {step}. lépéshez:</target>
+            </segment>
+        </unit>
+        <unit id="steps.done">
+            <segment state="final">
+                <source>Go to step {step}, complete:</source>
+                <target>Ugrás a(z) {step}. lépéshez, kész:</target>
+            </segment>
+        </unit>
+        <unit id="steps.locked">
+            <segment state="final">
+                <source>Step {step}, opens when the steps before it are complete:</source>
+                <target>{step}. lépés, akkor nyílik meg, ha az előző lépések készen vannak:</target>
+            </segment>
+        </unit>
+        <unit id="stepOf">
+            <segment state="final">
+                <source>Step {step} of {steps}: {name}</source>
+                <target>{step}/{steps}. lépés: {name}</target>
+            </segment>
+        </unit>
+        <unit id="title.new">
+            <segment state="final">
+                <source>New issue</source>
+                <target>Új lapszám</target>
+            </segment>
+        </unit>
+        <unit id="dryRun.badge">
+            <segment state="final">
+                <source>Dry run</source>
+                <target>Próbafutás</target>
+            </segment>
+        </unit>
+        <unit id="button.back">
+            <segment state="final">
+                <source>Back</source>
+                <target>Vissza</target>
+            </segment>
+        </unit>
+        <unit id="button.save">
+            <segment state="final">
+                <source>Save draft</source>
+                <target>Piszkozat mentése</target>
+            </segment>
+        </unit>
+        <unit id="button.close">
+            <segment state="final">
+                <source>Save and close</source>
+                <target>Mentés és bezárás</target>
+            </segment>
+        </unit>
+        <unit id="button.next">
+            <segment state="final">
+                <source>Next: {name}</source>
+                <target>Tovább: {name}</target>
+            </segment>
+        </unit>
+        <unit id="saved">
+            <segment state="final">
+                <source>The draft is saved.</source>
+                <target>A piszkozat mentve.</target>
+            </segment>
+        </unit>
+        <unit id="saved.closed">
+            <segment state="final">
+                <source>“{name}” is saved. Continue it from this list at any time.</source>
+                <target>„{name}” mentve. Ebből a listából bármikor folytathatja.</target>
+            </segment>
+        </unit>
+        <unit id="left.incomplete">
+            <segment state="final">
+                <source>Step “{name}” is not complete yet. What could be stored is stored.</source>
+                <target>A(z) „{name}” lépés még nincs kész. Ami menthető volt, azt elmentettük.</target>
+            </segment>
+        </unit>
+        <unit id="approval.notice">
+            <segment state="final">
+                <source>This issue is in the state “{state}”. A change to content, recipients or design withdraws the approval, and the issue has to be approved again.</source>
+                <target>Ez a lapszám „{state}” állapotban van. A tartalom, a címzettek vagy a megjelenés módosítása visszavonja a jóváhagyást, és a lapszámot újra jóvá kell hagyni.</target>
+            </segment>
+        </unit>
+        <unit id="approval.withdrawn">
+            <segment state="final">
+                <source>The issue changed, so its approval was withdrawn. It has to be approved again in step 7.</source>
+                <target>A lapszám megváltozott, ezért a jóváhagyása visszavonódott. A 7. lépésben újra jóvá kell hagyni.</target>
+            </segment>
+        </unit>
+        <unit id="errors.title">
+            <segment state="final">
+                <source>{count, plural, one {One point needs your attention} other {# points need your attention}}</source>
+                <target>{count, plural, one {Egy ponttal foglalkoznia kell} other {# ponttal foglalkoznia kell}}</target>
+            </segment>
+        </unit>
+        <unit id="error.issueGone">
+            <segment state="final">
+                <source>This issue does not exist any more, or it belongs to another site.</source>
+                <target>Ez a lapszám már nem létezik, vagy másik webhelyhez tartozik.</target>
+            </segment>
+        </unit>
+        <unit id="error.notYet">
+            <segment state="final">
+                <source>Step {step} opens when the steps before it are complete. You are in step {open}: {name}.</source>
+                <target>A(z) {step}. lépés akkor nyílik meg, ha az előző lépések készen vannak. Ön a(z) {open}. lépésnél tart: {name}.</target>
+            </segment>
+        </unit>
+        <unit id="error.token">
+            <segment state="final">
+                <source>The page was open for too long, so nothing was stored. Please send it again.</source>
+                <target>Az oldal túl sokáig volt nyitva, ezért semmi sem lett mentve. Kérjük, küldje el újra.</target>
+            </segment>
+        </unit>
+        <unit id="field.required">
+            <segment state="final">
+                <source>(required)</source>
+                <target>(kötelező)</target>
+            </segment>
+        </unit>
+        <unit id="field.optional">
+            <segment state="final">
+                <source>(optional)</source>
+                <target>(nem kötelező)</target>
+            </segment>
+        </unit>
+        <unit id="field.error">
+            <segment state="final">
+                <source>Error:</source>
+                <target>Hiba:</target>
+            </segment>
+        </unit>
+        <unit id="field.count">
+            <segment state="final">
+                <source>{count} of {max} characters</source>
+                <target>{count} / {max} karakter</target>
+            </segment>
+        </unit>
+        <unit id="field.countOver">
+            <segment state="final">
+                <source>{count} of {max} characters: {over} too many</source>
+                <target>{count} / {max} karakter: {over} karakterrel több</target>
+            </segment>
+        </unit>
+        <unit id="field.countAdvice">
+            <segment state="final">
+                <source>{count} of {max} characters. Many inboxes cut a subject after {advice}.</source>
+                <target>{count} / {max} karakter. Sok postafiók {advice} karakter után levágja a tárgyat.</target>
+            </segment>
+        </unit>
+        <unit id="newTab">
+            <segment state="final">
+                <source>(opens in a new tab)</source>
+                <target>(új lapon nyílik meg)</target>
+            </segment>
+        </unit>
+        <unit id="denied.rights.title">
+            <segment state="final">
+                <source>You may not edit issues of this site</source>
+                <target>Nem szerkesztheti ennek a webhelynek a lapszámait</target>
+            </segment>
+        </unit>
+        <unit id="denied.rights.text">
+            <segment state="final">
+                <source>Your user group needs write access to the three newsletter tables and to the folder the issues are stored in. Please ask an administrator.</source>
+                <target>A felhasználói csoportjának írási jogra van szüksége a három hírleveles táblához és ahhoz a mappához, amelyben a lapszámok vannak. Kérjük, forduljon a rendszergazdához.</target>
+            </segment>
+        </unit>
+        <unit id="denied.workspace.title">
+            <segment state="final">
+                <source>Issues are edited in the live workspace</source>
+                <target>A lapszámok az éles munkaterületen szerkeszthetők</target>
+            </segment>
+        </unit>
+        <unit id="denied.workspace.text">
+            <segment state="final">
+                <source>An issue leaves TYPO3 for Brevo, and Brevo knows no workspaces. Switch to the live workspace to continue.</source>
+                <target>A lapszám a TYPO3-ból a Brevóba kerül, a Brevo pedig nem ismer munkaterületeket. A folytatáshoz váltson az éles munkaterületre.</target>
+            </segment>
+        </unit>
+        <unit id="step1.lead">
+            <segment state="final">
+                <source>Name the issue and write what readers see first in their inbox.</source>
+                <target>Nevezze el a lapszámot, és írja meg, mit lássanak az olvasók először a postafiókjukban.</target>
+            </segment>
+        </unit>
+        <unit id="step1.group.issue">
+            <segment state="final">
+                <source>The issue</source>
+                <target>A lapszám</target>
+            </segment>
+        </unit>
+        <unit id="step1.group.dates">
+            <segment state="final">
+                <source>Dates</source>
+                <target>Dátumok</target>
+            </segment>
+        </unit>
+        <unit id="step1.group.inbox">
+            <segment state="final">
+                <source>In the inbox</source>
+                <target>A postafiókban</target>
+            </segment>
+        </unit>
+        <unit id="step1.group.intro">
+            <segment state="final">
+                <source>Introduction</source>
+                <target>Bevezető</target>
+            </segment>
+        </unit>
+        <unit id="step1.name">
+            <segment state="final">
+                <source>Name</source>
+                <target>Név</target>
+            </segment>
+        </unit>
+        <unit id="step1.name.help">
+            <segment state="final">
+                <source>For this list and for Brevo. Readers do not see it. Each issue of a site needs a name of its own.</source>
+                <target>Ehhez a listához és a Brevóhoz. Az olvasók nem látják. Egy webhely minden lapszámának saját név kell.</target>
+            </segment>
+        </unit>
+        <unit id="step1.occasion">
+            <segment state="final">
+                <source>Occasion</source>
+                <target>Alkalom</target>
+            </segment>
+        </unit>
+        <unit id="step1.occasion.help">
+            <segment state="final">
+                <source>For example “Spring fair” or “New opening hours”. It can appear in the subject and in the standard introduction.</source>
+                <target>Például „Tavaszi vásár” vagy „Új nyitvatartás”. Megjelenhet a tárgyban és az alapértelmezett bevezetőben.</target>
+            </segment>
+        </unit>
+        <unit id="step1.language">
+            <segment state="final">
+                <source>Language</source>
+                <target>Nyelv</target>
+            </segment>
+        </unit>
+        <unit id="step1.language.help">
+            <segment state="final">
+                <source>One issue has one language. Only pages and news that exist in this language are collected.</source>
+                <target>Egy lapszám egynyelvű. Csak olyan oldalakat és híreket gyűjtünk, amelyek ezen a nyelven léteznek.</target>
+            </segment>
+        </unit>
+        <unit id="step1.language.locked">
+            <segment state="final">
+                <source>The language is fixed because content was already collected in it. To change it, remove all items in step 3 first.</source>
+                <target>A nyelv rögzített, mert már gyűjtöttünk tartalmat ezen a nyelven. A módosításához előbb távolítson el minden elemet a 3. lépésben.</target>
+            </segment>
+        </unit>
+        <unit id="step1.issueDate">
+            <segment state="final">
+                <source>Date of the issue</source>
+                <target>Lapszám dátuma</target>
+            </segment>
+        </unit>
+        <unit id="step1.issueDate.help">
+            <segment state="final">
+                <source>Printed in the mail. Age filters in step 2 count from this day.</source>
+                <target>Megjelenik a levélben. A 2. lépés korszűrői ettől a naptól számolnak.</target>
+            </segment>
+        </unit>
+        <unit id="step1.sendAt">
+            <segment state="final">
+                <source>Date and time of sending</source>
+                <target>Küldés dátuma és időpontja</target>
+            </segment>
+        </unit>
+        <unit id="step1.sendAt.help">
+            <segment state="final">
+                <source>Leave empty to decide in step 7. Time zone: {zone}. The earliest time is {minutes} minutes from now.</source>
+                <target>Hagyja üresen, ha a 7. lépésben dönt. Időzóna: {zone}. Legkorábban {minutes} perc múlva.</target>
+            </segment>
+        </unit>
+        <unit id="step1.subject">
+            <segment state="final">
+                <source>Subject</source>
+                <target>Tárgy</target>
+            </segment>
+        </unit>
+        <unit id="step1.subject.help">
+            <segment state="final">
+                <source>Left empty, the name and the occasion are used. The subject must not hide who sends the mail or that it is advertising.</source>
+                <target>Üresen a név és az alkalom kerül ide. A tárgy nem rejtheti el, ki küldi a levelet, vagy hogy az reklám.</target>
+            </segment>
+        </unit>
+        <unit id="step1.preheader">
+            <segment state="final">
+                <source>Preview text</source>
+                <target>Előnézeti szöveg</target>
+            </segment>
+        </unit>
+        <unit id="step1.preheader.help">
+            <segment state="final">
+                <source>The line many inboxes show after the subject. Left empty, the first 110 characters of the introduction are used.</source>
+                <target>Az a sor, amelyet sok postafiók a tárgy után mutat. Üresen a bevezető első 110 karaktere kerül ide.</target>
+            </segment>
+        </unit>
+        <unit id="step1.intro">
+            <segment state="final">
+                <source>Introduction</source>
+                <target>Bevezető</target>
+            </segment>
+        </unit>
+        <unit id="step1.intro.help">
+            <segment state="final">
+                <source>Bold, italic, links and lists are possible. At most 1,500 characters.</source>
+                <target>Félkövér, dőlt, hivatkozások és listák használhatók. Legfeljebb 1500 karakter.</target>
+            </segment>
+        </unit>
+        <unit id="step1.intro.standard">
+            <segment state="final">
+                <source>Left empty, this standard text is used ({language}):</source>
+                <target>Üresen ez a standard szöveg kerül ide ({language}):</target>
+            </segment>
+        </unit>
+        <unit id="step1.intro.noStandard">
+            <segment state="final">
+                <source>There is no standard introduction for {language}. Write one here, or add it to the master data.</source>
+                <target>Ehhez a nyelvhez nincs alapértelmezett bevezető: {language}. Írjon ide egyet, vagy vegye fel a törzsadatokba.</target>
+            </segment>
+        </unit>
+        <unit id="step1.intro.toMasterData">
+            <segment state="final">
+                <source>Open the standard texts in the master data</source>
+                <target>Standard szövegek megnyitása a törzsadatokban</target>
+            </segment>
+        </unit>
+        <unit id="step1.error.titleEmpty">
+            <segment state="final">
+                <source>The issue needs a name.</source>
+                <target>A lapszámnak név kell.</target>
+            </segment>
+        </unit>
+        <unit id="step1.error.titleTaken">
+            <segment state="final">
+                <source>Another issue of this site already has this name. Add the month or a number, for example.</source>
+                <target>A webhely egy másik lapszáma már ezt a nevet viseli. Adja hozzá például a hónapot vagy egy számot.</target>
+            </segment>
+        </unit>
+        <unit id="step1.error.tooLong">
+            <segment state="final">
+                <source>This text has {length} characters. At most {max} are possible.</source>
+                <target>Ez a szöveg {length} karakterből áll. Legfeljebb {max} lehetséges.</target>
+            </segment>
+        </unit>
+        <unit id="step1.error.language">
+            <segment state="final">
+                <source>Choose one of the languages of this site.</source>
+                <target>Válassza ki a webhely egyik nyelvét.</target>
+            </segment>
+        </unit>
+        <unit id="step1.error.issueDate">
+            <segment state="final">
+                <source>Enter the date of the issue as day, month and year.</source>
+                <target>Adja meg a lapszám dátumát nappal, hónappal és évvel.</target>
+            </segment>
+        </unit>
+        <unit id="step1.error.sendAt">
+            <segment state="final">
+                <source>Enter the date and the time of sending, or leave the field empty.</source>
+                <target>Adja meg a küldés dátumát és időpontját, vagy hagyja üresen a mezőt.</target>
+            </segment>
+        </unit>
+        <unit id="step1.error.sendAtSoon">
+            <segment state="final">
+                <source>The time of sending must be at least {minutes} minutes from now, so there is always a moment to cancel.</source>
+                <target>A küldésnek legalább {minutes} perccel későbbinek kell lennie, hogy mindig maradjon idő a visszavonásra.</target>
+            </segment>
+        </unit>
+        <unit id="step1.error.subjectEmpty">
+            <segment state="final">
+                <source>The issue needs a subject.</source>
+                <target>A lapszámnak tárgy kell.</target>
+            </segment>
+        </unit>
+        <unit id="step1.error.noStandardText">
+            <segment state="final">
+                <source>The introduction is empty, and there is no standard text for {language}. Write an introduction, or add the standard text to the master data.</source>
+                <target>A bevezető üres, és ehhez a nyelvhez nincs standard szöveg: {language}. Írjon bevezetőt, vagy vegye fel a standard szöveget a törzsadatokba.</target>
+            </segment>
+        </unit>
+        <unit id="step2.lead">
+            <segment state="final">
+                <source>Choose where the items come from. Then let the wizard collect them and check the list.</source>
+                <target>Válassza ki, honnan származzanak az elemek. Ezután gyűjtesse össze őket a varázslóval, és ellenőrizze a listát.</target>
+            </segment>
+        </unit>
+        <unit id="step2.pages">
+            <segment state="final">
+                <source>Pages</source>
+                <target>Oldalak</target>
+            </segment>
+        </unit>
+        <unit id="step2.pages.fixed">
+            <segment state="final">
+                <source>Single pages</source>
+                <target>Egyes oldalak</target>
+            </segment>
+        </unit>
+        <unit id="step2.pages.fixed.help">
+            <segment state="final">
+                <source>These pages are part of the issue, whatever their age.</source>
+                <target>Ezek az oldalak a koruktól függetlenül a lapszám részei.</target>
+            </segment>
+        </unit>
+        <unit id="step2.pages.fixed.add">
+            <segment state="final">
+                <source>Add a page</source>
+                <target>Oldal hozzáadása</target>
+            </segment>
+        </unit>
+        <unit id="step2.pages.nodes">
+            <segment state="final">
+                <source>All subpages of a page</source>
+                <target>Egy oldal összes aloldala</target>
+            </segment>
+        </unit>
+        <unit id="step2.pages.nodes.help">
+            <segment state="final">
+                <source>The page itself is not included, only the pages below it.</source>
+                <target>Maga az oldal nem kerül be, csak az alatta lévő oldalak.</target>
+            </segment>
+        </unit>
+        <unit id="step2.pages.nodes.add">
+            <segment state="final">
+                <source>Add a page with subpages</source>
+                <target>Oldal hozzáadása aloldalakkal</target>
+            </segment>
+        </unit>
+        <unit id="step2.news">
+            <segment state="final">
+                <source>News</source>
+                <target>Hírek</target>
+            </segment>
+        </unit>
+        <unit id="step2.news.fixed">
+            <segment state="final">
+                <source>Single news</source>
+                <target>Egyes hírek</target>
+            </segment>
+        </unit>
+        <unit id="step2.news.fixed.help">
+            <segment state="final">
+                <source>These news are part of the issue, whatever their age.</source>
+                <target>Ezek a hírek a koruktól függetlenül a lapszám részei.</target>
+            </segment>
+        </unit>
+        <unit id="step2.news.fixed.add">
+            <segment state="final">
+                <source>Add a news record</source>
+                <target>Hír hozzáadása</target>
+            </segment>
+        </unit>
+        <unit id="step2.news.folders">
+            <segment state="final">
+                <source>All news of a folder</source>
+                <target>Egy mappa összes híre</target>
+            </segment>
+        </unit>
+        <unit id="step2.news.folders.help">
+            <segment state="final">
+                <source>Choose the folder or page in which the news are stored.</source>
+                <target>Válassza ki azt a mappát vagy oldalt, amelyben a hírek vannak.</target>
+            </segment>
+        </unit>
+        <unit id="step2.news.folders.add">
+            <segment state="final">
+                <source>Add a news folder</source>
+                <target>Hírmappa hozzáadása</target>
+            </segment>
+        </unit>
+        <unit id="step2.presets">
+            <segment state="final">
+                <source>Prepared selections</source>
+                <target>Előkészített válogatások</target>
+            </segment>
+        </unit>
+        <unit id="step2.presets.help">
+            <segment state="final">
+                <source>Set up for this site by an integrator.</source>
+                <target>Ehhez a webhelyhez egy integrátor állította be.</target>
+            </segment>
+        </unit>
+        <unit id="step2.presets.unavailable">
+            <segment state="final">
+                <source>Not available</source>
+                <target>Nem elérhető</target>
+            </segment>
+        </unit>
+        <unit id="step2.preset.fixed">
+            <segment state="final">
+                <source>{count, plural, one {One fixed record} other {# fixed records}} ({source})</source>
+                <target>{count, plural, one {Egy rögzített rekord} other {# rögzített rekord}} ({source})</target>
+            </segment>
+        </unit>
+        <unit id="step2.preset.container">
+            <segment state="final">
+                <source>{count, plural, one {Everything below one page} other {Everything below # pages}} ({source})</source>
+                <target>{count, plural, one {Minden egy oldal alatt} other {Minden # oldal alatt}} ({source})</target>
+            </segment>
+        </unit>
+        <unit id="step2.preset.depth">
+            <segment state="final">
+                <source>{depth, plural, one {one level deep} other {# levels deep}}</source>
+                <target>{depth, plural, one {egy szint mélyen} other {# szint mélyen}}</target>
+            </segment>
+        </unit>
+        <unit id="step2.preset.newer">
+            <segment state="final">
+                <source>{days, plural, one {newer than one day} other {newer than # days}}</source>
+                <target>{days, plural, one {egy napnál újabb} other {# napnál újabb}}</target>
+            </segment>
+        </unit>
+        <unit id="step2.preset.older">
+            <segment state="final">
+                <source>{days, plural, one {older than one day} other {older than # days}}</source>
+                <target>{days, plural, one {egy napnál régebbi} other {# napnál régebbi}}</target>
+            </segment>
+        </unit>
+        <unit id="step2.remove">
+            <segment state="final">
+                <source>Remove</source>
+                <target>Eltávolítás</target>
+            </segment>
+        </unit>
+        <unit id="step2.remove.label">
+            <segment state="final">
+                <source>Remove “{title}” from the selection</source>
+                <target>Eltávolítás a válogatásból: „{title}”</target>
+            </segment>
+        </unit>
+        <unit id="step2.depth">
+            <segment state="final">
+                <source>Levels below this page</source>
+                <target>Szintek az oldal alatt</target>
+            </segment>
+        </unit>
+        <unit id="step2.depth.levels">
+            <segment state="final">
+                <source>{count, plural, one {1 level} other {# levels}}</source>
+                <target>{count, plural, one {1 szint} other {# szint}}</target>
+            </segment>
+        </unit>
+        <unit id="step2.subfolders">
+            <segment state="final">
+                <source>Include subfolders</source>
+                <target>Almappákkal együtt</target>
+            </segment>
+        </unit>
+        <unit id="step2.age.filter">
+            <segment state="final">
+                <source>Filter by age</source>
+                <target>Szűrés kor szerint</target>
+            </segment>
+        </unit>
+        <unit id="step2.age.direction">
+            <segment state="final">
+                <source>Newer or older</source>
+                <target>Újabb vagy régebbi</target>
+            </segment>
+        </unit>
+        <unit id="step2.age.newer">
+            <segment state="final">
+                <source>newer than</source>
+                <target>újabb, mint</target>
+            </segment>
+        </unit>
+        <unit id="step2.age.older">
+            <segment state="final">
+                <source>older than</source>
+                <target>régebbi, mint</target>
+            </segment>
+        </unit>
+        <unit id="step2.age.number">
+            <segment state="final">
+                <source>Number of days</source>
+                <target>Napok száma</target>
+            </segment>
+        </unit>
+        <unit id="step2.age.days">
+            <segment state="final">
+                <source>days, counted from the date of the issue ({date})</source>
+                <target>nap, a lapszám dátumától számítva ({date})</target>
+            </segment>
+        </unit>
+        <unit id="step2.collect">
+            <segment state="final">
+                <source>Collect</source>
+                <target>Összegyűjtés</target>
+            </segment>
+        </unit>
+        <unit id="step2.collect.again">
+            <segment state="final">
+                <source>Collect again</source>
+                <target>Újragyűjtés</target>
+            </segment>
+        </unit>
+        <unit id="step2.collect.help">
+            <segment state="final">
+                <source>Looks up all selections above, as of {date}. Nothing is sent.</source>
+                <target>Megkeresi a fenti válogatások tartalmát, {date} szerinti állapotban. Semmit sem küld el.</target>
+            </segment>
+        </unit>
+        <unit id="step2.recollected">
+            <segment state="final">
+                <source>The selection changed, so the items were collected again. Check the list, then choose “Next”.</source>
+                <target>A válogatás megváltozott, ezért az elemeket újra összegyűjtöttük. Ellenőrizze a listát, majd válassza a „Tovább” gombot.</target>
+            </segment>
+        </unit>
+        <unit id="step2.included.heading">
+            <segment state="final">
+                <source>Collected items</source>
+                <target>Összegyűjtött elemek</target>
+            </segment>
+        </unit>
+        <unit id="step2.included.help">
+            <segment state="final">
+                <source>Remove the tick to leave an item out.</source>
+                <target>Vegye ki a pipát, ha kihagyna egy elemet.</target>
+            </segment>
+        </unit>
+        <unit id="step2.chosen">
+            <segment state="final">
+                <source>{count, plural, one {One item is included} other {# items are included}}, out of {total}.</source>
+                <target>{count, plural, one {Egy elem szerepel} other {# elem szerepel}}, összesen {total} közül.</target>
+            </segment>
+        </unit>
+        <unit id="step2.leftOut.heading">
+            <segment state="final">
+                <source>{count, plural, one {One record was left out, with the reason} other {# records were left out, with the reasons}}</source>
+                <target>{count, plural, one {Egy rekord kimaradt, indoklással} other {# rekord kimaradt, indoklással}}</target>
+            </segment>
+        </unit>
+        <unit id="step2.column.include">
+            <segment state="final">
+                <source>Include</source>
+                <target>Felvétel</target>
+            </segment>
+        </unit>
+        <unit id="step2.column.title">
+            <segment state="final">
+                <source>Title</source>
+                <target>Cím</target>
+            </segment>
+        </unit>
+        <unit id="step2.column.type">
+            <segment state="final">
+                <source>Type</source>
+                <target>Típus</target>
+            </segment>
+        </unit>
+        <unit id="step2.column.date">
+            <segment state="final">
+                <source>Date</source>
+                <target>Dátum</target>
+            </segment>
+        </unit>
+        <unit id="step2.column.origin">
+            <segment state="final">
+                <source>Comes from</source>
+                <target>Eredet</target>
+            </segment>
+        </unit>
+        <unit id="step2.column.reason">
+            <segment state="final">
+                <source>Reason</source>
+                <target>Ok</target>
+            </segment>
+        </unit>
+        <unit id="step2.include.label">
+            <segment state="final">
+                <source>Include “{title}”</source>
+                <target>Felvétel: „{title}”</target>
+            </segment>
+        </unit>
+        <unit id="step2.origin.fixed">
+            <segment state="final">
+                <source>Single choice</source>
+                <target>Egyedi választás</target>
+            </segment>
+        </unit>
+        <unit id="step2.origin.node">
+            <segment state="final">
+                <source>Subpage of “{title}”</source>
+                <target>„{title}” aloldala</target>
+            </segment>
+        </unit>
+        <unit id="step2.origin.folder">
+            <segment state="final">
+                <source>Folder “{title}”</source>
+                <target>„{title}” mappa</target>
+            </segment>
+        </unit>
+        <unit id="step2.origin.preset">
+            <segment state="final">
+                <source>Prepared selection “{label}”</source>
+                <target>„{label}” előkészített válogatás</target>
+            </segment>
+        </unit>
+        <unit id="step2.earlier">
+            <segment state="final">
+                <source>Already in “{name}” of {date}. Tick it to send it again.</source>
+                <target>Már szerepelt itt: „{name}”, {date}. Jelölje be, ha újra elküldené.</target>
+            </segment>
+        </unit>
+        <unit id="step2.earlier.badge">
+            <segment state="final">
+                <source>Sent before</source>
+                <target>Korábban elküldve</target>
+            </segment>
+        </unit>
+        <unit id="step2.noIndex">
+            <segment state="final">
+                <source>Search engines are told not to list this page. Check that it is meant for the public.</source>
+                <target>A keresőmotorok kérést kaptak, hogy ne listázzák ezt az oldalt. Ellenőrizze, hogy a nyilvánosságnak szánták-e.</target>
+            </segment>
+        </unit>
+        <unit id="step2.noIndex.badge">
+            <segment state="final">
+                <source>Check</source>
+                <target>Ellenőrizze</target>
+            </segment>
+        </unit>
+        <unit id="step2.untitled">
+            <segment state="final">
+                <source>(no title)</source>
+                <target>(cím nélkül)</target>
+            </segment>
+        </unit>
+        <unit id="step2.gone">
+            <segment state="final">
+                <source>Record {uid} (deleted)</source>
+                <target>{uid}. rekord (törölve)</target>
+            </segment>
+        </unit>
+        <unit id="step2.empty.title">
+            <segment state="final">
+                <source>Nothing was found</source>
+                <target>Nincs találat</target>
+            </segment>
+        </unit>
+        <unit id="step2.error.noSources">
+            <segment state="final">
+                <source>Nothing is selected yet. Add a page, a page with subpages, news or a prepared selection.</source>
+                <target>Még nincs kiválasztva semmi. Adjon hozzá egy oldalt, egy oldalt aloldalakkal, híreket vagy egy előkészített válogatást.</target>
+            </segment>
+        </unit>
+        <unit id="step2.error.nothingFound">
+            <segment state="final">
+                <source>No records match. Widen the age filter or add single pages.</source>
+                <target>Egyetlen rekord sem felel meg. Bővítse a korszűrőt, vagy adjon hozzá egyes oldalakat.</target>
+            </segment>
+        </unit>
+        <unit id="step2.error.noneChosen">
+            <segment state="final">
+                <source>Every collected item is left out. Tick at least one.</source>
+                <target>Minden összegyűjtött elem kimarad. Jelöljön be legalább egyet.</target>
+            </segment>
+        </unit>
+        <unit id="step2.error.tooMany">
+            <segment state="final">
+                <source>{count} items are included. An issue holds at most {max}. Leave some out or narrow the age filter.</source>
+                <target>{count} elem szerepel. Egy lapszámban legfeljebb {max} lehet. Hagyjon ki néhányat, vagy szűkítse a korszűrőt.</target>
+            </segment>
+        </unit>
+        <unit id="step2.error.age">
+            <segment state="final">
+                <source>For “{title}”, enter the age in days as a number between 1 and {max}, or switch the age filter off.</source>
+                <target>Adja meg a(z) „{title}” korát napokban, 1 és {max} közötti számmal, vagy kapcsolja ki a korszűrőt.</target>
+            </segment>
+        </unit>
+        <unit id="step2.error.pick">
+            <segment state="final">
+                <source>This record could not be added. It may have been deleted in the meantime.</source>
+                <target>Ezt a rekordot nem sikerült hozzáadni. Lehet, hogy időközben törölték.</target>
+            </segment>
+        </unit>
+        <unit id="step2.warning.many">
+            <segment state="final">
+                <source>{count} items are included. Above {advised}, many readers stop scrolling. You can go on anyway.</source>
+                <target>{count} elem szerepel. {advised} felett sok olvasó nem jut a végére. Ettől még folytathatja.</target>
+            </segment>
+        </unit>
+        <unit id="step3.lead">
+            <segment state="final">
+                <source>Each item shows a title, a short text of at most {max} characters and a link. Check them in the order they are sent.</source>
+                <target>Minden elemhez cím, legfeljebb {max} karakteres rövid szöveg és hivatkozás tartozik. Ellenőrizze őket a küldés sorrendjében.</target>
+            </segment>
+        </unit>
+        <unit id="step3.item">
+            <segment state="final">
+                <source>Item {number} of {count}</source>
+                <target>{number}. elem, összesen {count}</target>
+            </segment>
+        </unit>
+        <unit id="step3.source">
+            <segment state="final">
+                <source>Text taken from</source>
+                <target>Szöveg forrása</target>
+            </segment>
+        </unit>
+        <unit id="step3.title">
+            <segment state="final">
+                <source>Title</source>
+                <target>Cím</target>
+            </segment>
+        </unit>
+        <unit id="step3.text">
+            <segment state="final">
+                <source>Text</source>
+                <target>Szöveg</target>
+            </segment>
+        </unit>
+        <unit id="step3.link">
+            <segment state="final">
+                <source>Links to</source>
+                <target>Ide mutat</target>
+            </segment>
+        </unit>
+        <unit id="step3.image.show">
+            <segment state="final">
+                <source>Show image</source>
+                <target>Kép megjelenítése</target>
+            </segment>
+        </unit>
+        <unit id="step3.image.alt">
+            <segment state="final">
+                <source>Alternative text: “{alt}”</source>
+                <target>Alternatív szöveg: „{alt}”</target>
+            </segment>
+        </unit>
+        <unit id="step3.image.noAlt">
+            <segment state="final">
+                <source>The image has no alternative text. Add one in the file list, or switch the image off.</source>
+                <target>A képnek nincs alternatív szövege. Adja meg a fájllistában, vagy kapcsolja ki a képet.</target>
+            </segment>
+        </unit>
+        <unit id="step3.image.noAlt.badge">
+            <segment state="final">
+                <source>Missing</source>
+                <target>Hiányzik</target>
+            </segment>
+        </unit>
+        <unit id="step3.up">
+            <segment state="final">
+                <source>Move up</source>
+                <target>Fel</target>
+            </segment>
+        </unit>
+        <unit id="step3.up.label">
+            <segment state="final">
+                <source>Move up: “{title}”</source>
+                <target>Fel: „{title}”</target>
+            </segment>
+        </unit>
+        <unit id="step3.down">
+            <segment state="final">
+                <source>Move down</source>
+                <target>Le</target>
+            </segment>
+        </unit>
+        <unit id="step3.down.label">
+            <segment state="final">
+                <source>Move down: “{title}”</source>
+                <target>Le: „{title}”</target>
+            </segment>
+        </unit>
+        <unit id="step3.remove">
+            <segment state="final">
+                <source>Remove</source>
+                <target>Eltávolítás</target>
+            </segment>
+        </unit>
+        <unit id="step3.remove.label">
+            <segment state="final">
+                <source>Remove “{title}” from the issue</source>
+                <target>Eltávolítás a lapszámból: „{title}”</target>
+            </segment>
+        </unit>
+        <unit id="step3.removed">
+            <segment state="final">
+                <source>“{title}” was removed. “Collect again” in step 2 brings it back.</source>
+                <target>„{title}” eltávolítva. A 2. lépés „Újragyűjtés” gombja visszahozza.</target>
+            </segment>
+        </unit>
+        <unit id="step3.gone">
+            <segment state="final">
+                <source>This page or record was hidden, deleted or restricted since it was collected. Remove the item before you go on.</source>
+                <target>Ezt az oldalt vagy rekordot az összegyűjtés óta elrejtették, törölték vagy korlátozták. A folytatás előtt távolítsa el az elemet.</target>
+            </segment>
+        </unit>
+        <unit id="step3.empty.title">
+            <segment state="final">
+                <source>No items yet</source>
+                <target>Még nincsenek elemek</target>
+            </segment>
+        </unit>
+        <unit id="step3.ai.suggestAll">
+            <segment state="final">
+                <source>{count, plural, one {Suggest a summary for the one item without text} other {Suggest summaries for # items without text}}</source>
+                <target>{count, plural, one {Összefoglaló javaslása az egyetlen szöveg nélküli elemhez} other {Összefoglalók javaslása # szöveg nélküli elemhez}}</target>
+            </segment>
+        </unit>
+        <unit id="step3.ai.help">
+            <segment state="final">
+                <source>AI writes a draft from the published page. Nothing is used before you accept it.</source>
+                <target>Az MI a közzétett oldal alapján piszkozatot ír. Amíg Ön el nem fogadja, semmi sem kerül felhasználásra.</target>
+            </segment>
+        </unit>
+        <unit id="step3.ai.suggest">
+            <segment state="final">
+                <source>Suggest a summary</source>
+                <target>Összefoglaló javaslása</target>
+            </segment>
+        </unit>
+        <unit id="step3.ai.progress">
+            <segment state="final">
+                <source>Writing draft {current} of {total} …</source>
+                <target>Piszkozat írása: {current}/{total} …</target>
+            </segment>
+        </unit>
+        <unit id="step3.ai.done">
+            <segment state="final">
+                <source>{count, plural, one {One draft is ready} other {# drafts are ready}}. Accept or discard each one.</source>
+                <target>{count, plural, one {Egy piszkozat elkészült} other {# piszkozat elkészült}}. Fogadja el vagy vesse el őket egyenként.</target>
+            </segment>
+        </unit>
+        <unit id="step3.ai.failed">
+            <segment state="final">
+                <source>{count, plural, one {One draft} other {# drafts}} could not be written. The reason is shown at the item.</source>
+                <target>{count, plural, one {Egy piszkozat} other {# piszkozat}} nem készült el. Az ok az elemnél látható.</target>
+            </segment>
+        </unit>
+        <unit id="step3.ai.draft.badge">
+            <segment state="final">
+                <source>AI draft, not used yet</source>
+                <target>MI-piszkozat, még nincs felhasználva</target>
+            </segment>
+        </unit>
+        <unit id="step3.ai.draft.note">
+            <segment state="final">
+                <source>Accept it to replace the text above, or discard it.</source>
+                <target>Fogadja el, hogy lecserélje a fenti szöveget, vagy vesse el.</target>
+            </segment>
+        </unit>
+        <unit id="step3.ai.accept">
+            <segment state="final">
+                <source>Accept</source>
+                <target>Elfogadás</target>
+            </segment>
+        </unit>
+        <unit id="step3.ai.edit">
+            <segment state="final">
+                <source>Edit and accept</source>
+                <target>Szerkesztés és elfogadás</target>
+            </segment>
+        </unit>
+        <unit id="step3.ai.edit.label">
+            <segment state="final">
+                <source>Change the draft, then accept it</source>
+                <target>Módosítsa a piszkozatot, majd fogadja el</target>
+            </segment>
+        </unit>
+        <unit id="step3.ai.edit.accept">
+            <segment state="final">
+                <source>Accept the changed text</source>
+                <target>Módosított szöveg elfogadása</target>
+            </segment>
+        </unit>
+        <unit id="step3.ai.discard">
+            <segment state="final">
+                <source>Discard</source>
+                <target>Elvetés</target>
+            </segment>
+        </unit>
+        <unit id="step3.error.empty">
+            <segment state="final">
+                <source>The issue has no items. Go back to step 2 and collect some.</source>
+                <target>A lapszámnak nincsenek elemei. Menjen vissza a 2. lépéshez, és gyűjtsön néhányat.</target>
+            </segment>
+        </unit>
+        <unit id="step3.error.title">
+            <segment state="final">
+                <source>Item {number} needs a title.</source>
+                <target>A(z) {number}. elemnek cím kell.</target>
+            </segment>
+        </unit>
+        <unit id="step3.error.titleLong">
+            <segment state="final">
+                <source>The title of item {number} is too long. At most {max} characters are possible.</source>
+                <target>A(z) {number}. elem címe túl hosszú. Legfeljebb {max} karakter lehetséges.</target>
+            </segment>
+        </unit>
+        <unit id="step3.error.text">
+            <segment state="final">
+                <source>Item {number}, “{title}”, needs a text. The page has no abstract and no description.</source>
+                <target>A(z) {number}. elemnek („{title}”) szöveg kell. Az oldalnak nincs sem kivonata, sem leírása.</target>
+            </segment>
+        </unit>
+        <unit id="step3.error.textLong">
+            <segment state="final">
+                <source>The text of item {number} has {length} characters. At most {max} are possible.</source>
+                <target>A(z) {number}. elem szövege {length} karakterből áll. Legfeljebb {max} lehetséges.</target>
+            </segment>
+        </unit>
+        <unit id="step3.error.openDraft">
+            <segment state="final">
+                <source>Item {number}, “{title}”, has an open AI draft. Accept or discard it.</source>
+                <target>A(z) {number}. elemnek („{title}”) nyitott MI-piszkozata van. Fogadja el vagy vesse el.</target>
+            </segment>
+        </unit>
+        <unit id="step3.error.gone">
+            <segment state="final">
+                <source>Item {number}, “{title}”, is no longer public. Remove it.</source>
+                <target>A(z) {number}. elem („{title}”) már nem nyilvános. Távolítsa el.</target>
+            </segment>
+        </unit>
+        <unit id="step4.lead">
+            <segment state="final">
+                <source>Choose who receives the issue, and who it comes from.</source>
+                <target>Válassza ki, ki kapja meg a lapszámot, és kitől érkezik.</target>
+            </segment>
+        </unit>
+        <unit id="step4.dryRun">
+            <segment state="final">
+                <source>Dry run: lists, segments and the sender are fictional. No contact exists and nothing is sent.</source>
+                <target>Próbafutás: a listák, a szegmensek és a feladó kitaláltak. Nincsenek valódi kapcsolatok, és semmi sem lesz elküldve.</target>
+            </segment>
+        </unit>
+        <unit id="step4.problem.title">
+            <segment state="final">
+                <source>Brevo could not be asked just now</source>
+                <target>A Brevót most nem sikerült lekérdezni</target>
+            </segment>
+        </unit>
+        <unit id="step4.retry">
+            <segment state="final">
+                <source>Try again in {seconds, plural, one {one second} other {# seconds}}.</source>
+                <target>Próbálja újra {seconds, plural, one {egy másodperc múlva} other {# másodperc múlva}}.</target>
+            </segment>
+        </unit>
+        <unit id="step4.cache.age">
+            <segment state="final">
+                <source>The lists below are the ones Brevo named on {time}.</source>
+                <target>A lenti listákat a Brevo ekkor adta meg: {time}.</target>
+            </segment>
+        </unit>
+        <unit id="step4.cache.none">
+            <segment state="final">
+                <source>No earlier answer is stored, so no lists can be shown.</source>
+                <target>Nincs tárolt korábbi válasz, ezért nem jeleníthetők meg listák.</target>
+            </segment>
+        </unit>
+        <unit id="step4.lists">
+            <segment state="final">
+                <source>Lists</source>
+                <target>Listák</target>
+            </segment>
+        </unit>
+        <unit id="step4.contacts">
+            <segment state="final">
+                <source>{count, plural, =0 {no contacts} one {1 contact} other {# contacts}}</source>
+                <target>{count, plural, =0 {nincs kapcsolat} one {1 kapcsolat} other {# kapcsolat}}</target>
+            </segment>
+        </unit>
+        <unit id="step4.readAt">
+            <segment state="final">
+                <source>Numbers read on {time}.</source>
+                <target>A számok lekérve: {time}.</target>
+            </segment>
+        </unit>
+        <unit id="step4.reload">
+            <segment state="final">
+                <source>Reload from Brevo</source>
+                <target>Újratöltés a Brevóból</target>
+            </segment>
+        </unit>
+        <unit id="step4.noLists.title">
+            <segment state="final">
+                <source>This Brevo account has no lists</source>
+                <target>Ebben a Brevo-fiókban nincsenek listák</target>
+            </segment>
+        </unit>
+        <unit id="step4.noLists.text">
+            <segment state="final">
+                <source>Create a list in Brevo, then choose “Reload from Brevo”.</source>
+                <target>Hozzon létre egy listát a Brevóban, majd válassza az „Újratöltés a Brevóból” gombot.</target>
+            </segment>
+        </unit>
+        <unit id="step4.noLists.link">
+            <segment state="final">
+                <source>Open the lists in Brevo</source>
+                <target>Listák megnyitása a Brevóban</target>
+            </segment>
+        </unit>
+        <unit id="step4.segments">
+            <segment state="final">
+                <source>Segments</source>
+                <target>Szegmensek</target>
+            </segment>
+        </unit>
+        <unit id="step4.segments.help">
+            <segment state="final">
+                <source>A segment is a filtered group of contacts. Brevo counts it only on request.</source>
+                <target>A szegmens kapcsolatok szűrt csoportja. A Brevo csak kérésre számolja meg.</target>
+            </segment>
+        </unit>
+        <unit id="step4.count">
+            <segment state="final">
+                <source>Count</source>
+                <target>Megszámolás</target>
+            </segment>
+        </unit>
+        <unit id="step4.count.label">
+            <segment state="final">
+                <source>Count the contacts of the segment “{name}”</source>
+                <target>Megszámolás: a(z) „{name}” szegmens kapcsolatai</target>
+            </segment>
+        </unit>
+        <unit id="step4.count.pending">
+            <segment state="final">
+                <source>Brevo is still counting</source>
+                <target>A Brevo még számol</target>
+            </segment>
+        </unit>
+        <unit id="step4.count.failed">
+            <segment state="final">
+                <source>could not be counted</source>
+                <target>nem sikerült megszámolni</target>
+            </segment>
+        </unit>
+        <unit id="step4.exclude">
+            <segment state="final">
+                <source>Leave out the contacts of these lists</source>
+                <target>Ezeknek a listáknak a kapcsolatai maradjanak ki</target>
+            </segment>
+        </unit>
+        <unit id="step4.exclude.help">
+            <segment state="final">
+                <source>For example a list of people who asked for fewer mails.</source>
+                <target>Például azok listája, akik kevesebb levelet kértek.</target>
+            </segment>
+        </unit>
+        <unit id="step4.total">
+            <segment state="final">
+                <source>{count, plural, =0 {No recipients.} one {About 1 recipient.} other {About # recipients.}}</source>
+                <target>{count, plural, =0 {Nincs címzett.} one {Körülbelül 1 címzett.} other {Körülbelül # címzett.}}</target>
+            </segment>
+        </unit>
+        <unit id="step4.total.note">
+            <segment state="final">
+                <source>Lists can overlap. Brevo removes duplicates and unsubscribed contacts.</source>
+                <target>A listák átfedhetik egymást. A Brevo kiszűri az ismétlődéseket és a leiratkozott kapcsolatokat.</target>
+            </segment>
+        </unit>
+        <unit id="step4.total.uncounted">
+            <segment state="final">
+                <source>{count, plural, one {One chosen segment is not counted yet.} other {# chosen segments are not counted yet.}}</source>
+                <target>{count, plural, one {Egy kiválasztott szegmens még nincs megszámolva.} other {# kiválasztott szegmens még nincs megszámolva.}}</target>
+            </segment>
+        </unit>
+        <unit id="step4.from">
+            <segment state="final">
+                <source>Sender</source>
+                <target>Feladó</target>
+            </segment>
+        </unit>
+        <unit id="step4.sender">
+            <segment state="final">
+                <source>Sent from</source>
+                <target>Küldi</target>
+            </segment>
+        </unit>
+        <unit id="step4.sender.choose">
+            <segment state="final">
+                <source>Choose a sender</source>
+                <target>Válasszon feladót</target>
+            </segment>
+        </unit>
+        <unit id="step4.sender.help">
+            <segment state="final">
+                <source>Senders are set up and verified in Brevo.</source>
+                <target>A feladókat a Brevóban kell beállítani és ellenőrizni.</target>
+            </segment>
+        </unit>
+        <unit id="step4.sender.inactive">
+            <segment state="final">
+                <source>not active</source>
+                <target>nem aktív</target>
+            </segment>
+        </unit>
+        <unit id="step4.replyTo">
+            <segment state="final">
+                <source>Replies go to</source>
+                <target>A válaszok ide mennek</target>
+            </segment>
+        </unit>
+        <unit id="step4.replyTo.help">
+            <segment state="final">
+                <source>A mailbox somebody reads. Requests to stop the newsletter arrive here too.</source>
+                <target>Olyan postafiók, amelyet valaki olvas. A hírlevél leállítására vonatkozó kérések is ide érkeznek.</target>
+            </segment>
+        </unit>
+        <unit id="step4.consent">
+            <segment state="final">
+                <source>Consent</source>
+                <target>Hozzájárulás</target>
+            </segment>
+        </unit>
+        <unit id="step4.consent.text">
+            <segment state="final">
+                <source>Every contact in this selection has confirmed the subscription by double opt-in, or their consent is documented elsewhere. Membership of a list alone is no proof.</source>
+                <target>Ebben a válogatásban minden kapcsolat double opt-in útján megerősítette a feliratkozást, vagy a hozzájárulása máshol dokumentálva van. Önmagában a listán szereplés nem bizonyíték.</target>
+            </segment>
+        </unit>
+        <unit id="step4.consent.help">
+            <segment state="final">
+                <source>Your confirmation is stored with your name and the time.</source>
+                <target>A megerősítését a nevével és az időponttal együtt tároljuk.</target>
+            </segment>
+        </unit>
+        <unit id="step4.consent.at">
+            <segment state="final">
+                <source>Confirmed on {time}.</source>
+                <target>Megerősítve: {time}.</target>
+            </segment>
+        </unit>
+        <unit id="step4.error.noRecipients">
+            <segment state="final">
+                <source>Choose at least one list or one segment.</source>
+                <target>Válasszon legalább egy listát vagy szegmenst.</target>
+            </segment>
+        </unit>
+        <unit id="step4.error.excludedChosen">
+            <segment state="final">
+                <source>A list is both chosen and left out. Remove one of the two ticks.</source>
+                <target>Egy lista egyszerre van kiválasztva és kihagyva. Vegye ki az egyik pipát.</target>
+            </segment>
+        </unit>
+        <unit id="step4.error.sender">
+            <segment state="final">
+                <source>Choose a sender.</source>
+                <target>Válasszon feladót.</target>
+            </segment>
+        </unit>
+        <unit id="step4.error.senderInactive">
+            <segment state="final">
+                <source>This sender is not active in Brevo. Choose another one, or activate it in Brevo.</source>
+                <target>Ez a feladó nem aktív a Brevóban. Válasszon másikat, vagy aktiválja a Brevóban.</target>
+            </segment>
+        </unit>
+        <unit id="step4.error.replyToEmpty">
+            <segment state="final">
+                <source>Enter the address replies go to.</source>
+                <target>Adja meg azt a címet, ahová a válaszok menjenek.</target>
+            </segment>
+        </unit>
+        <unit id="step4.error.replyTo">
+            <segment state="final">
+                <source>This is not an e-mail address. Enter one like name@example.org.</source>
+                <target>Ez nem e-mail-cím. Ilyen formában adja meg: name@example.org.</target>
+            </segment>
+        </unit>
+        <unit id="step4.error.consent">
+            <segment state="final">
+                <source>Confirm the statement on consent. Without it the issue cannot be handed over.</source>
+                <target>Erősítse meg a hozzájárulási nyilatkozatot. Enélkül a lapszám nem adható át.</target>
+            </segment>
+        </unit>
+        <unit id="step5.lead">
+            <segment state="final">
+                <source>The mail wears a theme of the site. Choose one and look at the result.</source>
+                <target>A levél a webhely egyik arculatát viseli. Válasszon egyet, és nézze meg az eredményt.</target>
+            </segment>
+        </unit>
+        <unit id="step5.preset">
+            <segment state="final">
+                <source>Theme</source>
+                <target>Arculat</target>
+            </segment>
+        </unit>
+        <unit id="step5.preset.default">
+            <segment state="final">
+                <source>theme of the site</source>
+                <target>a webhely arculata</target>
+            </segment>
+        </unit>
+        <unit id="step5.apply">
+            <segment state="final">
+                <source>Show the preview with this theme</source>
+                <target>Előnézet ezzel az arculattal</target>
+            </segment>
+        </unit>
+        <unit id="step5.preview">
+            <segment state="final">
+                <source>Preview</source>
+                <target>Előnézet</target>
+            </segment>
+        </unit>
+        <unit id="step5.size">
+            <segment state="final">
+                <source>Size of the mail</source>
+                <target>A levél mérete</target>
+            </segment>
+        </unit>
+        <unit id="step5.size.value">
+            <segment state="final">
+                <source>{size} KB of {max} KB</source>
+                <target>{size} KB / {max} KB</target>
+            </segment>
+        </unit>
+        <unit id="step5.size.passed">
+            <segment state="final">
+                <source>Fine</source>
+                <target>Rendben</target>
+            </segment>
+        </unit>
+        <unit id="step5.size.warning">
+            <segment state="final">
+                <source>Getting large</source>
+                <target>Kezd nagy lenni</target>
+            </segment>
+        </unit>
+        <unit id="step5.size.blocking">
+            <segment state="final">
+                <source>Too large</source>
+                <target>Túl nagy</target>
+            </segment>
+        </unit>
+        <unit id="step5.size.help">
+            <segment state="final">
+                <source>Gmail cuts mails above about 102 KB. The cut part is the footer with the link to unsubscribe.</source>
+                <target>A Gmail a körülbelül 102 KB-nál nagyobb leveleket levágja. A levágott rész a lábléc a leiratkozási hivatkozással.</target>
+            </segment>
+        </unit>
+        <unit id="step5.tabs">
+            <segment state="final">
+                <source>Views of the mail</source>
+                <target>A levél nézetei</target>
+            </segment>
+        </unit>
+        <unit id="step5.tab.html">
+            <segment state="final">
+                <source>Mail</source>
+                <target>Levél</target>
+            </segment>
+        </unit>
+        <unit id="step5.tab.text">
+            <segment state="final">
+                <source>Plain text</source>
+                <target>Egyszerű szöveg</target>
+            </segment>
+        </unit>
+        <unit id="step5.tab.source">
+            <segment state="final">
+                <source>Source</source>
+                <target>Forráskód</target>
+            </segment>
+        </unit>
+        <unit id="step5.width">
+            <segment state="final">
+                <source>Width</source>
+                <target>Szélesség</target>
+            </segment>
+        </unit>
+        <unit id="step5.width.600">
+            <segment state="final">
+                <source>Desktop, 600 px</source>
+                <target>Asztali gép, 600 px</target>
+            </segment>
+        </unit>
+        <unit id="step5.width.360">
+            <segment state="final">
+                <source>Phone, 360 px</source>
+                <target>Telefon, 360 px</target>
+            </segment>
+        </unit>
+        <unit id="step5.scheme">
+            <segment state="final">
+                <source>Colour scheme</source>
+                <target>Színséma</target>
+            </segment>
+        </unit>
+        <unit id="step5.scheme.light">
+            <segment state="final">
+                <source>Light</source>
+                <target>Világos</target>
+            </segment>
+        </unit>
+        <unit id="step5.scheme.dark">
+            <segment state="final">
+                <source>Dark</source>
+                <target>Sötét</target>
+            </segment>
+        </unit>
+        <unit id="step5.scheme.lightOnly">
+            <segment state="final">
+                <source>The master data set this site to light only.</source>
+                <target>A törzsadatok szerint ez a webhely csak világos színeket használ.</target>
+            </segment>
+        </unit>
+        <unit id="step5.frame.title">
+            <segment state="final">
+                <source>Preview of the mail, {width} pixels wide</source>
+                <target>A levél előnézete, {width} képpont széles</target>
+            </segment>
+        </unit>
+        <unit id="step5.frame.help">
+            <segment state="final">
+                <source>Links are switched off in the preview. Mail programs differ: the client tests show real ones.</source>
+                <target>Az előnézetben a hivatkozások ki vannak kapcsolva. A levelezőprogramok eltérnek egymástól: a levelezőprogram-tesztek valódiakat mutatnak.</target>
+            </segment>
+        </unit>
+        <unit id="step5.frame.noLogo">
+            <segment state="final">
+                <source>The master data hold no logo, so the header shows the name of the site.</source>
+                <target>A törzsadatokban nincs logó, ezért a fejléc a webhely nevét mutatja.</target>
+            </segment>
+        </unit>
+        <unit id="step5.text.help">
+            <segment state="final">
+                <source>What a mail program without HTML shows.</source>
+                <target>Amit egy HTML nélküli levelezőprogram mutat.</target>
+            </segment>
+        </unit>
+        <unit id="step5.source.help">
+            <segment state="final">
+                <source>The HTML that is handed to Brevo.</source>
+                <target>A Brevónak átadott HTML.</target>
+            </segment>
+        </unit>
+        <unit id="step5.failure.title">
+            <segment state="final">
+                <source>The preview could not be built</source>
+                <target>Az előnézetet nem sikerült elkészíteni</target>
+            </segment>
+        </unit>
+        <unit id="step5.failure.text">
+            <segment state="final">
+                <source>The issue is not lost. Please pass this message to the person who looks after the website:</source>
+                <target>A lapszám nem veszett el. Kérjük, adja tovább ezt az üzenetet annak, aki a webhelyet gondozza:</target>
+            </segment>
+        </unit>
+        <unit id="step5.error.preset">
+            <segment state="final">
+                <source>Choose one of the themes in the list.</source>
+                <target>Válasszon egy arculatot a listából.</target>
+            </segment>
+        </unit>
+        <unit id="step5.error.size">
+            <segment state="final">
+                <source>The mail has {size} KB. Above {max} KB it cannot be handed over. Remove items or images in step 3.</source>
+                <target>A levél mérete {size} KB. {max} KB felett nem adható át. Távolítson el elemeket vagy képeket a 3. lépésben.</target>
+            </segment>
+        </unit>
+        <unit id="step5.preset.b0">
+            <segment state="final">
+                <source>Default neutral</source>
+                <target>Alapértelmezett, semleges</target>
+            </segment>
+        </unit>
+        <unit id="step5.preset.b4hb38Fyj">
+            <segment state="final">
+                <source>Olive product system</source>
+                <target>Olajzöld termékrendszer</target>
+            </segment>
+        </unit>
+        <unit id="step5.preset.b3IWPgRwnI">
+            <segment state="final">
+                <source>Mist dashboard</source>
+                <target>Ködszürke irányítópult</target>
+            </segment>
+        </unit>
+        <unit id="step5.preset.b6G5977cw">
+            <segment state="final">
+                <source>Lyra mono olive</source>
+                <target>Lyra mono, olajzöld</target>
+            </segment>
+        </unit>
+        <unit id="step5.preset.b27GcrRo">
+            <segment state="final">
+                <source>Rhea modern neutral</source>
+                <target>Rhea, modern semleges</target>
+            </segment>
+        </unit>
+        <unit id="step5.preset.aurora">
+            <segment state="final">
+                <source>Aurora, violet</source>
+                <target>Aurora, ibolya</target>
+            </segment>
+        </unit>
+        <unit id="step5.preset.marine">
+            <segment state="final">
+                <source>Marine, blue</source>
+                <target>Marine, kék</target>
+            </segment>
+        </unit>
+        <unit id="step5.preset.forest">
+            <segment state="final">
+                <source>Forest, emerald</source>
+                <target>Forest, smaragdzöld</target>
+            </segment>
+        </unit>
+        <unit id="step5.preset.ember">
+            <segment state="final">
+                <source>Ember, orange</source>
+                <target>Ember, narancs</target>
+            </segment>
+        </unit>
+        <unit id="step5.preset.bloom">
+            <segment state="final">
+                <source>Bloom, rose</source>
+                <target>Bloom, rózsa</target>
+            </segment>
+        </unit>
+        <unit id="step5.preset.lagoon">
+            <segment state="final">
+                <source>Lagoon, teal</source>
+                <target>Lagoon, kékeszöld</target>
+            </segment>
+        </unit>
+        <unit id="step5.preset.gold">
+            <segment state="final">
+                <source>Gold, amber</source>
+                <target>Gold, borostyán</target>
+            </segment>
+        </unit>
+        <unit id="step5.preset.midnight">
+            <segment state="final">
+                <source>Midnight, indigo</source>
+                <target>Midnight, indigó</target>
+            </segment>
+        </unit>
+        <unit id="step5.preset.blossom">
+            <segment state="final">
+                <source>Blossom, pink</source>
+                <target>Blossom, rózsaszín</target>
+            </segment>
+        </unit>
+        <unit id="step5.preset.citrus">
+            <segment state="final">
+                <source>Citrus, lime mono</source>
+                <target>Citrus, zöldcitrom mono</target>
+            </segment>
+        </unit>
+        <unit id="step5.preset.custom">
+            <segment state="final">
+                <source>Custom</source>
+                <target>Egyéni</target>
+            </segment>
+        </unit>
+        <unit id="step6.lead">
+            <segment state="final">
+                <source>The checks find what would stop the hand-over. A test mail shows the issue in a real inbox.</source>
+                <target>Az ellenőrzések megtalálják, mi akadályozná az átadást. A tesztlevél valódi postafiókban mutatja meg a lapszámot.</target>
+            </segment>
+        </unit>
+        <unit id="step6.checks">
+            <segment state="final">
+                <source>Checks</source>
+                <target>Ellenőrzések</target>
+            </segment>
+        </unit>
+        <unit id="step6.summary">
+            <segment state="final">
+                <source>{blocking, plural, =0 {Nothing blocks the hand-over.} one {One check blocks the hand-over.} other {# checks block the hand-over.}} {warnings, plural, =0 {No warnings.} one {One warning.} other {# warnings.}} {passed, plural, one {One check passed.} other {# checks passed.}}</source>
+                <target>{blocking, plural, =0 {Semmi sem akadályozza az átadást.} one {Egy ellenőrzés akadályozza az átadást.} other {# ellenőrzés akadályozza az átadást.}} {warnings, plural, =0 {Nincs figyelmeztetés.} one {Egy figyelmeztetés.} other {# figyelmeztetés.}} {passed, plural, one {Egy ellenőrzés rendben.} other {# ellenőrzés rendben.}}</target>
+            </segment>
+        </unit>
+        <unit id="step6.checkedAt">
+            <segment state="final">
+                <source>Checked on {time}.</source>
+                <target>Ellenőrizve: {time}.</target>
+            </segment>
+        </unit>
+        <unit id="step6.group.blocking">
+            <segment state="final">
+                <source>{count, plural, one {Blocks the hand-over (#)} other {Block the hand-over (#)}}</source>
+                <target>{count, plural, one {Akadályozza az átadást (#)} other {Akadályozzák az átadást (#)}}</target>
+            </segment>
+        </unit>
+        <unit id="step6.group.warning">
+            <segment state="final">
+                <source>{count, plural, one {Warning (#)} other {Warnings (#)}}</source>
+                <target>{count, plural, one {Figyelmeztetés (#)} other {Figyelmeztetések (#)}}</target>
+            </segment>
+        </unit>
+        <unit id="step6.group.passed">
+            <segment state="final">
+                <source>{count, plural, one {One check passed} other {# checks passed}}</source>
+                <target>{count, plural, one {Egy ellenőrzés rendben} other {# ellenőrzés rendben}}</target>
+            </segment>
+        </unit>
+        <unit id="step6.recheck">
+            <segment state="final">
+                <source>Run checks again</source>
+                <target>Ellenőrzések újrafuttatása</target>
+            </segment>
+        </unit>
+        <unit id="step6.rechecked">
+            <segment state="final">
+                <source>The checks ran again.</source>
+                <target>Az ellenőrzések újra lefutottak.</target>
+            </segment>
+        </unit>
+        <unit id="step6.fix.step">
+            <segment state="final">
+                <source>Fix it in step {step}: {name}</source>
+                <target>Javítás a(z) {step}. lépésben: {name}</target>
+            </segment>
+        </unit>
+        <unit id="step6.fix.masterdata">
+            <segment state="final">
+                <source>Fix it in the master data</source>
+                <target>Javítás a törzsadatokban</target>
+            </segment>
+        </unit>
+        <unit id="step6.fix.site">
+            <segment state="final">
+                <source>Fix it in the site configuration</source>
+                <target>Javítás a webhely konfigurációjában</target>
+            </segment>
+        </unit>
+        <unit id="step6.failed.title">
+            <segment state="final">
+                <source>The checks could not run</source>
+                <target>Az ellenőrzések nem tudtak lefutni</target>
+            </segment>
+        </unit>
+        <unit id="step6.failed.text">
+            <segment state="final">
+                <source>Please pass this message to the person who looks after the website:</source>
+                <target>Kérjük, adja tovább ezt az üzenetet annak, aki a webhelyet gondozza:</target>
+            </segment>
+        </unit>
+        <unit id="step6.test">
+            <segment state="final">
+                <source>Test mail</source>
+                <target>Tesztlevél</target>
+            </segment>
+        </unit>
+        <unit id="step6.test.dryRun.recorded">
+            <segment state="final">
+                <source>Dry run: the test mail is recorded, not sent.</source>
+                <target>Próbafutás: a tesztlevél rögzítésre kerül, nem lesz elküldve.</target>
+            </segment>
+        </unit>
+        <unit id="step6.test.dryRun.caught">
+            <segment state="final">
+                <source>Dry run: the test mail goes to the mail catcher of this development system only, not to Brevo.</source>
+                <target>Próbafutás: a tesztlevél csak a fejlesztői rendszer levélfogójába kerül, a Brevóhoz nem.</target>
+            </segment>
+        </unit>
+        <unit id="step6.addresses">
+            <segment state="final">
+                <source>Send the test to</source>
+                <target>Teszt küldése ide</target>
+            </segment>
+        </unit>
+        <unit id="step6.addresses.help">
+            <segment state="final">
+                <source>At most {max} addresses, separated by commas.</source>
+                <target>Legfeljebb {max} cím, vesszővel elválasztva.</target>
+            </segment>
+        </unit>
+        <unit id="step6.addresses.locked">
+            <segment state="final">
+                <source>In this demo the address is fixed.</source>
+                <target>Ebben a bemutatóban a cím rögzített.</target>
+            </segment>
+        </unit>
+        <unit id="step6.addresses.limits">
+            <segment state="final">
+                <source>Brevo sends test mails only to addresses that exist as contacts, and at most 50 a day.</source>
+                <target>A Brevo csak kapcsolatként létező címekre küld tesztleveleket, naponta legfeljebb 50-et.</target>
+            </segment>
+        </unit>
+        <unit id="step6.test.send">
+            <segment state="final">
+                <source>Send test mail</source>
+                <target>Tesztlevél küldése</target>
+            </segment>
+        </unit>
+        <unit id="step6.test.at">
+            <segment state="final">
+                <source>Last test mail: {time}. Nothing changed since.</source>
+                <target>Utolsó tesztlevél: {time}. Azóta semmi sem változott.</target>
+            </segment>
+        </unit>
+        <unit id="step6.test.result.sent">
+            <segment state="final">
+                <source>The test mail is on its way</source>
+                <target>A tesztlevél úton van</target>
+            </segment>
+        </unit>
+        <unit id="step6.test.result.partly">
+            <segment state="final">
+                <source>Brevo did not send to every address</source>
+                <target>A Brevo nem minden címre küldte el</target>
+            </segment>
+        </unit>
+        <unit id="step6.test.result.dryRun">
+            <segment state="final">
+                <source>Dry run: recorded, not sent</source>
+                <target>Próbafutás: rögzítve, nincs elküldve</target>
+            </segment>
+        </unit>
+        <unit id="step6.test.sent">
+            <segment state="final">
+                <source>sent</source>
+                <target>elküldve</target>
+            </segment>
+        </unit>
+        <unit id="step6.test.recorded">
+            <segment state="final">
+                <source>recorded, not sent</source>
+                <target>rögzítve, nincs elküldve</target>
+            </segment>
+        </unit>
+        <unit id="step6.test.caught">
+            <segment state="final">
+                <source>in the mail catcher of this system, not sent</source>
+                <target>a rendszer levélfogójában, nincs elküldve</target>
+            </segment>
+        </unit>
+        <unit id="step6.test.result.caught">
+            <segment state="final">
+                <source>Dry run: the test mail is in the local mail catcher</source>
+                <target>Próbafutás: a tesztlevél a helyi levélfogóban van</target>
+            </segment>
+        </unit>
+        <unit id="step6.test.blocked">
+            <segment state="final">
+                <source>blocked in Brevo, nothing was sent</source>
+                <target>letiltva a Brevóban, nem küldtünk semmit</target>
+            </segment>
+        </unit>
+        <unit id="step6.test.unknown">
+            <segment state="final">
+                <source>not a contact in Brevo. Add the address as a contact first</source>
+                <target>nem kapcsolat a Brevóban. Előbb vegye fel a címet kapcsolatként</target>
+            </segment>
+        </unit>
+        <unit id="step6.test.withoutList">
+            <segment state="final">
+                <source>a contact, but in no list. Add it to a list in Brevo first</source>
+                <target>kapcsolat, de nincs listán. Előbb vegye fel egy listára a Brevóban</target>
+            </segment>
+        </unit>
+        <unit id="step7.lead">
+            <segment state="final">
+                <source>Look over the issue once more. Then approve it and hand it over.</source>
+                <target>Nézze át még egyszer a lapszámot. Ezután hagyja jóvá, és adja át.</target>
+            </segment>
+        </unit>
+        <unit id="step7.summary">
+            <segment state="final">
+                <source>Summary</source>
+                <target>Összegzés</target>
+            </segment>
+        </unit>
+        <unit id="step7.summary.change">
+            <segment state="final">
+                <source>Change</source>
+                <target>Módosítás</target>
+            </segment>
+        </unit>
+        <unit id="step7.summary.missing">
+            <segment state="final">
+                <source>missing</source>
+                <target>hiányzik</target>
+            </segment>
+        </unit>
+        <unit id="step7.summary.none">
+            <segment state="final">
+                <source>none</source>
+                <target>nincs</target>
+            </segment>
+        </unit>
+        <unit id="step7.summary.name">
+            <segment state="final">
+                <source>Name</source>
+                <target>Név</target>
+            </segment>
+        </unit>
+        <unit id="step7.summary.subject">
+            <segment state="final">
+                <source>Subject</source>
+                <target>Tárgy</target>
+            </segment>
+        </unit>
+        <unit id="step7.summary.preheader">
+            <segment state="final">
+                <source>Preview text</source>
+                <target>Előnézeti szöveg</target>
+            </segment>
+        </unit>
+        <unit id="step7.summary.preheaderAuto">
+            <segment state="final">
+                <source>the first words of the introduction</source>
+                <target>a bevezető első szavai</target>
+            </segment>
+        </unit>
+        <unit id="step7.summary.items">
+            <segment state="final">
+                <source>Items</source>
+                <target>Elemek</target>
+            </segment>
+        </unit>
+        <unit id="step7.summary.itemCount">
+            <segment state="final">
+                <source>{count, plural, one {1 item} other {# items}}</source>
+                <target>{count, plural, one {1 elem} other {# elem}}</target>
+            </segment>
+        </unit>
+        <unit id="step7.summary.recipients">
+            <segment state="final">
+                <source>Recipients</source>
+                <target>Címzettek</target>
+            </segment>
+        </unit>
+        <unit id="step7.summary.excluded">
+            <segment state="final">
+                <source>Left out</source>
+                <target>Kihagyva</target>
+            </segment>
+        </unit>
+        <unit id="step7.summary.sender">
+            <segment state="final">
+                <source>Sender</source>
+                <target>Feladó</target>
+            </segment>
+        </unit>
+        <unit id="step7.summary.replyTo">
+            <segment state="final">
+                <source>Replies go to</source>
+                <target>A válaszok ide mennek</target>
+            </segment>
+        </unit>
+        <unit id="step7.summary.preset">
+            <segment state="final">
+                <source>Theme</source>
+                <target>Arculat</target>
+            </segment>
+        </unit>
+        <unit id="step7.summary.size">
+            <segment state="final">
+                <source>Size</source>
+                <target>Méret</target>
+            </segment>
+        </unit>
+        <unit id="step7.summary.sizeValue">
+            <segment state="final">
+                <source>{size} KB</source>
+                <target>{size} KB</target>
+            </segment>
+        </unit>
+        <unit id="step7.summary.sizeLater">
+            <segment state="final">
+                <source>measured at the approval</source>
+                <target>a jóváhagyáskor mérjük</target>
+            </segment>
+        </unit>
+        <unit id="step7.summary.transport">
+            <segment state="final">
+                <source>Goes to</source>
+                <target>Ide megy</target>
+            </segment>
+        </unit>
+        <unit id="step7.sendDate">
+            <segment state="final">
+                <source>Sending</source>
+                <target>Küldés</target>
+            </segment>
+        </unit>
+        <unit id="step7.sendDate.label">
+            <segment state="final">
+                <source>Date and time of sending</source>
+                <target>Küldés dátuma és időpontja</target>
+            </segment>
+        </unit>
+        <unit id="step7.sendDate.help">
+            <segment state="final">
+                <source>Time zone: {zone}. The earliest time is {minutes} minutes from now. There is no “send now”, so there is always a moment to cancel.</source>
+                <target>Időzóna: {zone}. Legkorábban {minutes} perc múlva. Nincs „Küldés most”, hogy mindig maradjon idő a visszavonásra.</target>
+            </segment>
+        </unit>
+        <unit id="step7.sendDate.save">
+            <segment state="final">
+                <source>Save the time of sending</source>
+                <target>Küldési időpont mentése</target>
+            </segment>
+        </unit>
+        <unit id="step7.sendDate.saved">
+            <segment state="final">
+                <source>The time of sending is saved.</source>
+                <target>A küldési időpont mentve.</target>
+            </segment>
+        </unit>
+        <unit id="step7.handover">
+            <segment state="final">
+                <source>Approve and hand over</source>
+                <target>Jóváhagyás és átadás</target>
+            </segment>
+        </unit>
+        <unit id="step7.stage.approve">
+            <segment state="final">
+                <source>1. Approve</source>
+                <target>1. Jóváhagyás</target>
+            </segment>
+        </unit>
+        <unit id="step7.stage.handover.brevo">
+            <segment state="final">
+                <source>2. Hand over to Brevo</source>
+                <target>2. Átadás a Brevónak</target>
+            </segment>
+        </unit>
+        <unit id="step7.stage.handover.dryRun">
+            <segment state="final">
+                <source>2. Hand over (dry run)</source>
+                <target>2. Átadás (próbafutás)</target>
+            </segment>
+        </unit>
+        <unit id="step7.stage.waiting">
+            <segment state="final">
+                <source>Opens after the approval.</source>
+                <target>A jóváhagyás után nyílik meg.</target>
+            </segment>
+        </unit>
+        <unit id="step7.approve">
+            <segment state="final">
+                <source>Approve this issue</source>
+                <target>Lapszám jóváhagyása</target>
+            </segment>
+        </unit>
+        <unit id="step7.approve.help">
+            <segment state="final">
+                <source>The approval stores the mail as it is now, with your name and the time. Any later change withdraws it.</source>
+                <target>A jóváhagyás a levél mostani állapotát tárolja, az Ön nevével és az időponttal. Bármely későbbi módosítás visszavonja.</target>
+            </segment>
+        </unit>
+        <unit id="step7.approve.done">
+            <segment state="final">
+                <source>The issue is approved. You can hand it over now.</source>
+                <target>A lapszám jóvá van hagyva. Most már átadhatja.</target>
+            </segment>
+        </unit>
+        <unit id="step7.approve.denied">
+            <segment state="final">
+                <source>You do not have the permission to approve issues.</source>
+                <target>Nincs jogosultsága lapszámok jóváhagyására.</target>
+            </segment>
+        </unit>
+        <unit id="step7.approve.groups">
+            <segment state="final">
+                <source>It is held by: {groups}.</source>
+                <target>Akinek van: {groups}.</target>
+            </segment>
+        </unit>
+        <unit id="step7.approve.noGroups">
+            <segment state="final">
+                <source>No user group holds it yet. Please ask an administrator.</source>
+                <target>Ez a jogosultság még egyetlen felhasználói csoportnak sincs megadva. Kérjük, forduljon a rendszergazdához.</target>
+            </segment>
+        </unit>
+        <unit id="step7.approved.badge">
+            <segment state="final">
+                <source>Approved</source>
+                <target>Jóváhagyva</target>
+            </segment>
+        </unit>
+        <unit id="step7.approved.by">
+            <segment state="final">
+                <source>by {name} on {time}</source>
+                <target>{name}, {time}</target>
+            </segment>
+        </unit>
+        <unit id="step7.blocked.title">
+            <segment state="final">
+                <source>{count, plural, one {One check blocks the approval} other {# checks block the approval}}</source>
+                <target>{count, plural, one {Egy ellenőrzés akadályozza a jóváhagyást} other {# ellenőrzés akadályozza a jóváhagyást}}</target>
+            </segment>
+        </unit>
+        <unit id="step7.blocked.text">
+            <segment state="final">
+                <source>Each line says where it is fixed.</source>
+                <target>Minden sor megmondja, hol javítható.</target>
+            </segment>
+        </unit>
+        <unit id="step7.blocked.toChecks">
+            <segment state="final">
+                <source>Open all checks</source>
+                <target>Minden ellenőrzés megnyitása</target>
+            </segment>
+        </unit>
+        <unit id="step7.failed">
+            <segment state="final">
+                <source>Brevo refused this issue.</source>
+                <target>A Brevo elutasította ezt a lapszámot.</target>
+            </segment>
+        </unit>
+        <unit id="step7.reopen">
+            <segment state="final">
+                <source>Take the issue back to a draft</source>
+                <target>Lapszám visszaállítása piszkozattá</target>
+            </segment>
+        </unit>
+        <unit id="step7.reopen.done">
+            <segment state="final">
+                <source>The issue is a draft again.</source>
+                <target>A lapszám újra piszkozat.</target>
+            </segment>
+        </unit>
+        <unit id="step7.handover.dryRun">
+            <segment state="final">
+                <source>Dry run: the hand-over is recorded in this installation. Nothing goes to Brevo and nobody receives a mail.</source>
+                <target>Próbafutás: az átadást ebben a telepítésben rögzítjük. Semmi sem megy a Brevóhoz, és senki sem kap levelet.</target>
+            </segment>
+        </unit>
+        <unit id="step7.handover.isDraft">
+            <segment state="final">
+                <source>The issue is a draft in Brevo. It is not sent before it is scheduled.</source>
+                <target>A lapszám piszkozat a Brevóban. Amíg nincs ütemezve, nem lesz elküldve.</target>
+            </segment>
+        </unit>
+        <unit id="step7.handover.draft.brevo">
+            <segment state="final">
+                <source>Create as a draft in Brevo only</source>
+                <target>Csak létrehozás piszkozatként a Brevóban</target>
+            </segment>
+        </unit>
+        <unit id="step7.handover.draft.dryRun">
+            <segment state="final">
+                <source>Record as a draft only</source>
+                <target>Csak rögzítés piszkozatként</target>
+            </segment>
+        </unit>
+        <unit id="step7.handover.denied">
+            <segment state="final">
+                <source>You do not have the permission to hand issues over.</source>
+                <target>Nincs jogosultsága lapszámok átadására.</target>
+            </segment>
+        </unit>
+        <unit id="step7.handover.done">
+            <segment state="final">
+                <source>{dryRun, select, yes {Dry run: the hand-over is recorded. Nothing went to Brevo.} other {The issue is a draft in Brevo now.}}</source>
+                <target>{dryRun, select, yes {Próbafutás: az átadás rögzítve. Semmi sem ment a Brevóhoz.} other {A lapszám most piszkozat a Brevóban.}}</target>
+            </segment>
+        </unit>
+        <unit id="step7.schedule">
+            <segment state="final">
+                <source>Hand over and schedule for {time}</source>
+                <target>Átadás és ütemezés: {time}</target>
+            </segment>
+        </unit>
+        <unit id="step7.schedule.none">
+            <segment state="final">
+                <source>Hand over and schedule</source>
+                <target>Átadás és ütemezés</target>
+            </segment>
+        </unit>
+        <unit id="step7.schedule.help">
+            <segment state="final">
+                <source>Until the sending starts, the schedule can be cancelled from the list of issues.</source>
+                <target>A küldés kezdetéig az ütemezés a lapszámok listájából visszavonható.</target>
+            </segment>
+        </unit>
+        <unit id="step7.schedule.reason">
+            <segment state="final">
+                <source>Uses the time of sending entered above. It must be at least {minutes} minutes from now.</source>
+                <target>A fent megadott küldési időpontot használja. Ennek legalább {minutes} perccel későbbinek kell lennie.</target>
+            </segment>
+        </unit>
+        <unit id="step7.schedule.done">
+            <segment state="final">
+                <source>{dryRun, select, yes {Dry run: the issue is scheduled for {time}. Nothing went to Brevo and nobody receives a mail.} other {The issue is scheduled. Brevo sends it on {time}.}}</source>
+                <target>{dryRun, select, yes {Próbafutás: a lapszám ütemezve: {time}. Semmi sem ment a Brevóhoz, és senki sem kap levelet.} other {A lapszám ütemezve. A Brevo ekkor küldi el: {time}.}}</target>
+            </segment>
+        </unit>
+        <unit id="step7.error.noSendDate">
+            <segment state="final">
+                <source>Set the date and time of sending first.</source>
+                <target>Előbb állítsa be a küldés dátumát és időpontját.</target>
+            </segment>
+        </unit>
+        <unit id="step7.error.sendDatePast">
+            <segment state="final">
+                <source>The time of sending must be at least {minutes} minutes from now. Choose a later time.</source>
+                <target>A küldésnek legalább {minutes} perccel későbbinek kell lennie. Válasszon későbbi időpontot.</target>
+            </segment>
+        </unit>
+    </file>
+</xliff>

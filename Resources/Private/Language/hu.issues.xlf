@@ -1,0 +1,599 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<xliff version="2.0" xmlns="urn:oasis:names:tc:xliff:document:2.0" srcLang="en" trgLang="hu">
+    <file id="webcon_newsletter.issues">
+        <unit id="heading">
+            <segment state="final">
+                <source>Issues of {site}</source>
+                <target>Lapszámok: {site}</target>
+            </segment>
+        </unit>
+        <unit id="caption">
+            <segment state="final">
+                <source>Newsletter issues of {site}, newest first</source>
+                <target>Hírlevél-lapszámok: {site}, a legújabb elöl</target>
+            </segment>
+        </unit>
+        <unit id="site">
+            <segment state="final">
+                <source>Site</source>
+                <target>Webhely</target>
+            </segment>
+        </unit>
+        <unit id="new">
+            <segment state="final">
+                <source>New issue</source>
+                <target>Új lapszám</target>
+            </segment>
+        </unit>
+        <unit id="noSite.title">
+            <segment state="final">
+                <source>No site uses the newsletter yet</source>
+                <target>Még egyetlen webhely sem használja a hírlevelet</target>
+            </segment>
+        </unit>
+        <unit id="noSite.text">
+            <segment state="final">
+                <source>Add the set “Newsletter” to a site in the site configuration. If a site has it and you do not see it, the site is outside your page mounts.</source>
+                <target>Adja hozzá a „Hírlevél” készletet egy webhelyhez a webhely konfigurációjában. Ha egy webhelynek megvan, de Ön nem látja, akkor a webhely kívül esik az Ön oldalhozzáférésén.</target>
+            </segment>
+        </unit>
+        <unit id="workspace.title">
+            <segment state="final">
+                <source>You are in a workspace</source>
+                <target>Ön egy munkaterületen van</target>
+            </segment>
+        </unit>
+        <unit id="workspace.text">
+            <segment state="final">
+                <source>Issues exist in the live workspace only: an issue leaves TYPO3 for Brevo, and Brevo knows no workspaces. Switch to the live workspace to work on issues.</source>
+                <target>Lapszámok csak az éles munkaterületen léteznek: a lapszám a TYPO3-ból a Brevóba kerül, a Brevo pedig nem ismer munkaterületeket. Váltson az éles munkaterületre, ha lapszámokon dolgozna.</target>
+            </segment>
+        </unit>
+        <unit id="transport.brevo">
+            <segment state="final">
+                <source>Brevo: account {name}, plan {plan}</source>
+                <target>Brevo: {name} fiók, {plan} csomag</target>
+            </segment>
+        </unit>
+        <unit id="transport.brevoNoAccount">
+            <segment state="final">
+                <source>Brevo: connected. The account could not be read just now.</source>
+                <target>Brevo: csatlakoztatva. A fiók most nem olvasható.</target>
+            </segment>
+        </unit>
+        <unit id="filter">
+            <segment state="final">
+                <source>Show</source>
+                <target>Megjelenítés</target>
+            </segment>
+        </unit>
+        <unit id="filter.all">
+            <segment state="final">
+                <source>All states</source>
+                <target>Minden állapot</target>
+            </segment>
+        </unit>
+        <unit id="filter.apply">
+            <segment state="final">
+                <source>Apply</source>
+                <target>Alkalmazás</target>
+            </segment>
+        </unit>
+        <unit id="filter.reset">
+            <segment state="final">
+                <source>Show all issues</source>
+                <target>Minden lapszám megjelenítése</target>
+            </segment>
+        </unit>
+        <unit id="filter.empty.title">
+            <segment state="final">
+                <source>No issue is in this state</source>
+                <target>Egyetlen lapszám sincs ebben az állapotban</target>
+            </segment>
+        </unit>
+        <unit id="filter.empty.text">
+            <segment state="final">
+                <source>Other issues of this site exist.</source>
+                <target>Ennek a webhelynek vannak más lapszámai.</target>
+            </segment>
+        </unit>
+        <unit id="count">
+            <segment state="final">
+                <source>{count, plural, one {One issue} other {# issues}} of {total}</source>
+                <target>{count, plural, one {Egy lapszám} other {# lapszám}}, összesen {total}</target>
+            </segment>
+        </unit>
+        <unit id="column.name">
+            <segment state="final">
+                <source>Name</source>
+                <target>Név</target>
+            </segment>
+        </unit>
+        <unit id="column.issueDate">
+            <segment state="final">
+                <source>Date of the issue</source>
+                <target>Lapszám dátuma</target>
+            </segment>
+        </unit>
+        <unit id="column.language">
+            <segment state="final">
+                <source>Language</source>
+                <target>Nyelv</target>
+            </segment>
+        </unit>
+        <unit id="column.state">
+            <segment state="final">
+                <source>State</source>
+                <target>Állapot</target>
+            </segment>
+        </unit>
+        <unit id="column.sendDate">
+            <segment state="final">
+                <source>Sending</source>
+                <target>Küldés</target>
+            </segment>
+        </unit>
+        <unit id="column.recipients">
+            <segment state="final">
+                <source>Recipients</source>
+                <target>Címzettek</target>
+            </segment>
+        </unit>
+        <unit id="column.changed">
+            <segment state="final">
+                <source>Last change</source>
+                <target>Utolsó módosítás</target>
+            </segment>
+        </unit>
+        <unit id="column.actions">
+            <segment state="final">
+                <source>Actions</source>
+                <target>Műveletek</target>
+            </segment>
+        </unit>
+        <unit id="sendDate.open">
+            <segment state="final">
+                <source>not set yet</source>
+                <target>még nincs beállítva</target>
+            </segment>
+        </unit>
+        <unit id="recipients.none">
+            <segment state="final">
+                <source>not chosen yet</source>
+                <target>még nincs kiválasztva</target>
+            </segment>
+        </unit>
+        <unit id="action.continue">
+            <segment state="final">
+                <source>Continue</source>
+                <target>Folytatás</target>
+            </segment>
+        </unit>
+        <unit id="action.continue.label">
+            <segment state="final">
+                <source>Continue “{name}”</source>
+                <target>Folytatás: „{name}”</target>
+            </segment>
+        </unit>
+        <unit id="action.details">
+            <segment state="final">
+                <source>Details</source>
+                <target>Részletek</target>
+            </segment>
+        </unit>
+        <unit id="action.details.label">
+            <segment state="final">
+                <source>Details of “{name}”</source>
+                <target>Részletek: „{name}”</target>
+            </segment>
+        </unit>
+        <unit id="action.statistics">
+            <segment state="final">
+                <source>Statistics</source>
+                <target>Statisztika</target>
+            </segment>
+        </unit>
+        <unit id="action.statistics.label">
+            <segment state="final">
+                <source>Statistics of “{name}”</source>
+                <target>Statisztika: „{name}”</target>
+            </segment>
+        </unit>
+        <unit id="action.preview">
+            <segment state="final">
+                <source>Preview</source>
+                <target>Előnézet</target>
+            </segment>
+        </unit>
+        <unit id="action.preview.label">
+            <segment state="final">
+                <source>Preview of “{name}” (opens in a new tab)</source>
+                <target>Előnézet: „{name}” (új lapon nyílik meg)</target>
+            </segment>
+        </unit>
+        <unit id="action.brevo">
+            <segment state="final">
+                <source>Open Brevo</source>
+                <target>Brevo megnyitása</target>
+            </segment>
+        </unit>
+        <unit id="action.brevo.label">
+            <segment state="final">
+                <source>Open Brevo for “{name}” (opens in a new tab)</source>
+                <target>Brevo megnyitása: „{name}” (új lapon nyílik meg)</target>
+            </segment>
+        </unit>
+        <unit id="action.cancel">
+            <segment state="final">
+                <source>Cancel schedule</source>
+                <target>Ütemezés visszavonása</target>
+            </segment>
+        </unit>
+        <unit id="action.cancel.label">
+            <segment state="final">
+                <source>Cancel schedule of “{name}”</source>
+                <target>Ütemezés visszavonása: „{name}”</target>
+            </segment>
+        </unit>
+        <unit id="action.duplicate">
+            <segment state="final">
+                <source>Duplicate</source>
+                <target>Másolat készítése</target>
+            </segment>
+        </unit>
+        <unit id="action.duplicate.label">
+            <segment state="final">
+                <source>Duplicate “{name}”</source>
+                <target>Másolat készítése: „{name}”</target>
+            </segment>
+        </unit>
+        <unit id="action.delete">
+            <segment state="final">
+                <source>Delete</source>
+                <target>Törlés</target>
+            </segment>
+        </unit>
+        <unit id="action.delete.label">
+            <segment state="final">
+                <source>Delete “{name}”</source>
+                <target>Törlés: „{name}”</target>
+            </segment>
+        </unit>
+        <unit id="action.lookUp">
+            <segment state="final">
+                <source>Look in Brevo</source>
+                <target>Keresés a Brevóban</target>
+            </segment>
+        </unit>
+        <unit id="delete.confirm">
+            <segment state="final">
+                <source>Delete the draft “{name}”? Its items and texts go with it.</source>
+                <target>Törli a(z) „{name}” piszkozatot? Az elemei és szövegei is törlődnek.</target>
+            </segment>
+        </unit>
+        <unit id="cancel.confirm">
+            <segment state="final">
+                <source>Cancel the schedule of “{name}”? The issue stays a draft in Brevo and is not sent.</source>
+                <target>Visszavonja a(z) „{name}” ütemezését? A lapszám piszkozatként a Brevóban marad, és nem lesz elküldve.</target>
+            </segment>
+        </unit>
+        <unit id="deleted">
+            <segment state="final">
+                <source>“{name}” is deleted.</source>
+                <target>„{name}” törölve.</target>
+            </segment>
+        </unit>
+        <unit id="duplicated">
+            <segment state="final">
+                <source>This is a copy of “{name}”. Give it a name of its own, then collect the content again in step 2.</source>
+                <target>Ez a(z) „{name}” másolata. Adjon neki saját nevet, majd a 2. lépésben gyűjtse össze újra a tartalmat.</target>
+            </segment>
+        </unit>
+        <unit id="copyOf">
+            <segment state="final">
+                <source>{number, plural, one {Copy of {name}} other {Copy # of {name}}}</source>
+                <target>{number, plural, one {{name} másolata} other {{name} #. másolata}}</target>
+            </segment>
+        </unit>
+        <unit id="cancelled">
+            <segment state="final">
+                <source>The schedule of “{name}” is cancelled. The issue is not sent.</source>
+                <target>„{name}” ütemezése visszavonva. A lapszám nem lesz elküldve.</target>
+            </segment>
+        </unit>
+        <unit id="lookedUp.found">
+            <segment state="final">
+                <source>Brevo has “{name}”. It is a draft there.</source>
+                <target>A(z) „{name}” megvan a Brevóban. Ott piszkozat.</target>
+            </segment>
+        </unit>
+        <unit id="lookedUp.notFound">
+            <segment state="final">
+                <source>Brevo does not have “{name}”. It is approved and can be handed over again.</source>
+                <target>A(z) „{name}” nincs meg a Brevóban. Jóvá van hagyva, és újra átadható.</target>
+            </segment>
+        </unit>
+        <unit id="error.denied">
+            <segment state="final">
+                <source>This was not possible: the issue is gone, the page was open for too long, or you lack the permission.</source>
+                <target>Ez nem volt lehetséges: a lapszám már nem létezik, az oldal túl sokáig volt nyitva, vagy nincs meg a jogosultsága.</target>
+            </segment>
+        </unit>
+        <unit id="empty.title">
+            <segment state="final">
+                <source>No issues yet</source>
+                <target>Még nincsenek lapszámok</target>
+            </segment>
+        </unit>
+        <unit id="empty.text">
+            <segment state="final">
+                <source>An issue is one newsletter: a wizard puts it together from pages and news of the site, in seven steps, and hands it to Brevo.</source>
+                <target>Egy lapszám egy hírlevelet jelent: egy varázsló hét lépésben állítja össze a webhely oldalaiból és híreiből, majd átadja a Brevónak.</target>
+            </segment>
+        </unit>
+        <unit id="empty.denied">
+            <segment state="final">
+                <source>You may read issues, but not create them. Please ask an administrator for write access.</source>
+                <target>Olvashatja a lapszámokat, de nem hozhat létre újat. Kérjen írási jogot a rendszergazdától.</target>
+            </segment>
+        </unit>
+        <unit id="gaps.title">
+            <segment state="final">
+                <source>The master data are not complete</source>
+                <target>A törzsadatok hiányosak</target>
+            </segment>
+        </unit>
+        <unit id="gaps.text">
+            <segment state="final">
+                <source>You can prepare an issue now. It can be handed over once these are filled in:</source>
+                <target>Már most előkészíthet egy lapszámot. Átadni akkor lehet, ha ezek ki vannak töltve:</target>
+            </segment>
+        </unit>
+        <unit id="gaps.link">
+            <segment state="final">
+                <source>Open the master data</source>
+                <target>Törzsadatok megnyitása</target>
+            </segment>
+        </unit>
+        <unit id="gaps.ask">
+            <segment state="final">
+                <source>Please ask somebody who may edit the master data.</source>
+                <target>Kérjük, forduljon valakihez, aki szerkesztheti a törzsadatokat.</target>
+            </segment>
+        </unit>
+        <unit id="gap.imprint">
+            <segment state="final">
+                <source>Imprint page</source>
+                <target>Impresszum oldala</target>
+            </segment>
+        </unit>
+        <unit id="gap.privacy">
+            <segment state="final">
+                <source>Privacy page</source>
+                <target>Adatvédelmi oldal</target>
+            </segment>
+        </unit>
+        <unit id="gap.tracking">
+            <segment state="final">
+                <source>Decision on tracking</source>
+                <target>Döntés a követésről</target>
+            </segment>
+        </unit>
+        <unit id="detail.facts">
+            <segment state="final">
+                <source>The issue</source>
+                <target>A lapszám</target>
+            </segment>
+        </unit>
+        <unit id="detail.subject">
+            <segment state="final">
+                <source>Subject</source>
+                <target>Tárgy</target>
+            </segment>
+        </unit>
+        <unit id="detail.campaign">
+            <segment state="final">
+                <source>Campaign number in Brevo</source>
+                <target>Kampány száma a Brevóban</target>
+            </segment>
+        </unit>
+        <unit id="detail.campaignDryRun">
+            <segment state="final">
+                <source>Campaign number (dry run, fictional)</source>
+                <target>Kampány száma (próbafutás, kitalált)</target>
+            </segment>
+        </unit>
+        <unit id="detail.approved">
+            <segment state="final">
+                <source>Approved by</source>
+                <target>Jóváhagyta</target>
+            </segment>
+        </unit>
+        <unit id="detail.sent">
+            <segment state="final">
+                <source>Sent on</source>
+                <target>Elküldve</target>
+            </segment>
+        </unit>
+        <unit id="detail.error">
+            <segment state="final">
+                <source>The last call to Brevo failed</source>
+                <target>A Brevo utolsó hívása sikertelen volt</target>
+            </segment>
+        </unit>
+        <unit id="state.draft.help">
+            <segment state="final">
+                <source>This issue is a draft.</source>
+                <target>Ez a lapszám piszkozat.</target>
+            </segment>
+        </unit>
+        <unit id="state.approved.help">
+            <segment state="final">
+                <source>This issue is approved and waits for the hand-over.</source>
+                <target>Ez a lapszám jóvá van hagyva, és átadásra vár.</target>
+            </segment>
+        </unit>
+        <unit id="state.handing_over.help">
+            <segment state="final">
+                <source>The hand-over is running. If this does not change within a minute, choose “Look in Brevo”.</source>
+                <target>Az átadás folyamatban van. Ha ez egy percen belül nem változik, válassza a „Keresés a Brevóban” lehetőséget.</target>
+            </segment>
+        </unit>
+        <unit id="state.unknown.help">
+            <segment state="final">
+                <source>Brevo did not answer in time, so it is unclear whether the campaign exists there. “Look in Brevo” finds out. Nothing is created twice.</source>
+                <target>A Brevo nem válaszolt időben, ezért nem világos, hogy a kampány létezik-e ott. A „Keresés a Brevóban” kideríti. Semmi sem jön létre kétszer.</target>
+            </segment>
+        </unit>
+        <unit id="state.handed_over.help">
+            <segment state="final">
+                <source>This issue is a draft in Brevo. It is not sent before it is scheduled.</source>
+                <target>Ez a lapszám piszkozat a Brevóban. Amíg nincs ütemezve, nem lesz elküldve.</target>
+            </segment>
+        </unit>
+        <unit id="state.scheduled.help">
+            <segment state="final">
+                <source>This issue is scheduled for {time}. Until the sending starts, the schedule can be cancelled.</source>
+                <target>Ez a lapszám ütemezve van: {time}. A küldés kezdetéig az ütemezés visszavonható.</target>
+            </segment>
+        </unit>
+        <unit id="state.sent.help">
+            <segment state="final">
+                <source>This issue was sent. It cannot be changed any more.</source>
+                <target>Ez a lapszám el lett küldve. Már nem módosítható.</target>
+            </segment>
+        </unit>
+        <unit id="state.failed.help">
+            <segment state="final">
+                <source>Brevo refused this issue. Continue it to correct it.</source>
+                <target>A Brevo elutasította ezt a lapszámot. Folytassa a javításához.</target>
+            </segment>
+        </unit>
+        <unit id="statistics">
+            <segment state="final">
+                <source>Statistics</source>
+                <target>Statisztika</target>
+            </segment>
+        </unit>
+        <unit id="statistics.delivered">
+            <segment state="final">
+                <source>Delivered</source>
+                <target>Kézbesítve</target>
+            </segment>
+        </unit>
+        <unit id="statistics.hardBounces">
+            <segment state="final">
+                <source>Hard bounces</source>
+                <target>Végleges visszapattanások</target>
+            </segment>
+        </unit>
+        <unit id="statistics.softBounces">
+            <segment state="final">
+                <source>Soft bounces</source>
+                <target>Átmeneti visszapattanások</target>
+            </segment>
+        </unit>
+        <unit id="statistics.unsubscriptions">
+            <segment state="final">
+                <source>Unsubscribes</source>
+                <target>Leiratkozások</target>
+            </segment>
+        </unit>
+        <unit id="statistics.complaints">
+            <segment state="final">
+                <source>Complaints</source>
+                <target>Panaszok</target>
+            </segment>
+        </unit>
+        <unit id="statistics.uniqueViews">
+            <segment state="final">
+                <source>Opens</source>
+                <target>Megnyitások</target>
+            </segment>
+        </unit>
+        <unit id="statistics.uniqueClicks">
+            <segment state="final">
+                <source>Clicks</source>
+                <target>Kattintások</target>
+            </segment>
+        </unit>
+        <unit id="statistics.readAt">
+            <segment state="final">
+                <source>Read from Brevo on {time}.</source>
+                <target>A Brevóból lekérve: {time}.</target>
+            </segment>
+        </unit>
+        <unit id="statistics.noTracking">
+            <segment state="final">
+                <source>Opens and clicks are not counted: tracking is off for this site.</source>
+                <target>A megnyitásokat és kattintásokat nem számoljuk: a követés ki van kapcsolva ezen a webhelyen.</target>
+            </segment>
+        </unit>
+        <unit id="statistics.tracking">
+            <segment state="final">
+                <source>Apple Mail opens every mail in advance, so the number of opens is too high.</source>
+                <target>Az Apple Mail minden levelet előre megnyit, ezért a megnyitások száma túl magas.</target>
+            </segment>
+        </unit>
+        <unit id="timeline">
+            <segment state="final">
+                <source>What happened</source>
+                <target>Mi történt</target>
+            </segment>
+        </unit>
+        <unit id="log.system">
+            <segment state="final">
+                <source>System</source>
+                <target>Rendszer</target>
+            </segment>
+        </unit>
+        <unit id="log.fromTo">
+            <segment state="final">
+                <source>from “{from}” to “{to}”</source>
+                <target>„{from}” → „{to}”</target>
+            </segment>
+        </unit>
+        <unit id="log.collected">
+            <segment state="final">
+                <source>{included} included, {excluded} left out</source>
+                <target>{included} felvéve, {excluded} kihagyva</target>
+            </segment>
+        </unit>
+        <unit id="log.testSent">
+            <segment state="final">
+                <source>{count, plural, =0 {to no address} one {to one address} other {to # addresses}}</source>
+                <target>{count, plural, =0 {egyetlen címre sem} one {egy címre} other {# címre}}</target>
+            </segment>
+        </unit>
+        <unit id="log.dryRun">
+            <segment state="final">
+                <source>recorded instead of the call “{call}”</source>
+                <target>rögzítve a(z) „{call}” hívás helyett</target>
+            </segment>
+        </unit>
+        <unit id="snapshot">
+            <segment state="final">
+                <source>The mail</source>
+                <target>A levél</target>
+            </segment>
+        </unit>
+        <unit id="snapshot.title">
+            <segment state="final">
+                <source>The mail as it was approved</source>
+                <target>A levél a jóváhagyott formájában</target>
+            </segment>
+        </unit>
+        <unit id="snapshot.help">
+            <segment state="final">
+                <source>The mail exactly as it was approved.</source>
+                <target>A levél pontosan úgy, ahogy jóváhagyták.</target>
+            </segment>
+        </unit>
+        <unit id="snapshot.live">
+            <segment state="final">
+                <source>The mail as it would be built now. It was not approved yet.</source>
+                <target>A levél, ahogy most készülne el. Még nincs jóváhagyva.</target>
+            </segment>
+        </unit>
+    </file>
+</xliff>

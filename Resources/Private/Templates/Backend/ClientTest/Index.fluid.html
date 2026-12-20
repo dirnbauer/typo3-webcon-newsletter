@@ -21,8 +21,8 @@
         <div class="card-body">
             <f:if condition="{issues}">
                 <f:then>
-                    <div class="table-fit mb-0" tabindex="0" role="region" aria-labelledby="newsletter-issues">
-                        <table class="table table-striped mb-0">
+                    <div class="table-fit nl-table-wrap mb-0" tabindex="0" role="region" aria-labelledby="newsletter-issues">
+                        <table class="table table-striped nl-table">
                             <thead>
                                 <tr>
                                     <th scope="col"><f:translate key="{l}issues.column.title" /></th>
@@ -33,15 +33,15 @@
                             <tbody>
                                 <f:for each="{issues}" as="item">
                                     <tr>
-                                        <th scope="row">
+                                        <th scope="row" class="fw-bold">
                                             <span class="d-block mb-1">{item.title}</span>
                                             <f:if condition="{item.active}">
                                                 <f:then><span class="badge badge-info"><f:translate key="{l}issues.chosen" /></span></f:then>
                                                 <f:else><a class="btn btn-default btn-sm" href="{item.uri}" aria-label="{f:translate(key: '{l}issues.choose.for', arguments: {title: item.title})}"><f:translate key="{l}issues.choose" /></a></f:else>
                                             </f:if>
                                         </th>
-                                        <td>{item.date}</td>
-                                        <td>{item.state}</td>
+                                        <td data-label="{f:translate(key: '{l}issues.column.date')}">{item.date}</td>
+                                        <td data-label="{f:translate(key: '{l}issues.column.state')}">{item.state}</td>
                                     </tr>
                                 </f:for>
                             </tbody>
