@@ -1,0 +1,52 @@
+<html
+    xmlns:f="http://typo3.org/ns/TYPO3/CMS/Fluid/ViewHelpers"
+    xmlns:core="http://typo3.org/ns/TYPO3/CMS/Core/ViewHelpers"
+    data-namespace-typo3-fluid="true"
+>
+<f:variable name="l" value="webcon_newsletter.wizard:step5." />
+<details class="mb-3" {f:if(condition: showPictures, then: 'open="open"')}>
+    <summary class="mb-2"><f:translate key="{l}pictures" /> <span class="badge badge-warning">{pictureRows -> f:count()}</span></summary>
+    <f:for each="{pictureRows}" as="row">
+        <div class="nl-preview-picture mb-3">
+            <strong>{row.title}</strong>
+            <f:if condition="{row.hidden}">
+                <span class="form-text"><f:translate key="{l}hidden" /></span>
+                <button class="btn btn-default btn-sm" type="submit" name="action" value="showImage:{row.uid}"><f:translate key="webcon_newsletter.wizard:step3.image.show" /></button>
+            </f:if>
+            <f:if condition="{row.missing}">
+                <span class="badge badge-warning"><f:translate key="{l}missing" /></span>
+                <f:render partial="Backend/Wizard/Picture" arguments="{item: row, id: 'item-{row.uid}'}" />
+            </f:if>
+            <f:if condition="{row.imageUrl}">
+                <span class="badge badge-warning"><f:translate key="{l}alt.missing" /></span>
+                <div class="nl-picture" id="item-{row.uid}-picture" tabindex="-1">
+                    <f:if condition="{row.altDraft}">
+                        <f:then>
+                            <p class="alert alert-warning" role="alert"><f:translate key="{l}warning" /></p>
+                            <div class="nl-picture-review">
+                                <img src="{row.imageUrl}" alt="" class="nl-thumb" width="275" />
+                                <div>
+                                    <input type="hidden" name="items[{row.uid}][picture_token]" value="{row.altDraft.token}" />
+                                    <label class="form-label" for="item-{row.uid}-alt"><f:translate key="webcon_newsletter.wizard:step3.picture.alt" /></label>
+                                    <input type="text" class="form-control mb-2" id="item-{row.uid}-alt" maxlength="255" name="items[{row.uid}][picture_alt]" value="{row.altDraft.alt}" />
+                                    <button class="btn btn-primary btn-sm" type="submit" name="action" value="useAlt:{row.uid}"><f:translate key="{l}alt.accept" /></button>
+                                    <button class="btn btn-default btn-sm" type="submit" name="action" value="discardAlt:{row.uid}"><f:translate key="webcon_newsletter.wizard:step3.picture.discard" /></button>
+                                </div>
+                            </div>
+                        </f:then>
+                        <f:else>
+                            <f:if condition="{row.canDescribe}">
+                                <f:then>
+                                    <button class="btn btn-default btn-sm" type="submit" name="action" value="describe:{row.uid}" data-nl-picture="{f:translate(key: '{l}alt.wait')}"><f:translate key="{l}alt.suggest" /></button>
+                                    <span class="form-text" role="status"><f:translate key="{l}alt.help" /></span>
+                                </f:then>
+                                <f:else><f:translate key="webcon_newsletter.wizard:step3.image.noAlt" /></f:else>
+                            </f:if>
+                        </f:else>
+                    </f:if>
+                </div>
+            </f:if>
+        </div>
+    </f:for>
+</details>
+</html>

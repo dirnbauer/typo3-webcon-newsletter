@@ -316,6 +316,10 @@ settings:
     category: newsletter.texts
     type: text
     default: 'You receive this e-mail because you subscribed to the newsletter of {siteName}.'
+  newsletter.texts.en.footerNote:
+    category: newsletter.texts
+    type: text
+    default: ''
   newsletter.texts.en.closing:
     category: newsletter.texts
     type: text
@@ -340,6 +344,10 @@ settings:
     category: newsletter.texts
     type: text
     default: 'Sie erhalten diese E-Mail, weil Sie den Newsletter von {siteName} abonniert haben.'
+  newsletter.texts.de.footerNote:
+    category: newsletter.texts
+    type: text
+    default: ''
   newsletter.texts.de.closing:
     category: newsletter.texts
     type: text
@@ -364,6 +372,10 @@ settings:
     category: newsletter.texts
     type: text
     default: '您收到此邮件是因为您订阅了 {siteName} 的新闻通讯。'
+  newsletter.texts.zh.footerNote:
+    category: newsletter.texts
+    type: text
+    default: ''
   newsletter.texts.zh.closing:
     category: newsletter.texts
     type: text
@@ -388,6 +400,10 @@ settings:
     category: newsletter.texts
     type: text
     default: 'Azért kapja ezt az e-mailt, mert feliratkozott a(z) {siteName} hírlevelére.'
+  newsletter.texts.hu.footerNote:
+    category: newsletter.texts
+    type: text
+    default: ''
   newsletter.texts.hu.closing:
     category: newsletter.texts
     type: text

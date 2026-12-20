@@ -68,6 +68,7 @@ readonly class EmailDocumentFactory
                 source: $item->source,
                 imageFileUid: $item->showImage ? $item->picture() : 0,
                 aiImageAlt: $item->showImage && !$item->imageFileUid && $item->aiImageFileUid ? $item->aiImageAlt : null,
+                fallbackAlt: $item->imageFileUid ? $item->aiImageAlt : '',
                 date: $item->recordDate,
             ), $this->items->findByIssue($issue->uid, false)),
             footer: $this->footerDataFactory->create($site, $language, $masterData, $siteName),

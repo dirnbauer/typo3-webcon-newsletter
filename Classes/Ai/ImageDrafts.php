@@ -20,12 +20,15 @@ use Webconsulting\WebconNewsletter\Domain\Model\Issue;
 use Webconsulting\WebconNewsletter\Domain\Model\IssueItem;
 use Webconsulting\WebconNewsletter\Domain\Repository\ItemRepository;
 use Webconsulting\WebconNewsletter\Domain\Repository\LogRepository;
+use Webconsulting\WebconNewsletter\Email\ImageResolver;
 
 /** A draft belongs to one editor. Only the approved, labelled JPEG enters public storage. */
 readonly class ImageDrafts
 {
     public function __construct(
         private ImageGenerator $generator,
+        private AltTextGenerator $descriptions,
+        private ImageResolver $images,
         private SourceTextCollector $sourceText,
         private CollectorInterface $collector,
         private ItemRepository $items,
@@ -62,12 +65,65 @@ readonly class ImageDrafts
         return 'picture_' . $this->access->userId() . '_' . $item->issue . '_' . $item->uid;
     }
 
-    /** @return array{data: string, token: string}|null */
+    /** @return array{data: string, token: string, alt: string}|null */
     public function preview(IssueItem $item): ?array
     {
         $jpeg = $this->cache->get($this->key($item));
 
-        return is_string($jpeg) ? ['data' => base64_encode($jpeg), 'token' => hash('sha256', $jpeg)] : null;
+        return is_string($jpeg) ? ['data' => base64_encode($jpeg), 'token' => hash('sha256', $jpeg), 'alt' => $this->altPreview($item, $jpeg)['alt'] ?? ''] : null;
+    }
+
+    public function canDescribe(): bool
+    {
+        return $this->descriptions->available();
+    }
+
+    /** @return array{alt: string, token: string}|null */
+    public function altPreview(IssueItem $item, string $bytes): ?array
+    {
+        $key = $this->key($item) . '_alt_' . hash('sha256', $bytes);
+        $alt = $this->cache->get($key);
+
+        return is_string($alt) ? ['alt' => $alt, 'token' => hash('sha256', $key . $alt)] : null;
+    }
+
+    private function suggestAlt(Issue $issue, IssueItem $item, string $bytes): void
+    {
+        try {
+            $language = $this->sourceText->context($issue)->language->getLocale()->getName();
+            $text = $this->descriptions->describe($bytes, $language);
+            $this->cache->set($this->key($item) . '_alt_' . hash('sha256', $bytes), $text, [], 3600);
+        } catch (\Throwable $error) {
+            $this->logger->warning('No newsletter alt text for {item}: {type}', ['item' => $item->uid, 'type' => $error::class]);
+            throw new NewsletterException('Alt text request failed.', 1797770101, $error instanceof BudgetExceededException
+                ? 'webcon_newsletter.ai:error.budget' : 'webcon_newsletter.wizard:step5.alt.failed');
+        }
+    }
+
+    /** Null token requests a draft. With a token, null alt discards it. */
+    public function describe(Issue $issue, IssueItem $item, ?string $token, ?string $alt): void
+    {
+        $this->check($issue, $item);
+        $candidate = $this->collector->recheck($issue, $item);
+        if (!$candidate?->isIncluded() || (!$item->aiImageFileUid && $candidate->imageFileUid !== $item->imageFileUid)) {
+            throw new NewsletterException('Not public.', 1797770102, 'webcon_newsletter.ai:error.notPublic');
+        }
+        $file = $item->showImage && $item->picture() && $item->aiImageAlt === '' ? $this->images->undescribed($item->picture()) : null;
+        if ($file === null) {
+            throw new NewsletterException('Image changed.', 1797770103, 'webcon_newsletter.ai:error.imageGone');
+        }
+        $bytes = $file['bytes'];
+        if ($token === null) {
+            $this->suggestAlt($issue, $item, $bytes);
+            return;
+        }
+        if (($this->altPreview($item, $bytes)['token'] ?? null) !== $token) {
+            throw new NewsletterException('Stale draft.', 1797770104, 'webcon_newsletter.ai:error.imageGone');
+        }
+        if ($alt !== null && trim($alt) !== '') {
+            $this->items->update($issue, $item, ['ai_image_alt' => mb_substr(trim($alt), 0, 255)], $this->access->userId());
+        }
+        $this->cache->remove($this->key($item) . '_alt_' . hash('sha256', $bytes));
     }
 
     public function prepare(Issue $issue, IssueItem $item): void
@@ -97,6 +153,10 @@ readonly class ImageDrafts
             throw new NewsletterException('Image request failed.', 1766180232, $error instanceof BudgetExceededException
                 ? 'webcon_newsletter.ai:error.budget' : 'webcon_newsletter.ai:error.image');
         }
+        // Keep the image available for manual review even if vision is unavailable.
+        if ($this->canDescribe()) {
+            $this->suggestAlt($issue, $item, $jpeg);
+        }
     }
 
     /** A null description discards the draft. An empty one uses the item title. */
@@ -121,6 +181,7 @@ readonly class ImageDrafts
             ], $user);
             $this->log->add($issue->uid, $issue->pid, LogAction::AiImageAccepted, $user, ['item' => $item->uid, 'file' => $fileUid]);
         }
+        $this->cache->remove($key . '_alt_' . hash('sha256', $jpeg));
         $this->cache->remove($key);
     }
 

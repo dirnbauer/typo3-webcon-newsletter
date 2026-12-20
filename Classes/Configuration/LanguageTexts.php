@@ -19,5 +19,6 @@ final readonly class LanguageTexts
         public string $consent = '',
         public string $purpose = '',
         public array $topics = [],
+        public string $footerNote = '',
     ) {}
 }

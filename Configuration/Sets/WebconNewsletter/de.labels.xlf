@@ -943,5 +943,29 @@
                 <target>Eine Zeile je Liste, zum Beispiel „12: Produktneuigkeiten“.</target>
             </segment>
         </unit>
+        <unit id="settings.newsletter.texts.en.footerNote">
+            <segment state="final">
+                <source>Footer note (English)</source>
+                <target>Fußzeilenhinweis (Englisch)</target>
+            </segment>
+        </unit>
+        <unit id="settings.newsletter.texts.de.footerNote">
+            <segment state="final">
+                <source>Footer note (German)</source>
+                <target>Fußzeilenhinweis (Deutsch)</target>
+            </segment>
+        </unit>
+        <unit id="settings.newsletter.texts.hu.footerNote">
+            <segment state="final">
+                <source>Footer note (Hungarian)</source>
+                <target>Fußzeilenhinweis (Ungarisch)</target>
+            </segment>
+        </unit>
+        <unit id="settings.newsletter.texts.zh.footerNote">
+            <segment state="final">
+                <source>Footer note (Chinese)</source>
+                <target>Fußzeilenhinweis (Chinesisch)</target>
+            </segment>
+        </unit>
     </file>
 </xliff>

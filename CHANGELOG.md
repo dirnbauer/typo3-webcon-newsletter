@@ -11,6 +11,10 @@ programs.
 
 ### Added
 
+- In the design preview, editors can restore hidden images, request a private image or alt text draft, review the AI warning and edit the description before accepting it. Existing file descriptions take precedence.
+- Theme changes appear immediately and stay selected across the preview tabs, sizes and colour schemes. Newsletter images are processed before rendering so that opening the first preview requires no separate backend login for images.
+- The footer groups contact details with the address and supports a separate note per language.
+
 - Modules "Issues", "Master data" and "Client tests" under "Content > Newsletter".
 - A wizard that writes an issue in seven steps, with a four-eyes approval if wanted.
 - Content sources for pages and news, prepared selections in TypoScript, and an interface for own

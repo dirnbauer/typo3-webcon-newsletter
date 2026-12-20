@@ -1466,5 +1466,15 @@
                 <source>Brevo did not answer.</source>
             </segment>
         </unit>
+        <unit id="field.texts.footerNote.label">
+            <segment>
+                <source>Footer note ({language})</source>
+            </segment>
+        </unit>
+        <unit id="field.texts.footerNote.help">
+            <segment>
+                <source>If empty, the general footer note applies.</source>
+            </segment>
+        </unit>
     </file>
 </xliff>

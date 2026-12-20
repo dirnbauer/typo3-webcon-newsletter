@@ -1113,3 +1113,18 @@
   white-space: normal;
   text-align: start;
 }
+
+.nl-preview-picture {
+  padding: 0.75rem 1rem;
+  border: 1px solid var(--nl-line);
+  border-radius: 0.5rem;
+}
+
+.nl-preview-picture > strong {
+  margin-inline-end: 0.5rem;
+}
+
+.nl-preview-picture .nl-picture {
+  margin-top: 0.5rem;
+  padding-block: 0.5rem 0;
+}

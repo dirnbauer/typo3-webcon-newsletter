@@ -242,6 +242,6 @@ readonly class TextsStep implements StepInterface
             return null;
         }
 
-        return ['file' => $file, 'alt' => $item->aiImageFileUid ? ($item->aiImageAlt ?: $item->title) : trim(Cast::string($file->getProperty('alternative')))];
+        return ['file' => $file, 'alt' => trim(Cast::string($file->getProperty('alternative'))) ?: $item->aiImageAlt];
     }
 }

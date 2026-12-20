@@ -1759,5 +1759,17 @@
                 <target>Brevo 没有响应。</target>
             </segment>
         </unit>
+        <unit id="field.texts.footerNote.label">
+            <segment state="final">
+                <source>Footer note ({language})</source>
+                <target>页脚说明（{language}）</target>
+            </segment>
+        </unit>
+        <unit id="field.texts.footerNote.help">
+            <segment state="final">
+                <source>If empty, the general footer note applies.</source>
+                <target>留空时使用通用页脚说明。</target>
+            </segment>
+        </unit>
     </file>
 </xliff>

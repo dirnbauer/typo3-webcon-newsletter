@@ -137,6 +137,7 @@ readonly class MasterDataForm
                 ...$perLanguage('texts.%s.intro', 'textarea', 'texts.intro', 1500),
                 ...$perLanguage('texts.%s.reason', 'textarea', 'texts.reason', 500),
                 ...$perLanguage('texts.%s.closing', 'textarea', 'texts.closing', 500),
+                ...$perLanguage('texts.%s.footerNote', 'textarea', 'texts.footerNote', 500),
             ],
         ];
     }

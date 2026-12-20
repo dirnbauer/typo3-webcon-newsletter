@@ -11,7 +11,8 @@ from a list that follows Brevo's published reference.
 ## What it does
 
 - Collects single pages, everything below a page, news folders, or selections prepared in TypoScript
-- Crops existing pictures for the mail and offers an AI photo draft where an image is missing
+- Produces public image crops before rendering, including the first backend preview
+- Lets editors review missing pictures and alt text directly in step 5 and change themes without leaving the preview
 - Renders HTML and plain text in fifteen colour themes, light and dark
 - Runs 24 checks before the approval and again before the hand-over
 - Creates the campaign in Brevo, schedules it, reads state and statistics
@@ -20,7 +21,10 @@ from a list that follows Brevo's published reference.
 
 Brevo runs in dry-run mode by default. The environment variable
 `WEBCON_NEWSLETTER_FORCE_DRYRUN=1` locks an installation to it. AI requests are separate.
-Asking for a summary or picture sends published content to the configured provider and may incur costs.
+Asking for a summary, picture or description sends published content to the configured provider and may incur costs.
+With vision enabled, requesting a picture also requests a description of its crop in the issue language.
+An editor must review and accept each draft before it enters the mail. A description belongs to one
+newsletter item and leaves the original file metadata intact. Private drafts expire after one hour.
 
 ## Requirements
 

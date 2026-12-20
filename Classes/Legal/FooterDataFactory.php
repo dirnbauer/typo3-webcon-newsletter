@@ -44,7 +44,7 @@ readonly class FooterDataFactory
             privacyUrl: $this->urlBuilder->page($site, $language, $legal->privacyPid) ?? '',
             disclosureUrl: $austria && !$disclosureInImprint ? ($this->urlBuilder->page($site, $language, $legal->disclosurePid) ?? '') : '',
             disclosureInImprint: $disclosureInImprint,
-            note: $masterData->design->footerNote,
+            note: $masterData->textsFor($language->getLocale()->getLanguageCode())->footerNote ?: $masterData->design->footerNote,
             preferencesFormId: $masterData->updateFormId,
         );
     }

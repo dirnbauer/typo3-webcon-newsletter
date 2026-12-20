@@ -181,7 +181,7 @@ final readonly class WizardController
         }
         $this->flash($view, $result);
 
-        return new RedirectResponse($this->stepUri($site, $after, $number, $result->focus), 303);
+        return new RedirectResponse($this->stepUri($site, $after, $number, $result->focus, $query), 303);
     }
 
     /**
@@ -235,7 +235,7 @@ final readonly class WizardController
             'isLast' => $number === self::STEPS,
             'nextName' => $number < self::STEPS ? $this->labels->get(self::L . 'steps.' . ($number + 1)) : '',
             'isFirst' => $number === 1,
-            'action' => $this->stepUri($site, $issue, $number),
+            'action' => $this->stepUri($site, $issue, $number, '', $context->request->getQueryParams()),
             'token' => $this->formProtectionFactory->createFromRequest($context->request)->generateToken('webcon_newsletter', 'wizard', (string)($issue->uid ?? 0)),
             'errors' => $errors,
             'errorCount' => $this->labels->get(self::L . 'errors.title', ['count' => count($errors)]),
@@ -283,12 +283,18 @@ final readonly class WizardController
         };
     }
 
-    private function stepUri(Site $site, ?Issue $issue, int $step, string $focus = ''): string
+    /** @param array<mixed> $query */
+    private function stepUri(Site $site, ?Issue $issue, int $step, string $focus = '', array $query = []): string
     {
         return (string)$this->uriBuilder->buildUriFromRoute(self::ROUTE, array_filter([
             'site' => $site->getIdentifier(),
             'issue' => $issue->uid ?? 0,
             'step' => $issue === null ? 0 : $step,
+            ...($step === 5 ? [
+                'width' => ($query['width'] ?? '') === '360' ? '360' : '',
+                'scheme' => ($query['scheme'] ?? '') === 'dark' ? 'dark' : '',
+                'tab' => in_array($query['tab'] ?? '', ['text', 'source'], true) ? $query['tab'] : '',
+            ] : []),
             'focus' => $focus,
         ]));
     }

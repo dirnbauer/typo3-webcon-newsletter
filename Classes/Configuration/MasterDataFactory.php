@@ -59,6 +59,7 @@ readonly class MasterDataFactory
                 language: $language,
                 intro: $string('texts.' . $language . '.intro'),
                 reason: $string('texts.' . $language . '.reason'),
+                footerNote: $string('texts.' . $language . '.footerNote'),
                 closing: $string('texts.' . $language . '.closing'),
                 consent: $string('texts.' . $language . '.consent'),
                 purpose: $string('texts.' . $language . '.purpose'),

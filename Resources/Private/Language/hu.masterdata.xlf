@@ -1759,5 +1759,17 @@
                 <target>A Brevo nem válaszolt.</target>
             </segment>
         </unit>
+        <unit id="field.texts.footerNote.label">
+            <segment state="final">
+                <source>Footer note ({language})</source>
+                <target>Lábléc megjegyzése ({language})</target>
+            </segment>
+        </unit>
+        <unit id="field.texts.footerNote.help">
+            <segment state="final">
+                <source>If empty, the general footer note applies.</source>
+                <target>Ha üres, az általános láblécszöveg jelenik meg.</target>
+            </segment>
+        </unit>
     </file>
 </xliff>

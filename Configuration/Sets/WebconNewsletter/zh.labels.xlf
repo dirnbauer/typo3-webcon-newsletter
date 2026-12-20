@@ -943,5 +943,29 @@
                 <target>每个列表一行，例如“12: 产品新闻”。</target>
             </segment>
         </unit>
+        <unit id="settings.newsletter.texts.en.footerNote">
+            <segment state="final">
+                <source>Footer note (English)</source>
+                <target>页脚说明 (英语)</target>
+            </segment>
+        </unit>
+        <unit id="settings.newsletter.texts.de.footerNote">
+            <segment state="final">
+                <source>Footer note (German)</source>
+                <target>页脚说明 (德语)</target>
+            </segment>
+        </unit>
+        <unit id="settings.newsletter.texts.hu.footerNote">
+            <segment state="final">
+                <source>Footer note (Hungarian)</source>
+                <target>页脚说明 (匈牙利语)</target>
+            </segment>
+        </unit>
+        <unit id="settings.newsletter.texts.zh.footerNote">
+            <segment state="final">
+                <source>Footer note (Chinese)</source>
+                <target>页脚说明 (中文)</target>
+            </segment>
+        </unit>
     </file>
 </xliff>

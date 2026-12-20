@@ -157,7 +157,7 @@ final class EmailRendererTest extends TestCase
     }
 
     #[Test]
-    public function theFooterFollowsTheOrderOfThePlan(): void
+    public function theFooterGroupsTheContactDetailsWithTheAddress(): void
     {
         $html = EmailFixture::renderer()->render(EmailFixture::document('b0', 2))->html;
         $positions = array_map(static fn(string $needle): int|false => strpos($html, $needle), [
@@ -165,11 +165,11 @@ final class EmailRendererTest extends TestCase
             '{{ unsubscribe }}',
             'Northstar Advisory Group GmbH</strong>',
             'Beispielgasse 12/3, 1010 Wien, Österreich',
+            'E-Mail: office@example.org',
             'Registereintrag: Handelsgericht Wien, FN 000000 x',
             'UID: ATU00000000',
             'Vertreten durch: Mara Beispiel, Jonas Muster',
             'Medieninhaber und Herausgeber: Northstar Advisory Group GmbH, Wien',
-            'E-Mail: office@example.org',
             'Impressum und Offenlegung</a>',
             'Datenschutz</a>',
             'Webversion</a>',

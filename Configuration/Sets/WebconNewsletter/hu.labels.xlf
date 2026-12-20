@@ -943,5 +943,29 @@
                 <target>Listánként egy sor, például „12: Termékhírek”.</target>
             </segment>
         </unit>
+        <unit id="settings.newsletter.texts.en.footerNote">
+            <segment state="final">
+                <source>Footer note (English)</source>
+                <target>Lábléc megjegyzése (angol)</target>
+            </segment>
+        </unit>
+        <unit id="settings.newsletter.texts.de.footerNote">
+            <segment state="final">
+                <source>Footer note (German)</source>
+                <target>Lábléc megjegyzése (német)</target>
+            </segment>
+        </unit>
+        <unit id="settings.newsletter.texts.hu.footerNote">
+            <segment state="final">
+                <source>Footer note (Hungarian)</source>
+                <target>Lábléc megjegyzése (magyar)</target>
+            </segment>
+        </unit>
+        <unit id="settings.newsletter.texts.zh.footerNote">
+            <segment state="final">
+                <source>Footer note (Chinese)</source>
+                <target>Lábléc megjegyzése (kínai)</target>
+            </segment>
+        </unit>
     </file>
 </xliff>

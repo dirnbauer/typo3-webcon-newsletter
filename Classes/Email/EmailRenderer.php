@@ -150,7 +150,7 @@ readonly class EmailRenderer implements EmailRendererInterface
         $items = [];
         foreach ($document->items as $index => $item) {
             $url = $link($item->url);
-            $image = self::image($this->images->item($item->imageFileUid, $document->site, $item->title));
+            $image = self::image($this->images->item($item->imageFileUid, $document->site, $item->fallbackAlt ?: $item->title));
             if ($image !== null && $item->aiImageAlt !== null) {
                 $image['alt'] = $guard($labels['item_aiImage'] . ' ' . ($item->aiImageAlt ?: $item->title));
             }

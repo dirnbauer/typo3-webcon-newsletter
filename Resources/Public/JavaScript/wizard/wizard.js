@@ -91,6 +91,35 @@ function initCounters(scope = document) {
   });
 }
 
+// Preview the selection without saving a change or losing the chosen device.
+function initDesign() {
+  const panel = document.querySelector('.nl-design-preview');
+  if (!panel) {
+    return;
+  }
+  const frame = panel.querySelector('iframe.nl-frame');
+  const update = (link, preset) => {
+    const url = new URL(link);
+    url.searchParams.set('preset', preset);
+    return url.href;
+  };
+  document.querySelectorAll('input[name="preset"]').forEach((radio) => {
+    radio.addEventListener('change', () => {
+      if (!radio.checked) {
+        return;
+      }
+      if (!frame) {
+        window.location.assign(update(window.location.href, radio.value));
+        return;
+      }
+      frame.src = update(frame.src, radio.value);
+      panel.querySelectorAll('.nl-switch a, .nav-tabs a').forEach((link) => {
+        link.href = update(link.href, radio.value);
+      });
+    });
+  });
+}
+
 function initToggles() {
   document.querySelectorAll('[data-nl-toggle]').forEach((box) => {
     const target = document.getElementById(box.dataset.nlToggle);
@@ -288,6 +317,7 @@ if (root) {
   initFocus();
   initCounters();
   initToggles();
+  initDesign();
   initDraftToggles();
   initConfirms();
   if (form) {

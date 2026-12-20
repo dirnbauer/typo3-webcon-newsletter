@@ -1,0 +1,33 @@
+<html
+    xmlns:f="http://typo3.org/ns/TYPO3/CMS/Fluid/ViewHelpers"
+    xmlns:core="http://typo3.org/ns/TYPO3/CMS/Core/ViewHelpers"
+    data-namespace-typo3-fluid="true"
+>
+<f:variable name="l" value="webcon_newsletter.wizard:step3." />
+<f:if condition="{item.canGenerate} || {item.pictureDraft}">
+    <div class="nl-picture" id="{id}-picture" tabindex="-1">
+        <f:if condition="{item.pictureDraft}">
+            <p class="alert alert-warning" role="alert"><f:translate key="webcon_newsletter.wizard:step5.warning" /></p>
+            <div class="nl-picture-review">
+                <img src="data:image/jpeg;base64,{item.pictureDraft.data}" class="nl-thumb" width="550" height="275" alt="{f:translate(key: '{l}picture.preview')}" />
+                <div>
+                    <input type="hidden" name="items[{item.uid}][picture_token]" value="{item.pictureDraft.token}" />
+                    <label class="form-label" for="{id}-alt"><f:translate key="{l}picture.alt" /></label>
+                    <input type="text" class="form-control" id="{id}-alt" maxlength="255" name="items[{item.uid}][picture_alt]" value="{item.pictureDraft.alt}" placeholder="{item.title}" />
+                    <p class="form-text"><f:translate key="{l}picture.review" /></p>
+                    <button class="btn btn-primary btn-sm" type="submit" name="action" value="usePicture:{item.uid}"><f:translate key="{l}picture.accept" /></button>
+                    <button class="btn btn-default btn-sm" type="submit" name="action" value="discardPicture:{item.uid}"><f:translate key="{l}picture.discard" /></button>
+                </div>
+            </div>
+        </f:if>
+        <f:if condition="{item.canGenerate}">
+            <button class="btn btn-default btn-sm" type="submit" name="action" value="picture:{item.uid}" data-nl-picture="{f:translate(key: '{l}picture.wait')}">
+                <core:icon identifier="actions-image" size="small" />
+                <f:if condition="{item.pictureDraft}"><f:then><f:translate key="{l}picture.again" /></f:then><f:else><f:translate key="{l}picture.generate" /></f:else></f:if>
+            </button>
+            <span class="form-text" role="status"><f:translate key="{l}picture.help" /></span>
+        </f:if>
+    </div>
+</f:if>
+
+</html>

@@ -29,6 +29,7 @@ final class FooterText
             ];
         $groups = [
             [$footer->companyName, implode(', ', $footer->address)],
+            [$labelled('footer_email', $footer->email), $labelled('footer_phone', $footer->phone)],
             [
                 $labelled('footer_register', $register),
                 $labelled('footer_vatId', $footer->vatId),
@@ -37,7 +38,6 @@ final class FooterText
                 $labelled('footer_chamber', $footer->chamber),
             ],
             $media,
-            [$labelled('footer_email', $footer->email), $labelled('footer_phone', $footer->phone)],
         ];
         $groups = array_map(static fn(array $lines): array => array_values(array_filter(array_map(trim(...), $lines), static fn(string $line): bool => $line !== '')), $groups);
 

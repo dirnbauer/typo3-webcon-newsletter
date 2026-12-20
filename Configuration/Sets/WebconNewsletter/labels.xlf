@@ -786,5 +786,25 @@
                 <source>One per list, as "12: Product news".</source>
             </segment>
         </unit>
+        <unit id="settings.newsletter.texts.en.footerNote">
+            <segment>
+                <source>Footer note (English)</source>
+            </segment>
+        </unit>
+        <unit id="settings.newsletter.texts.de.footerNote">
+            <segment>
+                <source>Footer note (German)</source>
+            </segment>
+        </unit>
+        <unit id="settings.newsletter.texts.hu.footerNote">
+            <segment>
+                <source>Footer note (Hungarian)</source>
+            </segment>
+        </unit>
+        <unit id="settings.newsletter.texts.zh.footerNote">
+            <segment>
+                <source>Footer note (Chinese)</source>
+            </segment>
+        </unit>
     </file>
 </xliff>

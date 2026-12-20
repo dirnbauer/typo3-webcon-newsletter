@@ -55,28 +55,31 @@
 
                     <ul class="nav nav-tabs mb-3" aria-label="{f:translate(key: '{l}tabs')}">
                         <f:for each="{0: 'html', 1: 'text', 2: 'source'}" as="name">
-                            <li class="nav-item"><a class="nav-link{f:if(condition: '{tab} == {name}', then: ' active')}" href="{self}&tab={name}&width={width}&scheme={scheme}&focus=preview" {f:if(condition: '{tab} == {name}', then: 'aria-current="page"')}><f:translate key="{l}tab.{name}" /></a></li>
+                            <li class="nav-item"><a class="nav-link{f:if(condition: '{tab} == {name}', then: ' active')}" href="{self}&tab={name}&width={width}&scheme={scheme}&preset={preset}&focus=preview" {f:if(condition: '{tab} == {name}', then: 'aria-current="page"')}><f:translate key="{l}tab.{name}" /></a></li>
                         </f:for>
                     </ul>
 
                     <f:if condition="{tab} == 'html'">
                         <div class="nl-toolbar d-flex flex-wrap gap-3 mb-3">
                             <div class="nl-switch btn-group btn-group-sm" role="group" aria-label="{f:translate(key: '{l}width')}">
-                                <a class="btn btn-default{f:if(condition: '{width} == 600', then: ' active')}" href="{self}&width=600&scheme={scheme}&focus=preview" {f:if(condition: '{width} == 600', then: 'aria-current="true"')}><f:translate key="{l}width.600" /></a>
-                                <a class="btn btn-default{f:if(condition: '{width} == 360', then: ' active')}" href="{self}&width=360&scheme={scheme}&focus=preview" {f:if(condition: '{width} == 360', then: 'aria-current="true"')}><f:translate key="{l}width.360" /></a>
+                                <a class="btn btn-default{f:if(condition: '{width} == 600', then: ' active')}" href="{self}&width=600&scheme={scheme}&preset={preset}&focus=preview" {f:if(condition: '{width} == 600', then: 'aria-current="true"')}><f:translate key="{l}width.600" /></a>
+                                <a class="btn btn-default{f:if(condition: '{width} == 360', then: ' active')}" href="{self}&width=360&scheme={scheme}&preset={preset}&focus=preview" {f:if(condition: '{width} == 360', then: 'aria-current="true"')}><f:translate key="{l}width.360" /></a>
                             </div>
                             <f:if condition="{lightOnly}">
                                 <f:then><span class="form-text"><f:translate key="{l}scheme.lightOnly" /></span></f:then>
                                 <f:else>
                                     <div class="nl-switch btn-group btn-group-sm" role="group" aria-label="{f:translate(key: '{l}scheme')}">
-                                        <a class="btn btn-default{f:if(condition: '{scheme} == \'light\'', then: ' active')}" href="{self}&width={width}&scheme=light&focus=preview" {f:if(condition: '{scheme} == \'light\'', then: 'aria-current="true"')}><f:translate key="{l}scheme.light" /></a>
-                                        <a class="btn btn-default{f:if(condition: '{scheme} == \'dark\'', then: ' active')}" href="{self}&width={width}&scheme=dark&focus=preview" {f:if(condition: '{scheme} == \'dark\'', then: 'aria-current="true"')}><f:translate key="{l}scheme.dark" /></a>
+                                        <a class="btn btn-default{f:if(condition: '{scheme} == \'light\'', then: ' active')}" href="{self}&width={width}&scheme=light&preset={preset}&focus=preview" {f:if(condition: '{scheme} == \'light\'', then: 'aria-current="true"')}><f:translate key="{l}scheme.light" /></a>
+                                        <a class="btn btn-default{f:if(condition: '{scheme} == \'dark\'', then: ' active')}" href="{self}&width={width}&scheme=dark&preset={preset}&focus=preview" {f:if(condition: '{scheme} == \'dark\'', then: 'aria-current="true"')}><f:translate key="{l}scheme.dark" /></a>
                                     </div>
                                 </f:else>
                             </f:if>
                         </div>
+                        <f:if condition="{pictureRows}">
+                            <f:render partial="Backend/Wizard/PreviewPictures" arguments="{pictureRows: pictureRows, showPictures: showPictures}" />
+                        </f:if>
                         <div class="nl-frame-wrap nl-frame-wrap--{scheme}">
-                            <iframe class="nl-frame nl-frame--{width} nl-frame--{scheme}" src="{previewUri}&preset={preset}&scheme={scheme}" sandbox="" title="{f:translate(key: '{l}frame.title', arguments: {width: width})}" loading="lazy"></iframe>
+                            <iframe class="nl-frame nl-frame--{width} nl-frame--{scheme}" src="{previewUri}&preset={preset}&scheme={scheme}" sandbox="" title="{f:translate(key: '{l}frame.title', arguments: {width: width})}"></iframe>
                         </div>
                         <p class="form-text"><f:translate key="{l}frame.help" /><f:if condition="{hasLogo}"><f:else> <f:translate key="{l}frame.noLogo" /></f:else></f:if></p>
                     </f:if>

@@ -17,5 +17,6 @@ final readonly class EmailItem
         public int $imageFileUid = 0,
         public ?\DateTimeImmutable $date = null,
         public ?string $aiImageAlt = null,
+        public string $fallbackAlt = '',
     ) {}
 }
