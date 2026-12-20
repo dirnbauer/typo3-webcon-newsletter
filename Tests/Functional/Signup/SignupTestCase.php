@@ -54,8 +54,9 @@ abstract class SignupTestCase extends NewsletterTestCase
 
     /**
      * @param list<int> $listIds
+     * @param array<string, string|int|float|bool> $attributes
      */
-    protected function request(string $email = self::EMAIL, array $listIds = [], string $consent = 'Yes, please.', int $languageId = 0, string $client = ''): SubscriptionResult
+    protected function request(string $email = self::EMAIL, array $listIds = [], string $consent = 'Yes, please.', int $languageId = 0, string $client = '', array $attributes = []): SubscriptionResult
     {
         return $this->service()->request(new SubscriptionRequest(
             site: $this->site(),
@@ -66,6 +67,7 @@ abstract class SignupTestCase extends NewsletterTestCase
             languageId: $languageId,
             consentText: $consent,
             listIds: $listIds,
+            attributes: $attributes,
             clientAddress: $client,
         ));
     }

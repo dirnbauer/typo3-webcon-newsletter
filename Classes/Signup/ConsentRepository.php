@@ -46,10 +46,12 @@ readonly class ConsentRepository
         $row = is_array($row) ? Cast::map($row) : [];
         unset($row['uid']);
 
-        return $this->create([...$row, 'list_ids' => array_values($listIds), 'confirm_token_hash' => '']);
+        return $this->create([...$row, 'list_ids' => array_values($listIds), 'confirm_token_hash' => '', 'attributes' => null]);
     }
 
     /**
+     * The contact attributes go as soon as the record no longer waits for Brevo, whoever changes it.
+     *
      * @param array<string, mixed> $fields
      * @param list<ConsentState> $from empty: whatever the state is
      *
@@ -57,6 +59,9 @@ readonly class ConsentRepository
      */
     public function update(int $uid, array $fields, array $from = []): bool
     {
+        if (self::endsTheWait($fields)) {
+            $fields['attributes'] = null;
+        }
         $query = $this->query();
         $query->update(self::TABLE)->where($query->expr()->eq('uid', $query->createNamedParameter($uid, Connection::PARAM_INT)));
         if ($from !== []) {
@@ -273,6 +278,16 @@ readonly class ConsentRepository
     private static function values(QueryBuilder $query, array $cases): string
     {
         return implode(',', array_map(static fn(ConsentState|DeliveryState $case): string => $query->createNamedParameter($case->value), $cases));
+    }
+
+    /**
+     * @param array<string, mixed> $fields
+     */
+    private static function endsTheWait(array $fields): bool
+    {
+        return in_array($fields['delivery'] ?? null, [DeliveryState::Sent, DeliveryState::None], true)
+            || in_array($fields['state'] ?? null, [ConsentState::Confirmed, ConsentState::Withdrawn, ConsentState::Expired, ConsentState::Suppressed], true)
+            || ($fields['email'] ?? null) === '';
     }
 
     /**

@@ -1,0 +1,5 @@
+name: webconsulting/webcon-newsletter-powermail
+label: 'Newsletter: sign-up with Powermail forms'
+dependencies:
+  - webconsulting/webcon-newsletter
+  - in2code/powermail-main

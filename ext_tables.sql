@@ -91,6 +91,7 @@ CREATE TABLE tx_webconnewsletter_consent (
 	fe_user int(11) DEFAULT '0' NOT NULL,
 	consent_text text,
 	consent_text_hash varchar(64) DEFAULT '' NOT NULL,
+	attributes json DEFAULT NULL,
 	tracking_consent varchar(12) DEFAULT 'not_asked' NOT NULL,
 	ip_address varchar(45) DEFAULT '' NOT NULL,
 	requested_at bigint(20) DEFAULT '0' NOT NULL,
@@ -111,5 +112,6 @@ CREATE TABLE tx_webconnewsletter_consent (
 );
 
 CREATE TABLE fe_users (
-	tx_webconnewsletter_subscribe smallint(5) unsigned DEFAULT '0' NOT NULL
+	tx_webconnewsletter_subscribe smallint(5) unsigned DEFAULT '0' NOT NULL,
+	tx_webconnewsletter_proven varchar(64) DEFAULT '' NOT NULL
 );

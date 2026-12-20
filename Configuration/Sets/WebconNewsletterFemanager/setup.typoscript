@@ -1,0 +1,2 @@
+# Fills the empty partial "Fields/Newsletter" of Desiderio's registration and profile.
+plugin.tx_femanager.view.partialRootPaths.400 = EXT:webcon_newsletter/Resources/Private/Partials/Femanager/

@@ -19,7 +19,7 @@ return [
         'iconfile' => 'EXT:webcon_newsletter/Resources/Public/Icons/consent.svg',
     ],
     'types' => [
-        '0' => ['showitem' => 'site_identifier, email, list_ids, source, source_reference, page_uid, sys_language_uid, fe_user, consent_text, consent_text_hash, tracking_consent, ip_address, requested_at, confirm_token_hash, confirmed_at, verified_at, withdrawn_at, withdrawal_source, state, delivery, attempts, next_attempt_at, error_code'],
+        '0' => ['showitem' => 'site_identifier, email, list_ids, source, source_reference, page_uid, sys_language_uid, fe_user, consent_text, consent_text_hash, attributes, tracking_consent, ip_address, requested_at, confirm_token_hash, confirmed_at, verified_at, withdrawn_at, withdrawal_source, state, delivery, attempts, next_attempt_at, error_code'],
     ],
     'columns' => [
         'site_identifier' => ['label' => 'webcon_newsletter.db:tx_webconnewsletter_consent.site_identifier', 'config' => ['type' => 'input', 'readOnly' => true]],
@@ -32,6 +32,7 @@ return [
         'fe_user' => ['label' => 'webcon_newsletter.db:tx_webconnewsletter_consent.fe_user', 'config' => ['type' => 'number', 'readOnly' => true]],
         'consent_text' => ['label' => 'webcon_newsletter.db:tx_webconnewsletter_consent.consent_text', 'config' => ['type' => 'text', 'rows' => 5, 'readOnly' => true]],
         'consent_text_hash' => ['label' => 'webcon_newsletter.db:tx_webconnewsletter_consent.consent_text_hash', 'config' => ['type' => 'input', 'readOnly' => true]],
+        'attributes' => ['label' => 'webcon_newsletter.db:tx_webconnewsletter_consent.attributes', 'config' => ['type' => 'json', 'readOnly' => true]],
         'tracking_consent' => ['label' => 'webcon_newsletter.db:tx_webconnewsletter_consent.tracking_consent', 'config' => ['type' => 'input', 'readOnly' => true]],
         'ip_address' => ['label' => 'webcon_newsletter.db:tx_webconnewsletter_consent.ip_address', 'config' => ['type' => 'input', 'readOnly' => true]],
         'requested_at' => ['label' => 'webcon_newsletter.db:tx_webconnewsletter_consent.requested_at', 'config' => ['type' => 'datetime', 'readOnly' => true]],

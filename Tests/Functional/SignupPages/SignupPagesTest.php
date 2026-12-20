@@ -64,7 +64,7 @@ final class SignupPagesTest extends NewsletterTestCase
             self::assertSame([], array_diff($this->contentTypes($statusPage, 0), $this->get(PageBlueprint::class)->contentTypes()));
         }
         self::assertSame('Please check your inbox', $this->page(StatusPage::Pending->slug(), 0)['title']);
-        self::assertSame('Bitte sehen Sie in Ihr Postfach', $this->page(StatusPage::Pending->slug(), 1)['title']);
+        self::assertSame('Bitte prüfen Sie Ihr Postfach', $this->page(StatusPage::Pending->slug(), 1)['title']);
         self::assertSame(4, Cast::int($this->page(PageSeeder::PARENT_SLUG, 1)['doktype']));
         self::assertSame(2, $this->countRows('how_to_steps_items', ['sys_language_uid' => 1]));
         self::assertSame(0, $this->countRows('sys_redirect', []), 'Creating pages must not leave redirects behind.');

@@ -155,7 +155,7 @@ readonly class SubscriptionService implements SubscriptionServiceInterface
             // Another list within ten minutes: one mail now, the next one later.
             return new SubscriptionResult(SubscriptionOutcome::Queued, StatusPage::Pending, null, $record->uid);
         }
-        $outcome = $this->sender->sendRequest($request->site, $record, $request->attributes);
+        $outcome = $this->sender->sendRequest($request->site, $record);
         $this->contactLookup->forget($request->site, $email);
         $stored = $this->repository->find($record->uid);
         if ($outcome === SubscriptionOutcome::InvalidInput) {
@@ -350,6 +350,7 @@ readonly class SubscriptionService implements SubscriptionServiceInterface
             'tracking_consent' => $request->trackingConsent,
             'ip_address' => $masterData->signup->storeIp ? mb_substr($request->clientAddress, 0, 45) : '',
             'requested_at' => time(),
+            'attributes' => $request->attributes ?: null,
         ];
     }
 

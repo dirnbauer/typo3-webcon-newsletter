@@ -1,0 +1,3 @@
+# Runs for every Powermail form and acts only where the plugin says so. It answers with a redirect,
+# so it comes after all other finishers but Powermail's own redirect.
+plugin.tx_powermail.settings.setup.finishers.9000.class = Webconsulting\WebconNewsletter\Signup\Powermail\NewsletterFinisher

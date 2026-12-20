@@ -124,7 +124,7 @@ final class ConfirmEndpointTest extends SignupTestCase
         $german = $this->executeFrontendSubRequest(new InternalRequest('https://newsletter.example/de/_newsletter/status/pending'));
 
         self::assertStringContainsString('<h1>Please check your inbox</h1>', (string)$english->getBody());
-        self::assertStringContainsString('<title>Bitte sehen Sie in Ihr Postfach</title>', (string)$german->getBody());
+        self::assertStringContainsString('<title>Bitte prüfen Sie Ihr Postfach</title>', (string)$german->getBody());
         self::assertStringContainsString('<html lang="de', (string)$german->getBody());
         self::assertStringNotContainsString('newsletter-demo=1', (string)$english->getBody());
         self::assertSame('noindex', $english->getHeaderLine('X-Robots-Tag'));

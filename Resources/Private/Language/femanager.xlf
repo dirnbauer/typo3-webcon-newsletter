@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<xliff version="2.0" xmlns="urn:oasis:names:tc:xliff:document:2.0" srcLang="en">
+    <file id="webcon_newsletter.femanager">
+        <unit id="state.subscribed">
+            <segment>
+                <source>Subscribed</source>
+            </segment>
+        </unit>
+        <unit id="state.pending">
+            <segment>
+                <source>Confirmation pending: check your inbox</source>
+            </segment>
+        </unit>
+        <unit id="state.not_subscribed">
+            <segment>
+                <source>Not subscribed</source>
+            </segment>
+        </unit>
+        <unit id="state.unknown">
+            <segment>
+                <source>The state cannot be read right now. Your choice is kept.</source>
+            </segment>
+        </unit>
+        <unit id="field.legend">
+            <segment>
+                <source>Newsletter</source>
+            </segment>
+        </unit>
+        <unit id="field.state">
+            <segment>
+                <source>Your subscription:</source>
+            </segment>
+        </unit>
+        <unit id="notice.pending">
+            <segment>
+                <source>Newsletter: if this address is not subscribed yet, an e-mail with a link arrives within a few minutes. The subscription begins when you open that link.</source>
+            </segment>
+        </unit>
+        <unit id="notice.unsubscribed">
+            <segment>
+                <source>Your account no longer asks for the newsletter. If one still arrives, use the link at its end.</source>
+            </segment>
+        </unit>
+        <unit id="notice.error">
+            <segment>
+                <source>Your newsletter subscription could not be changed. Please try again later.</source>
+            </segment>
+        </unit>
+        <unit id="db.subscribe">
+            <segment>
+                <source>Wants the newsletter</source>
+            </segment>
+        </unit>
+        <unit id="db.subscribe.description">
+            <segment>
+                <source>What the member chose in the form. Brevo holds who is really subscribed.</source>
+            </segment>
+        </unit>
+    </file>
+</xliff>

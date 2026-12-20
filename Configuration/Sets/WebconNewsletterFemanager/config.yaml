@@ -1,0 +1,8 @@
+name: webconsulting/webcon-newsletter-femanager
+label: 'Newsletter: checkbox in the registration and profile of femanager'
+dependencies:
+  - webconsulting/webcon-newsletter
+  # The checkbox is built from Desiderio's components and sits in its forms for members.
+  - webconsulting/desiderio-members
+optionalDependencies:
+  - webconsulting/site-package-members

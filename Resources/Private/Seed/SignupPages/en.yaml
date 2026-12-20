@@ -5,17 +5,17 @@ parent: Newsletter
 contact: Write to us
 pending:
   title: Please check your inbox
-  lead: 'We have sent you an e-mail with a link. Your subscription starts when you open that link.'
+  lead: 'If this address is not subscribed yet, an e-mail with a link arrives within a few minutes. The subscription begins when you open that link.'
   steps:
     header: What happens next
     items:
       - title: Open the e-mail
-        content: 'It arrives within a few minutes. Its subject asks you to confirm your subscription.'
+        content: 'Its subject asks you to confirm your subscription.'
       - title: Open the link in it
         content: 'This shows us that the address is yours. After that you see the confirmation on this website.'
   help:
     header: 'No e-mail after ten minutes?'
-    content: 'Look in the spam folder first. If the e-mail is not there either, write to us and we will help you.'
+    content: 'Look in the spam folder first. An address that is already subscribed gets no e-mail. If you are not sure, write to us and we will help you.'
   demo:
     header: 'Demo: no e-mail is sent'
     description_text: 'This website only shows how a sign-up works. The button stands for the link in the e-mail.'
@@ -76,7 +76,7 @@ preferences:
     items:
       - icon: mail
         title: Through the newsletter
-        description: 'Open a newsletter you received and choose “Manage preferences” at the end. This works without an account.'
+        description: 'At the end of every newsletter is the link to unsubscribe. If it also says “Manage preferences”, you can change your topics and your address there, without an account.'
       - icon: user
         title: Through your account
         description: 'If you have an account on this website, log in and change the newsletter settings in your profile.'

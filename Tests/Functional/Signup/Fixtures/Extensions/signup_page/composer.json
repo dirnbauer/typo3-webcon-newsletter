@@ -1,0 +1,18 @@
+{
+    "name": "webconsulting/signup-page",
+    "type": "typo3-cms-extension",
+    "description": "Fixture: a page that shows its content elements",
+    "license": "GPL-2.0-or-later",
+    "require": {
+        "typo3/cms-core": "^14.3"
+    },
+    "extra": {
+        "typo3/cms": {
+            "extension-key": "signup_page",
+            "version": "1.0.0",
+            "Package": {
+                "providesPackages": {}
+            }
+        }
+    }
+}

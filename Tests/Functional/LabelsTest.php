@@ -24,7 +24,7 @@ final class LabelsTest extends NewsletterTestCase
         foreach ($files as $file) {
             if ($file instanceof \SplFileInfo && $file->getExtension() === 'php') {
                 // A reference that ends in a dot is completed at run time.
-                preg_match_all('/\'(webcon_newsletter\.(?:domain|db|modules|sources|handover|preflight|ai):[\w.]*\w)\'/', (string)file_get_contents($file->getPathname()), $found);
+                preg_match_all('/\'(webcon_newsletter\.(?:domain|db|modules|sources|handover|preflight|ai|wizard|issues|powermail|femanager):[\w.]*\w)\'/', (string)file_get_contents($file->getPathname()), $found);
                 array_push($labels, ...$found[1]);
             }
         }

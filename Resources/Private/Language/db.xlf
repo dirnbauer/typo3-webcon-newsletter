@@ -376,6 +376,11 @@
                 <source>Consent text hash</source>
             </segment>
         </unit>
+        <unit id="tx_webconnewsletter_consent.attributes">
+            <segment>
+                <source>Contact attributes, until Brevo has them</source>
+            </segment>
+        </unit>
         <unit id="tx_webconnewsletter_consent.tracking_consent">
             <segment>
                 <source>Tracking consent</source>

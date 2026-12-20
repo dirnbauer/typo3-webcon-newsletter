@@ -224,6 +224,63 @@ final class SubscriptionServiceTest extends SignupTestCase
     }
 
     #[Test]
+    public function theAttributesWaitWithTheRequestAndGoWhenBrevoHasThem(): void
+    {
+        $attributes = ['FIRSTNAME' => 'Example', 'VIP' => true, 'VISITS' => 3];
+        $this->brevoKnowsNobody();
+        $this->http()->answer(503);
+        $uid = $this->request(attributes: $attributes)->consentUid;
+        self::assertSame($attributes, $this->record($uid)->attributes);
+
+        $this->change($uid, ['next_attempt_at' => time() - 1]);
+        $this->brevoKnowsNobody();
+        $this->http()->answer(201);
+        $this->retry();
+
+        self::assertSame($attributes, $this->sentAttributes(3));
+        self::assertNull($this->rows()[0]['attributes']);
+    }
+
+    #[Test]
+    public function sendAgainSendsTheAttributesToo(): void
+    {
+        $this->writeSite(['newsletter' => [...self::LIVE['newsletter'], 'signup' => ['listIds' => ['7']]]]);
+        $uid = $this->request(attributes: ['FIRSTNAME' => 'Example'])->consentUid;
+        self::assertSame(['FIRSTNAME' => 'Example'], $this->record($uid)->attributes);
+
+        $this->writeSite(self::LIVE);
+        $this->brevoKnowsNobody();
+        $this->http()->answer(201);
+        $this->get(RequestSender::class)->sendAgain($this->site(), $uid);
+
+        self::assertSame(['FIRSTNAME' => 'Example'], $this->sentAttributes(1));
+        self::assertNull($this->rows()[0]['attributes']);
+    }
+
+    #[Test]
+    public function aRequestThatIsNotWaitingHoldsNoAttributes(): void
+    {
+        $attributes = ['FIRSTNAME' => 'Example'];
+        $this->brevoKnowsNobody();
+        $this->http()->answer(201);
+        $this->request('accepted@example.org', attributes: $attributes);
+        $this->brevoKnows(blocked: true);
+        $this->request('blocked@example.org', attributes: $attributes);
+        $this->http()->answer(503);
+        $expired = $this->request('expired@example.org', attributes: $attributes)->consentUid;
+        $this->change($expired, ['requested_at' => time() - 31 * 86400]);
+        $this->http()->answer(503);
+        $this->request('withdrawn@example.org', attributes: $attributes);
+        $this->brevoKnowsNobody();
+        $this->service()->withdraw(new WithdrawalRequest($this->site(), 'withdrawn@example.org', WithdrawalSource::Profile));
+
+        $this->expire();
+
+        self::assertSame(['accepted@example.org', 'blocked@example.org', '', 'withdrawn@example.org'], array_column($this->rows(), 'email'));
+        self::assertSame([null, null, null, null], array_column($this->rows(), 'attributes'));
+    }
+
+    #[Test]
     public function aWithdrawalTakesTheAddressOffTheListsOfTheRecordAndNoOther(): void
     {
         $uid = $this->subscribed([7, 8]);
@@ -405,6 +462,13 @@ final class SubscriptionServiceTest extends SignupTestCase
         $status = $report->getStatus()['test'];
         self::assertStringContainsString('NL-5002', $status->getMessage());
         self::assertStringContainsString('No request is waiting.', $status->getMessage());
+    }
+
+    private function sentAttributes(int $request): mixed
+    {
+        $body = $this->http()->requests[$request]['body'] ?? null;
+
+        return is_array($body) ? $body['attributes'] ?? null : null;
     }
 
     /**

@@ -2,17 +2,17 @@ parent: Hírlevél
 contact: Írjon nekünk
 pending:
   title: Kérjük, nézze meg a postafiókját
-  lead: 'Küldtünk Önnek egy e-mailt egy hivatkozással. A feliratkozás akkor lép életbe, amikor megnyitja ezt a hivatkozást.'
+  lead: 'Ha ez a cím még nincs feliratkozva, néhány percen belül érkezik egy e-mail egy hivatkozással. A feliratkozás akkor kezdődik, amikor megnyitja ezt a hivatkozást.'
   steps:
     header: A következő lépések
     items:
       - title: Nyissa meg az e-mailt
-        content: 'Néhány percen belül megérkezik. A tárgya a feliratkozás megerősítését kéri.'
+        content: 'A tárgya a feliratkozás megerősítését kéri.'
       - title: Nyissa meg a benne lévő hivatkozást
         content: 'Ebből tudjuk, hogy a cím az Öné. Ezután ezen a webhelyen megjelenik a visszaigazolás.'
   help:
     header: Tíz perc múlva sincs e-mail?
-    content: 'Először nézze meg a levélszemét mappát. Ha ott sincs, írjon nekünk, és segítünk.'
+    content: 'Először nézze meg a levélszemét mappát. Egy már feliratkozott cím nem kap e-mailt. Ha nem biztos benne, írjon nekünk, és segítünk.'
   demo:
     header: 'Bemutató: nem küldünk e-mailt'
     description_text: 'Ez a webhely csak azt mutatja be, hogyan működik a feliratkozás. A gomb az e-mailben lévő hivatkozást helyettesíti.'
@@ -73,7 +73,7 @@ preferences:
     items:
       - icon: mail
         title: A hírlevélen keresztül
-        description: 'Nyisson meg egy korábban kapott hírlevelet, és a végén válassza a „Beállítások kezelése” hivatkozást. Ehhez nem kell fiók.'
+        description: 'Minden hírlevél végén ott van a leiratkozás hivatkozása. Ha ott a „Beállítások kezelése” is szerepel, ott fiók nélkül módosíthatja a témáit és a címét.'
       - icon: user
         title: A fiókján keresztül
         description: 'Ha van fiókja ezen a webhelyen, jelentkezzen be, és a profiljában módosítsa a hírlevél beállításait.'

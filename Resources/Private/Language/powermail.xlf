@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<xliff version="2.0" xmlns="urn:oasis:names:tc:xliff:document:2.0" srcLang="en">
+    <file id="webcon_newsletter.powermail">
+        <unit id="plugin.newsletter">
+            <segment>
+                <source>Sign up for the newsletter through Brevo</source>
+            </segment>
+        </unit>
+        <unit id="plugin.newsletter.description">
+            <segment>
+                <source>Brevo sends the confirmation mail, and the visitor lands on the page “Please check your inbox”. Leave Powermail’s own double opt-in off: with both on, no sign-up is made.</source>
+            </segment>
+        </unit>
+        <unit id="plugin.list">
+            <segment>
+                <source>Newsletter list</source>
+            </segment>
+        </unit>
+        <unit id="plugin.list.default">
+            <segment>
+                <source>The site’s default list</source>
+            </segment>
+        </unit>
+        <unit id="plugin.list.unknown">
+            <segment>
+                <source>List {id} (not found in Brevo)</source>
+            </segment>
+        </unit>
+        <unit id="plugin.email">
+            <segment>
+                <source>Marker of the e-mail field</source>
+            </segment>
+        </unit>
+        <unit id="plugin.consent">
+            <segment>
+                <source>Marker of the consent checkbox</source>
+            </segment>
+        </unit>
+        <unit id="plugin.consent.description">
+            <segment>
+                <source>A sign-up is made only when this box is ticked. Its label is stored as the consent text. Empty: the form itself is the sign-up.</source>
+            </segment>
+        </unit>
+        <unit id="plugin.only">
+            <segment>
+                <source>This form only collects sign-ups</source>
+            </segment>
+        </unit>
+        <unit id="plugin.only.description">
+            <segment>
+                <source>Powermail then stores no copy and sends no mails. The consent record is the one record.</source>
+            </segment>
+        </unit>
+    </file>
+</xliff>

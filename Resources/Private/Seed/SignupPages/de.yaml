@@ -1,18 +1,18 @@
 parent: Newsletter
 contact: Schreiben Sie uns
 pending:
-  title: Bitte sehen Sie in Ihr Postfach
-  lead: 'Wir haben Ihnen eine E-Mail mit einem Link geschickt. Ihr Abonnement beginnt, wenn Sie diesen Link öffnen.'
+  title: Bitte prüfen Sie Ihr Postfach
+  lead: 'Wenn diese Adresse noch nicht angemeldet ist, kommt in wenigen Minuten eine E-Mail mit einem Link. Das Abonnement beginnt, wenn Sie diesen Link öffnen.'
   steps:
     header: So geht es weiter
     items:
       - title: E-Mail öffnen
-        content: 'Sie kommt in wenigen Minuten an. Der Betreff bittet Sie, Ihr Abonnement zu bestätigen.'
+        content: 'Der Betreff bittet Sie, Ihr Abonnement zu bestätigen.'
       - title: Link in der E-Mail öffnen
         content: 'Damit wissen wir, dass die Adresse Ihnen gehört. Danach sehen Sie die Bestätigung auf dieser Website.'
   help:
     header: Nach zehn Minuten keine E-Mail?
-    content: 'Sehen Sie zuerst im Spam-Ordner nach. Ist die E-Mail auch dort nicht, schreiben Sie uns. Wir helfen Ihnen.'
+    content: 'Sehen Sie zuerst im Spam-Ordner nach. Eine Adresse, die schon angemeldet ist, bekommt keine E-Mail. Wenn Sie unsicher sind, schreiben Sie uns. Wir helfen Ihnen.'
   demo:
     header: 'Demo: Es wird keine E-Mail verschickt'
     description_text: 'Diese Website zeigt nur, wie eine Anmeldung abläuft. Die Schaltfläche steht für den Link in der E-Mail.'
@@ -73,7 +73,7 @@ preferences:
     items:
       - icon: mail
         title: Über den Newsletter
-        description: 'Öffnen Sie einen Newsletter, den Sie erhalten haben, und wählen Sie am Ende „Einstellungen verwalten“. Dafür brauchen Sie kein Konto.'
+        description: 'Am Ende jedes Newsletters steht der Link zum Abbestellen. Steht dort auch „Einstellungen verwalten“, ändern Sie darüber Ihre Themen und Ihre Adresse, ohne Konto.'
       - icon: user
         title: Über Ihr Konto
         description: 'Wenn Sie auf dieser Website ein Konto haben, melden Sie sich an und ändern Sie die Newsletter-Einstellungen in Ihrem Profil.'

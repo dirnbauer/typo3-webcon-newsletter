@@ -1,0 +1,51 @@
+# Five fields at the end of the first tab of the Powermail plugin. Powermail reads them for a plugin
+# that exists, so they appear after a new plugin was saved for the first time.
+tx_powermail.flexForm.addField {
+  settings\.flexform\.main\.newsletter {
+    _sheet = main
+    label = webcon_newsletter.powermail:plugin.newsletter
+    description = webcon_newsletter.powermail:plugin.newsletter.description
+    config.type = check
+    config.renderType = checkboxToggle
+    config.default = 0
+  }
+
+  settings\.flexform\.main\.newsletterList {
+    _sheet = main
+    label = webcon_newsletter.powermail:plugin.list
+    config {
+      type = select
+      renderType = selectSingle
+      items.0.label = webcon_newsletter.powermail:plugin.list.default
+      items.0.value = 0
+      itemsProcessors.10.class = Webconsulting\WebconNewsletter\Signup\Powermail\ListItemsProvider
+      default = 0
+    }
+  }
+
+  settings\.flexform\.main\.newsletterEmail {
+    _sheet = main
+    label = webcon_newsletter.powermail:plugin.email
+    config.type = input
+    config.eval = trim
+    config.default = email
+  }
+
+  settings\.flexform\.main\.newsletterConsent {
+    _sheet = main
+    label = webcon_newsletter.powermail:plugin.consent
+    description = webcon_newsletter.powermail:plugin.consent.description
+    config.type = input
+    config.eval = trim
+    config.default = newsletter
+  }
+
+  settings\.flexform\.main\.newsletterOnly {
+    _sheet = main
+    label = webcon_newsletter.powermail:plugin.only
+    description = webcon_newsletter.powermail:plugin.only.description
+    config.type = check
+    config.renderType = checkboxToggle
+    config.default = 0
+  }
+}

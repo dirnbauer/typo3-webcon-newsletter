@@ -1,0 +1,47 @@
+<html
+    xmlns:f="http://typo3.org/ns/TYPO3/CMS/Fluid/ViewHelpers"
+    xmlns:d="http://typo3.org/ns/Webconsulting/Desiderio/Components/ComponentCollection"
+    xmlns:newsletter="http://typo3.org/ns/Webconsulting/WebconNewsletter/Signup/Femanager"
+    data-namespace-typo3-fluid="true"
+>
+<f:comment>
+    Never ticked in advance and never required. The label is the consent text of the master data. In
+    the profile the state in words stands below it.
+</f:comment>
+<f:argument name="user" type="object" optional="{true}" />
+
+<f:variable name="newsletter" value="{newsletter:state(user: user)}" />
+<f:if condition="{newsletter.consent}">
+    <f:variable name="checkboxClass"><d:atom.controlClass slot="checkboxInput" /></f:variable>
+    <f:variable name="checkClass"><d:atom.controlClass slot="checkboxIcon" /></f:variable>
+    <f:variable name="textClass"><d:atom.controlClass slot="optionText" /></f:variable>
+
+    <d:molecule.fieldSet>
+        <d:molecule.fieldLegend class="text-base"><f:translate key="webcon_newsletter.femanager:field.legend" /></d:molecule.fieldLegend>
+        <d:molecule.field role="">
+            <d:molecule.optionLabel for="femanager_field_newsletter">
+                <d:molecule.checkboxControl>
+                    <f:form.checkbox
+                        id="femanager_field_newsletter"
+                        property="txWebconnewsletterSubscribe"
+                        value="1"
+                        class="{checkboxClass -> f:format.trim()}"
+                        aria="{describedby: 'femanager_newsletter_purpose{f:if(condition: newsletter.state, then: \' femanager_newsletter_state\')}'}" />
+                    <d:atom.icon name="check" size="sm" class="{checkClass -> f:format.trim()}" />
+                </d:molecule.checkboxControl>
+                <span data-slot="label" class="{textClass -> f:format.trim()}">{newsletter.consent}</span>
+            </d:molecule.optionLabel>
+            <p id="femanager_newsletter_purpose" class="text-xs text-muted-foreground">{newsletter.purpose}</p>
+            <f:if condition="{newsletter.state}">
+                <p id="femanager_newsletter_state" class="text-xs">
+                    <f:translate key="webcon_newsletter.femanager:field.state" />
+                    <f:if condition="{newsletter.inbox}">
+                        <f:then><d:atom.link href="{newsletter.inbox}" variant="underline"><f:translate key="webcon_newsletter.femanager:{newsletter.state}" /></d:atom.link></f:then>
+                        <f:else><strong class="font-medium"><f:translate key="webcon_newsletter.femanager:{newsletter.state}" /></strong></f:else>
+                    </f:if>
+                </p>
+            </f:if>
+        </d:molecule.field>
+    </d:molecule.fieldSet>
+</f:if>
+</html>

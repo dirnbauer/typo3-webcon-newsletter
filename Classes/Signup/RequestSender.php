@@ -71,10 +71,7 @@ readonly class RequestSender
         return true;
     }
 
-    /**
-     * @param array<string, string|int|float|bool> $attributes
-     */
-    public function sendRequest(Site $site, ConsentRecord $record, array $attributes = []): SubscriptionOutcome
+    public function sendRequest(Site $site, ConsentRecord $record): SubscriptionOutcome
     {
         try {
             $contact = $this->contactLookup->fresh($site, $record->email);
@@ -100,7 +97,7 @@ readonly class RequestSender
                 listIds: $listIds,
                 templateId: $templateId,
                 redirectionUrl: $this->confirmationUrl($site, $record),
-                attributes: $attributes,
+                attributes: $record->attributes,
                 trackingConsent: $record->trackingConsent === TrackingConsent::NotAsked ? null : $record->trackingConsent === TrackingConsent::Yes,
             ));
         } catch (TransportException $error) {

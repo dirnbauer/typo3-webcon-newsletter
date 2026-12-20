@@ -1,0 +1,9 @@
+# The sample form of "newsletter:powermail:seed". The consent text and the purpose line come from the
+# master data. After seeding, the texts belong to the editors.
+title: Newsletter sign-up (Brevo)
+step: Your details
+lead: Enter your address and tick the box. You will then get an e-mail in which you confirm your subscription.
+email: E-mail address
+consent: Newsletter
+captcha: Spam protection
+submit: Subscribe to the newsletter

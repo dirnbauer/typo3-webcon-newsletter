@@ -1,0 +1,4 @@
+name: webconsulting/signup-page
+label: 'Fixture: a page that shows its content elements'
+dependencies:
+  - typo3/fluid-styled-content

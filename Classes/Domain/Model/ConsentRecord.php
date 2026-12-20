@@ -18,6 +18,7 @@ final readonly class ConsentRecord
     /**
      * @param string $email empty once an unconfirmed request has expired
      * @param list<int> $listIds
+     * @param array<string, string|int|float|bool> $attributes contact attributes, only while the request waits for Brevo
      * @param string $ipAddress empty unless "newsletter.signup.storeIp" is on
      */
     public function __construct(
@@ -47,6 +48,7 @@ final readonly class ConsentRecord
         public int $attempts,
         public ?\DateTimeImmutable $nextAttemptAt,
         public ?ErrorCode $errorCode,
+        public array $attributes = [],
     ) {}
 
     /**
@@ -80,6 +82,7 @@ final readonly class ConsentRecord
             attempts: Cast::int($row['attempts'] ?? 0),
             nextAttemptAt: Cast::time($row['next_attempt_at'] ?? 0),
             errorCode: ErrorCode::tryFrom(Cast::string($row['error_code'] ?? '')),
+            attributes: array_filter(Cast::map(Cast::json($row['attributes'] ?? null)), is_scalar(...)),
         );
     }
 }
