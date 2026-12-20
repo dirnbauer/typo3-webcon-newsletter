@@ -78,7 +78,7 @@ final class TranslationsTest extends TestCase
             $title = 'Design & 100% {Fluid}';
             $label = \MessageFormatter::formatMessage($element === 'source' ? 'en' : substr($file, 0, 2), $units['item.readTitle'], ['title' => $title]);
             self::assertIsString($label, $file);
-            self::assertStringStartsWith($units['item.read'], $label, $file);
+            self::assertTrue(str_starts_with($label, $units['item.read']), $file);
             self::assertStringContainsString($title, $label, $file);
         }
     }
