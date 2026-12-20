@@ -1,0 +1,132 @@
+<html
+    xmlns:f="http://typo3.org/ns/TYPO3/CMS/Fluid/ViewHelpers"
+    xmlns:core="http://typo3.org/ns/TYPO3/CMS/Core/ViewHelpers"
+    data-namespace-typo3-fluid="true"
+>
+<f:layout name="Module" />
+<f:section name="Content">
+<f:variable name="l" value="webcon_newsletter.issues:" />
+<div class="nl-wizard" data-nl-wizard data-nl-focus="">
+    <h1><f:translate key="{l}heading" arguments="{site: siteTitle}" /></h1>
+    <f:render partial="Backend/Banner" arguments="{_all}" />
+
+    <f:if condition="{total}">
+        <f:then>
+            <form method="get" action="{filterAction}" class="nl-filter">
+                <f:comment>The route of a module is in its address: a GET form would drop it, so the fields carry it.</f:comment>
+                <f:for each="{filterFields}" as="value" key="name"><input type="hidden" name="{name}" value="{value}" /></f:for>
+                <label class="form-label" for="state"><f:translate key="{l}filter" /></label>
+                <select class="form-select nl-input-small" id="state" name="state">
+                    <option value=""><f:translate key="{l}filter.all" /></option>
+                    <f:for each="{states}" as="state">
+                        <option value="{state.value}" {f:if(condition: state.selected, then: 'selected="selected"')}>{state.label}</option>
+                    </f:for>
+                </select>
+                <button type="submit" class="btn btn-default"><f:translate key="{l}filter.apply" /></button>
+                <span class="form-text" role="status">{countText}</span>
+            </form>
+
+            <f:if condition="{issues}">
+                <f:then>
+                    <form method="post" action="{action}">
+                        <input type="hidden" name="__token" value="{token}" />
+                        <div class="table-fit nl-table-wrap">
+                            <table class="table table-striped table-hover nl-table nl-table--issues">
+                                <caption class="visually-hidden"><f:translate key="{l}caption" arguments="{site: siteTitle}" /></caption>
+                                <thead>
+                                    <tr>
+                                        <th scope="col"><f:translate key="{l}column.name" /></th>
+                                        <th scope="col"><f:translate key="{l}column.issueDate" /></th>
+                                        <th scope="col"><f:translate key="{l}column.language" /></th>
+                                        <th scope="col"><f:translate key="{l}column.state" /></th>
+                                        <th scope="col"><f:translate key="{l}column.sendDate" /></th>
+                                        <th scope="col"><f:translate key="{l}column.recipients" /></th>
+                                        <th scope="col"><f:translate key="{l}column.changed" /></th>
+                                        <th scope="col"><f:translate key="{l}column.actions" /></th>
+                                    </tr>
+                                </thead>
+                                <tbody>
+                                    <f:for each="{issues}" as="row">
+                                        <tr>
+                                            <th scope="row" class="nl-cell-title">
+                                                <a href="{row.openUri}">{row.title}</a>
+                                                <f:if condition="{row.occasion}"><span class="nl-note">{row.occasion}</span></f:if>
+                                            </th>
+                                            <td data-label="{f:translate(key: '{l}column.issueDate')}">{row.issueDate}</td>
+                                            <td data-label="{f:translate(key: '{l}column.language')}">{row.language}</td>
+                                            <td data-label="{f:translate(key: '{l}column.state')}"><f:render partial="Backend/State" arguments="{state: row.state, label: row.stateLabel}" /></td>
+                                            <td data-label="{f:translate(key: '{l}column.sendDate')}">{row.sendDate -> f:or(alternative: '{f:translate(key: \'{l}sendDate.open\')}')}</td>
+                                            <td data-label="{f:translate(key: '{l}column.recipients')}">{row.recipients}</td>
+                                            <td data-label="{f:translate(key: '{l}column.changed')}">{row.changed}</td>
+                                            <td class="nl-cell-actions">
+                                                <div class="nl-row-actions">
+                                                    <f:if condition="{row.continue}">
+                                                        <a class="btn btn-default btn-sm" href="{row.openUri}" aria-label="{f:translate(key: '{l}action.continue.label', arguments: {name: row.title})}"><core:icon identifier="actions-open" size="small" /> <f:translate key="{l}action.continue" /></a>
+                                                    </f:if>
+                                                    <f:if condition="{row.detailUri}">
+                                                        <a class="btn btn-default btn-sm" href="{row.detailUri}" aria-label="{f:translate(key: '{l}action.{f:if(condition: row.isSent, then: \'statistics\', else: \'details\')}.label', arguments: {name: row.title})}"><f:translate key="{l}action.{f:if(condition: row.isSent, then: 'statistics', else: 'details')}" /></a>
+                                                    </f:if>
+                                                    <f:if condition="{row.previewUri}">
+                                                        <a class="btn btn-default btn-sm" href="{row.previewUri}" target="_blank" rel="noopener" aria-label="{f:translate(key: '{l}action.preview.label', arguments: {name: row.title})}"><f:translate key="{l}action.preview" /></a>
+                                                    </f:if>
+                                                    <f:if condition="{row.campaignUrl}">
+                                                        <a class="btn btn-default btn-sm" href="{row.campaignUrl}" target="_blank" rel="noopener noreferrer" aria-label="{f:translate(key: '{l}action.brevo.label', arguments: {name: row.title})}"><f:translate key="{l}action.brevo" /></a>
+                                                    </f:if>
+                                                    <f:if condition="{row.canCancel}">
+                                                        <button type="submit" class="btn btn-default btn-sm" name="action" value="cancel:{row.uid}" data-nl-confirm="{row.cancelText}" data-nl-confirm-ok="{f:translate(key: '{l}action.cancel')}" aria-label="{f:translate(key: '{l}action.cancel.label', arguments: {name: row.title})}"><f:translate key="{l}action.cancel" /></button>
+                                                    </f:if>
+                                                    <f:if condition="{row.canDuplicate}">
+                                                        <button type="submit" class="btn btn-default btn-sm" name="action" value="duplicate:{row.uid}" aria-label="{f:translate(key: '{l}action.duplicate.label', arguments: {name: row.title})}"><f:translate key="{l}action.duplicate" /></button>
+                                                    </f:if>
+                                                    <f:if condition="{row.canDelete}">
+                                                        <button type="submit" class="btn btn-default btn-sm" name="action" value="delete:{row.uid}" data-nl-confirm="{row.deleteText}" data-nl-confirm-ok="{f:translate(key: '{l}action.delete')}" aria-label="{f:translate(key: '{l}action.delete.label', arguments: {name: row.title})}"><core:icon identifier="actions-delete" size="small" /> <f:translate key="{l}action.delete" /></button>
+                                                    </f:if>
+                                                </div>
+                                            </td>
+                                        </tr>
+                                    </f:for>
+                                </tbody>
+                            </table>
+                        </div>
+                    </form>
+                </f:then>
+                <f:else>
+                    <div class="callout callout-info"><div class="callout-content">
+                        <h2 class="callout-title"><f:translate key="{l}filter.empty.title" /></h2>
+                        <div class="callout-body"><f:translate key="{l}filter.empty.text" /> <a href="{filterAction}"><f:translate key="{l}filter.reset" /></a></div>
+                    </div></div>
+                </f:else>
+            </f:if>
+        </f:then>
+        <f:else>
+            <div class="nl-empty">
+                <h2><f:translate key="{l}empty.title" /></h2>
+                <p><f:translate key="{l}empty.text" /></p>
+                <f:if condition="{canEdit}">
+                    <f:then><p><a class="btn btn-primary" href="{newUri}"><core:icon identifier="actions-plus" size="small" /> <f:translate key="{l}new" /></a></p></f:then>
+                    <f:else><p class="nl-reason"><core:icon identifier="actions-lock" size="small" /> <f:translate key="{l}empty.denied" /></p></f:else>
+                </f:if>
+            </div>
+        </f:else>
+    </f:if>
+
+    <f:if condition="{gaps}">
+        <div class="callout callout-warning">
+            <div class="callout-content">
+                <h2 class="callout-title"><f:translate key="{l}gaps.title" /></h2>
+                <div class="callout-body">
+                    <p><f:translate key="{l}gaps.text" /></p>
+                    <ul>
+                        <f:for each="{gaps}" as="gap"><li>{gap}</li></f:for>
+                    </ul>
+                    <f:if condition="{mayMasterData}">
+                        <f:then><p><a class="btn btn-default" href="{masterDataUri}"><f:translate key="{l}gaps.link" /></a></p></f:then>
+                        <f:else><p><f:translate key="{l}gaps.ask" /></p></f:else>
+                    </f:if>
+                </div>
+            </div>
+        </div>
+    </f:if>
+</div>
+</f:section>
+</html>

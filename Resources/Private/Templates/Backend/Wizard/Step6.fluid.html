@@ -1,0 +1,86 @@
+<html
+    xmlns:f="http://typo3.org/ns/TYPO3/CMS/Fluid/ViewHelpers"
+    xmlns:core="http://typo3.org/ns/TYPO3/CMS/Core/ViewHelpers"
+    data-namespace-typo3-fluid="true"
+>
+<f:layout name="Module" />
+<f:section name="Content">
+<f:variable name="l" value="webcon_newsletter.wizard:step6." />
+<f:render partial="Backend/Wizard/Frame" arguments="{_all}" contentAs="content">
+    <p class="nl-lead"><f:translate key="{l}lead" /></p>
+
+    <section class="nl-group" id="checks" tabindex="-1" aria-labelledby="checks-title">
+        <h2 class="nl-legend" id="checks-title"><f:translate key="{l}checks" /></h2>
+        <f:if condition="{checksFailed}">
+            <f:then>
+                <div class="callout callout-danger"><div class="callout-content">
+                    <h3 class="callout-title"><f:translate key="{l}failed.title" /></h3>
+                    <div class="callout-body"><p><f:translate key="{l}failed.text" /></p><p class="nl-technical">{checksFailed}</p></div>
+                </div></div>
+            </f:then>
+            <f:else>
+                <p class="nl-check-summary nl-check-summary--{f:if(condition: blocked, then: 'blocking', else: 'passed')}" role="status">
+                    <strong>{summary}</strong>
+                    <span class="form-text"><f:translate key="{l}checkedAt" arguments="{time: checkedAt}" /></span>
+                </p>
+                <f:for each="{groups}" as="group">
+                    <f:if condition="{group.state} == 'passed'">
+                        <f:then>
+                            <details class="nl-details">
+                                <summary>{group.heading}</summary>
+                                <f:render partial="Backend/Wizard/Checks" arguments="{rows: group.rows}" />
+                            </details>
+                        </f:then>
+                        <f:else>
+                            <h3 class="nl-subheading">{group.heading}</h3>
+                            <f:render partial="Backend/Wizard/Checks" arguments="{rows: group.rows}" />
+                        </f:else>
+                    </f:if>
+                </f:for>
+            </f:else>
+        </f:if>
+        <p><button type="submit" class="btn btn-default" name="action" value="recheck"><core:icon identifier="actions-refresh" size="small" /> <f:translate key="{l}recheck" /></button></p>
+    </section>
+
+    <fieldset class="nl-group">
+        <legend class="nl-legend"><f:translate key="{l}test" /></legend>
+        <f:if condition="{dryRun}">
+            <div class="callout callout-notice callout-sm"><div class="callout-content"><div class="callout-body">
+                <f:translate key="{l}test.dryRun.{f:if(condition: caught, then: 'caught', else: 'recorded')}" />
+            </div></div></div>
+        </f:if>
+        <div class="form-group nl-field{f:if(condition: fieldErrors.addresses, then: ' has-error')}">
+            <label class="form-label" for="addresses"><f:translate key="{l}addresses" /></label>
+            <input class="form-control" type="text" id="addresses" name="addresses" value="{addresses}" autocomplete="off" spellcheck="false"
+                aria-describedby="addresses-help{f:if(condition: fieldErrors.addresses, then: ' addresses-error')}" {f:if(condition: fieldErrors.addresses, then: 'aria-invalid="true"')} {f:if(condition: locked, then: 'readonly="readonly"')} />
+            <f:if condition="{fieldErrors.addresses}"><p class="nl-error" id="addresses-error"><span class="visually-hidden"><f:translate key="webcon_newsletter.wizard:field.error" /> </span>{fieldErrors.addresses}</p></f:if>
+            <div class="form-text" id="addresses-help">
+                <f:translate key="{l}addresses.help" arguments="{max: maxAddresses}" />
+                <f:if condition="{locked}"> <f:translate key="{l}addresses.locked" /></f:if>
+                <f:if condition="{dryRun}"><f:else> <f:translate key="{l}addresses.limits" /></f:else></f:if>
+            </div>
+        </div>
+        <p>
+            <button type="submit" class="btn btn-default" name="action" value="sendTest"><core:icon identifier="actions-envelope" size="small" /> <f:translate key="{l}test.send" /></button>
+            <f:if condition="{testedAt}"><span class="form-text"><f:translate key="{l}test.at" arguments="{time: testedAt}" /></span></f:if>
+        </p>
+        <div id="test-result" tabindex="-1">
+            <f:if condition="{testResult}">
+                <div class="callout callout-{f:if(condition: testResult.success, then: 'success', else: 'warning')}" role="status">
+                    <div class="callout-content">
+                        <h3 class="callout-title">{testResult.heading}</h3>
+                        <div class="callout-body">
+                            <ul class="nl-test-rows">
+                                <f:for each="{testResult.rows}" as="row">
+                                    <li><span class="nl-address">{row.address}</span>: {row.text}</li>
+                                </f:for>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </f:if>
+        </div>
+    </fieldset>
+</f:render>
+</f:section>
+</html>

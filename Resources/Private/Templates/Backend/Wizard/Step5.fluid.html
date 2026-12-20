@@ -1,0 +1,97 @@
+<html
+    xmlns:f="http://typo3.org/ns/TYPO3/CMS/Fluid/ViewHelpers"
+    xmlns:core="http://typo3.org/ns/TYPO3/CMS/Core/ViewHelpers"
+    data-namespace-typo3-fluid="true"
+>
+<f:layout name="Module" />
+<f:section name="Content">
+<f:variable name="l" value="webcon_newsletter.wizard:step5." />
+<f:variable name="self" value="{stepUris.5}" />
+<f:render partial="Backend/Wizard/Frame" arguments="{_all}" contentAs="content">
+    <p class="nl-lead"><f:translate key="{l}lead" /></p>
+
+    <div class="nl-design">
+        <fieldset class="nl-group nl-design-presets{f:if(condition: fieldErrors.preset, then: ' has-error')}" id="preset" tabindex="-1">
+            <legend class="nl-legend"><f:translate key="{l}preset" /></legend>
+            <f:if condition="{fieldErrors.preset}"><p class="nl-error">{fieldErrors.preset}</p></f:if>
+            <ul class="nl-presets">
+                <f:for each="{presets}" as="item">
+                    <li class="nl-preset">
+                        <input class="form-check-input" type="radio" id="preset-{item.id}" name="preset" value="{item.id}" {f:if(condition: item.selected, then: 'checked="checked"')} />
+                        <label for="preset-{item.id}">
+                            <svg class="nl-swatch" width="44" height="20" viewBox="0 0 44 20" aria-hidden="true" focusable="false">
+                                <f:for each="{item.colors}" as="color">
+                                    <rect x="{color.x}" y="1" width="14" height="18" fill="{color.color}" />
+                                </f:for>
+                                <rect x="0.5" y="0.5" width="43" height="19" fill="none" stroke="currentColor" stroke-opacity="0.45" />
+                            </svg>
+                            <span class="nl-preset-name">{item.label}</span>
+                            <f:if condition="{item.isDefault}"><span class="nl-choice-meta"><f:translate key="{l}preset.default" /></span></f:if>
+                        </label>
+                    </li>
+                </f:for>
+            </ul>
+            <button type="submit" class="btn btn-default" name="action" value="apply"><core:icon identifier="actions-refresh" size="small" /> <f:translate key="{l}apply" /></button>
+        </fieldset>
+
+        <section class="nl-group nl-design-preview" id="preview" tabindex="-1" aria-labelledby="preview-title">
+            <h2 class="nl-legend" id="preview-title"><f:translate key="{l}preview" /></h2>
+
+            <f:if condition="{failure}">
+                <f:then>
+                    <div class="callout callout-danger"><div class="callout-content">
+                        <h3 class="callout-title"><f:translate key="{l}failure.title" /></h3>
+                        <div class="callout-body"><p><f:translate key="{l}failure.text" /></p><p class="nl-technical">{failure}</p></div>
+                    </div></div>
+                </f:then>
+                <f:else>
+                    <div class="nl-size nl-size--{sizeState}" id="size" tabindex="-1">
+                        <span class="nl-size-label"><f:translate key="{l}size" /></span>
+                        <progress class="nl-size-bar" max="100" value="{percent}" aria-label="{f:translate(key: '{l}size')}">{percent} %</progress>
+                        <span class="nl-size-value">{size}</span>
+                        <span class="badge badge-{sizeBadge}"><f:translate key="{l}size.{sizeState}" /></span>
+                        <p class="form-text"><f:translate key="{l}size.help" /></p>
+                    </div>
+
+                    <ul class="nl-tabs" aria-label="{f:translate(key: '{l}tabs')}">
+                        <f:for each="{0: 'html', 1: 'text', 2: 'source'}" as="name">
+                            <li><a class="nl-tab" href="{self}&tab={name}&width={width}&scheme={scheme}&focus=preview" {f:if(condition: '{tab} == {name}', then: 'aria-current="page"')}><f:translate key="{l}tab.{name}" /></a></li>
+                        </f:for>
+                    </ul>
+
+                    <f:if condition="{tab} == 'html'">
+                        <div class="nl-toolbar">
+                            <ul class="nl-switch" aria-label="{f:translate(key: '{l}width')}">
+                                <li><a class="btn btn-default btn-sm" href="{self}&width=600&scheme={scheme}&focus=preview" {f:if(condition: '{width} == 600', then: 'aria-current="true"')}><f:translate key="{l}width.600" /></a></li>
+                                <li><a class="btn btn-default btn-sm" href="{self}&width=360&scheme={scheme}&focus=preview" {f:if(condition: '{width} == 360', then: 'aria-current="true"')}><f:translate key="{l}width.360" /></a></li>
+                            </ul>
+                            <f:if condition="{lightOnly}">
+                                <f:then><span class="form-text"><f:translate key="{l}scheme.lightOnly" /></span></f:then>
+                                <f:else>
+                                    <ul class="nl-switch" aria-label="{f:translate(key: '{l}scheme')}">
+                                        <li><a class="btn btn-default btn-sm" href="{self}&width={width}&scheme=light&focus=preview" {f:if(condition: '{scheme} == \'light\'', then: 'aria-current="true"')}><f:translate key="{l}scheme.light" /></a></li>
+                                        <li><a class="btn btn-default btn-sm" href="{self}&width={width}&scheme=dark&focus=preview" {f:if(condition: '{scheme} == \'dark\'', then: 'aria-current="true"')}><f:translate key="{l}scheme.dark" /></a></li>
+                                    </ul>
+                                </f:else>
+                            </f:if>
+                        </div>
+                        <div class="nl-frame-wrap nl-frame-wrap--{scheme}">
+                            <iframe class="nl-frame nl-frame--{width} nl-frame--{scheme}" src="{previewUri}&preset={preset}&scheme={scheme}" sandbox="" title="{f:translate(key: '{l}frame.title', arguments: {width: width})}" loading="lazy"></iframe>
+                        </div>
+                        <p class="form-text"><f:translate key="{l}frame.help" /><f:if condition="{hasLogo}"><f:else> <f:translate key="{l}frame.noLogo" /></f:else></f:if></p>
+                    </f:if>
+                    <f:if condition="{tab} == 'text'">
+                        <p class="form-text"><f:translate key="{l}text.help" /></p>
+                        <pre class="nl-pre" tabindex="0" aria-label="{f:translate(key: '{l}tab.text')}">{text}</pre>
+                    </f:if>
+                    <f:if condition="{tab} == 'source'">
+                        <p class="form-text"><f:translate key="{l}source.help" /></p>
+                        <pre class="nl-pre nl-pre--code" tabindex="0" aria-label="{f:translate(key: '{l}tab.source')}">{source}</pre>
+                    </f:if>
+                </f:else>
+            </f:if>
+        </section>
+    </div>
+</f:render>
+</f:section>
+</html>

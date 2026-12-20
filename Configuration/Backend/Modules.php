@@ -48,6 +48,7 @@ return [
         'routes' => [
             '_default' => ['target' => IssueController::class . '::listAction'],
             'detail' => ['path' => '/detail', 'target' => IssueController::class . '::detailAction'],
+            'preview' => ['path' => '/preview', 'target' => IssueController::class . '::previewAction'],
             'wizard' => ['path' => '/wizard', 'target' => WizardController::class . '::handleRequest'],
         ],
     ],

@@ -1,0 +1,500 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<xliff version="2.0" xmlns="urn:oasis:names:tc:xliff:document:2.0" srcLang="en">
+    <file id="webcon_newsletter.issues">
+        <unit id="heading">
+            <segment>
+                <source>Issues of {site}</source>
+            </segment>
+        </unit>
+        <unit id="caption">
+            <segment>
+                <source>Newsletter issues of {site}, newest first</source>
+            </segment>
+        </unit>
+        <unit id="site">
+            <segment>
+                <source>Site</source>
+            </segment>
+        </unit>
+        <unit id="new">
+            <segment>
+                <source>New issue</source>
+            </segment>
+        </unit>
+        <unit id="noSite.title">
+            <segment>
+                <source>No site uses the newsletter yet</source>
+            </segment>
+        </unit>
+        <unit id="noSite.text">
+            <segment>
+                <source>Add the set “Newsletter” to a site in the site configuration. If a site has it and you do not see it, the site is outside your page mounts.</source>
+            </segment>
+        </unit>
+        <unit id="workspace.title">
+            <segment>
+                <source>You are in a workspace</source>
+            </segment>
+        </unit>
+        <unit id="workspace.text">
+            <segment>
+                <source>Issues exist in the live workspace only: an issue leaves TYPO3 for Brevo, and Brevo knows no workspaces. Switch to the live workspace to work on issues.</source>
+            </segment>
+        </unit>
+        <unit id="transport.brevo">
+            <segment>
+                <source>Brevo: account {name}, plan {plan}</source>
+            </segment>
+        </unit>
+        <unit id="transport.brevoNoAccount">
+            <segment>
+                <source>Brevo: connected. The account could not be read just now.</source>
+            </segment>
+        </unit>
+        <unit id="filter">
+            <segment>
+                <source>Show</source>
+            </segment>
+        </unit>
+        <unit id="filter.all">
+            <segment>
+                <source>All states</source>
+            </segment>
+        </unit>
+        <unit id="filter.apply">
+            <segment>
+                <source>Apply</source>
+            </segment>
+        </unit>
+        <unit id="filter.reset">
+            <segment>
+                <source>Show all issues</source>
+            </segment>
+        </unit>
+        <unit id="filter.empty.title">
+            <segment>
+                <source>No issue is in this state</source>
+            </segment>
+        </unit>
+        <unit id="filter.empty.text">
+            <segment>
+                <source>Other issues of this site exist.</source>
+            </segment>
+        </unit>
+        <unit id="count">
+            <segment>
+                <source>{count, plural, one {One issue} other {# issues}} of {total}</source>
+            </segment>
+        </unit>
+        <unit id="column.name">
+            <segment>
+                <source>Name</source>
+            </segment>
+        </unit>
+        <unit id="column.issueDate">
+            <segment>
+                <source>Date of the issue</source>
+            </segment>
+        </unit>
+        <unit id="column.language">
+            <segment>
+                <source>Language</source>
+            </segment>
+        </unit>
+        <unit id="column.state">
+            <segment>
+                <source>State</source>
+            </segment>
+        </unit>
+        <unit id="column.sendDate">
+            <segment>
+                <source>Sending</source>
+            </segment>
+        </unit>
+        <unit id="column.recipients">
+            <segment>
+                <source>Recipients</source>
+            </segment>
+        </unit>
+        <unit id="column.changed">
+            <segment>
+                <source>Last change</source>
+            </segment>
+        </unit>
+        <unit id="column.actions">
+            <segment>
+                <source>Actions</source>
+            </segment>
+        </unit>
+        <unit id="sendDate.open">
+            <segment>
+                <source>not set yet</source>
+            </segment>
+        </unit>
+        <unit id="recipients.none">
+            <segment>
+                <source>not chosen yet</source>
+            </segment>
+        </unit>
+        <unit id="action.continue">
+            <segment>
+                <source>Continue</source>
+            </segment>
+        </unit>
+        <unit id="action.continue.label">
+            <segment>
+                <source>Continue “{name}”</source>
+            </segment>
+        </unit>
+        <unit id="action.details">
+            <segment>
+                <source>Details</source>
+            </segment>
+        </unit>
+        <unit id="action.details.label">
+            <segment>
+                <source>Details of “{name}”</source>
+            </segment>
+        </unit>
+        <unit id="action.statistics">
+            <segment>
+                <source>Statistics</source>
+            </segment>
+        </unit>
+        <unit id="action.statistics.label">
+            <segment>
+                <source>Statistics of “{name}”</source>
+            </segment>
+        </unit>
+        <unit id="action.preview">
+            <segment>
+                <source>Preview</source>
+            </segment>
+        </unit>
+        <unit id="action.preview.label">
+            <segment>
+                <source>Preview of “{name}” (opens in a new tab)</source>
+            </segment>
+        </unit>
+        <unit id="action.brevo">
+            <segment>
+                <source>Open Brevo</source>
+            </segment>
+        </unit>
+        <unit id="action.brevo.label">
+            <segment>
+                <source>Open Brevo for “{name}” (opens in a new tab)</source>
+            </segment>
+        </unit>
+        <unit id="action.cancel">
+            <segment>
+                <source>Cancel schedule</source>
+            </segment>
+        </unit>
+        <unit id="action.cancel.label">
+            <segment>
+                <source>Cancel schedule of “{name}”</source>
+            </segment>
+        </unit>
+        <unit id="action.duplicate">
+            <segment>
+                <source>Duplicate</source>
+            </segment>
+        </unit>
+        <unit id="action.duplicate.label">
+            <segment>
+                <source>Duplicate “{name}”</source>
+            </segment>
+        </unit>
+        <unit id="action.delete">
+            <segment>
+                <source>Delete</source>
+            </segment>
+        </unit>
+        <unit id="action.delete.label">
+            <segment>
+                <source>Delete “{name}”</source>
+            </segment>
+        </unit>
+        <unit id="action.lookUp">
+            <segment>
+                <source>Look in Brevo</source>
+            </segment>
+        </unit>
+        <unit id="delete.confirm">
+            <segment>
+                <source>Delete the draft “{name}”? Its items and texts go with it.</source>
+            </segment>
+        </unit>
+        <unit id="cancel.confirm">
+            <segment>
+                <source>Cancel the schedule of “{name}”? The issue stays a draft in Brevo and is not sent.</source>
+            </segment>
+        </unit>
+        <unit id="deleted">
+            <segment>
+                <source>“{name}” is deleted.</source>
+            </segment>
+        </unit>
+        <unit id="duplicated">
+            <segment>
+                <source>This is a copy of “{name}”. Give it a name of its own, then collect the content again in step 2.</source>
+            </segment>
+        </unit>
+        <unit id="copyOf">
+            <segment>
+                <source>{number, plural, one {Copy of {name}} other {Copy # of {name}}}</source>
+            </segment>
+        </unit>
+        <unit id="cancelled">
+            <segment>
+                <source>The schedule of “{name}” is cancelled. The issue is not sent.</source>
+            </segment>
+        </unit>
+        <unit id="lookedUp.found">
+            <segment>
+                <source>Brevo has “{name}”. It is a draft there.</source>
+            </segment>
+        </unit>
+        <unit id="lookedUp.notFound">
+            <segment>
+                <source>Brevo does not have “{name}”. It is approved and can be handed over again.</source>
+            </segment>
+        </unit>
+        <unit id="error.denied">
+            <segment>
+                <source>This was not possible: the issue is gone, the page was open for too long, or you lack the permission.</source>
+            </segment>
+        </unit>
+        <unit id="empty.title">
+            <segment>
+                <source>No issues yet</source>
+            </segment>
+        </unit>
+        <unit id="empty.text">
+            <segment>
+                <source>An issue is one newsletter: a wizard puts it together from pages and news of the site, in seven steps, and hands it to Brevo.</source>
+            </segment>
+        </unit>
+        <unit id="empty.denied">
+            <segment>
+                <source>You may read issues, but not create them. Please ask an administrator for write access.</source>
+            </segment>
+        </unit>
+        <unit id="gaps.title">
+            <segment>
+                <source>The master data are not complete</source>
+            </segment>
+        </unit>
+        <unit id="gaps.text">
+            <segment>
+                <source>You can prepare an issue now. It can be handed over once these are filled in:</source>
+            </segment>
+        </unit>
+        <unit id="gaps.link">
+            <segment>
+                <source>Open the master data</source>
+            </segment>
+        </unit>
+        <unit id="gaps.ask">
+            <segment>
+                <source>Please ask somebody who may edit the master data.</source>
+            </segment>
+        </unit>
+        <unit id="gap.imprint">
+            <segment>
+                <source>Imprint page</source>
+            </segment>
+        </unit>
+        <unit id="gap.privacy">
+            <segment>
+                <source>Privacy page</source>
+            </segment>
+        </unit>
+        <unit id="gap.tracking">
+            <segment>
+                <source>Decision on tracking</source>
+            </segment>
+        </unit>
+        <unit id="detail.facts">
+            <segment>
+                <source>The issue</source>
+            </segment>
+        </unit>
+        <unit id="detail.subject">
+            <segment>
+                <source>Subject</source>
+            </segment>
+        </unit>
+        <unit id="detail.campaign">
+            <segment>
+                <source>Campaign number in Brevo</source>
+            </segment>
+        </unit>
+        <unit id="detail.campaignDryRun">
+            <segment>
+                <source>Campaign number (dry run, fictional)</source>
+            </segment>
+        </unit>
+        <unit id="detail.approved">
+            <segment>
+                <source>Approved by</source>
+            </segment>
+        </unit>
+        <unit id="detail.sent">
+            <segment>
+                <source>Sent on</source>
+            </segment>
+        </unit>
+        <unit id="detail.error">
+            <segment>
+                <source>The last call to Brevo failed</source>
+            </segment>
+        </unit>
+        <unit id="state.draft.help">
+            <segment>
+                <source>This issue is a draft.</source>
+            </segment>
+        </unit>
+        <unit id="state.approved.help">
+            <segment>
+                <source>This issue is approved and waits for the hand-over.</source>
+            </segment>
+        </unit>
+        <unit id="state.handing_over.help">
+            <segment>
+                <source>The hand-over is running. If this does not change within a minute, choose “Look in Brevo”.</source>
+            </segment>
+        </unit>
+        <unit id="state.unknown.help">
+            <segment>
+                <source>Brevo did not answer in time, so it is unclear whether the campaign exists there. “Look in Brevo” finds out. Nothing is created twice.</source>
+            </segment>
+        </unit>
+        <unit id="state.handed_over.help">
+            <segment>
+                <source>This issue is a draft in Brevo. It is not sent before it is scheduled.</source>
+            </segment>
+        </unit>
+        <unit id="state.scheduled.help">
+            <segment>
+                <source>This issue is scheduled for {time}. Until the sending starts, the schedule can be cancelled.</source>
+            </segment>
+        </unit>
+        <unit id="state.sent.help">
+            <segment>
+                <source>This issue was sent. It cannot be changed any more.</source>
+            </segment>
+        </unit>
+        <unit id="state.failed.help">
+            <segment>
+                <source>Brevo refused this issue. Continue it to correct it.</source>
+            </segment>
+        </unit>
+        <unit id="statistics">
+            <segment>
+                <source>Statistics</source>
+            </segment>
+        </unit>
+        <unit id="statistics.delivered">
+            <segment>
+                <source>Delivered</source>
+            </segment>
+        </unit>
+        <unit id="statistics.hardBounces">
+            <segment>
+                <source>Hard bounces</source>
+            </segment>
+        </unit>
+        <unit id="statistics.softBounces">
+            <segment>
+                <source>Soft bounces</source>
+            </segment>
+        </unit>
+        <unit id="statistics.unsubscriptions">
+            <segment>
+                <source>Unsubscribes</source>
+            </segment>
+        </unit>
+        <unit id="statistics.complaints">
+            <segment>
+                <source>Complaints</source>
+            </segment>
+        </unit>
+        <unit id="statistics.uniqueViews">
+            <segment>
+                <source>Opens</source>
+            </segment>
+        </unit>
+        <unit id="statistics.uniqueClicks">
+            <segment>
+                <source>Clicks</source>
+            </segment>
+        </unit>
+        <unit id="statistics.readAt">
+            <segment>
+                <source>Read from Brevo on {time}.</source>
+            </segment>
+        </unit>
+        <unit id="statistics.noTracking">
+            <segment>
+                <source>Opens and clicks are not counted: tracking is off for this site.</source>
+            </segment>
+        </unit>
+        <unit id="statistics.tracking">
+            <segment>
+                <source>Apple Mail opens every mail in advance, so the number of opens is too high.</source>
+            </segment>
+        </unit>
+        <unit id="timeline">
+            <segment>
+                <source>What happened</source>
+            </segment>
+        </unit>
+        <unit id="log.system">
+            <segment>
+                <source>System</source>
+            </segment>
+        </unit>
+        <unit id="log.fromTo">
+            <segment>
+                <source>from “{from}” to “{to}”</source>
+            </segment>
+        </unit>
+        <unit id="log.collected">
+            <segment>
+                <source>{included} included, {excluded} left out</source>
+            </segment>
+        </unit>
+        <unit id="log.testSent">
+            <segment>
+                <source>{count, plural, =0 {to no address} one {to one address} other {to # addresses}}</source>
+            </segment>
+        </unit>
+        <unit id="log.dryRun">
+            <segment>
+                <source>recorded instead of the call “{call}”</source>
+            </segment>
+        </unit>
+        <unit id="snapshot">
+            <segment>
+                <source>The mail</source>
+            </segment>
+        </unit>
+        <unit id="snapshot.title">
+            <segment>
+                <source>The mail as it was approved</source>
+            </segment>
+        </unit>
+        <unit id="snapshot.help">
+            <segment>
+                <source>The mail exactly as it was approved.</source>
+            </segment>
+        </unit>
+        <unit id="snapshot.live">
+            <segment>
+                <source>The mail as it would be built now. It was not approved yet.</source>
+            </segment>
+        </unit>
+    </file>
+</xliff>

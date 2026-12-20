@@ -1,0 +1,137 @@
+<html
+    xmlns:f="http://typo3.org/ns/TYPO3/CMS/Fluid/ViewHelpers"
+    xmlns:core="http://typo3.org/ns/TYPO3/CMS/Core/ViewHelpers"
+    data-namespace-typo3-fluid="true"
+>
+<f:layout name="Module" />
+<f:section name="Content">
+<f:variable name="l" value="webcon_newsletter.wizard:step7." />
+<f:render partial="Backend/Wizard/Frame" arguments="{_all}" contentAs="content">
+    <p class="nl-lead"><f:translate key="{l}lead" /></p>
+
+    <section class="nl-group" aria-labelledby="summary-title">
+        <h2 class="nl-legend" id="summary-title"><f:translate key="{l}summary" /></h2>
+        <dl class="nl-summary">
+            <f:for each="{summary}" as="row">
+                <div class="nl-summary-row{f:if(condition: row.missing, then: ' is-missing')}">
+                    <dt>{row.label}</dt>
+                    <dd>
+                        {row.value}
+                        <f:if condition="{row.step}"><a class="nl-summary-edit" href="{stepUris.{row.step}}"><f:translate key="{l}summary.change" /><span class="visually-hidden">: {row.label}</span></a></f:if>
+                    </dd>
+                </div>
+            </f:for>
+        </dl>
+    </section>
+
+    <fieldset class="nl-group">
+        <legend class="nl-legend"><f:translate key="{l}sendDate" /></legend>
+        <f:render partial="Backend/Wizard/Field" arguments="{id: 'send_at', type: 'datetime-local', label: '{f:translate(key: \'{l}sendDate.label\')}', value: sendAt, min: earliest, error: fieldErrors.send_at, help: '{f:translate(key: \'{l}sendDate.help\', arguments: {zone: timeZone, minutes: minutesAhead})}'}" />
+        <p><button type="submit" class="btn btn-default" name="action" value="sendDate"><f:translate key="{l}sendDate.save" /></button></p>
+    </fieldset>
+
+    <section class="nl-group nl-handover" id="handover" tabindex="-1" aria-labelledby="handover-title">
+        <h2 class="nl-legend" id="handover-title"><f:translate key="{l}handover" /></h2>
+        <f:if condition="{fieldErrors.approve}"><p class="nl-error" id="approve-error">{fieldErrors.approve}</p></f:if>
+        <f:if condition="{fieldErrors.handover}"><p class="nl-error" id="handover-error">{fieldErrors.handover}</p></f:if>
+
+        <ol class="nl-stages">
+            <li class="nl-stage{f:if(condition: isDraft, then: ' is-current', else: ' is-done')}" id="approve" tabindex="-1">
+                <h3 class="nl-stage-title"><f:translate key="{l}stage.approve" /></h3>
+                <f:if condition="{isFailed}">
+                    <div class="callout callout-danger callout-sm"><div class="callout-content"><div class="callout-body">
+                        <p><f:translate key="{l}failed" /> {lastError}</p>
+                        <button type="submit" class="btn btn-default" name="action" value="reopen"><f:translate key="{l}reopen" /></button>
+                    </div></div></div>
+                </f:if>
+                <f:if condition="{isDraft}">
+                    <f:then>
+                        <f:if condition="{checksFailed}">
+                            <div class="callout callout-danger callout-sm"><div class="callout-content"><div class="callout-body"><f:translate key="webcon_newsletter.wizard:step6.failed.text" /> <span class="nl-technical">{checksFailed}</span></div></div></div>
+                        </f:if>
+                        <f:if condition="{blocking}">
+                            <f:then>
+                                <div class="callout callout-danger">
+                                    <div class="callout-content">
+                                        <h4 class="callout-title"><f:translate key="{l}blocked.title" arguments="{count: '{blocking -> f:count()}'}" /></h4>
+                                        <div class="callout-body">
+                                            <p><f:translate key="{l}blocked.text" /></p>
+                                            <f:render partial="Backend/Wizard/Checks" arguments="{rows: blocking}" />
+                                            <p><a class="btn btn-default" href="{stepUris.6}"><f:translate key="{l}blocked.toChecks" /></a></p>
+                                        </div>
+                                    </div>
+                                </div>
+                            </f:then>
+                            <f:else>
+                                <p><f:translate key="{l}approve.help" /></p>
+                                <f:if condition="{canApprove}">
+                                    <f:then>
+                                        <button type="submit" class="btn btn-primary" name="action" value="approve"><core:icon identifier="actions-check" size="small" /> <f:translate key="{l}approve" /></button>
+                                    </f:then>
+                                    <f:else>
+                                        <button type="button" class="btn btn-primary" aria-disabled="true" aria-describedby="approve-reason" data-nl-inert><core:icon identifier="actions-check" size="small" /> <f:translate key="{l}approve" /></button>
+                                        <p class="nl-reason" id="approve-reason">
+                                            <core:icon identifier="actions-lock" size="small" />
+                                            <f:if condition="{mayApprove}">
+                                                <f:then>{approvalProblem}</f:then>
+                                                <f:else>
+                                                    <f:translate key="{l}approve.denied" />
+                                                    <f:if condition="{approveGroups}"><f:then> <f:translate key="{l}approve.groups" arguments="{groups: approveGroups}" /></f:then><f:else> <f:translate key="{l}approve.noGroups" /></f:else></f:if>
+                                                </f:else>
+                                            </f:if>
+                                        </p>
+                                    </f:else>
+                                </f:if>
+                            </f:else>
+                        </f:if>
+                    </f:then>
+                    <f:else>
+                        <f:if condition="{approvedText}"><p><span class="badge badge-success"><f:translate key="{l}approved.badge" /></span> {approvedText}</p></f:if>
+                    </f:else>
+                </f:if>
+            </li>
+
+            <li class="nl-stage{f:if(condition: '{isApproved} || {isHandedOver}', then: ' is-current', else: ' is-waiting')}">
+                <h3 class="nl-stage-title"><f:translate key="{l}stage.handover.{f:if(condition: live, then: 'brevo', else: 'dryRun')}" /></h3>
+                <f:if condition="{isApproved} || {isHandedOver}">
+                    <f:then>
+                        <f:if condition="{live}">
+                            <f:else><p><f:translate key="{l}handover.dryRun" /></p></f:else>
+                        </f:if>
+                        <f:if condition="{isHandedOver}"><p><span class="badge badge-info"><f:translate key="webcon_newsletter.domain:state.handed_over" /></span> <f:translate key="{l}handover.isDraft" /></p></f:if>
+                        <f:if condition="{mayHandOver}">
+                            <f:then>
+                                <div class="nl-handover-buttons">
+                                    <f:if condition="{canSchedule}">
+                                        <f:then>
+                                            <button type="submit" class="btn btn-primary" name="action" value="schedule"><core:icon identifier="actions-clock" size="small" /> <f:translate key="{l}schedule" arguments="{time: sendAtText}" /></button>
+                                        </f:then>
+                                        <f:else>
+                                            <f:comment>The time typed above travels with this button; without one the server points at the field.</f:comment>
+                                            <button type="submit" class="btn btn-primary" name="action" value="schedule" aria-describedby="schedule-reason"><core:icon identifier="actions-clock" size="small" /> <f:translate key="{l}schedule.none" /></button>
+                                        </f:else>
+                                    </f:if>
+                                    <f:if condition="{isApproved}">
+                                        <button type="submit" class="btn btn-default" name="action" value="handOver"><f:translate key="{l}handover.draft.{f:if(condition: live, then: 'brevo', else: 'dryRun')}" /></button>
+                                    </f:if>
+                                </div>
+                                <f:if condition="{canSchedule}">
+                                    <f:then><p class="form-text"><f:translate key="{l}schedule.help" arguments="{minutes: minutesAhead}" /></p></f:then>
+                                    <f:else><p class="form-text" id="schedule-reason"><f:translate key="{l}schedule.reason" arguments="{minutes: minutesAhead}" /></p></f:else>
+                                </f:if>
+                            </f:then>
+                            <f:else>
+                                <p class="nl-reason"><core:icon identifier="actions-lock" size="small" /> <f:translate key="{l}handover.denied" />
+                                    <f:if condition="{handoverGroups}"> <f:translate key="{l}approve.groups" arguments="{groups: handoverGroups}" /></f:if>
+                                </p>
+                            </f:else>
+                        </f:if>
+                    </f:then>
+                    <f:else><p class="form-text"><f:translate key="{l}stage.waiting" /></p></f:else>
+                </f:if>
+            </li>
+        </ol>
+    </section>
+</f:render>
+</f:section>
+</html>

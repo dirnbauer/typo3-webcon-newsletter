@@ -1,0 +1,99 @@
+<html
+    xmlns:f="http://typo3.org/ns/TYPO3/CMS/Fluid/ViewHelpers"
+    xmlns:core="http://typo3.org/ns/TYPO3/CMS/Core/ViewHelpers"
+    data-namespace-typo3-fluid="true"
+>
+<f:variable name="l" value="webcon_newsletter.wizard:" />
+<div class="nl-wizard" data-nl-wizard data-nl-focus="{focus}">
+    <form id="nl-form" class="nl-form" method="post" action="{action}" novalidate="novalidate">
+        <input type="hidden" name="__token" value="{token}" />
+        <f:comment>Enter in a text field saves the draft: the first submit button of a form is its default.</f:comment>
+        <button type="submit" name="action" value="save" hidden="hidden" tabindex="-1"><f:translate key="{l}button.save" /></button>
+
+        <p class="nl-kicker">
+            <span class="nl-kicker-title">{issueTitle}</span>
+            <f:if condition="{issue}"><span class="badge badge-{f:if(condition: '{issue.state.value} == \'draft\'', then: 'default', else: 'info')}">{stateLabel}</span></f:if>
+            <f:if condition="{dryRun}"><span class="badge badge-notice" title="{transportReason}"><f:translate key="{l}dryRun.badge" /></span></f:if>
+        </p>
+
+        <nav class="nl-steps-nav" aria-label="{f:translate(key: '{l}steps.label')}">
+            <ol class="nl-steps">
+                <f:for each="{steps}" as="item">
+                    <li class="nl-steps-item{f:if(condition: item.current, then: ' is-current')}{f:if(condition: item.done, then: ' is-done')}">
+                        <f:if condition="{item.current}">
+                            <f:then>
+                                <span class="nl-step" aria-current="step">
+                                    <span class="nl-step-number" aria-hidden="true">{item.number}</span>
+                                    <span class="visually-hidden"><f:translate key="{l}steps.current" arguments="{step: item.number}" /></span>
+                                    <span class="nl-step-name">{item.name}</span>
+                                </span>
+                            </f:then>
+                            <f:else if="{item.open}">
+                                <button type="submit" class="nl-step" name="action" value="goto:{item.number}">
+                                    <span class="nl-step-number" aria-hidden="true"><f:if condition="{item.done}"><f:then><core:icon identifier="actions-check" size="small" /></f:then><f:else>{item.number}</f:else></f:if></span>
+                                    <span class="visually-hidden"><f:translate key="{l}steps.{f:if(condition: item.done, then: 'done', else: 'open')}" arguments="{step: item.number}" /></span>
+                                    <span class="nl-step-name">{item.name}</span>
+                                </button>
+                            </f:else>
+                            <f:else>
+                                <span class="nl-step is-locked">
+                                    <span class="nl-step-number" aria-hidden="true">{item.number}</span>
+                                    <span class="visually-hidden"><f:translate key="{l}steps.locked" arguments="{step: item.number}" /></span>
+                                    <span class="nl-step-name">{item.name}</span>
+                                </span>
+                            </f:else>
+                        </f:if>
+                    </li>
+                </f:for>
+            </ol>
+        </nav>
+
+        <h1 id="nl-heading" class="nl-heading" tabindex="-1">{heading}</h1>
+
+        <f:if condition="{approved}">
+            <div class="callout callout-warning callout-sm">
+                <div class="callout-content"><div class="callout-body"><f:translate key="{l}approval.notice" arguments="{state: stateLabel}" /></div></div>
+            </div>
+        </f:if>
+
+        <f:if condition="{errors}">
+            <div class="callout callout-danger" id="nl-errors" role="alert" tabindex="-1">
+                <div class="callout-content">
+                    <h2 class="callout-title">{errorCount}</h2>
+                    <div class="callout-body">
+                        <ul class="nl-error-list">
+                            <f:for each="{errors}" as="error">
+                                <li><a href="#{error.field}" data-nl-error-link>{error.message}</a></li>
+                            </f:for>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </f:if>
+
+        <div class="nl-body">
+            {content -> f:format.raw()}
+        </div>
+
+        <div class="nl-actions">
+            <f:if condition="{isFirst}">
+                <f:else>
+                    <button type="submit" class="btn btn-default" name="action" value="back">
+                        <core:icon identifier="actions-arrow-left" size="small" /> <f:translate key="{l}button.back" />
+                    </button>
+                </f:else>
+            </f:if>
+            <span class="nl-actions-spacer"></span>
+            <button type="submit" class="btn btn-default" name="action" value="save"><f:translate key="{l}button.save" /></button>
+            <button type="submit" class="btn btn-default" name="action" value="close"><f:translate key="{l}button.close" /></button>
+            <f:if condition="{isLast}">
+                <f:else>
+                    <button type="submit" class="btn btn-primary" name="action" value="next">
+                        <f:translate key="{l}button.next" arguments="{name: nextName}" /> <core:icon identifier="actions-arrow-right" size="small" />
+                    </button>
+                </f:else>
+            </f:if>
+        </div>
+    </form>
+</div>
+</html>

@@ -17,7 +17,8 @@ use TYPO3\CMS\Core\Localization\LanguageService;
 use TYPO3\CMS\Core\Localization\LanguageServiceFactory;
 use TYPO3\CMS\Core\Site\Entity\Site;
 use TYPO3\CMS\Core\Type\ContextualFeedbackSeverity;
-use Webconsulting\WebconNewsletter\Backend\MasterData\SiteChoice;
+use Webconsulting\WebconNewsletter\Backend\Access;
+use Webconsulting\WebconNewsletter\Backend\SiteSelection;
 use Webconsulting\WebconNewsletter\ClientTest\BuiltInChecks;
 use Webconsulting\WebconNewsletter\ClientTest\FixtureService;
 use Webconsulting\WebconNewsletter\ClientTest\ProviderCatalogue;
@@ -53,7 +54,8 @@ final class ClientTestController
         private readonly UriBuilder $uriBuilder,
         private readonly LanguageServiceFactory $languageServiceFactory,
         private readonly FormProtectionFactory $formProtectionFactory,
-        private readonly SiteChoice $siteChoice,
+        private readonly SiteSelection $sites,
+        private readonly Access $access,
         private readonly IssueRepository $issues,
         private readonly BuiltInChecks $checks,
         private readonly ServiceRegistry $services,
@@ -64,13 +66,13 @@ final class ClientTestController
 
     public function handleRequest(ServerRequestInterface $request): ResponseInterface
     {
-        $this->lang = $this->languageServiceFactory->createFromUserPreferences($this->siteChoice->user());
+        $this->lang = $this->languageServiceFactory->createFromUserPreferences($this->access->user());
         $view = $this->moduleTemplateFactory->create($request);
         $view->setTitle($this->reference('webcon_newsletter.modules:clienttests.title'));
-        if (!$this->siteChoice->may('clienttests')) {
+        if (!$this->access->may('clienttests')) {
             return $view->renderResponse('Backend/ClientTest/Denied')->withStatus(403);
         }
-        $site = $this->siteChoice->current($request);
+        $site = $this->sites->current($request);
         if ($site === null) {
             return $view->renderResponse('Backend/ClientTest/NoSite');
         }
@@ -98,7 +100,7 @@ final class ClientTestController
             return $this->back($site, $issue);
         }
         try {
-            $result = $service->submit($issue, $this->siteChoice->userId());
+            $result = $service->submit($issue, $this->access->userId());
         } catch (NewsletterException $exception) {
             $view->addFlashMessage($this->reference($exception->label(), $exception->arguments()), $this->t('flash.failed'), ContextualFeedbackSeverity::ERROR);
 
@@ -165,7 +167,7 @@ final class ClientTestController
         }
         $report = $issue !== null && $service !== null ? $service->report($issue) : null;
         $showReport = $report !== null && ($request->getQueryParams()['report'] ?? '') === '1';
-        $masterData = $this->siteChoice->may('masterdata');
+        $masterData = $this->access->may('masterdata');
 
         return $view->assignMultiple([
             'siteTitle' => Cast::string($site->getConfiguration()['websiteTitle'] ?? '') ?: $site->getIdentifier(),
@@ -307,7 +309,7 @@ final class ClientTestController
 
     private function docHeader(ModuleTemplate $view, Site $site): void
     {
-        $sites = $this->siteChoice->available();
+        $sites = $this->sites->available();
         if (count($sites) < 2) {
             return;
         }

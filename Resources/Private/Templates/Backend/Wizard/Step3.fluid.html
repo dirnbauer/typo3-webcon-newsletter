@@ -1,0 +1,148 @@
+<html
+    xmlns:f="http://typo3.org/ns/TYPO3/CMS/Fluid/ViewHelpers"
+    xmlns:core="http://typo3.org/ns/TYPO3/CMS/Core/ViewHelpers"
+    data-namespace-typo3-fluid="true"
+>
+<f:layout name="Module" />
+<f:section name="Content">
+<f:variable name="l" value="webcon_newsletter.wizard:step3." />
+<f:render partial="Backend/Wizard/Frame" arguments="{_all}" contentAs="content">
+    <p class="nl-lead"><f:translate key="{l}lead" arguments="{max: maxText}" /></p>
+
+    <f:if condition="{ai}">
+        <div class="nl-ai-bar" data-nl-ai data-nl-ai-issue="{issue.uid}"
+            data-nl-ai-progress="{f:translate(key: '{l}ai.progress')}"
+            data-nl-ai-done="{f:translate(key: '{l}ai.done')}"
+            data-nl-ai-failed="{f:translate(key: '{l}ai.failed')}">
+            <f:if condition="{withoutText}">
+                <button type="submit" class="btn btn-default" name="action" value="suggestAll" data-nl-ai-all>
+                    <core:icon identifier="actions-lightbulb" size="small" /> {suggestAllText}
+                </button>
+            </f:if>
+            <span class="form-text"><f:translate key="{l}ai.help" /></span>
+            <p class="nl-ai-status" role="status" aria-live="polite" data-nl-ai-status></p>
+        </div>
+    </f:if>
+
+    <div id="items" tabindex="-1">
+        <f:if condition="{items}">
+            <f:else>
+                <div class="callout callout-info"><div class="callout-content">
+                    <h2 class="callout-title"><f:translate key="{l}empty.title" /></h2>
+                    <div class="callout-body"><f:translate key="{l}error.empty" /></div>
+                </div></div>
+            </f:else>
+        </f:if>
+        <ol class="nl-items">
+            <f:for each="{items}" as="item">
+                <f:variable name="id" value="item-{item.uid}" />
+                <f:variable name="titleKey" value="{id}-title" />
+                <f:variable name="textKey" value="{id}-text" />
+                <f:variable name="draftKey" value="{id}-draft" />
+                <f:variable name="removeKey" value="{id}-remove" />
+                <li class="nl-item{f:if(condition: item.gone, then: ' is-gone')}" data-nl-item="{item.uid}">
+                    <fieldset class="nl-item-fields">
+                        <legend class="nl-item-legend">
+                            <span class="nl-item-number"><f:translate key="{l}item" arguments="{number: item.number, count: count}" /></span>
+                            <f:if condition="{item.hasSource}"><span class="badge badge-default"><span class="visually-hidden"><f:translate key="{l}source" />: </span>{item.source}</span></f:if>
+                        </legend>
+
+                        <f:if condition="{item.gone}">
+                            <div class="callout callout-danger callout-sm"><div class="callout-content"><div class="callout-body"><f:translate key="{l}gone" /></div></div></div>
+                        </f:if>
+
+                        <div class="nl-item-main">
+                            <div class="nl-item-inputs">
+                                <f:render partial="Backend/Wizard/Field" arguments="{id: titleKey, name: 'items[{item.uid}][title]', label: '{f:translate(key: \'{l}title\')}', value: item.title, max: maxTitle, wide: 1, error: '{fieldErrors.{titleKey}}'}" />
+
+                                <f:variable name="textError" value="{fieldErrors.{textKey}}" />
+                                <div class="form-group nl-field{f:if(condition: textError, then: ' has-error')}">
+                                    <label class="form-label" for="{id}-text"><f:translate key="{l}text" /></label>
+                                    <textarea class="form-control" id="{id}-text" name="items[{item.uid}][text]" rows="4"
+                                        aria-describedby="{id}-text-count{f:if(condition: textError, then: ' {id}-text-error')}" {f:if(condition: textError, then: 'aria-invalid="true"')}
+                                        data-nl-count="{maxText}" data-nl-count-target="{id}-text-count">{item.text}</textarea>
+                                    <p class="nl-count" id="{id}-text-count" data-nl-count-text="{f:translate(key: 'webcon_newsletter.wizard:field.count')}" data-nl-count-over="{f:translate(key: 'webcon_newsletter.wizard:field.countOver')}"></p>
+                                    <f:if condition="{textError}"><p class="nl-error" id="{id}-text-error"><span class="visually-hidden"><f:translate key="webcon_newsletter.wizard:field.error" /> </span>{textError}</p></f:if>
+                                </div>
+
+                                <div class="nl-draft-slot" id="{id}-draft" tabindex="-1" data-nl-draft-slot>
+                                    <f:if condition="{item.draft}">
+                                        <f:render section="Draft" arguments="{uid: item.uid, id: id, draft: item.draft, draftEdit: item.draftEdit, maxText: maxText, l: l, error: '{fieldErrors.{draftKey}}'}" />
+                                    </f:if>
+                                </div>
+
+                                <f:if condition="{ai}">
+                                    <p class="nl-item-ai" {f:if(condition: item.draft, then: 'hidden="hidden"')} data-nl-suggest-row>
+                                        <button type="submit" class="btn btn-default btn-sm" name="action" value="suggest:{item.uid}" data-nl-suggest="{item.uid}" data-nl-empty="{f:if(condition: item.text, then: '0', else: '1')}">
+                                            <core:icon identifier="actions-lightbulb" size="small" /> <f:translate key="{l}ai.suggest" />
+                                        </button>
+                                        <span class="nl-error" data-nl-suggest-error role="alert"></span>
+                                    </p>
+                                </f:if>
+
+                                <p class="nl-item-link">
+                                    <span class="nl-item-link-label"><f:translate key="{l}link" />:</span>
+                                    <a href="{item.url}" target="_blank" rel="noopener noreferrer">{item.url}<span class="visually-hidden"> <f:translate key="webcon_newsletter.wizard:newTab" /></span></a>
+                                </p>
+                            </div>
+
+                            <f:if condition="{item.image}">
+                                <div class="nl-item-image">
+                                    <f:image image="{item.image.file}" width="160c" height="107c" alt="{item.image.alt}" class="nl-thumb" />
+                                    <div class="form-check">
+                                        <input type="hidden" name="items[{item.uid}][show_image]" value="0" />
+                                        <input class="form-check-input" type="checkbox" id="{id}-image" name="items[{item.uid}][show_image]" value="1" {f:if(condition: item.showImage, then: 'checked="checked"')} />
+                                        <label class="form-check-label" for="{id}-image"><f:translate key="{l}image.show" /></label>
+                                    </div>
+                                    <p class="form-text">
+                                        <f:if condition="{item.image.alt}">
+                                            <f:then><f:translate key="{l}image.alt" arguments="{alt: item.image.alt}" /></f:then>
+                                            <f:else><span class="badge badge-warning"><f:translate key="{l}image.noAlt.badge" /></span> <f:translate key="{l}image.noAlt" /></f:else>
+                                        </f:if>
+                                    </p>
+                                </div>
+                            </f:if>
+                        </div>
+
+                        <div class="nl-item-actions">
+                            <button type="submit" class="btn btn-default btn-sm" id="{id}-up" name="action" value="up:{item.uid}" aria-label="{f:translate(key: '{l}up.label', arguments: {title: item.title})}" {f:if(condition: item.first, then: 'disabled="disabled"')}>
+                                <core:icon identifier="actions-arrow-up" size="small" /> <f:translate key="{l}up" />
+                            </button>
+                            <button type="submit" class="btn btn-default btn-sm" id="{id}-down" name="action" value="down:{item.uid}" aria-label="{f:translate(key: '{l}down.label', arguments: {title: item.title})}" {f:if(condition: item.last, then: 'disabled="disabled"')}>
+                                <core:icon identifier="actions-arrow-down" size="small" /> <f:translate key="{l}down" />
+                            </button>
+                            <button type="submit" class="btn btn-default btn-sm" id="{id}-remove" name="action" value="remove:{item.uid}" aria-label="{f:translate(key: '{l}remove.label', arguments: {title: item.title})}">
+                                <core:icon identifier="actions-delete" size="small" /> <f:translate key="{l}remove" />
+                            </button>
+                        </div>
+                    </fieldset>
+                </li>
+            </f:for>
+        </ol>
+    </div>
+
+    <template id="nl-draft-template">
+        <f:render section="Draft" arguments="{uid: '__UID__', id: 'item-__UID__', draft: '', draftEdit: '', maxText: maxText, l: l}" />
+    </template>
+</f:render>
+</f:section>
+
+<f:section name="Draft">
+    <div class="nl-draft" data-nl-draft>
+        <p class="nl-draft-title"><span class="badge badge-warning"><f:translate key="{l}ai.draft.badge" /></span> <f:translate key="{l}ai.draft.note" /></p>
+        <f:if condition="{error}"><p class="nl-error">{error}</p></f:if>
+        <blockquote class="nl-draft-text" data-nl-draft-text>{draft}</blockquote>
+        <div class="nl-draft-edit" id="{id}-draft-edit" data-nl-draft-edit hidden="hidden">
+            <label class="form-label" for="{id}-draft-text"><f:translate key="{l}ai.edit.label" /></label>
+            <textarea class="form-control" id="{id}-draft-text" name="draft_edit[{uid}]" rows="4" data-nl-count="{maxText}" data-nl-count-target="{id}-draft-count">{draftEdit}</textarea>
+            <p class="nl-count" id="{id}-draft-count" data-nl-count-text="{f:translate(key: 'webcon_newsletter.wizard:field.count')}" data-nl-count-over="{f:translate(key: 'webcon_newsletter.wizard:field.countOver')}"></p>
+            <button type="submit" class="btn btn-primary btn-sm" name="action" value="editaccept:{uid}"><f:translate key="{l}ai.edit.accept" /></button>
+        </div>
+        <div class="nl-draft-actions">
+            <button type="submit" class="btn btn-primary btn-sm" name="action" value="accept:{uid}" data-nl-draft-accept><f:translate key="{l}ai.accept" /></button>
+            <button type="button" class="btn btn-default btn-sm" aria-expanded="false" aria-controls="{id}-draft-edit" data-nl-draft-toggle><f:translate key="{l}ai.edit" /></button>
+            <button type="submit" class="btn btn-default btn-sm" name="action" value="discard:{uid}"><f:translate key="{l}ai.discard" /></button>
+        </div>
+    </div>
+</f:section>
+</html>

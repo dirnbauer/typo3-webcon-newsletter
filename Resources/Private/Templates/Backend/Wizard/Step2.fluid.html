@@ -1,0 +1,231 @@
+<html
+    xmlns:f="http://typo3.org/ns/TYPO3/CMS/Fluid/ViewHelpers"
+    xmlns:core="http://typo3.org/ns/TYPO3/CMS/Core/ViewHelpers"
+    data-namespace-typo3-fluid="true"
+>
+<f:layout name="Module" />
+<f:section name="Content">
+<f:variable name="l" value="webcon_newsletter.wizard:step2." />
+<f:render partial="Backend/Wizard/Frame" arguments="{_all}" contentAs="content">
+    <p class="nl-lead"><f:translate key="{l}lead" /></p>
+    <input type="hidden" name="hash" value="{hash}" />
+    <input type="hidden" name="other" value="{other}" />
+    <input type="hidden" name="add_kind" value="" data-nl-add-kind />
+    <input type="hidden" name="add_value" value="" data-nl-add-value />
+
+    <fieldset class="nl-group" id="group-pages" tabindex="-1">
+        <legend class="nl-legend"><f:translate key="{l}pages" /></legend>
+
+        <h2 class="nl-subheading" id="pages-fixed-title"><f:translate key="{l}pages.fixed" /></h2>
+        <p class="form-text"><f:translate key="{l}pages.fixed.help" /></p>
+        <f:render section="Records" arguments="{rows: pages, kind: 'pages', l: l}" />
+        <f:render section="Picker" arguments="{root: rootPage, kind: 'pages', table: 'pages', label: '{f:translate(key: \'{l}pages.fixed.add\')}', icon: 'apps-pagetree-page-default'}" />
+
+        <h2 class="nl-subheading" id="group-nodes" tabindex="-1"><f:translate key="{l}pages.nodes" /></h2>
+        <p class="form-text"><f:translate key="{l}pages.nodes.help" /></p>
+        <f:render section="Containers" arguments="{rows: nodes, kind: 'nodes', l: l, fieldErrors: fieldErrors, issueDate: issueDate}" />
+        <f:render section="Picker" arguments="{root: rootPage, kind: 'nodes', table: 'pages', label: '{f:translate(key: \'{l}pages.nodes.add\')}', icon: 'apps-pagetree-folder-default'}" />
+    </fieldset>
+
+    <f:if condition="{hasNews}">
+        <fieldset class="nl-group" id="group-news" tabindex="-1">
+            <legend class="nl-legend"><f:translate key="{l}news" /></legend>
+
+            <h2 class="nl-subheading"><f:translate key="{l}news.fixed" /></h2>
+            <p class="form-text"><f:translate key="{l}news.fixed.help" /></p>
+            <f:render section="Records" arguments="{rows: news, kind: 'news', l: l}" />
+            <f:render section="Picker" arguments="{root: rootPage, kind: 'news', table: 'tx_news_domain_model_news', label: '{f:translate(key: \'{l}news.fixed.add\')}', icon: 'content-news'}" />
+
+            <h2 class="nl-subheading" id="group-folders" tabindex="-1"><f:translate key="{l}news.folders" /></h2>
+            <p class="form-text"><f:translate key="{l}news.folders.help" /></p>
+            <f:render section="Containers" arguments="{rows: folders, kind: 'folders', l: l, fieldErrors: fieldErrors, issueDate: issueDate}" />
+            <f:render section="Picker" arguments="{root: rootPage, kind: 'folders', table: 'pages', label: '{f:translate(key: \'{l}news.folders.add\')}', icon: 'apps-pagetree-folder-default'}" />
+        </fieldset>
+    </f:if>
+
+    <f:if condition="{presets}">
+        <fieldset class="nl-group" id="group-presets">
+            <legend class="nl-legend"><f:translate key="{l}presets" /></legend>
+            <p class="form-text"><f:translate key="{l}presets.help" /></p>
+            <f:for each="{presets}" as="preset">
+                <div class="form-check nl-check">
+                    <input class="form-check-input" type="checkbox" id="preset-{preset.key}" name="presets[]" value="{preset.key}" aria-describedby="preset-{preset.key}-help" {f:if(condition: preset.checked, then: 'checked="checked"')} {f:if(condition: preset.problem, then: 'disabled="disabled"')} />
+                    <label class="form-check-label" for="preset-{preset.key}">{preset.label}</label>
+                    <div class="form-text" id="preset-{preset.key}-help">
+                        <f:if condition="{preset.problem}">
+                            <f:then><span class="badge badge-warning"><f:translate key="{l}presets.unavailable" /></span> {preset.problem}</f:then>
+                            <f:else>{preset.summary}</f:else>
+                        </f:if>
+                    </div>
+                </div>
+            </f:for>
+        </fieldset>
+    </f:if>
+
+    <div class="nl-collect">
+        <button type="submit" class="btn btn-{f:if(condition: collected, then: 'default', else: 'primary')}" name="action" value="collect">
+            <core:icon identifier="actions-refresh" size="small" /> <f:translate key="{l}collect{f:if(condition: collected, then: '.again')}" />
+        </button>
+        <span class="form-text"><f:translate key="{l}collect.help" arguments="{date: issueDate}" /></span>
+    </div>
+
+    <f:if condition="{collected}">
+        <section class="nl-group" id="collected" tabindex="-1" aria-labelledby="collected-title">
+            <h2 class="nl-legend" id="collected-title"><f:translate key="{l}included.heading" /></h2>
+            <f:if condition="{included}">
+                <f:then>
+                    <p><strong>{chosenText}</strong> <f:translate key="{l}included.help" /></p>
+                    <f:if condition="{chosen} > {advised}">
+                        <div class="callout callout-warning callout-sm"><div class="callout-content"><div class="callout-body"><f:translate key="{l}warning.many" arguments="{count: chosen, advised: advised}" /></div></div></div>
+                    </f:if>
+                    <div class="table-fit nl-table-wrap">
+                        <table class="table table-striped nl-table">
+                            <thead>
+                                <tr>
+                                    <th scope="col"><f:translate key="{l}column.include" /></th>
+                                    <th scope="col"><f:translate key="{l}column.title" /></th>
+                                    <th scope="col"><f:translate key="{l}column.type" /></th>
+                                    <th scope="col"><f:translate key="{l}column.date" /></th>
+                                    <th scope="col"><f:translate key="{l}column.origin" /></th>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                <f:for each="{included}" as="row">
+                                    <tr>
+                                        <td class="nl-cell-check">
+                                            <input type="hidden" name="listed[]" value="{row.key}" />
+                                            <div class="form-check nl-tick">
+                                                <input class="form-check-input" type="checkbox" id="{row.id}" name="include[]" value="{row.key}" aria-label="{f:translate(key: '{l}include.label', arguments: {title: row.title})}" {f:if(condition: row.checked, then: 'checked="checked"')} />
+                                            </div>
+                                        </td>
+                                        <th scope="row" class="nl-cell-title">
+                                            <label for="{row.id}">{row.title}</label>
+                                            <f:if condition="{row.earlier}"><span class="nl-note"><span class="badge badge-notice"><f:translate key="{l}earlier.badge" /></span> {row.earlier}</span></f:if>
+                                            <f:if condition="{row.noIndex}"><span class="nl-note"><span class="badge badge-warning"><f:translate key="{l}noIndex.badge" /></span> <f:translate key="{l}noIndex" /></span></f:if>
+                                        </th>
+                                        <td data-label="{f:translate(key: '{l}column.type')}">{row.type}</td>
+                                        <td class="nl-cell-date" data-label="{f:translate(key: '{l}column.date')}">{row.date}</td>
+                                        <td data-label="{f:translate(key: '{l}column.origin')}">{row.origin}</td>
+                                    </tr>
+                                </f:for>
+                            </tbody>
+                        </table>
+                    </div>
+                </f:then>
+                <f:else>
+                    <div class="callout callout-info"><div class="callout-content">
+                        <h3 class="callout-title"><f:translate key="{l}empty.title" /></h3>
+                        <div class="callout-body"><f:translate key="{l}error.nothingFound" /></div>
+                    </div></div>
+                </f:else>
+            </f:if>
+
+            <f:if condition="{leftOut}">
+                <details class="nl-details" {f:if(condition: included, else: 'open="open"')}>
+                    <summary>{leftOutText}</summary>
+                    <div class="table-fit nl-table-wrap">
+                        <table class="table table-striped nl-table">
+                            <thead>
+                                <tr>
+                                    <th scope="col"><f:translate key="{l}column.title" /></th>
+                                    <th scope="col"><f:translate key="{l}column.type" /></th>
+                                    <th scope="col"><f:translate key="{l}column.reason" /></th>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                <f:for each="{leftOut}" as="row">
+                                    <tr>
+                                        <th scope="row" class="nl-cell-title">{row.title}</th>
+                                        <td data-label="{f:translate(key: '{l}column.type')}">{row.type}</td>
+                                        <td data-label="{f:translate(key: '{l}column.reason')}">{row.reason}</td>
+                                    </tr>
+                                </f:for>
+                            </tbody>
+                        </table>
+                    </div>
+                </details>
+            </f:if>
+        </section>
+    </f:if>
+</f:render>
+</f:section>
+
+<f:section name="Records">
+    <f:if condition="{rows}">
+        <ul class="nl-records">
+            <f:for each="{rows}" as="row">
+                <li class="nl-record" id="row-{kind}-{row.uid}" tabindex="-1">
+                    <input type="hidden" name="{kind}[]" value="{row.uid}" />
+                    <span class="nl-record-text">
+                        <span class="nl-record-title">{row.title}</span>
+                        <f:if condition="{row.path}"><span class="nl-record-path">{row.path}</span></f:if>
+                    </span>
+                    <button type="submit" class="btn btn-default btn-sm" name="action" value="remove:{kind}:{row.uid}" aria-label="{f:translate(key: '{l}remove.label', arguments: {title: row.title})}">
+                        <core:icon identifier="actions-delete" size="small" /> <f:translate key="{l}remove" />
+                    </button>
+                </li>
+            </f:for>
+        </ul>
+    </f:if>
+</f:section>
+
+<f:section name="Containers">
+    <f:for each="{rows}" as="row">
+        <f:variable name="id" value="{kind}-{row.uid}" />
+        <f:variable name="errorKey" value="{id}-age" />
+        <f:variable name="error" value="{fieldErrors.{errorKey}}" />
+        <fieldset class="nl-container" id="row-{kind}-{row.uid}" tabindex="-1">
+            <legend class="nl-container-legend">
+                <span class="nl-record-title">{row.title}</span>
+                <f:if condition="{row.path}"><span class="nl-record-path">{row.path}</span></f:if>
+            </legend>
+            <div class="nl-container-fields">
+                <f:if condition="{kind} == 'nodes'">
+                    <f:then>
+                        <div class="nl-inline">
+                            <label class="form-label" for="{id}-depth"><f:translate key="{l}depth" /></label>
+                            <select class="form-select nl-input-tiny" id="{id}-depth" name="{kind}[{row.uid}][depth]">
+                                <f:for each="{0: 1, 1: 2, 2: 3, 3: 4}" as="depth">
+                                    <option value="{depth}" {f:if(condition: '{depth} == {row.depth}', then: 'selected="selected"')}><f:translate key="{l}depth.levels" arguments="{count: depth}" /></option>
+                                </f:for>
+                            </select>
+                        </div>
+                    </f:then>
+                    <f:else>
+                        <div class="form-check nl-inline">
+                            <input class="form-check-input" type="checkbox" id="{id}-depth" name="{kind}[{row.uid}][depth]" value="4" {f:if(condition: '{row.depth} > 0', then: 'checked="checked"')} />
+                            <label class="form-check-label" for="{id}-depth"><f:translate key="{l}subfolders" /></label>
+                        </div>
+                    </f:else>
+                </f:if>
+                <div class="nl-age" role="group" aria-labelledby="{id}-filter-label">
+                    <div class="form-check nl-inline">
+                        <input class="form-check-input" type="checkbox" id="{id}-filter" name="{kind}[{row.uid}][filter]" value="1" data-nl-toggle="{id}-age-fields" {f:if(condition: row.filter, then: 'checked="checked"')} />
+                        <label class="form-check-label" for="{id}-filter" id="{id}-filter-label"><f:translate key="{l}age.filter" /></label>
+                    </div>
+                    <div class="nl-age-fields" id="{id}-age-fields">
+                        <select class="form-select nl-input-small" id="{id}-direction" name="{kind}[{row.uid}][direction]" aria-label="{f:translate(key: '{l}age.direction')}">
+                            <option value="newer" {f:if(condition: '{row.direction} == \'newer\'', then: 'selected="selected"')}><f:translate key="{l}age.newer" /></option>
+                            <option value="older" {f:if(condition: '{row.direction} == \'older\'', then: 'selected="selected"')}><f:translate key="{l}age.older" /></option>
+                        </select>
+                        <input class="form-control nl-input-tiny" type="number" inputmode="numeric" min="1" max="3650" id="{id}-age" name="{kind}[{row.uid}][age]" value="{row.age}" aria-label="{f:translate(key: '{l}age.number')}" aria-describedby="{id}-age-help{f:if(condition: error, then: ' {id}-age-error')}" {f:if(condition: error, then: 'aria-invalid="true"')} />
+                        <span id="{id}-age-help"><f:translate key="{l}age.days" arguments="{date: issueDate}" /></span>
+                    </div>
+                    <f:if condition="{error}"><p class="nl-error" id="{id}-age-error">{error}</p></f:if>
+                </div>
+                <button type="submit" class="btn btn-default btn-sm nl-container-remove" name="action" value="remove:{kind}:{row.uid}" aria-label="{f:translate(key: '{l}remove.label', arguments: {title: row.title})}">
+                    <core:icon identifier="actions-delete" size="small" /> <f:translate key="{l}remove" />
+                </button>
+            </div>
+        </fieldset>
+    </f:for>
+</f:section>
+
+<f:section name="Picker">
+    <p class="nl-picker">
+        <button type="button" class="btn btn-default" data-nl-pick="{kind}" data-nl-pick-table="{table}" data-nl-pick-start="{root}" data-nl-pick-title="{label}">
+            <core:icon identifier="actions-plus" size="small" /> {label}
+        </button>
+    </p>
+</f:section>
+</html>

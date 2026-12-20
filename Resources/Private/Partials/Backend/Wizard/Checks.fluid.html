@@ -1,0 +1,23 @@
+<html
+    xmlns:f="http://typo3.org/ns/TYPO3/CMS/Fluid/ViewHelpers"
+    xmlns:core="http://typo3.org/ns/TYPO3/CMS/Core/ViewHelpers"
+    data-namespace-typo3-fluid="true"
+>
+<f:comment>A list of checks. Arguments: rows.</f:comment>
+<ul class="nl-checks">
+    <f:for each="{rows}" as="row">
+        <li class="nl-check nl-check--{row.state}" id="{row.id}">
+            <span class="badge badge-{f:if(condition: '{row.state} == \'passed\'', then: 'success')}{f:if(condition: '{row.state} == \'warning\'', then: 'warning')}{f:if(condition: '{row.state} == \'blocking\'', then: 'danger')} nl-check-state">{row.stateLabel}</span>
+            <div class="nl-check-body">
+                <p class="nl-check-message">{row.message}</p>
+                <f:if condition="{row.details}">
+                    <ul class="nl-check-details">
+                        <f:for each="{row.details}" as="detail"><li>{detail}</li></f:for>
+                    </ul>
+                </f:if>
+                <f:if condition="{row.fix}"><p class="nl-check-fix"><a href="{row.fix.href}">{row.fix.label}</a></p></f:if>
+            </div>
+        </li>
+    </f:for>
+</ul>
+</html>

@@ -1,0 +1,74 @@
+<html
+    xmlns:f="http://typo3.org/ns/TYPO3/CMS/Fluid/ViewHelpers"
+    xmlns:core="http://typo3.org/ns/TYPO3/CMS/Core/ViewHelpers"
+    data-namespace-typo3-fluid="true"
+>
+<f:layout name="Module" />
+<f:section name="Content">
+<f:variable name="l" value="webcon_newsletter.issues:" />
+<div class="nl-wizard" data-nl-wizard data-nl-focus="">
+    <h1>{issue.title} <f:render partial="Backend/State" arguments="{state: state, label: stateLabel}" /></h1>
+    <f:render partial="Backend/Banner" arguments="{_all}" />
+    <p class="nl-lead">{stateHelp}</p>
+
+    <f:if condition="{lastError}">
+        <div class="callout callout-danger"><div class="callout-content">
+            <h2 class="callout-title"><f:translate key="{l}detail.error" /></h2>
+            <div class="callout-body">{lastError}</div>
+        </div></div>
+    </f:if>
+
+    <form method="post" action="{action}" class="nl-detail-actions">
+        <input type="hidden" name="__token" value="{token}" />
+        <f:if condition="{canContinue}"><a class="btn btn-primary" href="{wizardUri}"><core:icon identifier="actions-open" size="small" /> <f:translate key="{l}action.continue" /></a></f:if>
+        <f:if condition="{canCancel}"><button type="submit" class="btn btn-default" name="action" value="cancel:{issue.uid}"><f:translate key="{l}action.cancel" /></button></f:if>
+        <f:if condition="{canLookUp}"><button type="submit" class="btn btn-primary" name="action" value="lookUp:{issue.uid}"><f:translate key="{l}action.lookUp" /></button></f:if>
+        <f:if condition="{campaignUrl}"><a class="btn btn-default" href="{campaignUrl}" target="_blank" rel="noopener noreferrer"><f:translate key="{l}action.brevo" /><span class="visually-hidden"> <f:translate key="webcon_newsletter.wizard:newTab" /></span></a></f:if>
+    </form>
+
+    <div class="nl-detail">
+        <section class="nl-group" aria-labelledby="facts-title">
+            <h2 class="nl-legend" id="facts-title"><f:translate key="{l}detail.facts" /></h2>
+            <dl class="nl-summary">
+                <f:for each="{facts}" as="fact">
+                    <div class="nl-summary-row"><dt>{fact.label}</dt><dd>{fact.value}</dd></div>
+                </f:for>
+            </dl>
+
+            <f:if condition="{statistics}">
+                <h2 class="nl-legend"><f:translate key="{l}statistics" /></h2>
+                <dl class="nl-stats">
+                    <f:for each="{statistics}" as="figure">
+                        <div class="nl-stat"><dt>{figure.label}</dt><dd>{figure.value -> f:format.number(decimals: 0, thousandsSeparator: ' ')}</dd></div>
+                    </f:for>
+                </dl>
+                <p class="form-text">
+                    <f:if condition="{statisticsReadAt}"><f:translate key="{l}statistics.readAt" arguments="{time: statisticsReadAt}" /> </f:if>
+                    <f:translate key="{l}statistics.{f:if(condition: tracking, then: 'tracking', else: 'noTracking')}" />
+                </p>
+            </f:if>
+
+            <h2 class="nl-legend"><f:translate key="{l}timeline" /></h2>
+            <ol class="nl-timeline">
+                <f:for each="{timeline}" as="entry">
+                    <li class="nl-timeline-entry{f:if(condition: entry.isError, then: ' is-error')}">
+                        <time datetime="{entry.iso}">{entry.time}</time>
+                        <span class="nl-timeline-action">{entry.action}</span>
+                        <span class="nl-timeline-user">{entry.user}</span>
+                        <f:if condition="{entry.text}"><span class="nl-timeline-text">{entry.text}</span></f:if>
+                    </li>
+                </f:for>
+            </ol>
+        </section>
+
+        <section class="nl-group" aria-labelledby="snapshot-title">
+            <h2 class="nl-legend" id="snapshot-title"><f:translate key="{l}snapshot" /></h2>
+            <p class="form-text"><f:translate key="{l}snapshot.{f:if(condition: hasSnapshot, then: 'help', else: 'live')}" /></p>
+            <div class="nl-frame-wrap nl-frame-wrap--light">
+                <iframe class="nl-frame nl-frame--600 nl-frame--light" src="{previewUri}" sandbox="" title="{f:translate(key: '{l}snapshot.title')}" loading="lazy"></iframe>
+            </div>
+        </section>
+    </div>
+</div>
+</f:section>
+</html>

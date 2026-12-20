@@ -1,0 +1,18 @@
+<html xmlns:f="http://typo3.org/ns/TYPO3/CMS/Fluid/ViewHelpers" data-namespace-typo3-fluid="true">
+<f:comment>Where an issue of this site goes, and the notice of a workspace. Arguments: _all of the issue screens.</f:comment>
+<f:variable name="l" value="webcon_newsletter.issues:" />
+<f:if condition="{workspace}">
+    <div class="callout callout-warning"><div class="callout-content">
+        <h2 class="callout-title"><f:translate key="{l}workspace.title" /></h2>
+        <div class="callout-body"><f:translate key="{l}workspace.text" /></div>
+    </div></div>
+</f:if>
+<div class="callout callout-{f:if(condition: live, then: 'info', else: 'notice')} callout-sm nl-banner">
+    <div class="callout-content"><div class="callout-body">
+        <f:if condition="{live}">
+            <f:then><strong>{accountText -> f:or(alternative: '{f:translate(key: \'{l}transport.brevoNoAccount\')}')}</strong></f:then>
+            <f:else>{transportReason}</f:else>
+        </f:if>
+    </div></div>
+</div>
+</html>

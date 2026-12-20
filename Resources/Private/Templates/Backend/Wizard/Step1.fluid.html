@@ -1,0 +1,85 @@
+<html xmlns:f="http://typo3.org/ns/TYPO3/CMS/Fluid/ViewHelpers" data-namespace-typo3-fluid="true">
+<f:layout name="Module" />
+<f:section name="Content">
+<f:variable name="l" value="webcon_newsletter.wizard:step1." />
+<f:render partial="Backend/Wizard/Frame" arguments="{_all}" contentAs="content">
+    <p class="nl-lead"><f:translate key="{l}lead" /></p>
+
+    <fieldset class="nl-group">
+        <legend class="nl-legend"><f:translate key="{l}group.issue" /></legend>
+        <f:render partial="Backend/Wizard/Field" arguments="{id: 'title', label: '{f:translate(key: \'{l}name\')}', value: values.title, required: 1, max: 120, error: fieldErrors.title, help: '{f:translate(key: \'{l}name.help\')}'}" />
+        <f:render partial="Backend/Wizard/Field" arguments="{id: 'occasion', label: '{f:translate(key: \'{l}occasion\')}', value: values.occasion, optional: 1, max: 255, wide: 1, error: fieldErrors.occasion, help: '{f:translate(key: \'{l}occasion.help\')}'}" />
+
+        <div class="form-group nl-field{f:if(condition: fieldErrors.language, then: ' has-error')}">
+            <label class="form-label" for="language"><f:translate key="{l}language" /></label>
+            <f:if condition="{languageLocked}">
+                <input type="hidden" name="language" value="{values.language}" />
+            </f:if>
+            <select class="form-select nl-input-narrow" id="language" name="language" aria-describedby="language-help{f:if(condition: fieldErrors.language, then: ' language-error')}" {f:if(condition: languageLocked, then: 'disabled="disabled"')}>
+                <f:for each="{languages}" as="title" key="id">
+                    <option value="{id}" {f:if(condition: '{id} == {values.language}', then: 'selected="selected"')}>{title}</option>
+                </f:for>
+            </select>
+            <f:if condition="{fieldErrors.language}"><p class="nl-error" id="language-error">{fieldErrors.language}</p></f:if>
+            <div class="form-text" id="language-help"><f:translate key="{l}language.{f:if(condition: languageLocked, then: 'locked', else: 'help')}" /></div>
+        </div>
+    </fieldset>
+
+    <fieldset class="nl-group">
+        <legend class="nl-legend"><f:translate key="{l}group.dates" /></legend>
+        <div class="nl-columns">
+            <f:render partial="Backend/Wizard/Field" arguments="{id: 'issue_date', type: 'date', label: '{f:translate(key: \'{l}issueDate\')}', value: values.issue_date, required: 1, error: fieldErrors.issue_date, help: '{f:translate(key: \'{l}issueDate.help\')}'}" />
+            <f:render partial="Backend/Wizard/Field" arguments="{id: 'send_at', type: 'datetime-local', label: '{f:translate(key: \'{l}sendAt\')}', value: values.send_at, optional: 1, min: earliest, error: fieldErrors.send_at, help: '{f:translate(key: \'{l}sendAt.help\', arguments: {zone: timeZone, minutes: minutesAhead})}'}" />
+        </div>
+    </fieldset>
+
+    <fieldset class="nl-group">
+        <legend class="nl-legend"><f:translate key="{l}group.inbox" /></legend>
+        <f:render partial="Backend/Wizard/Field" arguments="{id: 'subject', label: '{f:translate(key: \'{l}subject\')}', value: values.subject, max: 150, advice: subjectAdvice, wide: 1, error: fieldErrors.subject, help: '{f:translate(key: \'{l}subject.help\')}'}" />
+        <f:render partial="Backend/Wizard/Field" arguments="{id: 'preheader', label: '{f:translate(key: \'{l}preheader\')}', value: values.preheader, optional: 1, max: 140, wide: 1, error: fieldErrors.preheader, help: '{f:translate(key: \'{l}preheader.help\')}'}" />
+    </fieldset>
+
+    <fieldset class="nl-group">
+        <legend class="nl-legend"><f:translate key="{l}group.intro" /></legend>
+        <div class="form-group nl-field{f:if(condition: fieldErrors.intro, then: ' has-error')}" id="intro" tabindex="-1">
+            <label class="form-label" for="intro-text"><f:translate key="{l}intro" /> <span class="nl-hint-inline"><f:translate key="webcon_newsletter.wizard:field.optional" /></span></label>
+            <f:if condition="{fieldErrors.intro}">
+                <p class="nl-error" id="intro-error">
+                    <span class="visually-hidden"><f:translate key="webcon_newsletter.wizard:field.error" /> </span>{fieldErrors.intro}
+                    <f:if condition="{standardIntro}"><f:else> <a href="{masterDataUri}#group-texts"><f:translate key="{l}intro.toMasterData" /></a></f:else></f:if>
+                </p>
+            </f:if>
+            <div class="nl-rte">
+                <f:if condition="{rteOptions.json}">
+                    <f:then>
+                        <typo3-rte-ckeditor-ckeditor5 options="{rteOptions.json}">
+                            <textarea slot="textarea" class="form-control" id="intro-text" name="intro" rows="8" aria-describedby="intro-help">{values.intro}</textarea>
+                        </typo3-rte-ckeditor-ckeditor5>
+                    </f:then>
+                    <f:else>
+                        <textarea class="form-control" id="intro-text" name="intro" rows="8" aria-describedby="intro-help">{values.intro}</textarea>
+                    </f:else>
+                </f:if>
+            </div>
+            <div class="form-text" id="intro-help"><f:translate key="{l}intro.help" /></div>
+        </div>
+        <f:if condition="{standardIntro}">
+            <f:then>
+                <div class="nl-standard" data-nl-standard>
+                    <p class="nl-standard-title"><f:translate key="{l}intro.standard" arguments="{language: standardIntroLanguage}" /></p>
+                    <blockquote class="nl-standard-text">{standardIntro -> f:format.nl2br()}</blockquote>
+                </div>
+            </f:then>
+            <f:else>
+                <div class="callout callout-warning callout-sm">
+                    <div class="callout-content"><div class="callout-body">
+                        <f:translate key="{l}intro.noStandard" arguments="{language: standardIntroLanguage}" />
+                        <a href="{masterDataUri}#group-texts"><f:translate key="{l}intro.toMasterData" /></a>
+                    </div></div>
+                </div>
+            </f:else>
+        </f:if>
+    </fieldset>
+</f:render>
+</f:section>
+</html>

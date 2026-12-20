@@ -1,0 +1,316 @@
+<?php
+
+declare(strict_types=1);
+
+namespace Webconsulting\WebconNewsletter\Tests\Functional\Backend;
+
+use PHPUnit\Framework\Attributes\Test;
+use Psr\Http\Message\ResponseInterface;
+use TYPO3\CMS\Backend\Module\ModuleProvider;
+use TYPO3\CMS\Backend\Routing\Route;
+use TYPO3\CMS\Core\Core\SystemEnvironmentBuilder;
+use TYPO3\CMS\Core\FormProtection\FormProtectionFactory;
+use TYPO3\CMS\Core\Http\NormalizedParams;
+use TYPO3\CMS\Core\Http\ServerRequest;
+use TYPO3\CMS\Core\Messaging\FlashMessageService;
+use Webconsulting\WebconNewsletter\Backend\Controller\IssueController;
+use Webconsulting\WebconNewsletter\Backend\Controller\WizardController;
+use Webconsulting\WebconNewsletter\Domain\Enum\IssueState;
+use Webconsulting\WebconNewsletter\Domain\Enum\LogAction;
+use Webconsulting\WebconNewsletter\Domain\Model\Issue;
+use Webconsulting\WebconNewsletter\Domain\Repository\IssueRepository;
+use Webconsulting\WebconNewsletter\Domain\Repository\ItemRepository;
+use Webconsulting\WebconNewsletter\Tests\Functional\Handover\HandoverTestCase;
+
+/** The wizard as an editor meets it: one request per button, in the dry run. */
+final class WizardControllerTest extends HandoverTestCase
+{
+    #[Test]
+    public function stepOneShowsEveryFieldWithItsDefault(): void
+    {
+        $html = $this->body($this->show());
+
+        self::assertStringContainsString('Step 1 of 7: Issue', $html);
+        self::assertMatchesRegularExpression('#<h1 id="nl-heading"[^>]*tabindex="-1"#', $html);
+        self::assertStringContainsString('data-nl-focus="nl-heading"', $html);
+        foreach (['title', 'occasion', 'language', 'issue_date', 'send_at', 'subject', 'preheader', 'intro'] as $name) {
+            self::assertMatchesRegularExpression('#name="' . $name . '"#', $html, $name);
+        }
+        self::assertMatchesRegularExpression('#id="title"[^>]*value="Newsletter [A-Z][a-z]+ \d{4}"#s', $html, 'the name is suggested');
+        self::assertMatchesRegularExpression('#id="issue_date"[^>]*value="' . date('Y-m-d') . '"#s', $html, 'today is the date of the issue');
+        self::assertStringContainsString('Dry run', $html);
+    }
+
+    #[Test]
+    public function anEmptyNameIsListedWithALinkToTheFieldAndNothingIsCreated(): void
+    {
+        $response = $this->post(['action' => 'next', 'title' => '', 'issue_date' => '2027-01-15', 'language' => '0']);
+        $html = $this->body($response);
+
+        self::assertSame(200, $response->getStatusCode());
+        self::assertStringContainsString('data-nl-focus="nl-errors"', $html);
+        self::assertMatchesRegularExpression('#id="nl-errors" role="alert"#', $html);
+        self::assertStringContainsString('<a href="#title" data-nl-error-link>The issue needs a name.</a>', $html);
+        self::assertMatchesRegularExpression('#id="title"[^>]*aria-describedby="[^"]*title-error"[^>]*aria-invalid="true"#s', $html);
+        self::assertSame([], $this->get(IssueRepository::class)->findBySite('test'));
+    }
+
+    #[Test]
+    public function aTimeOfSendingInThePastIsRefused(): void
+    {
+        $html = $this->body($this->post(['action' => 'next', 'title' => 'Late', 'issue_date' => '2027-01-15', 'language' => '0', 'send_at' => date('Y-m-d\TH:i', time() + 300)]));
+
+        self::assertStringContainsString('The time of sending must be at least 15 minutes from now', $html);
+    }
+
+    #[Test]
+    public function aValidStepOneCreatesTheIssueAndLeadsToStepTwo(): void
+    {
+        $response = $this->post(['action' => 'next', 'title' => 'Letter in March', 'occasion' => 'Spring fair', 'issue_date' => '2027-03-01', 'language' => '0']);
+
+        self::assertSame(303, $response->getStatusCode());
+        self::assertStringContainsString('step=2', $response->getHeaderLine('location'));
+        $issue = $this->get(IssueRepository::class)->findBySite('test')[0];
+        self::assertSame('Letter in March', $issue->title);
+        self::assertSame('Letter in March: Spring fair', $issue->subject, 'the subject defaults to name and occasion');
+        self::assertSame(IssueState::Draft, $issue->state);
+
+        $html = $this->body($this->post(['action' => 'next', 'title' => 'Letter in March', 'issue_date' => '2027-03-01', 'language' => '0']));
+        self::assertStringContainsString('Another issue of this site already has this name.', $html);
+    }
+
+    #[Test]
+    public function aLaterStepStaysClosedUntilTheStepsBeforeAreComplete(): void
+    {
+        $issue = $this->draft();
+
+        $response = $this->show(['issue' => $issue->uid, 'step' => 5]);
+
+        self::assertSame(303, $response->getStatusCode());
+        self::assertStringContainsString('step=2', $response->getHeaderLine('location'));
+        self::assertStringContainsString('Step 5 opens when the steps before it are complete.', $this->flash());
+    }
+
+    #[Test]
+    public function stepTwoWithoutASelectionSaysWhatToAdd(): void
+    {
+        $issue = $this->draft();
+
+        $html = $this->body($this->post(['action' => 'next'], ['issue' => $issue->uid, 'step' => 2]));
+
+        self::assertStringContainsString('Nothing is selected yet. Add a page, a page with subpages, news or a prepared selection.', $html);
+        self::assertStringContainsString('Add a page with subpages', $html);
+    }
+
+    #[Test]
+    public function collectingListsTheItemsAndAnEmptyTextStopsStepThree(): void
+    {
+        $issue = $this->draft();
+
+        $this->post(['action' => 'collect', 'pages' => ['3', '4']], ['issue' => $issue->uid, 'step' => 2]);
+        $html = $this->body($this->show(['issue' => $issue->uid, 'step' => 2]));
+        self::assertStringContainsString('2 items are included, out of 2.', $html);
+        self::assertSame(2, preg_match_all('#name="include\[\]" value="pages:\d+"[^>]*checked="checked"#', $html));
+
+        // The form says which selection its list belongs to; with another selection the ticks would not count.
+        self::assertSame(1, preg_match('#name="hash" value="([^"]+)"#', $html, $hash));
+        $response = $this->post(['action' => 'next', 'hash' => $hash[1] ?? '', 'pages' => ['3', '4'], 'listed' => ['pages:3', 'pages:4'], 'include' => ['pages:3']], ['issue' => $issue->uid, 'step' => 2]);
+        self::assertSame(303, $response->getStatusCode(), $this->body($response));
+        $items = array_values(array_filter($this->get(ItemRepository::class)->findByIssue($issue->uid), static fn($item): bool => !$item->excluded));
+        self::assertCount(1, $items, 'the unticked page is left out');
+
+        // The fixture pages have no abstract: the text is missing, and the editor is told which item.
+        $html = $this->body($this->post(['action' => 'next', 'items' => [$items[0]->uid => ['title' => 'Imprint', 'text' => '']]], ['issue' => $issue->uid, 'step' => 3]));
+        self::assertStringContainsString('Item 1, “Imprint”, needs a text.', $html);
+        self::assertStringContainsString('href="#item-' . $items[0]->uid . '-text"', $html);
+    }
+
+    #[Test]
+    public function stepFourNeedsRecipientsAndTheStatementOnConsent(): void
+    {
+        $issue = $this->ready(['list_ids' => [], 'consent_confirmed_by' => 0, 'consent_confirmed_at' => 0]);
+
+        $html = $this->body($this->post(['action' => 'next', 'sent' => '1', 'sender' => '1', 'reply_to' => 'nobody'], ['issue' => $issue->uid, 'step' => 4]));
+
+        self::assertStringContainsString('Choose at least one list or one segment.', $html);
+        self::assertStringContainsString('This is not an e-mail address. Enter one like name@example.org.', $html);
+        self::assertStringContainsString('Confirm the statement on consent.', $html);
+        self::assertStringContainsString('lists, segments and the sender are fictional', $html);
+
+        $response = $this->post(['action' => 'next', 'sent' => '1', 'lists' => ['1'], 'sender' => '1', 'reply_to' => 'reply@example.org', 'consent' => '1'], ['issue' => $issue->uid, 'step' => 4]);
+        self::assertSame(303, $response->getStatusCode(), $this->body($response));
+        self::assertContains(LogAction::ConsentConfirmed, $this->timeline($issue));
+        self::assertNotNull($this->read($issue)->consentConfirmedAt);
+    }
+
+    #[Test]
+    public function withoutThePermissionTheApproveButtonIsOffAndSaysWhy(): void
+    {
+        $issue = $this->ready();
+        $this->letEditorsEdit();
+        $this->loginAs(2);
+
+        $html = $this->body($this->show(['issue' => $issue->uid, 'step' => 7]));
+
+        self::assertMatchesRegularExpression('#<button type="button"[^>]*aria-disabled="true" aria-describedby="approve-reason"[^>]*>.*?Approve this issue#s', $html);
+        self::assertStringContainsString('You do not have the permission to approve issues.', $html);
+        self::assertStringNotContainsString('value="approve"', $html);
+
+        $this->post(['action' => 'approve'], ['issue' => $issue->uid, 'step' => 7]);
+        self::assertSame(IssueState::Draft, $this->read($issue)->state, 'a forged request approves nothing');
+    }
+
+    #[Test]
+    public function aChangedItemWithdrawsTheApprovalAndTheTimelineSaysSo(): void
+    {
+        $issue = $this->ready();
+        $this->post(['action' => 'approve'], ['issue' => $issue->uid, 'step' => 7]);
+        self::assertSame(IssueState::Approved, $this->read($issue)->state, $this->flash());
+        $item = $this->get(ItemRepository::class)->findByIssue($issue->uid)[0];
+
+        $this->post(['action' => 'save', 'items' => [$item->uid => ['title' => 'Imprint, renewed', 'text' => 'Who is behind this site.']]], ['issue' => $issue->uid, 'step' => 3]);
+
+        self::assertSame(IssueState::Draft, $this->read($issue)->state);
+        self::assertContains(LogAction::ApprovalWithdrawn, $this->timeline($issue));
+        self::assertStringContainsString('its approval was withdrawn', $this->flash());
+    }
+
+    #[Test]
+    public function inTheDryRunTheLastStepSchedulesTheIssueAndNothingLeaves(): void
+    {
+        $issue = $this->ready();
+        $this->post(['action' => 'approve'], ['issue' => $issue->uid, 'step' => 7]);
+
+        $response = $this->post(['action' => 'schedule', 'send_at' => date('Y-m-d\TH:i', time() + 86400)], ['issue' => $issue->uid, 'step' => 7]);
+
+        self::assertSame(303, $response->getStatusCode());
+        self::assertStringContainsString('/detail', $response->getHeaderLine('location'));
+        self::assertSame(IssueState::Scheduled, $this->read($issue)->state);
+        self::assertSame([], $this->http()->calls());
+        self::assertStringContainsString('Dry run: the issue is scheduled', $this->flash());
+    }
+
+    #[Test]
+    public function whenBrevoDoesNotAnswerStepFourSaysSoAndOffersToTryAgain(): void
+    {
+        $issue = $this->ready();
+        $this->connectBrevo();
+
+        // Lists, segments and senders: Brevo answers each with "service unavailable".
+        $this->http()->answer(503, ['code' => 'unavailable'])->answer(503, ['code' => 'unavailable'])->answer(503, ['code' => 'unavailable']);
+        $html = $this->body($this->show(['issue' => $issue->uid, 'step' => 4]));
+
+        self::assertStringContainsString('Brevo could not be asked just now', $html);
+        self::assertStringContainsString('Reload from Brevo', $html);
+        self::assertStringNotContainsString('fictional', $html);
+    }
+
+    #[Test]
+    public function aWorkspaceAndMissingRightsAreExplained(): void
+    {
+        $this->letEditorsEdit(false);
+        $this->loginAs(2);
+        self::assertStringContainsString('You may not edit issues of this site', $this->body($this->show()));
+
+        $this->loginAs(1);
+        $GLOBALS['BE_USER']->workspace = 1;
+        self::assertStringContainsString('Issues are edited in the live workspace', $this->body($this->show()));
+    }
+
+    #[Test]
+    public function aFormThatWasOpenTooLongStoresNothing(): void
+    {
+        $response = $this->post(['action' => 'next', 'title' => 'Stale', '__token' => 'old']);
+
+        self::assertSame(303, $response->getStatusCode());
+        self::assertStringContainsString('The page was open for too long', $this->flash());
+        self::assertSame([], $this->get(IssueRepository::class)->findBySite('test'));
+    }
+
+    private function draft(): Issue
+    {
+        return $this->createIssue(['send_at' => new \DateTimeImmutable('+1 day'), 'list_ids' => [], 'consent_confirmed_by' => 0, 'consent_confirmed_at' => 0]);
+    }
+
+    /**
+     * An issue with one item that has passed steps 1 to 4.
+     *
+     * @param array<string, mixed> $fields
+     */
+    private function ready(array $fields = []): Issue
+    {
+        $issue = $this->createIssue(['send_at' => new \DateTimeImmutable('+1 day'), ...$fields]);
+        $this->post(['action' => 'save', 'pages' => ['3'], 'listed' => ['pages:3'], 'include' => ['pages:3']], ['issue' => $issue->uid, 'step' => 2]);
+        $item = $this->get(ItemRepository::class)->findByIssue($issue->uid)[0];
+        $this->post(['action' => 'save', 'items' => [$item->uid => ['title' => 'Imprint', 'text' => 'Who is behind this site.']]], ['issue' => $issue->uid, 'step' => 3]);
+        $this->flash();
+
+        return $this->read($issue);
+    }
+
+    /** The group of user 2 may write issues and reach the pages, but holds none of the newsletter options. */
+    private function letEditorsEdit(bool $issues = true): void
+    {
+        $this->getConnectionPool()->getConnectionForTable('be_groups')->update('be_groups', [
+            'tables_select' => 'pages,tx_webconnewsletter_issue,tx_webconnewsletter_item,tx_webconnewsletter_log',
+            'tables_modify' => $issues ? 'tx_webconnewsletter_issue,tx_webconnewsletter_item,tx_webconnewsletter_log' : '',
+            'db_mountpoints' => '1',
+            'workspace_perms' => 1,
+        ], ['uid' => 1]);
+        $this->getConnectionPool()->getConnectionForTable('pages')->update('pages', ['perms_everybody' => 31], ['sys_language_uid' => 0]);
+    }
+
+    /**
+     * @param array<string, int|string> $query
+     */
+    private function show(array $query = []): ResponseInterface
+    {
+        return $this->request('GET', $query);
+    }
+
+    /**
+     * @param array<string, mixed> $body
+     * @param array<string, int|string> $query
+     */
+    private function post(array $body, array $query = []): ResponseInterface
+    {
+        return $this->request('POST', $query, $body);
+    }
+
+    /**
+     * @param array<string, int|string> $query
+     * @param array<string, mixed> $body
+     */
+    private function request(string $method, array $query = [], array $body = []): ResponseInterface
+    {
+        $path = '/module/content/newsletter/issues/wizard';
+        $request = (new ServerRequest('https://newsletter.example/typo3' . $path, $method))
+            ->withAttribute('applicationType', SystemEnvironmentBuilder::REQUESTTYPE_BE)
+            ->withAttribute('route', new Route($path, ['_identifier' => IssueController::MODULE . '.wizard', 'packageName' => 'webconsulting/webcon-newsletter']))
+            ->withAttribute('module', $this->get(ModuleProvider::class)->getModule(IssueController::MODULE))
+            ->withQueryParams(['site' => 'test', ...$query]);
+        $request = $request->withAttribute('normalizedParams', NormalizedParams::createFromRequest($request));
+        if ($method === 'POST') {
+            $request = $request->withParsedBody([
+                '__token' => $this->get(FormProtectionFactory::class)->createFromRequest($request)->generateToken('webcon_newsletter', 'wizard', (string)($query['issue'] ?? 0)),
+                ...$body,
+            ]);
+        }
+        $GLOBALS['TYPO3_REQUEST'] = $request;
+
+        return $this->get(WizardController::class)->handleRequest($request);
+    }
+
+    private function body(ResponseInterface $response): string
+    {
+        return html_entity_decode((string)$response->getBody(), ENT_QUOTES | ENT_HTML5);
+    }
+
+    /** The messages waiting for the next page, read once. */
+    private function flash(): string
+    {
+        $messages = $this->get(FlashMessageService::class)->getMessageQueueByIdentifier()->getAllMessagesAndFlush();
+
+        return implode("\n", array_map(static fn($message): string => $message->getTitle() . ' ' . $message->getMessage(), $messages));
+    }
+}

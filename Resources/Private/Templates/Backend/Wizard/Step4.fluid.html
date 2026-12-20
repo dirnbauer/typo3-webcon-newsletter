@@ -1,0 +1,123 @@
+<html
+    xmlns:f="http://typo3.org/ns/TYPO3/CMS/Fluid/ViewHelpers"
+    xmlns:core="http://typo3.org/ns/TYPO3/CMS/Core/ViewHelpers"
+    data-namespace-typo3-fluid="true"
+>
+<f:layout name="Module" />
+<f:section name="Content">
+<f:variable name="l" value="webcon_newsletter.wizard:step4." />
+<f:render partial="Backend/Wizard/Frame" arguments="{_all}" contentAs="content">
+    <p class="nl-lead"><f:translate key="{l}lead" /></p>
+    <input type="hidden" name="sent" value="1" />
+    <input type="hidden" name="counted" value="{counted}" />
+
+    <f:if condition="{dryRun}">
+        <div class="callout callout-notice callout-sm"><div class="callout-content"><div class="callout-body"><f:translate key="{l}dryRun" /></div></div></div>
+    </f:if>
+    <f:for each="{problems}" as="problem" iteration="i">
+        <f:if condition="{i.isFirst}">
+            <div class="callout callout-warning" role="status">
+                <div class="callout-content">
+                    <h2 class="callout-title"><f:translate key="{l}problem.title" /></h2>
+                    <div class="callout-body">
+                        <p>{problem.message} {problem.retry}</p>
+                        <p>{problem.age}</p>
+                    </div>
+                </div>
+            </div>
+        </f:if>
+    </f:for>
+
+    <fieldset class="nl-group{f:if(condition: fieldErrors.lists, then: ' has-error')}" id="lists" tabindex="-1" aria-describedby="{f:if(condition: fieldErrors.lists, then: 'lists-error')}">
+        <legend class="nl-legend"><f:translate key="{l}lists" /></legend>
+        <f:if condition="{fieldErrors.lists}"><p class="nl-error" id="lists-error">{fieldErrors.lists}</p></f:if>
+        <f:if condition="{noLists}">
+            <div class="callout callout-info"><div class="callout-content">
+                <h3 class="callout-title"><f:translate key="{l}noLists.title" /></h3>
+                <div class="callout-body"><f:translate key="{l}noLists.text" /> <a href="https://app.brevo.com/contact/list-listing" target="_blank" rel="noopener noreferrer"><f:translate key="{l}noLists.link" /><span class="visually-hidden"> <f:translate key="webcon_newsletter.wizard:newTab" /></span></a></div>
+            </div></div>
+        </f:if>
+        <ul class="nl-choices">
+            <f:for each="{lists}" as="list">
+                <li class="form-check nl-choice">
+                    <input class="form-check-input" type="checkbox" id="list-{list.id}" name="lists[]" value="{list.id}" {f:if(condition: list.checked, then: 'checked="checked"')} />
+                    <label class="form-check-label" for="list-{list.id}">{list.name} <span class="nl-choice-meta">{list.contacts}</span></label>
+                </li>
+            </f:for>
+        </ul>
+        <p class="nl-reload">
+            <f:if condition="{readAt}"><span class="form-text"><f:translate key="{l}readAt" arguments="{time: readAt}" /></span></f:if>
+            <button type="submit" class="btn btn-default btn-sm" name="action" value="reload"><core:icon identifier="actions-refresh" size="small" /> <f:translate key="{l}reload" /></button>
+        </p>
+    </fieldset>
+
+    <f:if condition="{segments}">
+        <fieldset class="nl-group">
+            <legend class="nl-legend"><f:translate key="{l}segments" /></legend>
+            <p class="form-text"><f:translate key="{l}segments.help" /></p>
+            <ul class="nl-choices">
+                <f:for each="{segments}" as="segment">
+                    <li class="form-check nl-choice" id="segment-{segment.id}" tabindex="-1">
+                        <input class="form-check-input" type="checkbox" id="segment-box-{segment.id}" name="segments[]" value="{segment.id}" {f:if(condition: segment.checked, then: 'checked="checked"')} />
+                        <label class="form-check-label" for="segment-box-{segment.id}">{segment.name} <f:if condition="{segment.category}"><span class="nl-choice-meta">{segment.category}</span></f:if></label>
+                        <f:if condition="{segment.count}">
+                            <f:then><span class="nl-choice-meta" role="status">{segment.count}</span></f:then>
+                            <f:else><button type="submit" class="btn btn-default btn-sm" name="action" value="count:{segment.id}" aria-label="{f:translate(key: '{l}count.label', arguments: {name: segment.name})}"><f:translate key="{l}count" /></button></f:else>
+                        </f:if>
+                    </li>
+                </f:for>
+            </ul>
+        </fieldset>
+    </f:if>
+
+    <f:if condition="{lists}">
+        <fieldset class="nl-group{f:if(condition: fieldErrors.exclude, then: ' has-error')}" id="exclude" tabindex="-1">
+            <legend class="nl-legend"><f:translate key="{l}exclude" /></legend>
+            <p class="form-text"><f:translate key="{l}exclude.help" /></p>
+            <f:if condition="{fieldErrors.exclude}"><p class="nl-error">{fieldErrors.exclude}</p></f:if>
+            <ul class="nl-choices">
+                <f:for each="{lists}" as="list">
+                    <li class="form-check nl-choice">
+                        <input class="form-check-input" type="checkbox" id="exclude-{list.id}" name="exclude[]" value="{list.id}" {f:if(condition: list.excluded, then: 'checked="checked"')} />
+                        <label class="form-check-label" for="exclude-{list.id}">{list.name}</label>
+                    </li>
+                </f:for>
+            </ul>
+        </fieldset>
+    </f:if>
+
+    <f:if condition="{hasTotal}">
+        <p class="nl-total" role="status"><strong>{total}</strong> <f:translate key="{l}total.note" /> <f:if condition="{uncounted}">{uncountedText}</f:if></p>
+    </f:if>
+
+    <fieldset class="nl-group">
+        <legend class="nl-legend"><f:translate key="{l}from" /></legend>
+        <div class="form-group nl-field{f:if(condition: fieldErrors.sender, then: ' has-error')}">
+            <label class="form-label" for="sender"><f:translate key="{l}sender" /> <span class="nl-hint-inline"><f:translate key="webcon_newsletter.wizard:field.required" /></span></label>
+            <select class="form-select nl-input-narrow" id="sender" name="sender" aria-required="true" aria-describedby="sender-help{f:if(condition: fieldErrors.sender, then: ' sender-error')}" {f:if(condition: fieldErrors.sender, then: 'aria-invalid="true"')}>
+                <option value="0"><f:translate key="{l}sender.choose" /></option>
+                <f:for each="{senders}" as="sender">
+                    <option value="{sender.id}" {f:if(condition: sender.selected, then: 'selected="selected"')}>{sender.label}</option>
+                </f:for>
+            </select>
+            <f:if condition="{fieldErrors.sender}"><p class="nl-error" id="sender-error">{fieldErrors.sender}</p></f:if>
+            <div class="form-text" id="sender-help"><f:translate key="{l}sender.help" /></div>
+        </div>
+        <f:render partial="Backend/Wizard/Field" arguments="{id: 'reply_to', type: 'email', label: '{f:translate(key: \'{l}replyTo\')}', value: replyTo, required: 1, autocomplete: 'off', error: fieldErrors.reply_to, help: '{f:translate(key: \'{l}replyTo.help\')}'}" />
+    </fieldset>
+
+    <fieldset class="nl-group nl-consent{f:if(condition: fieldErrors.consent, then: ' has-error')}">
+        <legend class="nl-legend"><f:translate key="{l}consent" /></legend>
+        <f:if condition="{fieldErrors.consent}"><p class="nl-error" id="consent-error">{fieldErrors.consent}</p></f:if>
+        <div class="form-check">
+            <input class="form-check-input" type="checkbox" id="consent" name="consent" value="1" aria-required="true" aria-describedby="consent-help{f:if(condition: fieldErrors.consent, then: ' consent-error')}" {f:if(condition: consent, then: 'checked="checked"')} />
+            <label class="form-check-label" for="consent"><f:translate key="{l}consent.text" /></label>
+        </div>
+        <div class="form-text" id="consent-help">
+            <f:translate key="{l}consent.help" />
+            <f:if condition="{consentAt}"> <f:translate key="{l}consent.at" arguments="{time: consentAt}" /></f:if>
+        </div>
+    </fieldset>
+</f:render>
+</f:section>
+</html>

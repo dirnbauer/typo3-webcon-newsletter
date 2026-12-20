@@ -23,10 +23,11 @@ use TYPO3\CMS\Core\Page\PageRenderer;
 use TYPO3\CMS\Core\Resource\ResourceFactory;
 use TYPO3\CMS\Core\Site\Entity\Site;
 use TYPO3\CMS\Core\Type\ContextualFeedbackSeverity;
+use Webconsulting\WebconNewsletter\Backend\Access;
 use Webconsulting\WebconNewsletter\Backend\MasterData\Completeness;
 use Webconsulting\WebconNewsletter\Backend\MasterData\MasterDataForm;
 use Webconsulting\WebconNewsletter\Backend\MasterData\SignupFormProviderInterface;
-use Webconsulting\WebconNewsletter\Backend\MasterData\SiteChoice;
+use Webconsulting\WebconNewsletter\Backend\SiteSelection;
 use Webconsulting\WebconNewsletter\ClientTest\FixtureService;
 use Webconsulting\WebconNewsletter\Configuration\DesignData;
 use Webconsulting\WebconNewsletter\Configuration\MasterData;
@@ -88,7 +89,8 @@ final class MasterDataController
         private readonly FormProtectionFactory $formProtectionFactory,
         private readonly ConnectionPool $connectionPool,
         private readonly ResourceFactory $resourceFactory,
-        private readonly SiteChoice $siteChoice,
+        private readonly SiteSelection $sites,
+        private readonly Access $access,
         private readonly MasterDataForm $form,
         private readonly MasterDataFactory $masterDataFactory,
         private readonly SettingsFile $settingsFile,
@@ -108,13 +110,13 @@ final class MasterDataController
 
     public function handleRequest(ServerRequestInterface $request): ResponseInterface
     {
-        $this->lang = $this->languageServiceFactory->createFromUserPreferences($this->siteChoice->user());
+        $this->lang = $this->languageServiceFactory->createFromUserPreferences($this->access->user());
         $view = $this->moduleTemplateFactory->create($request);
         $view->setTitle($this->reference('webcon_newsletter.modules:masterdata.title'));
-        if (!$this->siteChoice->may('masterdata')) {
+        if (!$this->access->may('masterdata')) {
             return $view->renderResponse('Backend/MasterData/Denied')->withStatus(403);
         }
-        $site = $this->siteChoice->current($request);
+        $site = $this->sites->current($request);
         if ($site === null) {
             return $view->renderResponse('Backend/MasterData/NoSite');
         }
@@ -158,7 +160,7 @@ final class MasterDataController
         }
         try {
             $key = trim(Cast::string($body['apiKey'] ?? ''));
-            $user = $this->siteChoice->userId();
+            $user = $this->access->userId();
             if ($key !== '' && $user > 0 && $this->secretResolver->isVaultAvailable()) {
                 $settings = [...$settings, ...$this->secretResolver->storeBrevo($site, $key, $user)];
                 $view->addFlashMessage($this->t('flash.keyStored'));
@@ -612,7 +614,7 @@ final class MasterDataController
 
     private function docHeader(ModuleTemplate $view, Site $site): void
     {
-        $sites = $this->siteChoice->available();
+        $sites = $this->sites->available();
         if (count($sites) > 1) {
             $menu = $this->componentFactory->createMenu()->setIdentifier('newsletter-site')->setLabel($this->t('site'));
             foreach ($sites as $candidate) {

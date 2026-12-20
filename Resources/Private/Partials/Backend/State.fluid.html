@@ -1,0 +1,12 @@
+<html xmlns:f="http://typo3.org/ns/TYPO3/CMS/Fluid/ViewHelpers" data-namespace-typo3-fluid="true">
+<f:comment>The state of an issue as a badge. The text carries the meaning, the colour only repeats it.</f:comment>
+<f:switch expression="{state}">
+    <f:case value="draft"><span class="badge badge-default">{label}</span></f:case>
+    <f:case value="approved"><span class="badge badge-info">{label}</span></f:case>
+    <f:case value="handed_over"><span class="badge badge-info">{label}</span></f:case>
+    <f:case value="scheduled"><span class="badge badge-primary">{label}</span></f:case>
+    <f:case value="sent"><span class="badge badge-success">{label}</span></f:case>
+    <f:case value="failed"><span class="badge badge-danger">{label}</span></f:case>
+    <f:defaultCase><span class="badge badge-warning">{label}</span></f:defaultCase>
+</f:switch>
+</html>

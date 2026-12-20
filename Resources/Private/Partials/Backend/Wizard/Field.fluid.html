@@ -1,0 +1,30 @@
+<html xmlns:f="http://typo3.org/ns/TYPO3/CMS/Fluid/ViewHelpers" data-namespace-typo3-fluid="true">
+<f:comment>
+    One labelled input. Arguments: id, name, label, value, type (text), help, error, required, optional,
+    max (shows a counter), advice (the counter warns above it), readonly, min, autocomplete.
+</f:comment>
+<div class="form-group nl-field{f:if(condition: error, then: ' has-error')}">
+    <label class="form-label" for="{id}">
+        {label}
+        <f:if condition="{required}"><span class="nl-hint-inline"><f:translate key="webcon_newsletter.wizard:field.required" /></span></f:if>
+        <f:if condition="{optional}"><span class="nl-hint-inline"><f:translate key="webcon_newsletter.wizard:field.optional" /></span></f:if>
+    </label>
+    <input
+        class="form-control{f:if(condition: wide, else: ' nl-input-narrow')}"
+        type="{type -> f:or(alternative: 'text')}"
+        id="{id}"
+        name="{name -> f:or(alternative: id)}"
+        value="{value}"
+        aria-describedby="{f:if(condition: help, then: '{id}-help ')}{f:if(condition: max, then: '{id}-count ')}{f:if(condition: error, then: '{id}-error')}"
+        {f:if(condition: error, then: 'aria-invalid="true"')}
+        {f:if(condition: required, then: 'aria-required="true"')}
+        {f:if(condition: readonly, then: 'readonly="readonly"')}
+        {f:if(condition: min, then: 'min="{min}"')}
+        {f:if(condition: autocomplete, then: 'autocomplete="{autocomplete}"')}
+        {f:if(condition: max, then: 'data-nl-count="{max}" data-nl-count-advice="{advice}" data-nl-count-target="{id}-count"')}
+    />
+    <f:if condition="{max}"><p class="nl-count" id="{id}-count" data-nl-count-text="{f:translate(key: 'webcon_newsletter.wizard:field.count')}" data-nl-count-over="{f:translate(key: 'webcon_newsletter.wizard:field.countOver')}" data-nl-count-advice-text="{f:translate(key: 'webcon_newsletter.wizard:field.countAdvice')}"></p></f:if>
+    <f:if condition="{error}"><p class="nl-error" id="{id}-error"><span class="visually-hidden"><f:translate key="webcon_newsletter.wizard:field.error" /> </span>{error}</p></f:if>
+    <f:if condition="{help}"><div class="form-text" id="{id}-help">{help}</div></f:if>
+</div>
+</html>

@@ -2,52 +2,32 @@
 
 declare(strict_types=1);
 
-namespace Webconsulting\WebconNewsletter\Backend\MasterData;
+namespace Webconsulting\WebconNewsletter\Backend;
 
 use Psr\Http\Message\ServerRequestInterface;
-use TYPO3\CMS\Core\Authentication\BackendUserAuthentication;
 use TYPO3\CMS\Core\Site\Entity\Site;
 use TYPO3\CMS\Core\Site\SiteFinder;
 use Webconsulting\WebconNewsletter\Support\Cast;
 
 /**
- * The sites that use the newsletter and that the user may see, the one they worked with last, and
- * what the user may do in the master data and the client tests.
+ * The sites that use the newsletter and that the user may see, and the one they worked with last.
+ * An issue belongs to a site, so the modules have a site selector where others have a page tree.
  */
-readonly class SiteChoice
+readonly class SiteSelection
 {
     private const string UC_KEY = 'webcon_newsletter';
 
     public function __construct(
         private SiteFinder $siteFinder,
+        private Access $access,
     ) {}
 
-    public function user(): ?BackendUserAuthentication
-    {
-        $user = $GLOBALS['BE_USER'] ?? null;
-
-        return $user instanceof BackendUserAuthentication && is_array($user->user) ? $user : null;
-    }
-
-    public function userId(): int
-    {
-        return Cast::int($this->user()?->user['uid'] ?? 0);
-    }
-
-    /** One of the options under "Newsletter" in a backend group, or an administrator. */
-    public function may(string $permission): bool
-    {
-        $user = $this->user();
-
-        return $user !== null && ($user->isAdmin() || $user->check('custom_options', 'webcon_newsletter:' . $permission));
-    }
-
     /**
-     * @return list<Site>
+     * @return array<string, Site> by identifier
      */
     public function available(): array
     {
-        $user = $this->user();
+        $user = $this->access->user();
         if ($user === null) {
             return [];
         }
@@ -58,22 +38,24 @@ readonly class SiteChoice
                 continue;
             }
             if ($user->isAdmin() || $user->isInWebMount($site->getRootPageId()) !== null) {
-                $sites[] = $site;
+                $sites[$site->getIdentifier()] = $site;
             }
         }
 
         return $sites;
     }
 
+    public function find(string $identifier): ?Site
+    {
+        return $this->available()[$identifier] ?? null;
+    }
+
     /** The requested site, else the remembered one, else the first. */
     public function current(ServerRequestInterface $request): ?Site
     {
-        $available = [];
-        foreach ($this->available() as $site) {
-            $available[$site->getIdentifier()] = $site;
-        }
+        $available = $this->available();
         $requested = Cast::string($request->getQueryParams()['site'] ?? '');
-        $user = $this->user();
+        $user = $this->access->user();
         $stored = Cast::map($user?->uc[self::UC_KEY] ?? []);
         if (isset($available[$requested])) {
             if ($user !== null && ($stored['site'] ?? null) !== $requested) {
@@ -86,5 +68,12 @@ readonly class SiteChoice
         }
 
         return $available[Cast::string($stored['site'] ?? '')] ?? array_values($available)[0] ?? null;
+    }
+
+    public static function label(Site $site): string
+    {
+        $title = trim(Cast::string($site->getConfiguration()['websiteTitle'] ?? ''));
+
+        return $title !== '' ? $title : $site->getIdentifier();
     }
 }
