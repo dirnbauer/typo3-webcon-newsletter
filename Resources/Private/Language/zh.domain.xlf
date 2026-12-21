@@ -27,8 +27,8 @@
         </unit>
         <unit id="state.handed_over">
             <segment state="final">
-                <source>Draft in Brevo</source>
-                <target>Brevo 中的草稿</target>
+                <source>In Brevo</source>
+                <target>已移交 Brevo</target>
             </segment>
         </unit>
         <unit id="state.scheduled">

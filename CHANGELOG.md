@@ -6,10 +6,12 @@ follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/), and the projec
 
 ## [Unreleased]
 
-Planned as 0.1.0, the first release. Brevo confirmed one delivery on a separate test list.
+Planned as 0.1.0, the first release. A live Brevo test covered double opt-in and the seven-step wizard.
 
 ### Fixed
 
+- Cancelling a scheduled campaign now suspends it in Brevo. You can schedule the same
+  campaign again without creating a second copy.
 - When Brevo refuses campaign tags, TYPO3 keeps the recovery identifier in the internal campaign
   name so it can still find the draft after a lost response.
 

@@ -2079,8 +2079,8 @@
         </unit>
         <unit id="step7.handover.isDraft">
             <segment state="final">
-                <source>The issue is a draft in Brevo. It is not sent before it is scheduled.</source>
-                <target>A lapszám piszkozat a Brevóban. Amíg nincs ütemezve, nem lesz elküldve.</target>
+                <source>The campaign is in Brevo. You can schedule it here.</source>
+                <target>A kampány a Brevóban van. Itt ütemezheti a küldést.</target>
             </segment>
         </unit>
         <unit id="step7.handover.draft.brevo">

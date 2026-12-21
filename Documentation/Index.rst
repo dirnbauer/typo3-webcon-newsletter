@@ -32,7 +32,7 @@ the double opt-in of Brevo and one consent record in TYPO3.
 
 .. important::
 
-   Brevo confirmed delivery of one scheduled campaign to a single internal test address.
+   A live Brevo test covered double opt-in and all seven wizard steps on a one-address test list.
    Read :ref:`introduction-status` for the scope of the test and the checks still needed
    before you send to subscribers.
 

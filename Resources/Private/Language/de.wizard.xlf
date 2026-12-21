@@ -2079,8 +2079,8 @@
         </unit>
         <unit id="step7.handover.isDraft">
             <segment state="final">
-                <source>The issue is a draft in Brevo. It is not sent before it is scheduled.</source>
-                <target>Die Ausgabe ist ein Entwurf in Brevo. Sie wird erst versendet, wenn ihr Versand geplant ist.</target>
+                <source>The campaign is in Brevo. You can schedule it here.</source>
+                <target>Die Kampagne ist in Brevo. Sie können den Versand hier planen.</target>
             </segment>
         </unit>
         <unit id="step7.handover.draft.brevo">

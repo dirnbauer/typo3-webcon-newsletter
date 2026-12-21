@@ -64,9 +64,9 @@ Approved            The mail is fixed and waits for the hand-over.
 Being handed over   The call to Brevo is under way.
 Unclear             Brevo did not answer in time. :guilabel:`Look in Brevo` finds out whether the
                     campaign exists. Nothing is created twice.
-Draft in Brevo      The campaign exists in Brevo. It is not sent before it is scheduled.
+In Brevo            The campaign is a draft or has been suspended. You can schedule it.
 Scheduled           Brevo sends it at the time of sending. Until then, :guilabel:`Cancel schedule`
-                    stops it.
+                    suspends the campaign. You can set a new time for the same campaign.
 Sent                Brevo reported it as sent. The issue cannot be changed any more. The statistics are
                     read for two weeks.
 Failed              Brevo refused the issue. The reason is shown. Continue the issue to correct it.

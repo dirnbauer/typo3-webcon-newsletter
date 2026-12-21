@@ -23,6 +23,7 @@ final class SourceTextCollectorTest extends SourceTestCase
 
     protected function setUp(): void
     {
+        $this->coreExtensionsToLoad[] = 'install';
         parent::setUp();
         $this->page(50, ['title' => 'News', 'slug' => '/news']);
         $this->page(20, ['title' => 'Our year', 'abstract' => 'Abstract', 'description' => 'Description']);

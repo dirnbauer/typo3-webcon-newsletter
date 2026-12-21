@@ -24,6 +24,7 @@ final class NewsSourceTest extends SourceTestCase
 
     protected function setUp(): void
     {
+        $this->coreExtensionsToLoad[] = 'install';
         parent::setUp();
         $this->page(50, ['title' => 'News', 'slug' => '/news']);
         $this->page(150, ['title' => 'Neues', 'slug' => '/neues', 'sys_language_uid' => 1, 'l10n_parent' => 50]);

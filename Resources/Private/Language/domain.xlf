@@ -23,7 +23,7 @@
         </unit>
         <unit id="state.handed_over">
             <segment>
-                <source>Draft in Brevo</source>
+                <source>In Brevo</source>
             </segment>
         </unit>
         <unit id="state.scheduled">

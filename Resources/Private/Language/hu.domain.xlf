@@ -27,8 +27,8 @@
         </unit>
         <unit id="state.handed_over">
             <segment state="final">
-                <source>Draft in Brevo</source>
-                <target>Piszkozat a Brevóban</target>
+                <source>In Brevo</source>
+                <target>A Brevóban</target>
             </segment>
         </unit>
         <unit id="state.scheduled">

@@ -233,7 +233,33 @@ final class HandoverServiceTest extends HandoverTestCase
         self::assertSame(IssueState::Scheduled, $after->state);
         $cancelled = $this->service()->cancelSchedule($after, 1);
         self::assertSame(IssueState::HandedOver, $cancelled->state);
-        self::assertSame(['status' => 'draft'], $this->http()->requests[3]['body'] ?? null);
+        self::assertSame(['status' => 'suspended'], $this->http()->requests[3]['body'] ?? null);
+    }
+
+    #[Test]
+    public function reschedulingASuspendedCampaignKeepsItsIdAndAudience(): void
+    {
+        $this->http()->answer(201, ['id' => 77])->answer(204)->answer(204)->answer(204)
+            ->answer(200, ['status' => 'sent', 'statistics' => ['globalStats' => ['delivered' => 1]]]);
+        $service = $this->service();
+        $scheduled = $service->schedule($service->handOver($this->approvedIssue(), 1), 1);
+        $paused = $service->cancelSchedule($scheduled, 1);
+        $newTime = new \DateTimeImmutable('+2 days');
+        $changed = $this->get(IssueRepository::class)->update($paused, ['send_at' => $newTime], 1);
+        $rescheduled = $service->schedule($changed, 1);
+
+        self::assertSame(IssueState::Scheduled, $rescheduled->state);
+        self::assertSame(77, $rescheduled->brevoCampaignId);
+        self::assertSame(['status' => 'suspended'], $this->http()->requests[2]['body'] ?? null);
+        self::assertSame(['listIds' => $scheduled->listIds], $this->http()->requests[3]['body']['recipients'] ?? null);
+        self::assertSame($newTime->getTimestamp(), $rescheduled->sendAt?->getTimestamp());
+        $sent = $service->synchronise($rescheduled);
+        self::assertSame(IssueState::Sent, $sent->state);
+        self::assertSame(1, $sent->statistics['delivered'] ?? null);
+        self::assertSame([
+            'POST /v3/emailCampaigns', 'PUT /v3/emailCampaigns/77', 'PUT /v3/emailCampaigns/77/status',
+            'PUT /v3/emailCampaigns/77', 'GET /v3/emailCampaigns/77',
+        ], $this->http()->calls());
     }
 
     #[Test]

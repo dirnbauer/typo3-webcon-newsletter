@@ -1733,7 +1733,7 @@
         </unit>
         <unit id="step7.handover.isDraft">
             <segment>
-                <source>The issue is a draft in Brevo. It is not sent before it is scheduled.</source>
+                <source>The campaign is in Brevo. You can schedule it here.</source>
             </segment>
         </unit>
         <unit id="step7.handover.draft.brevo">

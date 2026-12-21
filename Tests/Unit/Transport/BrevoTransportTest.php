@@ -106,7 +106,7 @@ final class BrevoTransportTest extends TestCase
         self::assertSame($campaign, $this->http->requests[0]['body'] ?? null);
         self::assertSame([...$campaign, 'updateFormId' => '0123456789abcdef01234567'], $this->http->requests[1]['body'] ?? null);
         self::assertSame(['scheduledAt' => '2027-01-15T08:00:00.000Z', 'recipients' => $recipients], $this->http->requests[2]['body'] ?? null);
-        self::assertSame(['status' => 'draft'], $this->http->requests[3]['body'] ?? null);
+        self::assertSame(['status' => 'suspended'], $this->http->requests[3]['body'] ?? null);
     }
 
     #[Test]

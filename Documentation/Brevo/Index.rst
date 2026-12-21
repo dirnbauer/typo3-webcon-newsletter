@@ -112,6 +112,7 @@ wait a few minutes before trying again with the same list.
    `List-Unsubscribe` and `List-Unsubscribe-Post` are there. Enter the day in the master data.
    Until then the hand-over to Brevo is blocked.
 #. Hand the issue over as a draft only. Look at it in Brevo: subject, sender, lists, content.
-#. Schedule it. Cancel the schedule once, and check in Brevo that it is a draft again.
+#. Schedule it. Cancel the schedule once and check that Brevo marks the campaign as suspended.
+   The previous send time may still be visible.
 #. Schedule it again, let it arrive and run the command :bash:`webcon-newsletter:sync-status`.
    The issue changes to "Sent".

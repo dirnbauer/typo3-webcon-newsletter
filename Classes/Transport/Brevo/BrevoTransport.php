@@ -182,7 +182,8 @@ final readonly class BrevoTransport implements NewsletterTransportInterface
 
     public function cancelSchedule(CampaignReference $ref): void
     {
-        $this->client->request('cancelSchedule', 'PUT', '/emailCampaigns/' . $ref->id . '/status', ['status' => 'draft']);
+        // Brevo rejects both "draft" and "cancel" for a scheduled campaign.
+        $this->client->request('cancelSchedule', 'PUT', '/emailCampaigns/' . $ref->id . '/status', ['status' => 'suspended']);
     }
 
     public function status(CampaignReference $ref): CampaignStatus

@@ -55,14 +55,20 @@ The same address completed double opt-in. The test followed the link from the in
 passed the signed redirect to the TYPO3 confirmation endpoint. TYPO3 verified membership
 with Brevo. A second request to the endpoint returned the already-subscribed page.
 
-The test ran all seven steps through the backend controller in an isolated database. The
-wizard created a Brevo draft and its test mail reached the inbox. With the processing
-agreement date missing, approval was blocked. A separate offline run used simulated Brevo
-responses for hand-over, scheduling, cancellation, rescheduling and status synchronisation.
+On 21 December 2026 a live test ran all seven steps through the backend controller with
+an isolated database. With the agreement date supplied for the test, all 24 checks passed
+after the test mail. TYPO3 approved the issue, handed it over and scheduled it. Cancelling
+the schedule suspended the campaign in Brevo. The wizard then scheduled the same campaign
+for a new time, keeping the one-address test list.
+
+The inbox received the preview and one scheduled campaign. Both messages included the
+`List-Unsubscribe` and `List-Unsubscribe-Post` headers. The command
+:bash:`webcon-newsletter:sync-status` changed the issue from Scheduled to Sent and recorded
+one delivery and no bounces.
 
 Still to check:
 
-*  **Live approval through delivery.** Follow :ref:`brevo-first-issue` with verified account settings.
+*  **Your account settings.** Follow :ref:`brevo-first-issue` before sending to subscribers.
 *  **Sign-up forms and edge cases.** Test your forms and follow :ref:`signup-real-account-checklist`.
 *  **Appearance in mail programs.** Use the :ref:`client tests <client-tests>` to check the layout.
 

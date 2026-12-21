@@ -2079,8 +2079,8 @@
         </unit>
         <unit id="step7.handover.isDraft">
             <segment state="final">
-                <source>The issue is a draft in Brevo. It is not sent before it is scheduled.</source>
-                <target>本期是 Brevo 中的草稿。在排期之前不会发送。</target>
+                <source>The campaign is in Brevo. You can schedule it here.</source>
+                <target>营销活动已移交 Brevo。您可以在此安排发送时间。</target>
             </segment>
         </unit>
         <unit id="step7.handover.draft.brevo">

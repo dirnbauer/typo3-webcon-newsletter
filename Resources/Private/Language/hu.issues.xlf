@@ -273,8 +273,8 @@
         </unit>
         <unit id="cancel.confirm">
             <segment state="final">
-                <source>Cancel the schedule of “{name}”? The issue stays a draft in Brevo and is not sent.</source>
-                <target>Visszavonja a(z) „{name}” ütemezését? A lapszám piszkozatként a Brevóban marad, és nem lesz elküldve.</target>
+                <source>Cancel the schedule of “{name}”? Brevo will pause the campaign until you schedule it again.</source>
+                <target>Visszavonja a(z) „{name}” ütemezését? A Brevo szünetelteti a kampányt, amíg újra nem ütemezi.</target>
             </segment>
         </unit>
         <unit id="deleted">
@@ -447,8 +447,8 @@
         </unit>
         <unit id="state.handed_over.help">
             <segment state="final">
-                <source>This issue is a draft in Brevo. It is not sent before it is scheduled.</source>
-                <target>Ez a lapszám piszkozat a Brevóban. Amíg nincs ütemezve, nem lesz elküldve.</target>
+                <source>The campaign is in Brevo. You can schedule it here.</source>
+                <target>A kampány a Brevóban van. Itt ütemezheti a küldést.</target>
             </segment>
         </unit>
         <unit id="state.scheduled.help">

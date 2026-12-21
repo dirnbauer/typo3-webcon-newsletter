@@ -228,7 +228,7 @@
         </unit>
         <unit id="cancel.confirm">
             <segment>
-                <source>Cancel the schedule of “{name}”? The issue stays a draft in Brevo and is not sent.</source>
+                <source>Cancel the schedule of “{name}”? Brevo will pause the campaign until you schedule it again.</source>
             </segment>
         </unit>
         <unit id="deleted">
@@ -373,7 +373,7 @@
         </unit>
         <unit id="state.handed_over.help">
             <segment>
-                <source>This issue is a draft in Brevo. It is not sent before it is scheduled.</source>
+                <source>The campaign is in Brevo. You can schedule it here.</source>
             </segment>
         </unit>
         <unit id="state.scheduled.help">
