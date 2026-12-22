@@ -9,7 +9,7 @@
         </unit>
         <unit id="intro">
             <segment state="final">
-                <source>People read a newsletter in many mail programs, and each draws it a little differently. Here you check an issue before it goes out: first with checks that run on this server, then in real mail programs through a testing service.</source>
+                <source>People read a newsletter in many mail programs, and each draws it a little differently. Here you check an issue before it goes out, starting with checks that run on this server. Then you can inspect it in real mail programs through a testing service.</source>
                 <target>新闻通讯会在许多不同的邮件程序中阅读，每个程序的显示都略有不同。您可以在此于发送前检查一期内容：先进行在本服务器上运行的检查，再通过测试服务在真实的邮件程序中查看。</target>
             </segment>
         </unit>
@@ -243,7 +243,7 @@
         </unit>
         <unit id="check.contrastLight.passed">
             <segment state="final">
-                <source>The weakest pair of text and background reaches {ratio, number, ::.0}:1. At least 4.5:1 is needed to read text easily.</source>
+                <source>The weakest pair of text and background reaches {ratio, number, ::.0}:1. At least 4.5:1 is needed for clear legibility.</source>
                 <target>最弱的文本与背景组合达到 {ratio, number, ::.0}:1。要便于阅读，至少需要 4.5:1。</target>
             </segment>
         </unit>
@@ -261,7 +261,7 @@
         </unit>
         <unit id="check.contrastDark.passed">
             <segment state="final">
-                <source>The weakest pair of text and background reaches {ratio, number, ::.0}:1. At least 4.5:1 is needed to read text easily.</source>
+                <source>The weakest pair of text and background reaches {ratio, number, ::.0}:1. At least 4.5:1 is needed for clear legibility.</source>
                 <target>最弱的文本与背景组合达到 {ratio, number, ::.0}:1。要便于阅读，至少需要 4.5:1。</target>
             </segment>
         </unit>
@@ -369,7 +369,7 @@
         </unit>
         <unit id="incomplete.text">
             <segment state="final">
-                <source>A testing service is chosen in the master data, but the address of its testing inbox is empty or not an e-mail address. Without it, nothing can be sent to the service.</source>
+                <source>A testing service is chosen in the master data, but the address of its testing inbox is empty or not an email address. Without it, nothing can be sent to the service.</source>
                 <target>主数据中已选择测试服务，但其测试收件箱的地址为空或不是电子邮件地址。没有该地址，就无法向该服务发送任何内容。</target>
             </segment>
         </unit>

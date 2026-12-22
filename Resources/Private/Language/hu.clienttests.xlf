@@ -9,7 +9,7 @@
         </unit>
         <unit id="intro">
             <segment state="final">
-                <source>People read a newsletter in many mail programs, and each draws it a little differently. Here you check an issue before it goes out: first with checks that run on this server, then in real mail programs through a testing service.</source>
+                <source>People read a newsletter in many mail programs, and each draws it a little differently. Here you check an issue before it goes out, starting with checks that run on this server. Then you can inspect it in real mail programs through a testing service.</source>
                 <target>A hírlevelet sokféle levelezőprogramban olvassák, és mindegyik kicsit másképp jeleníti meg. Itt küldés előtt ellenőrizhet egy lapszámot: először a kiszolgálón futó ellenőrzésekkel, majd egy tesztszolgáltatás segítségével valódi levelezőprogramokban.</target>
             </segment>
         </unit>
@@ -243,7 +243,7 @@
         </unit>
         <unit id="check.contrastLight.passed">
             <segment state="final">
-                <source>The weakest pair of text and background reaches {ratio, number, ::.0}:1. At least 4.5:1 is needed to read text easily.</source>
+                <source>The weakest pair of text and background reaches {ratio, number, ::.0}:1. At least 4.5:1 is needed for clear legibility.</source>
                 <target>A leggyengébb szöveg–háttér pár {ratio, number, ::.0}:1 értéket ér el. A könnyű olvasáshoz legalább 4,5:1 szükséges.</target>
             </segment>
         </unit>
@@ -261,7 +261,7 @@
         </unit>
         <unit id="check.contrastDark.passed">
             <segment state="final">
-                <source>The weakest pair of text and background reaches {ratio, number, ::.0}:1. At least 4.5:1 is needed to read text easily.</source>
+                <source>The weakest pair of text and background reaches {ratio, number, ::.0}:1. At least 4.5:1 is needed for clear legibility.</source>
                 <target>A leggyengébb szöveg–háttér pár {ratio, number, ::.0}:1 értéket ér el. A könnyű olvasáshoz legalább 4,5:1 szükséges.</target>
             </segment>
         </unit>
@@ -369,7 +369,7 @@
         </unit>
         <unit id="incomplete.text">
             <segment state="final">
-                <source>A testing service is chosen in the master data, but the address of its testing inbox is empty or not an e-mail address. Without it, nothing can be sent to the service.</source>
+                <source>A testing service is chosen in the master data, but the address of its testing inbox is empty or not an email address. Without it, nothing can be sent to the service.</source>
                 <target>A törzsadatokban van kiválasztott tesztszolgáltatás, de a tesztpostafiókjának címe üres, vagy nem e-mail-cím. Enélkül semmi sem küldhető a szolgáltatásnak.</target>
             </segment>
         </unit>

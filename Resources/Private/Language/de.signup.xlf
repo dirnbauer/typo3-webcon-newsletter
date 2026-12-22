@@ -9,7 +9,7 @@
         </unit>
         <unit id="error.NL-1001.editor">
             <segment state="final">
-                <source>The e-mail address is missing or not written correctly.</source>
+                <source>The email address is missing or not written correctly.</source>
                 <target>Die E-Mail-Adresse fehlt oder ist nicht richtig geschrieben.</target>
             </segment>
         </unit>
@@ -21,7 +21,7 @@
         </unit>
         <unit id="error.NL-1002.editor">
             <segment state="final">
-                <source>Brevo does not accept this e-mail address.</source>
+                <source>Brevo does not accept this email address.</source>
                 <target>Brevo akzeptiert diese E-Mail-Adresse nicht.</target>
             </segment>
         </unit>
@@ -130,7 +130,7 @@
         <unit id="error.NL-5001.editor">
             <segment state="final">
                 <source>The Brevo API key is missing or not accepted. Store a valid key in the master data.</source>
-                <target>Der API-Schlüssel für Brevo fehlt oder wird nicht akzeptiert. Speichern Sie einen gültigen Schlüssel in den Stammdaten.</target>
+                <target>Der API-Key für Brevo fehlt oder wird nicht akzeptiert. Speichern Sie einen gültigen API-Key in den Stammdaten.</target>
             </segment>
         </unit>
         <unit id="error.NL-5002.visitor">
@@ -166,7 +166,7 @@
         <unit id="error.NL-5004.editor">
             <segment state="final">
                 <source>The Brevo account or its sender is not ready, or the API key may not do this. Check the account and the sender in Brevo.</source>
-                <target>Das Brevo-Konto oder sein Absender ist nicht bereit, oder der API-Schlüssel hat dafür keine Berechtigung. Prüfen Sie Konto und Absender in Brevo.</target>
+                <target>Das Brevo-Konto oder sein Absender ist nicht bereit, oder der API-Key hat dafür keine Berechtigung. Prüfen Sie Konto und Absender in Brevo.</target>
             </segment>
         </unit>
         <unit id="error.NL-5005.visitor">

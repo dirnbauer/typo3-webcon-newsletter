@@ -471,7 +471,7 @@
         </unit>
         <unit id="field.email">
             <segment state="final">
-                <source>E-mail</source>
+                <source>Email</source>
                 <target>电子邮件</target>
             </segment>
         </unit>

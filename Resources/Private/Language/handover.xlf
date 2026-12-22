@@ -23,7 +23,7 @@
         </unit>
         <unit id="refused.testAddresses">
             <segment>
-                <source>Enter one to five valid e-mail addresses.</source>
+                <source>Enter one to five valid email addresses.</source>
             </segment>
         </unit>
         <unit id="refused.testIncomplete">

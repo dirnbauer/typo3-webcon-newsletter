@@ -9,7 +9,7 @@
         </unit>
         <unit id="intro">
             <segment state="final">
-                <source>People read a newsletter in many mail programs, and each draws it a little differently. Here you check an issue before it goes out: first with checks that run on this server, then in real mail programs through a testing service.</source>
+                <source>People read a newsletter in many mail programs, and each draws it a little differently. Here you check an issue before it goes out, starting with checks that run on this server. Then you can inspect it in real mail programs through a testing service.</source>
                 <target>Ein Newsletter wird in vielen Mailprogrammen gelesen, und jedes stellt ihn ein wenig anders dar. Hier prüfen Sie eine Ausgabe vor dem Versand: zuerst mit Prüfungen, die auf diesem Server laufen, dann über einen Testdienst in echten Mailprogrammen.</target>
             </segment>
         </unit>
@@ -243,7 +243,7 @@
         </unit>
         <unit id="check.contrastLight.passed">
             <segment state="final">
-                <source>The weakest pair of text and background reaches {ratio, number, ::.0}:1. At least 4.5:1 is needed to read text easily.</source>
+                <source>The weakest pair of text and background reaches {ratio, number, ::.0}:1. At least 4.5:1 is needed for clear legibility.</source>
                 <target>Das schwächste Paar aus Text und Hintergrund erreicht {ratio, number, ::.0}:1. Für gut lesbaren Text sind mindestens 4,5:1 nötig.</target>
             </segment>
         </unit>
@@ -261,7 +261,7 @@
         </unit>
         <unit id="check.contrastDark.passed">
             <segment state="final">
-                <source>The weakest pair of text and background reaches {ratio, number, ::.0}:1. At least 4.5:1 is needed to read text easily.</source>
+                <source>The weakest pair of text and background reaches {ratio, number, ::.0}:1. At least 4.5:1 is needed for clear legibility.</source>
                 <target>Das schwächste Paar aus Text und Hintergrund erreicht {ratio, number, ::.0}:1. Für gut lesbaren Text sind mindestens 4,5:1 nötig.</target>
             </segment>
         </unit>
@@ -352,7 +352,7 @@
         <unit id="dryrun.text">
             <segment state="final">
                 <source>This site is in dry run, so nothing leaves this server. The button shows an example report instead. Its pictures are drawings and do not show your issue.</source>
-                <target>Diese Website läuft im Probelauf, deshalb verlässt nichts diesen Server. Die Schaltfläche zeigt stattdessen einen Beispielbericht. Seine Bilder sind Zeichnungen und zeigen nicht Ihre Ausgabe.</target>
+                <target>Diese Website läuft im Probelauf, deshalb verlässt nichts diesen Server. Der Button zeigt stattdessen einen Beispielbericht. Seine Bilder sind Zeichnungen und zeigen nicht Ihre Ausgabe.</target>
             </segment>
         </unit>
         <unit id="ready.text">
@@ -369,7 +369,7 @@
         </unit>
         <unit id="incomplete.text">
             <segment state="final">
-                <source>A testing service is chosen in the master data, but the address of its testing inbox is empty or not an e-mail address. Without it, nothing can be sent to the service.</source>
+                <source>A testing service is chosen in the master data, but the address of its testing inbox is empty or not an email address. Without it, nothing can be sent to the service.</source>
                 <target>In den Stammdaten ist ein Testdienst gewählt, aber die Adresse seines Testpostfachs ist leer oder keine E-Mail-Adresse. Ohne sie kann nichts an den Dienst gesendet werden.</target>
             </segment>
         </unit>

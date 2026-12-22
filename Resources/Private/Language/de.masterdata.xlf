@@ -9,8 +9,8 @@
         </unit>
         <unit id="intro">
             <segment state="final">
-                <source>Everything an issue of this site needs before it can go out: the connection to Brevo, the sender, the company data for the footer, the sign-up, the design and the standard texts. All groups are saved together.</source>
-                <target>Alles, was eine Ausgabe dieser Website vor dem Versand braucht: die Verbindung zu Brevo, den Absender, die Firmendaten für die Fußzeile, die Anmeldung, die Gestaltung und die Standardtexte. Alle Gruppen werden gemeinsam gespeichert.</target>
+                <source>Everything an issue of this site needs before it goes out. Configure the Brevo connection, sender, footer company data, sign-up, design and standard texts here. All groups are saved together.</source>
+                <target>Alles, was eine Ausgabe dieser Website vor dem Versand braucht. Hier pflegen Sie Brevo-Verbindung, Absender, Firmendaten für die Fußzeile, Anmeldung, Gestaltung und Standardtexte. Alle Gruppen werden gemeinsam gespeichert.</target>
             </segment>
         </unit>
         <unit id="site">
@@ -28,7 +28,7 @@
         <unit id="denied.text">
             <segment state="final">
                 <source>This screen holds the sender, the company data and the API key. Ask an administrator for the permission “Edit the master data” in your backend group.</source>
-                <target>Diese Ansicht enthält den Absender, die Firmendaten und den API-Schlüssel. Bitten Sie die Administration um die Berechtigung „Stammdaten bearbeiten“ in Ihrer Backend-Gruppe.</target>
+                <target>Diese Ansicht enthält den Absender, die Firmendaten und den API-Key. Bitten Sie die Administration um die Berechtigung „Stammdaten bearbeiten“ in Ihrer Backend-Gruppe.</target>
             </segment>
         </unit>
         <unit id="noSite.title">
@@ -76,7 +76,7 @@
         <unit id="readonly.copy.text">
             <segment state="final">
                 <source>Nothing was saved. Put these lines into {file} and deploy the file. The API key is not part of them: set it in the environment.</source>
-                <target>Es wurde nichts gespeichert. Fügen Sie diese Zeilen in {file} ein und spielen Sie die Datei ein. Der API-Schlüssel ist nicht dabei: Setzen Sie ihn in der Umgebung.</target>
+                <target>Es wurde nichts gespeichert. Fügen Sie diese Zeilen in {file} ein und spielen Sie die Datei ein. Der API-Key ist nicht dabei: Setzen Sie ihn in der Umgebung.</target>
             </segment>
         </unit>
         <unit id="transport.live.title">
@@ -94,7 +94,7 @@
         <unit id="transport.dryrun.text">
             <segment state="final">
                 <source>Lists, senders and counts on this screen are fictional examples. You can fill in everything and try every button.</source>
-                <target>Listen, Absender und Zahlen in dieser Ansicht sind erfundene Beispiele. Sie können alles ausfüllen und jede Schaltfläche ausprobieren.</target>
+                <target>Listen, Absender und Zahlen in dieser Ansicht sind erfundene Beispiele. Sie können alles ausfüllen und jeden Button ausprobieren.</target>
             </segment>
         </unit>
         <unit id="health.title">
@@ -400,7 +400,7 @@
         <unit id="option.transport.brevo.help">
             <segment state="final">
                 <source>Issues are created as campaigns in your Brevo account. Needs an API key.</source>
-                <target>Ausgaben werden als Kampagnen in Ihrem Brevo-Konto angelegt. Braucht einen API-Schlüssel.</target>
+                <target>Ausgaben werden als Kampagnen in Ihrem Brevo-Konto angelegt. Braucht einen API-Key.</target>
             </segment>
         </unit>
         <unit id="field.brevo.defaultListIds.label">
@@ -639,7 +639,7 @@
         </unit>
         <unit id="field.company.email.label">
             <segment state="final">
-                <source>E-mail</source>
+                <source>Email</source>
                 <target>E-Mail</target>
             </segment>
         </unit>
@@ -1198,7 +1198,7 @@
         <unit id="why.apiKey">
             <segment state="final">
                 <source>Brevo is chosen as transport, but without a key TYPO3 cannot reach your account. Everything stays in the dry run.</source>
-                <target>Brevo ist als Versandweg gewählt, aber ohne Schlüssel erreicht TYPO3 Ihr Konto nicht. Alles bleibt im Probelauf.</target>
+                <target>Brevo ist als Versandweg gewählt, aber ohne API-Key erreicht TYPO3 Ihr Konto nicht. Alles bleibt im Probelauf.</target>
             </segment>
         </unit>
         <unit id="why.defaultList">
@@ -1294,7 +1294,7 @@
         <unit id="why.unsubscribeHeaders">
             <segment state="final">
                 <source>Mail programs show their own “Unsubscribe” button only with these headers, and large providers demand them. Brevo adds them; TYPO3 cannot check it, so somebody must have seen them.</source>
-                <target>Mailprogramme zeigen ihre eigene Schaltfläche „Abmelden“ nur mit diesen Kopfzeilen, und große Anbieter verlangen sie. Brevo fügt sie hinzu; TYPO3 kann das nicht prüfen, deshalb muss sie jemand gesehen haben.</target>
+                <target>Mailprogramme zeigen ihren eigenen „Abmelden“-Button nur mit diesen Kopfzeilen, und große Anbieter verlangen sie. Brevo fügt sie hinzu; TYPO3 kann das nicht prüfen, deshalb muss sie jemand gesehen haben.</target>
             </segment>
         </unit>
         <unit id="why.reason">
@@ -1306,7 +1306,7 @@
         <unit id="key.label">
             <segment state="final">
                 <source>API key</source>
-                <target>API-Schlüssel</target>
+                <target>API-Key</target>
             </segment>
         </unit>
         <unit id="key.storedAt">
@@ -1318,31 +1318,31 @@
         <unit id="key.problem">
             <segment state="final">
                 <source>The vault holds a key but did not give it out ({reason}). Enter it again.</source>
-                <target>Der Tresor enthält einen Schlüssel, hat ihn aber nicht herausgegeben ({reason}). Geben Sie ihn noch einmal ein.</target>
+                <target>Der Tresor enthält einen API-Key, hat ihn aber nicht herausgegeben ({reason}). Geben Sie ihn noch einmal ein.</target>
             </segment>
         </unit>
         <unit id="key.replace">
             <segment state="final">
                 <source>Replace the key</source>
-                <target>Schlüssel ersetzen</target>
+                <target>API-Key ersetzen</target>
             </segment>
         </unit>
         <unit id="key.enter">
             <segment state="final">
                 <source>Enter the key</source>
-                <target>Schlüssel eingeben</target>
+                <target>API-Key eingeben</target>
             </segment>
         </unit>
         <unit id="key.help">
             <segment state="final">
                 <source>Create the key in Brevo under “SMTP &amp; API”. It is stored encrypted in the vault and never shown again, not even here.</source>
-                <target>Erstellen Sie den Schlüssel in Brevo unter „SMTP &amp; API“. Er wird verschlüsselt im Tresor gespeichert und nie wieder angezeigt, auch hier nicht.</target>
+                <target>Erstellen Sie den API-Key in Brevo unter „SMTP &amp; API“. Er wird verschlüsselt im Tresor gespeichert und nie wieder angezeigt, auch hier nicht.</target>
             </segment>
         </unit>
         <unit id="key.environment">
             <segment state="final">
                 <source>The vault extension (nr-vault) is not installed, so the key cannot be stored here. Ask your administrator to set the environment variable {name} on the server.</source>
-                <target>Die Tresor-Erweiterung (nr-vault) ist nicht installiert, deshalb kann der Schlüssel hier nicht gespeichert werden. Bitten Sie die Administration, auf dem Server die Umgebungsvariable {name} zu setzen.</target>
+                <target>Die Tresor-Erweiterung (nr-vault) ist nicht installiert, deshalb kann der API-Key hier nicht gespeichert werden. Bitten Sie die Administration, auf dem Server die Umgebungsvariable {name} zu setzen.</target>
             </segment>
         </unit>
         <unit id="key.test">
@@ -1678,7 +1678,7 @@
         <unit id="flash.keyStored">
             <segment state="final">
                 <source>The API key is stored in the vault.</source>
-                <target>Der API-Schlüssel ist im Tresor gespeichert.</target>
+                <target>Der API-Key ist im Tresor gespeichert.</target>
             </segment>
         </unit>
         <unit id="flash.unchanged">

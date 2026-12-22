@@ -33,7 +33,7 @@
         </unit>
         <unit id="plugin.email">
             <segment state="final">
-                <source>Marker of the e-mail field</source>
+                <source>Marker of the email field</source>
                 <target>Marker des E-Mail-Felds</target>
             </segment>
         </unit>

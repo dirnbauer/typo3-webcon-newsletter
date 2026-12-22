@@ -9,7 +9,7 @@
         </unit>
         <unit id="intro">
             <segment state="final">
-                <source>Everything an issue of this site needs before it can go out: the connection to Brevo, the sender, the company data for the footer, the sign-up, the design and the standard texts. All groups are saved together.</source>
+                <source>Everything an issue of this site needs before it goes out. Configure the Brevo connection, sender, footer company data, sign-up, design and standard texts here. All groups are saved together.</source>
                 <target>本站点的期次在发送前所需的一切：与 Brevo 的连接、发件人、页脚的公司数据、订阅、设计和标准文本。所有组一起保存。</target>
             </segment>
         </unit>
@@ -639,7 +639,7 @@
         </unit>
         <unit id="field.company.email.label">
             <segment state="final">
-                <source>E-mail</source>
+                <source>Email</source>
                 <target>电子邮件</target>
             </segment>
         </unit>

@@ -8,7 +8,7 @@
         </unit>
         <unit id="error.NL-1001.editor">
             <segment>
-                <source>The e-mail address is missing or not written correctly.</source>
+                <source>The email address is missing or not written correctly.</source>
             </segment>
         </unit>
         <unit id="error.NL-1002.visitor">
@@ -18,7 +18,7 @@
         </unit>
         <unit id="error.NL-1002.editor">
             <segment>
-                <source>Brevo does not accept this e-mail address.</source>
+                <source>Brevo does not accept this email address.</source>
             </segment>
         </unit>
         <unit id="error.NL-2001.visitor">

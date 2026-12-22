@@ -27,7 +27,7 @@
         </unit>
         <unit id="refused.testAddresses">
             <segment state="final">
-                <source>Enter one to five valid e-mail addresses.</source>
+                <source>Enter one to five valid email addresses.</source>
                 <target>Geben Sie eine bis fünf gültige E-Mail-Adressen ein.</target>
             </segment>
         </unit>
@@ -40,7 +40,7 @@
         <unit id="refused.keyMissing">
             <segment state="final">
                 <source>Brevo is chosen as transport, but no API key was found. Enter the key in the master data.</source>
-                <target>Brevo ist als Versandweg gewählt, aber es wurde kein API-Schlüssel gefunden. Geben Sie den Schlüssel in den Stammdaten ein.</target>
+                <target>Brevo ist als Versandweg gewählt, aber es wurde kein API-Key gefunden. Hinterlegen Sie ihn in den Stammdaten.</target>
             </segment>
         </unit>
         <unit id="refused.notApproved">
@@ -76,7 +76,7 @@
         <unit id="refused.transportGone">
             <segment state="final">
                 <source>This issue is in Brevo, but Brevo is no longer connected. Check the transport and the API key in the master data.</source>
-                <target>Diese Ausgabe ist in Brevo, aber Brevo ist nicht mehr verbunden. Prüfen Sie den Versandweg und den API-Schlüssel in den Stammdaten.</target>
+                <target>Diese Ausgabe ist in Brevo, aber Brevo ist nicht mehr verbunden. Prüfen Sie den Versandweg und den API-Key in den Stammdaten.</target>
             </segment>
         </unit>
         <unit id="refused.notScheduled">

@@ -16,7 +16,7 @@
         <unit id="footer.mediaOwner"><segment><source>Media owner</source></segment></unit>
         <unit id="footer.publisher"><segment><source>Publisher</source></segment></unit>
         <unit id="footer.mediaOwnerAndPublisher"><segment><source>Media owner and publisher</source></segment></unit>
-        <unit id="footer.email"><segment><source>E-mail</source></segment></unit>
+        <unit id="footer.email"><segment><source>Email</source></segment></unit>
         <unit id="footer.phone"><segment><source>Phone</source></segment></unit>
         <unit id="footer.imprint"><segment><source>Imprint</source></segment></unit>
         <unit id="footer.imprintAndDisclosure"><segment><source>Imprint and disclosure</source></segment></unit>

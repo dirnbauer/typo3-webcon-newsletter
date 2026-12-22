@@ -82,7 +82,7 @@
         <unit id="transportReason.key_missing">
             <segment state="final">
                 <source>Dry run: Brevo is chosen, but no API key was found. Nothing can be handed over.</source>
-                <target>Probelauf: Brevo ist gewählt, aber es wurde kein API-Schlüssel gefunden. Es kann nichts übergeben werden.</target>
+                <target>Probelauf: Brevo ist gewählt, aber es wurde kein API-Key gefunden. Es kann nichts übergeben werden.</target>
             </segment>
         </unit>
         <unit id="textSource.none">
@@ -328,13 +328,13 @@
         <unit id="transportError.key_refused">
             <segment state="final">
                 <source>The API key is not accepted.</source>
-                <target>Der API-Schlüssel wird nicht akzeptiert.</target>
+                <target>Der API-Key wird nicht akzeptiert.</target>
             </segment>
         </unit>
         <unit id="transportError.forbidden">
             <segment state="final">
                 <source>The API key may not do this: {message}</source>
-                <target>Der API-Schlüssel hat dafür keine Berechtigung: {message}</target>
+                <target>Der API-Key hat dafür keine Berechtigung: {message}</target>
             </segment>
         </unit>
         <unit id="transportError.no_credits">
@@ -418,7 +418,7 @@
         <unit id="error.vault">
             <segment state="final">
                 <source>The vault did not store the key.</source>
-                <target>Der Tresor hat den Schlüssel nicht gespeichert.</target>
+                <target>Der Tresor hat den API-Key nicht gespeichert.</target>
             </segment>
         </unit>
         <unit id="error.vaultMissing">

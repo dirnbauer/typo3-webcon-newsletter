@@ -51,7 +51,7 @@
         </unit>
         <unit id="masterdata.description">
             <segment state="final">
-                <source>What every issue of a site needs: the connection to Brevo, the sender, the company data for the footer, the sign-up, the design and the standard texts.</source>
+                <source>What every issue of a site needs: Brevo connection, sender, footer company data, sign-up, design and standard texts.</source>
                 <target>Amire egy webhely minden lapszámának szüksége van: kapcsolat a Brevóval, feladó, cégadatok a lábléchez, feliratkozás, megjelenés és standard szövegek.</target>
             </segment>
         </unit>

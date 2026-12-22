@@ -9,7 +9,7 @@
         </unit>
         <unit id="error.NL-1001.editor">
             <segment state="final">
-                <source>The e-mail address is missing or not written correctly.</source>
+                <source>The email address is missing or not written correctly.</source>
                 <target>电子邮件地址缺失或书写不正确。</target>
             </segment>
         </unit>
@@ -21,7 +21,7 @@
         </unit>
         <unit id="error.NL-1002.editor">
             <segment state="final">
-                <source>Brevo does not accept this e-mail address.</source>
+                <source>Brevo does not accept this email address.</source>
                 <target>Brevo 不接受此电子邮件地址。</target>
             </segment>
         </unit>

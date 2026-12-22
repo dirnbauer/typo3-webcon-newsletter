@@ -27,7 +27,7 @@
         </unit>
         <unit id="refused.testAddresses">
             <segment state="final">
-                <source>Enter one to five valid e-mail addresses.</source>
+                <source>Enter one to five valid email addresses.</source>
                 <target>Adjon meg egy–öt érvényes e-mail-címet.</target>
             </segment>
         </unit>

@@ -8,7 +8,7 @@
         </unit>
         <unit id="intro">
             <segment>
-                <source>People read a newsletter in many mail programs, and each draws it a little differently. Here you check an issue before it goes out: first with checks that run on this server, then in real mail programs through a testing service.</source>
+                <source>People read a newsletter in many mail programs, and each draws it a little differently. Here you check an issue before it goes out, starting with checks that run on this server. Then you can inspect it in real mail programs through a testing service.</source>
             </segment>
         </unit>
         <unit id="site">
@@ -203,7 +203,7 @@
         </unit>
         <unit id="check.contrastLight.passed">
             <segment>
-                <source>The weakest pair of text and background reaches {ratio, number, ::.0}:1. At least 4.5:1 is needed to read text easily.</source>
+                <source>The weakest pair of text and background reaches {ratio, number, ::.0}:1. At least 4.5:1 is needed for clear legibility.</source>
             </segment>
         </unit>
         <unit id="check.contrastLight.blocking">
@@ -218,7 +218,7 @@
         </unit>
         <unit id="check.contrastDark.passed">
             <segment>
-                <source>The weakest pair of text and background reaches {ratio, number, ::.0}:1. At least 4.5:1 is needed to read text easily.</source>
+                <source>The weakest pair of text and background reaches {ratio, number, ::.0}:1. At least 4.5:1 is needed for clear legibility.</source>
             </segment>
         </unit>
         <unit id="check.contrastDark.blocking">
@@ -308,7 +308,7 @@
         </unit>
         <unit id="incomplete.text">
             <segment>
-                <source>A testing service is chosen in the master data, but the address of its testing inbox is empty or not an e-mail address. Without it, nothing can be sent to the service.</source>
+                <source>A testing service is chosen in the master data, but the address of its testing inbox is empty or not an email address. Without it, nothing can be sent to the service.</source>
             </segment>
         </unit>
         <unit id="none.title">
