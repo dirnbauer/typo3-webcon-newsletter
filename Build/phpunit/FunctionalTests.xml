@@ -9,6 +9,8 @@
          bootstrap="FunctionalTestsBootstrap.php"
          backupGlobals="true"
          colors="true"
+         failOnDeprecation="true"
+         displayDetailsOnTestsThatTriggerDeprecations="true"
          failOnWarning="true"
          failOnRisky="true"
          cacheDirectory="../../var/phpunit-functional">

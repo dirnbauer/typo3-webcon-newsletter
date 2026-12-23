@@ -28,6 +28,14 @@ jobs:
           coverage: none
           tools: composer:v2
       - run: composer validate --strict
+      # Remove this check and the fork in composer.json once a tagged release
+      # includes https://github.com/georgringer/news/pull/2896.
+      - name: Verify the News revision before installation
+        run: |
+          composer update --no-install --no-interaction --no-progress
+          jq -e 'any(."packages-dev"[]; .name == "georgringer/news" and .source.reference == "611e20d9abf152d150f281fb7121cdcf6a32c311")' composer.lock
+        env:
+          COMPOSER_AUTH: '{"github-oauth":{"github.com":"${{ github.token }}"}}'
       - run: composer install --prefer-dist --no-interaction --no-progress
         env:
           COMPOSER_AUTH: '{"github-oauth":{"github.com":"${{ github.token }}"}}'

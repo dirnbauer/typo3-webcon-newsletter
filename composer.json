@@ -29,8 +29,15 @@
         "typo3/cms-fluid": "^14.3",
         "typo3/cms-frontend": "^14.3"
     },
+    "repositories": [
+        {
+            "type": "vcs",
+            "url": "https://github.com/dirnbauer/news.git",
+            "only": ["georgringer/news"]
+        }
+    ],
     "require-dev": {
-        "georgringer/news": "^14.1",
+        "georgringer/news": "dev-fix/typo3-14-bootstrap-deprecations",
         "netresearch/nr-llm": ">=0.55",
         "netresearch/nr-vault": "^1.13",
         "phpstan/phpstan": "^2.4",
