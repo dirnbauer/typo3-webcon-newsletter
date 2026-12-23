@@ -36,6 +36,10 @@
         "phpstan/phpstan": "^2.4",
         "phpunit/phpunit": "^13.5",
         "saschaegerer/phpstan-typo3": "^3.1",
+        "typo3/cms-redirects": "^14.3",
+        "typo3/cms-reports": "^14.3",
+        "typo3/cms-seo": "^14.3",
+        "typo3/cms-workspaces": "^14.3",
         "typo3/testing-framework": "^9.2"
     },
     "suggest": {

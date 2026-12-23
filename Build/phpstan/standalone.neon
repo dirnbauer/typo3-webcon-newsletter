@@ -2,6 +2,7 @@
 # level and settings as Build/phpstan.neon, which the TYPO3 lab uses.
 includes:
     - ../../.Build/vendor/saschaegerer/phpstan-typo3/extension.neon
+    - optional-integrations.php
 
 parameters:
     level: 8

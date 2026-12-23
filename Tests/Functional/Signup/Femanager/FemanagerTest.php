@@ -48,11 +48,16 @@ final class FemanagerTest extends FormTestCase
 
     private string $mailbox = '';
 
-    protected function setUp(): void
+    public static function setUpBeforeClass(): void
     {
         if (!class_exists(User::class)) {
             self::markTestSkipped('femanager is not installed.');
         }
+        parent::setUpBeforeClass();
+    }
+
+    protected function setUp(): void
+    {
         // One file for the class: the settings of the instance are written once.
         $this->mailbox = sys_get_temp_dir() . '/webcon-newsletter-femanager-test.mbox';
         $this->configurationToUseInTestInstance['MAIL'] = ['transport' => 'mbox', 'transport_mbox_file' => $this->mailbox, 'defaultMailFromAddress' => 'members@example.org'];

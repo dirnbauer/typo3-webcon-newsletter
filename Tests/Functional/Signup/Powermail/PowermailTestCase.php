@@ -31,12 +31,12 @@ abstract class PowermailTestCase extends FormTestCase
 
     protected array $siteSets = ['webconsulting/signup-page', 'webconsulting/webcon-newsletter-powermail', 'webconsulting/newsletter-fixtures'];
 
-    protected function setUp(): void
+    public static function setUpBeforeClass(): void
     {
         if (!class_exists(Form::class)) {
             self::markTestSkipped('Powermail is not installed.');
         }
-        parent::setUp();
+        parent::setUpBeforeClass();
     }
 
     protected function seed(): string

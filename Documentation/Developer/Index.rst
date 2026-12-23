@@ -173,8 +173,20 @@ Tests
    vendor/bin/phpunit -c packages/webcon_newsletter/Build/phpunit/FunctionalTests.xml
    vendor/bin/phpstan analyse -c packages/webcon_newsletter/Build/phpstan.neon --memory-limit=2G
 
-This is for the extension in :file:`packages/` of a project. In a checkout of its own, use
-:bash:`composer ci` and :bash:`composer ci:tests:functional`.
+These commands use the project's dependencies. GitHub Actions also checks the extension on its
+own with PHP 8.4 and 8.5. To reproduce those checks in a fresh checkout, run
+
+.. code-block:: bash
+
+   composer validate --strict
+   composer install
+   composer audit --abandoned=fail
+   composer ci
+   COMPOSER_PROCESS_TIMEOUT=900 composer ci:tests:functional
+
+The standalone PHPStan configuration analyses the adapters that use femanager and Powermail
+when their respective packages are installed. Run the project commands above in the TYPO3 lab
+to check both licensed integrations and the Desiderio forms.
 
 No test reaches the network: a fixture answers the requests to Brevo from a list and refuses every other call. Tests for
 Desiderio, Powermail and femanager run only where the extension is installed.

@@ -25,12 +25,12 @@ final class FormFrameworkFormsTest extends NewsletterTestCase
         __DIR__ . '/../Fixtures/Extensions/newsletter_fixtures',
     ];
 
-    protected function setUp(): void
+    public static function setUpBeforeClass(): void
     {
         if (!is_dir(dirname(__DIR__, 4) . '/desiderio')) {
             self::markTestSkipped('Desiderio is not installed.');
         }
-        parent::setUp();
+        parent::setUpBeforeClass();
     }
 
     #[Test]

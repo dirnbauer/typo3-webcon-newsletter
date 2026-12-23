@@ -48,6 +48,9 @@ abstract class NewsletterTestCase extends FunctionalTestCase
     protected function setUp(): void
     {
         parent::setUp();
+        // The fixture replaces HTTP. Each test controls the lock independently
+        // of the host's environment, including PHP's startup copies.
+        unset($_ENV[TransportFactory::LOCK], $_SERVER[TransportFactory::LOCK]);
         putenv(TransportFactory::LOCK);
         $this->importCSVDataSet(__DIR__ . '/Fixtures/Pages.csv');
         $this->importCSVDataSet(__DIR__ . '/Fixtures/Users.csv');
