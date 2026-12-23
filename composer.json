@@ -31,13 +31,54 @@
     },
     "repositories": [
         {
-            "type": "vcs",
-            "url": "https://github.com/dirnbauer/news.git",
-            "only": ["georgringer/news"]
+            "type": "package",
+            "package": {
+                "name": "georgringer/news",
+                "version": "dev-typo3-14-bootstrap-deprecations",
+                "type": "typo3-cms-extension",
+                "license": "GPL-2.0-or-later",
+                "dist": {
+                    "type": "zip",
+                    "url": "https://api.github.com/repos/dirnbauer/news/zipball/611e20d9abf152d150f281fb7121cdcf6a32c311",
+                    "reference": "611e20d9abf152d150f281fb7121cdcf6a32c311"
+                },
+                "require": {
+                    "php": ">= 8.2 < 8.7",
+                    "symfony/console": "^5.4 || ^6.4 || ^7.0",
+                    "typo3/cms-backend": "^13.4.29 || ^14.3",
+                    "typo3/cms-core": "^13.4.29 || ^14.3",
+                    "typo3/cms-extbase": "^13.4.29 || ^14.3",
+                    "typo3/cms-fluid": "^13.4.29 || ^14.3",
+                    "typo3/cms-frontend": "^13.4.29 || ^14.3",
+                    "typo3/cms-install": "^13.4.29 || ^14.3"
+                },
+                "conflict": {
+                    "sebastian/recursion-context": "6.0.0 || 6.0.1 || 6.0.2"
+                },
+                "replace": {
+                    "typo3-ter/news": "self.version"
+                },
+                "autoload": {
+                    "psr-4": {
+                        "GeorgRinger\\News\\": "Classes"
+                    }
+                },
+                "extra": {
+                    "typo3/cms": {
+                        "app-dir": ".Build",
+                        "Package": {
+                            "providesPackages": {}
+                        },
+                        "version": "14.1.4",
+                        "extension-key": "news",
+                        "web-dir": ".Build/public"
+                    }
+                }
+            }
         }
     ],
     "require-dev": {
-        "georgringer/news": "dev-fix/typo3-14-bootstrap-deprecations",
+        "georgringer/news": "dev-typo3-14-bootstrap-deprecations",
         "netresearch/nr-llm": ">=0.55",
         "netresearch/nr-vault": "^1.13",
         "phpstan/phpstan": "^2.4",

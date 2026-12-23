@@ -186,10 +186,11 @@ own with PHP 8.4 and 8.5. To reproduce those checks in a fresh checkout, run
 
 News 14.1.4 triggers four deprecations during TYPO3 14.3 startup. Standalone tests use
 `the proposed News fix <https://github.com/georgringer/news/pull/2896>`__ as a development
-dependency. CI checks the resolved commit before installation. When a release includes the fix,
-remove the fork repository and the CI revision check, require that release in ``require-dev``
-and run the functional suite with deprecation checks enabled. Projects installing Newsletter
-continue to choose their own News version.
+dependency. The package repository in :file:`composer.json` pins the archive and metadata
+to commit ``611e20d9`` so changes to the proposed fix cannot change the test environment.
+When a release includes the fix, remove that repository, require the release in ``require-dev``
+and rerun the functional suite. Projects installing Newsletter continue to choose their own
+News version.
 
 The standalone PHPStan configuration analyses the adapters that use femanager and Powermail
 when their respective packages are installed. Run the project commands above in the TYPO3 lab
