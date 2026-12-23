@@ -11,7 +11,7 @@ Newsletter for TYPO3 and Brevo
     webconsulting/webcon-newsletter
 
 :Version:
-    |release| (not released yet)
+    |release| (pre-release)
 
 :Language:
     en

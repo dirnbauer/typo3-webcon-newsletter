@@ -6,7 +6,15 @@ follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/), and the projec
 
 ## [Unreleased]
 
-Planned as 0.1.0, the first release. A live Brevo test covered double opt-in and the seven-step wizard.
+## [0.1.0-alpha7] — 2026-12-23
+
+### Changed
+
+- Shorten long instructions in the newsletter interface and align German labels with their English source text.
+
+## Earlier previews through 0.1.0-alpha6
+
+A live Brevo test covered double opt-in and the seven-step wizard.
 
 ### Fixed
 

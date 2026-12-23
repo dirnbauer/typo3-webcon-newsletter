@@ -4,7 +4,7 @@ An editor puts a newsletter issue together from pages and news of the site, in s
 renders it in the theme of the site, checks it and hands it to [Brevo](https://www.brevo.com/) as a
 campaign. Brevo sends it. Visitors sign up with the TYPO3 Form Framework, Powermail or femanager.
 
-**Version 0.1.0 is in development and has not been released.** A live Brevo test covered double
+**Version 0.1.0-alpha7 is a pre-release.** A live Brevo test covered double
 opt-in and all seven wizard steps with one internal address. The inbox received the preview and
 the scheduled campaign. See the [test notes](Documentation/Introduction/Index.rst) for details.
 
