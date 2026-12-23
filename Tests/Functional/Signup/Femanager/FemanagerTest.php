@@ -218,7 +218,9 @@ final class FemanagerTest extends FormTestCase
         $this->brevoKnows([7]);
         $this->http()->answer(201);
 
-        $this->submit('/profile', self::DELETE_FORM, [], self::MEMBER);
+        $this->submit('/profile', self::DELETE_FORM, [
+            'tx_femanager_edit[deleteConfirmation]' => Cast::string($this->member()['username']),
+        ], self::MEMBER);
 
         self::assertSame(1, Cast::int($this->member()['deleted']));
         self::assertSame(WithdrawalSource::AccountDeleted, $this->record($uid)->withdrawalSource);
