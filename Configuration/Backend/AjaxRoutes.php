@@ -2,6 +2,7 @@
 
 declare(strict_types=1);
 
+use Webconsulting\WebconNewsletter\Backend\Controller\IssueController;
 use Webconsulting\WebconNewsletter\Backend\Controller\WizardApiController;
 
 return [
@@ -10,5 +11,6 @@ return [
         'path' => '/webcon-newsletter/suggest',
         'methods' => ['POST'],
         'target' => WizardApiController::class . '::suggestAction',
+        'inheritAccessFromModule' => IssueController::MODULE,
     ],
 ];

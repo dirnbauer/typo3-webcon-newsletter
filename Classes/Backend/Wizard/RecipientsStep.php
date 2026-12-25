@@ -214,7 +214,7 @@ readonly class RecipientsStep implements StepInterface
         }
 
         return [
-            'message' => $this->labels->get($read->error->label(), $read->error->arguments()) ?: $read->error->getMessage(),
+            'message' => $this->labels->exception($read->error),
             'retry' => $read->retryAfter > 0 ? $this->labels->get(self::L . 'retry', ['seconds' => $read->retryAfter]) : '',
             'age' => $read->readAt === null
                 ? $this->labels->get(self::L . 'cache.none')

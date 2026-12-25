@@ -46,7 +46,7 @@ final readonly class WizardApiController
         try {
             $item = $this->summaries->suggest($issue, $item, $this->access->userId());
         } catch (NewsletterException $exception) {
-            return new JsonResponse(['ok' => false, 'message' => $this->labels->get($exception->label(), $exception->arguments()) ?: $exception->getMessage()]);
+            return new JsonResponse(['ok' => false, 'message' => $this->labels->exception($exception)]);
         } catch (\Throwable) {
             return new JsonResponse(['ok' => false, 'message' => $this->labels->get('webcon_newsletter.ai:error.failed')]);
         }

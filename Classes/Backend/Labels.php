@@ -6,10 +6,14 @@ namespace Webconsulting\WebconNewsletter\Backend;
 
 use TYPO3\CMS\Core\Localization\LanguageService;
 use TYPO3\CMS\Core\Localization\LanguageServiceFactory;
+use Webconsulting\WebconNewsletter\Domain\Exception\NewsletterException;
 
 /** Labels in the backend user's language, with ICU arguments filled in. */
 readonly class Labels
 {
+    private const string GENERIC_ERROR_LABEL = 'webcon_newsletter.domain:error.unexpected';
+    private const string GENERIC_ERROR_FALLBACK = 'An unexpected error occurred.';
+
     public function __construct(
         private LanguageServiceFactory $languageServiceFactory,
     ) {}
@@ -32,6 +36,36 @@ readonly class Labels
         $formatted = \MessageFormatter::formatMessage($this->locale(), $text, $arguments);
 
         return $formatted === false ? $text : $formatted;
+    }
+
+    /** Translates a domain exception label, falling back to a safe generic message when untranslated. */
+    public function exception(NewsletterException $exception): string
+    {
+        $message = $this->translateLabel($exception->label(), $exception->arguments());
+        if ($message !== '') {
+            return $message;
+        }
+
+        return $this->translateLabel(self::GENERIC_ERROR_LABEL) ?: self::GENERIC_ERROR_FALLBACK;
+    }
+
+    /**
+     * Resolves a label reference and treats empty strings, unchanged references (TYPO3 v14's
+     * LanguageService::sL() return value for missing keys) and raw LLL: prefixes as missing.
+     *
+     * @param array<string|int, string|int|float> $arguments
+     */
+    private function translateLabel(string $reference, array $arguments = []): string
+    {
+        if ($reference === '') {
+            return '';
+        }
+        $translated = $this->get($reference, $arguments);
+        if ($translated === '' || $translated === $reference || str_starts_with($translated, 'LLL:')) {
+            return '';
+        }
+
+        return $translated;
     }
 
     public function locale(): string

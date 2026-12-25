@@ -177,7 +177,7 @@ final readonly class IssueController
                 $issue->sentAt !== null ? ['label' => $this->labels->get(self::L . 'detail.sent'), 'value' => $this->labels->date($issue->sentAt, true)] : null,
             ])),
             'campaignUrl' => $this->handover->campaignUrl($issue),
-            'lastError' => $error === null ? '' : ($this->labels->get($error->label(), $error->arguments()) ?: $error->getMessage()),
+            'lastError' => $error === null ? '' : $this->labels->exception($error),
             'timeline' => array_map($this->timelineRow(...), $this->log->findByIssue($issue->uid)),
             'statistics' => $statistics,
             'statisticsReadAt' => $this->labels->date($issue->statisticsReadAt, true),
@@ -268,7 +268,7 @@ final readonly class IssueController
                     break;
             }
         } catch (NewsletterException $exception) {
-            $view->addFlashMessage($this->labels->get($exception->label(), $exception->arguments()) ?: $exception->getMessage(), '', ContextualFeedbackSeverity::ERROR);
+            $view->addFlashMessage($this->labels->exception($exception), '', ContextualFeedbackSeverity::ERROR);
         }
 
         return new RedirectResponse($back, 303);
@@ -390,7 +390,7 @@ final readonly class IssueController
             LogAction::Collected => $this->labels->get(self::L . 'log.collected', ['included' => Cast::int($detail['included'] ?? 0), 'excluded' => Cast::int($detail['excluded'] ?? 0)]),
             LogAction::TestSent => $this->labels->get(self::L . 'log.testSent', ['count' => Cast::int($detail['sent'] ?? 0)]),
             LogAction::DryRun => $this->labels->get(self::L . 'log.dryRun', ['call' => Cast::string($detail['call'] ?? '')]),
-            LogAction::Error => (static fn(?TransportException $error, Labels $labels): string => $error === null ? Cast::string($detail['message'] ?? '') : $labels->get($error->label(), $error->arguments()))(TransportException::fromLog($detail), $this->labels),
+            LogAction::Error => $this->timelineError($detail),
             default => '',
         };
 
@@ -402,6 +402,16 @@ final readonly class IssueController
             'text' => $text,
             'isError' => $entry->action === LogAction::Error,
         ];
+    }
+
+    /**
+     * @param array<string, mixed> $detail
+     */
+    private function timelineError(array $detail): string
+    {
+        $error = TransportException::fromLog($detail);
+
+        return $error === null ? Cast::string($detail['message'] ?? '') : $this->labels->exception($error);
     }
 
     /**

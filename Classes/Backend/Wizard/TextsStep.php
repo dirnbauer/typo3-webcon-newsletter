@@ -171,7 +171,7 @@ readonly class TextsStep implements StepInterface
                 }
             }
         } catch (NewsletterException $exception) {
-            $result->notice(StepResult::ERROR, $this->labels->get($exception->label(), $exception->arguments()) ?: $exception->getMessage());
+            $result->notice(StepResult::ERROR, $this->labels->exception($exception));
         }
 
         if ($action !== 'save') {

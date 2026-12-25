@@ -84,7 +84,7 @@ readonly class ApprovalStep implements StepInterface
             'minutesAhead' => HandoverServiceInterface::MINUTES_AHEAD,
             'timeZone' => date_default_timezone_get(),
             'live' => $context->transport->isLive(),
-            'lastError' => $error === null ? '' : ($this->labels->get($error->label(), $error->arguments()) ?: $error->getMessage()),
+            'lastError' => $error === null ? '' : $this->labels->exception($error),
             'campaignUrl' => $this->handover->campaignUrl($issue),
         ];
     }
@@ -155,7 +155,7 @@ readonly class ApprovalStep implements StepInterface
         } catch (NewsletterException $exception) {
             // The service has logged it and stored it in the issue: show the issue as it is now.
             $current = $result->issue = $this->issues->find($issue->uid) ?? $issue;
-            $result->error($action === 'approve' ? 'approve' : 'handover', $this->labels->get($exception->label(), $exception->arguments()) ?: $exception->getMessage());
+            $result->error($action === 'approve' ? 'approve' : 'handover', $this->labels->exception($exception));
             $result->toDetail = !$current->state->isEditable();
         }
 

@@ -115,7 +115,7 @@ readonly class ChecksStep implements StepInterface
             $result->once = ['testResult' => $this->answer($answer)];
         } catch (NewsletterException $exception) {
             $result->focus = 'addresses';
-            $result->error('addresses', $this->labels->get($exception->label(), $exception->arguments()) ?: $exception->getMessage());
+            $result->error('addresses', $this->labels->exception($exception));
             $result->once = ['testResult' => null];
         }
         $result->issue = $this->issues->find($issue->uid) ?? $issue;

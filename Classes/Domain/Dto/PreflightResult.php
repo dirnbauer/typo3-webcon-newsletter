@@ -23,9 +23,4 @@ final readonly class PreflightResult
         public FixTarget $fix = FixTarget::None,
         public array $details = [],
     ) {}
-
-    public function isBlocking(): bool
-    {
-        return $this->state === CheckState::Blocking;
-    }
 }

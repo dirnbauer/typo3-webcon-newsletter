@@ -356,6 +356,11 @@
                 <source>The vault extension is not installed.</source>
             </segment>
         </unit>
+        <unit id="error.unexpected">
+            <segment>
+                <source>An unexpected error occurred.</source>
+            </segment>
+        </unit>
         <unit id="log.ai_image_accepted">
             <segment>
                 <source>AI image accepted</source>

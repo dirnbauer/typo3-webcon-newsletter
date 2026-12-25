@@ -129,7 +129,7 @@ final readonly class WizardController
         try {
             $result = $step->handle($context, $navigation ? 'save' : $name, $argument, $post);
         } catch (NewsletterException $exception) {
-            $view->addFlashMessage($this->labels->get($exception->label(), $exception->arguments()) ?: $exception->getMessage(), '', ContextualFeedbackSeverity::ERROR);
+            $view->addFlashMessage($this->labels->exception($exception), '', ContextualFeedbackSeverity::ERROR);
             $current = $issue === null ? null : $this->issues->find($issue->uid);
 
             return new RedirectResponse($current !== null && !$current->state->isEditable() ? $this->detailUri($site, $current) : $this->stepUri($site, $current, $number), 303);

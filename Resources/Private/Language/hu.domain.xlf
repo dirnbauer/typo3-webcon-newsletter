@@ -427,6 +427,12 @@
                 <target>A széf bővítmény nincs telepítve.</target>
             </segment>
         </unit>
+        <unit id="error.unexpected">
+            <segment state="final">
+                <source>An unexpected error occurred.</source>
+                <target>Váratlan hiba történt.</target>
+            </segment>
+        </unit>
         <unit id="log.ai_image_accepted">
             <segment state="final">
                 <source>AI image accepted</source>

@@ -427,6 +427,12 @@
                 <target>Die Tresor-Erweiterung ist nicht installiert.</target>
             </segment>
         </unit>
+        <unit id="error.unexpected">
+            <segment state="final">
+                <source>An unexpected error occurred.</source>
+                <target>Ein unerwarteter Fehler ist aufgetreten.</target>
+            </segment>
+        </unit>
         <unit id="log.ai_image_accepted">
             <segment state="final">
                 <source>AI image accepted</source>

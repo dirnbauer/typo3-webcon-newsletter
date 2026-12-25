@@ -158,7 +158,7 @@ readonly class DesignStep implements StepInterface
                     $result->focus = 'item-' . $item->uid . '-picture';
                 }
             } catch (NewsletterException $error) {
-                $result->notice(StepResult::ERROR, $this->labels->get($error->label(), $error->arguments()));
+                $result->notice(StepResult::ERROR, $this->labels->exception($error));
             }
             $result->issue = $this->issues->find($issue->uid);
 
