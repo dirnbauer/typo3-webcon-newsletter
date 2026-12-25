@@ -34,52 +34,52 @@ return [
     ],
     'aurora' => [
         'light' => ['background' => '#fefefe', 'foreground' => '#0a0a0a', 'card' => '#fefefe', 'card-foreground' => '#0a0a0a', 'primary' => '#7b51da', 'primary-foreground' => '#fafafa', 'muted' => '#f5f5f5', 'muted-foreground' => '#6f6f6f', 'border' => '#e5e5e5', 'link' => '#764ad3'],
-        'dark' => ['background' => '#0a0a0a', 'foreground' => '#fafafa', 'card' => '#171717', 'card-foreground' => '#fafafa', 'primary' => '#a989ff', 'primary-foreground' => '#332f42', 'muted' => '#262626', 'muted-foreground' => '#a1a1a1', 'border' => '#2e2e2e', 'link' => '#beadff'],
+        'dark' => ['background' => '#0a0910', 'foreground' => '#fafafa', 'card' => '#16141e', 'card-foreground' => '#fafafa', 'primary' => '#a989ff', 'primary-foreground' => '#332f42', 'muted' => '#262431', 'muted-foreground' => '#a6a4b3', 'border' => '#2f2c39', 'link' => '#beadff'],
         'radius' => 10, 'font' => 'sans', 'fontHeading' => 'sans',
     ],
     'marine' => [
         'light' => ['background' => '#fefefe', 'foreground' => '#0a0a0a', 'card' => '#fefefe', 'card-foreground' => '#0a0a0a', 'primary' => '#0e66df', 'primary-foreground' => '#fafafa', 'muted' => '#f5f5f5', 'muted-foreground' => '#6f6f6f', 'border' => '#e5e5e5', 'link' => '#0260d9'],
-        'dark' => ['background' => '#0a0a0a', 'foreground' => '#fafafa', 'card' => '#171717', 'card-foreground' => '#fafafa', 'primary' => '#579fff', 'primary-foreground' => '#283345', 'muted' => '#262626', 'muted-foreground' => '#a1a1a1', 'border' => '#2e2e2e', 'link' => '#90bbff'],
+        'dark' => ['background' => '#070a10', 'foreground' => '#fafafa', 'card' => '#11161f', 'card-foreground' => '#fafafa', 'primary' => '#579fff', 'primary-foreground' => '#283345', 'muted' => '#1f2732', 'muted-foreground' => '#9ea7b4', 'border' => '#272f3a', 'link' => '#90bbff'],
         'radius' => 8, 'font' => 'sans', 'fontHeading' => 'sans',
     ],
     'forest' => [
         'light' => ['background' => '#fefefe', 'foreground' => '#0a0a0a', 'card' => '#fefefe', 'card-foreground' => '#0a0a0a', 'primary' => '#007c2c', 'primary-foreground' => '#fafafa', 'muted' => '#f5f5f5', 'muted-foreground' => '#6f6f6f', 'border' => '#e5e5e5', 'link' => '#027649'],
-        'dark' => ['background' => '#0a0a0a', 'foreground' => '#fafafa', 'card' => '#171717', 'card-foreground' => '#fafafa', 'primary' => '#00b76a', 'primary-foreground' => '#23382c', 'muted' => '#262626', 'muted-foreground' => '#a1a1a1', 'border' => '#2e2e2e', 'link' => '#01d587'],
+        'dark' => ['background' => '#060c08', 'foreground' => '#fafafa', 'card' => '#0f1913', 'card-foreground' => '#fafafa', 'primary' => '#00b76a', 'primary-foreground' => '#23382c', 'muted' => '#1c2a22', 'muted-foreground' => '#9baba1', 'border' => '#24322a', 'link' => '#01d587'],
         'radius' => 6, 'font' => 'sans', 'fontHeading' => 'sans',
     ],
     'ember' => [
         'light' => ['background' => '#fefefe', 'foreground' => '#0a0a0a', 'card' => '#fefefe', 'card-foreground' => '#0a0a0a', 'primary' => '#c13f00', 'primary-foreground' => '#fafafa', 'muted' => '#f5f5f5', 'muted-foreground' => '#6f6f6f', 'border' => '#e5e5e5', 'link' => '#9f5102'],
-        'dark' => ['background' => '#0a0a0a', 'foreground' => '#fafafa', 'card' => '#171717', 'card-foreground' => '#fafafa', 'primary' => '#f47c00', 'primary-foreground' => '#402e21', 'muted' => '#262626', 'muted-foreground' => '#a1a1a1', 'border' => '#2e2e2e', 'link' => '#ffa25f'],
+        'dark' => ['background' => '#0f0905', 'foreground' => '#fafafa', 'card' => '#1d140e', 'card-foreground' => '#fafafa', 'primary' => '#f47c00', 'primary-foreground' => '#402e21', 'muted' => '#30231b', 'muted-foreground' => '#b2a399', 'border' => '#382b23', 'link' => '#ffa25f'],
         'radius' => 12, 'font' => 'sans', 'fontHeading' => 'sans',
     ],
     'bloom' => [
         'light' => ['background' => '#fefefe', 'foreground' => '#0a0a0a', 'card' => '#fefefe', 'card-foreground' => '#0a0a0a', 'primary' => '#cc2553', 'primary-foreground' => '#fafafa', 'muted' => '#f5f5f5', 'muted-foreground' => '#6f6f6f', 'border' => '#e5e5e5', 'link' => '#c4194d'],
-        'dark' => ['background' => '#0a0a0a', 'foreground' => '#fafafa', 'card' => '#171717', 'card-foreground' => '#fafafa', 'primary' => '#fe6b85', 'primary-foreground' => '#422b2d', 'muted' => '#262626', 'muted-foreground' => '#a1a1a1', 'border' => '#2e2e2e', 'link' => '#ff9ba8'],
+        'dark' => ['background' => '#0f0809', 'foreground' => '#fafafa', 'card' => '#1e1314', 'card-foreground' => '#fafafa', 'primary' => '#fe6b85', 'primary-foreground' => '#422b2d', 'muted' => '#312123', 'muted-foreground' => '#b3a1a2', 'border' => '#392a2b', 'link' => '#ff9ba8'],
         'radius' => 16, 'font' => 'sans', 'fontHeading' => 'sans',
     ],
     'lagoon' => [
         'light' => ['background' => '#fefefe', 'foreground' => '#0a0a0a', 'card' => '#fefefe', 'card-foreground' => '#0a0a0a', 'primary' => '#007969', 'primary-foreground' => '#fafafa', 'muted' => '#f5f5f5', 'muted-foreground' => '#6f6f6f', 'border' => '#e5e5e5', 'link' => '#02746a'],
-        'dark' => ['background' => '#0a0a0a', 'foreground' => '#fafafa', 'card' => '#171717', 'card-foreground' => '#fafafa', 'primary' => '#00b3a1', 'primary-foreground' => '#1d3935', 'muted' => '#262626', 'muted-foreground' => '#a1a1a1', 'border' => '#2e2e2e', 'link' => '#0ad2c2'],
+        'dark' => ['background' => '#040c0b', 'foreground' => '#fafafa', 'card' => '#0c1917', 'card-foreground' => '#fafafa', 'primary' => '#00b3a1', 'primary-foreground' => '#1d3935', 'muted' => '#182a28', 'muted-foreground' => '#98aba8', 'border' => '#213230', 'link' => '#0ad2c2'],
         'radius' => 8, 'font' => 'sans', 'fontHeading' => 'sans',
     ],
     'gold' => [
         'light' => ['background' => '#fefefe', 'foreground' => '#0a0a0a', 'card' => '#fefefe', 'card-foreground' => '#0a0a0a', 'primary' => '#966100', 'primary-foreground' => '#fafafa', 'muted' => '#f5f5f5', 'muted-foreground' => '#6f6f6f', 'border' => '#e5e5e5', 'link' => '#836202'],
-        'dark' => ['background' => '#0a0a0a', 'foreground' => '#fafafa', 'card' => '#171717', 'card-foreground' => '#fafafa', 'primary' => '#ce9300', 'primary-foreground' => '#3e3012', 'muted' => '#262626', 'muted-foreground' => '#a1a1a1', 'border' => '#2e2e2e', 'link' => '#e9b106'],
+        'dark' => ['background' => '#0c0a07', 'foreground' => '#fafafa', 'card' => '#181610', 'card-foreground' => '#fafafa', 'primary' => '#ce9300', 'primary-foreground' => '#3e3012', 'muted' => '#29261e', 'muted-foreground' => '#aaa69d', 'border' => '#322e24', 'link' => '#e9b106'],
         'radius' => 6, 'font' => 'sans', 'fontHeading' => 'sans',
     ],
     'midnight' => [
         'light' => ['background' => '#fefefe', 'foreground' => '#0a0a0a', 'card' => '#fefefe', 'card-foreground' => '#0a0a0a', 'primary' => '#545ce2', 'primary-foreground' => '#fafafa', 'muted' => '#f5f5f5', 'muted-foreground' => '#6f6f6f', 'border' => '#e5e5e5', 'link' => '#4f56db'],
-        'dark' => ['background' => '#0a0a0a', 'foreground' => '#fafafa', 'card' => '#171717', 'card-foreground' => '#fafafa', 'primary' => '#8596ff', 'primary-foreground' => '#2d3144', 'muted' => '#262626', 'muted-foreground' => '#a1a1a1', 'border' => '#2e2e2e', 'link' => '#a7b6fe'],
+        'dark' => ['background' => '#080a10', 'foreground' => '#fafafa', 'card' => '#13151f', 'card-foreground' => '#fafafa', 'primary' => '#8596ff', 'primary-foreground' => '#2d3144', 'muted' => '#232532', 'muted-foreground' => '#a2a5b4', 'border' => '#2b2e3a', 'link' => '#a7b6fe'],
         'radius' => 10, 'font' => 'sans', 'fontHeading' => 'sans',
     ],
     'blossom' => [
         'light' => ['background' => '#fefefe', 'foreground' => '#0a0a0a', 'card' => '#fefefe', 'card-foreground' => '#0a0a0a', 'primary' => '#c12c83', 'primary-foreground' => '#fafafa', 'muted' => '#f5f5f5', 'muted-foreground' => '#6f6f6f', 'border' => '#e5e5e5', 'link' => '#ba237d'],
-        'dark' => ['background' => '#0a0a0a', 'foreground' => '#fafafa', 'card' => '#171717', 'card-foreground' => '#fafafa', 'primary' => '#f36db3', 'primary-foreground' => '#402b35', 'muted' => '#262626', 'muted-foreground' => '#a1a1a1', 'border' => '#2e2e2e', 'link' => '#ff97ca'],
+        'dark' => ['background' => '#0f080b', 'foreground' => '#fafafa', 'card' => '#1d1317', 'card-foreground' => '#fafafa', 'primary' => '#f36db3', 'primary-foreground' => '#402b35', 'muted' => '#2f2128', 'muted-foreground' => '#b2a1a8', 'border' => '#382a30', 'link' => '#ff97ca'],
         'radius' => 12, 'font' => 'sans', 'fontHeading' => 'sans',
     ],
     'citrus' => [
         'light' => ['background' => '#fefefe', 'foreground' => '#0a0a0a', 'card' => '#fefefe', 'card-foreground' => '#0a0a0a', 'primary' => '#487900', 'primary-foreground' => '#fafafa', 'muted' => '#f5f5f5', 'muted-foreground' => '#6f6f6f', 'border' => '#e5e5e5', 'link' => '#4a7201'],
-        'dark' => ['background' => '#0a0a0a', 'foreground' => '#fafafa', 'card' => '#171717', 'card-foreground' => '#fafafa', 'primary' => '#77af28', 'primary-foreground' => '#2a381c', 'muted' => '#262626', 'muted-foreground' => '#a1a1a1', 'border' => '#2e2e2e', 'link' => '#92cc4b'],
+        'dark' => ['background' => '#090b07', 'foreground' => '#fafafa', 'card' => '#141712', 'card-foreground' => '#fafafa', 'primary' => '#77af28', 'primary-foreground' => '#2a381c', 'muted' => '#242820', 'muted-foreground' => '#a3a89f', 'border' => '#2b3027', 'link' => '#92cc4b'],
         'radius' => 5, 'font' => 'mono', 'fontHeading' => 'mono',
     ],
 ];

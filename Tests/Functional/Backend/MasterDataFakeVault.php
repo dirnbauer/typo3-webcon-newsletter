@@ -5,6 +5,7 @@ declare(strict_types=1);
 namespace Webconsulting\WebconNewsletter\Tests\Functional\Backend;
 
 use Netresearch\NrVault\Domain\Dto\SecretDetails;
+use Netresearch\NrVault\Exception\SecretAlreadyExistsException;
 use Netresearch\NrVault\Http\VaultHttpClientInterface;
 use Netresearch\NrVault\Service\VaultServiceInterface;
 
@@ -16,6 +17,14 @@ final class MasterDataFakeVault implements VaultServiceInterface
 
     public function store(string $identifier, #[\SensitiveParameter] string $secret, array $options = []): void
     {
+        $this->secrets[$identifier] = $secret;
+    }
+
+    public function create(string $identifier, #[\SensitiveParameter] string $secret, array $options = []): void
+    {
+        if (isset($this->secrets[$identifier])) {
+            throw new SecretAlreadyExistsException('Secret already exists: ' . $identifier, 1766190003);
+        }
         $this->secrets[$identifier] = $secret;
     }
 
